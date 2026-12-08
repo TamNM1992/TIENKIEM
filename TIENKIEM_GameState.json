@@ -84124,10 +84124,25 @@
       },
       "type": "trinh_family_mother_hears_origin",
       "event": "Ma Long nói: 'Tiểu bối không cha mẹ, vốn làm tạp dịch trong Lục gia ở một thành xa.' Trình phu nhân thoáng ngạc nhiên, hỏi có phải từ nhỏ đã sống một mình, rồi thôi không truy vấn chuyện riêng. Linh Tố nói Ma Long nhập môn khi còn nhỏ, tự mình tu luyện đến Trúc Cơ. Trình phu nhân nói xuất thân không phải điều bà xem trọng, nhưng mong hai người sau này đừng giấu nhau chuyện khó khăn. Một nữ tỳ đến báo bữa cơm đang chuẩn bị, lão gia vẫn đang xử lý việc đoàn xe. Trình phu nhân mời hai người ra hậu sảnh dùng trà trước bữa cơm, nói trong nhà còn có vài người muốn gặp Ma Long. Linh Tố hỏi Ma Long đã từng nghĩ đến việc tìm lại thân thế hay chưa.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "canon_additions": [
         "Theo lời Ma Long với Trình phu nhân: không cha mẹ, từng làm tạp dịch tại Lục gia ở một thành xa; chưa xác định địa danh hoặc thân thế sâu hơn.",
         "Trình phu nhân không phản đối vì xuất thân của Ma Long; đoàn xe vẫn chưa có kết quả báo cáo mới."
+      ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "morning"
+      },
+      "type": "trinh_family_origin_acceptance_and_tea",
+      "event": "Ma Long nói: 'Ta chưa từng, dù sao xuất thân như vậy, cha mẹ chắc cũng đã mất từ lâu hoặc quá khó khăn để nuôi ta. Âu cũng là duyên phận.' Linh Tố đáp nàng hiểu và không muốn ép hắn tìm kiếm quá khứ, nếu sau này hắn đổi ý nàng sẽ cùng đi. Nàng dẫn hắn ra hậu sảnh theo lời mời dùng trà đã có. Trình phu nhân đang xem sổ chi tiêu cùng một nữ tỳ, cất sổ khi hai người đến. Bà nói Linh Tố đã lâu không ở nhà, hỏi hai người dự tính ở Trình gia bao lâu. Linh Tố nói nàng chưa định ngày về Hoa Sơn, quay sang Ma Long để cùng thống nhất. Chưa có quyết định về thời gian lưu lại.",
+      "status": "awaiting_player",
+      "canon_additions": [
+        "Ma Long chưa từng có ý định tìm lại thân thế; nhận định về cha mẹ chỉ là suy đoán của hắn, không xác nhận số phận thật.",
+        "Trình phu nhân hỏi về thời gian lưu lại; chưa có lịch trở về hoặc cam kết ở lại."
       ]
     }
   ],
