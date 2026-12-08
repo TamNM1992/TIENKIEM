@@ -84688,6 +84688,43 @@
         }
       ],
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "huyen_kim_trong_kiem_inspection",
+      "event": "Ma Long yêu cầu: 'Cho ta xem cây Huyền Kim Trọng Kiếm này.' Quản sự gọi hai gia nhân đem hộp kiếm lên bàn đá, mở cho xem, giới thiệu vật liệu Huyền Kim và Hắc Thiết Tinh, vô thuộc tính, thiên về nhục thân và tích tụ linh lực. Linh Tố nhận xét trọng kiếm hiếm ở Hoa Sơn, có thể hợp căn cơ luyện thể của Ma Long. Quản sự nói hàng tồn gần hai năm, mời thử tại phòng thử binh khí phía sau. Ma Long chưa cầm/thử/mua, không tiết lộ công pháp, không tiêu hao. Khóa thông số nguyên bản của vật phẩm, chưa tính hiệu suất theo cảnh giới.",
+      "item": {
+        "id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "name": "Huyền Kim Trọng Kiếm",
+        "grade": "Nhị giai thượng phẩm",
+        "realm_grade": "2.8",
+        "type": "attack_heavy_sword",
+        "length_cm": 165,
+        "weight_kg": 42,
+        "element": "neutral",
+        "materials": [
+          "Huyền Kim",
+          "Hắc Thiết Tinh"
+        ],
+        "stats": {
+          "vat_add": 650,
+          "cong_percentage_points_add": 24,
+          "suc": 4800,
+          "linh_current": 0,
+          "the_base_per_strike": 20
+        },
+        "price": 6500,
+        "currency": "low_spirit_stone",
+        "owner": "Vạn Bảo thương hội",
+        "status": "for_sale",
+        "provenance": "New item instance initialized for inspection; base properties locked, no global price/stat standard. Effective realm adjustment not calculated. Heavy weapon base stamina and independent weapon Súc consistent with Rules/05_Promt_vo_ki(4).txt and Rules/04_Promt_chi_so(2).txt; active branch mechanics take priority if conflicting."
+      },
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
