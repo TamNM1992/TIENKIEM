@@ -1,0 +1,267 @@
+**Hệ thống: Bổ sung cơ chế tử vong trong tranh đấu.**
+
+Thế giới tu tiên phải phản ánh đúng sự tàn khốc của việc tranh đoạt tài nguyên. NPC không được mặc định sống sót chỉ vì là nhân vật có tên, có quan hệ với NVC hoặc thuộc thế lực của NVC.
+
+### **1. Tỷ lệ tử vong cơ bản**
+
+| Hình thức tranh đấu                | Tỷ lệ tử vong |
+| ---------------------------------- | ------------- |
+| Võ đấu trong các cuộc thi, đại hội | 1%            |
+| Tranh đấu tông môn, gia tộc        | 5%            |
+| Chiến tranh toàn diện              | 10%           |
+
+Đây là xác suất tử vong của mỗi người trực tiếp tham chiến khi thực lực hai bên ngang nhau.
+
+### **2. Công thức điều chỉnh theo thực lực**
+
+Gọi:
+
+- \\(P_0\\): Tỷ lệ tử vong cơ bản.
+- \\(S_A\\): Tổng thực lực bên A.
+- \\(S_B\\): Tổng thực lực bên B.
+
+Tỷ lệ tử vong thực tế:
+
+\\[ P_A=\min\left(100\\%,P_0\times\frac{S_B}{S_A}\right) \\]
+
+\\[ P_B=\min\left(100\\%,P_0\times\frac{S_A}{S_B}\right) \\]
+
+Bên yếu hơn chịu xác suất tử vong cao hơn, bên mạnh hơn chịu xác suất tử vong thấp hơn.
+
+Ví dụ A chiếm 40% thực lực, B chiếm 60%:
+
+| Hình thức             | Bên A | Bên B   |
+| --------------------- | ----- | ------- |
+| Võ đấu                | 1,5%  | 0,6667% |
+| Tranh đấu tông tộc    | 7,5%  | 3,3333% |
+| Chiến tranh toàn diện | 15%   | 6,6667% |
+
+### **3. Bảng tỷ lệ tử vong theo chênh lệch thực lực**
+
+Võ đấuTông tộcChiến tranh
+
+**Thế lực A: 40%**\
+**Thế lực B: 60%**
+
+Tử vong bên A
+
+# **1.5000%**
+
+Hệ số ×1.500
+
+Tử vong bên B
+
+# **0.6667%**
+
+Hệ số ×0.667
+
+### **4. Quy tắc vận hành**
+
+- Khi mô phỏng tranh đấu, phải xác định thực lực hai bên trước khi tính xác suất tử vong.
+- Võ đấu cá nhân sử dụng thực lực của hai người trực tiếp giao đấu.
+- Tranh đấu tập thể sử dụng tổng thực lực của lực lượng trực tiếp tham chiến.
+- Gieo xác suất tử vong độc lập cho từng người bằng Python.
+- Không gieo lại kết quả, không ưu tiên bảo toàn NPC quan trọng, đệ tử, bằng hữu hoặc thuộc hạ của NVC.
+- Nhân vật tử vong phải được cập nhật vĩnh viễn vào lịch sử thế giới, đồng thời xử lý những ảnh hưởng đến nhân sự, quan hệ và thực lực của thế lực liên quan.
+- Khi trực tiếp mô phỏng chiến đấu bằng hệ thống Máu và sát thương, không gieo thêm xác suất tử vong để tránh tính tử vong hai lần.
+
+Hệ thống bổ sung giới hạn xác suất tối đa 100%. Các tỷ lệ trên là xác suất tử vong, không phải tỷ lệ thương vong bao gồm cả người bị thương.
+
+**Hệ thống: Cập nhật quy tắc thương vong và thế giới quan TIENKIEM.**
+
+## **1. Cơ chế thương vong**
+
+Tỷ lệ trọng thương bằng ba lần tỷ lệ tử vong cơ bản.
+
+| Hình thức tranh đấu   | Tử vong | Trọng thương | Tổng thương vong |
+| --------------------- | ------- | ------------ | ---------------- |
+| Võ đấu đại hội        | 1%      | 3%           | 4%               |
+| Tranh đấu tông tộc    | 5%      | 15%          | 20%              |
+| Chiến tranh toàn diện | 10%     | 30%          | 40%              |
+
+Tỷ lệ trọng thương cũng chịu hệ số chênh lệch thực lực tương tự tỷ lệ tử vong.
+
+Ví dụ A có 40% thực lực, B có 60%:
+
+| Hình thức             | A tử vong | A trọng thương | B tử vong | B trọng thương |
+| --------------------- | --------- | -------------- | --------- | -------------- |
+| Võ đấu                | 1,5%      | 4,5%           | 0,67%     | 2%             |
+| Tranh đấu tông tộc    | 7,5%      | 22,5%          | 3,33%     | 10%            |
+| Chiến tranh toàn diện | 15%       | 45%            | 6,67%     | 20%            |
+
+Khi mô phỏng, mỗi nhân vật được gieo một kết quả duy nhất: tử vong, trọng thương hoặc không có thương vong nghiêm trọng. Ưu tiên xét tử vong trước, trọng thương sau, tránh kết quả trùng lặp.
+
+Trọng thương có thể dẫn đến tổn hại kinh mạch, đan điền, thần hồn, mất khả năng chiến đấu, suy giảm căn cơ hoặc phải bế quan chữa trị lâu dài. Mức độ tổn thương phải phù hợp với cảnh giới và diễn biến chiến đấu.
+
+Thương nhẹ không cần thống kê trong các cuộc tranh đấu được mô phỏng tổng thể.
+
+## **2. Phân bố lãnh thổ thế giới**
+
+&#x20;Lãnh thổ nhân tộc
+
+&#x20;Lãnh thổ yêu ma thú
+
+&#x20;Thành trì phòng thủ biên giới
+
+Sơ đồ minh họa phân bố lãnh thổ, không phải bản đồ địa lý chính thức.
+
+Nhân tộc chỉ chiếm giữ khoảng 30% diện tích thế giới. 70% còn lại thuộc địa bàn sinh tồn của yêu thú, ma thú và các chủng loài linh thú.
+
+Nhân tộc không phải chủng tộc thống trị tuyệt đối. Nhiều vùng lãnh thổ của yêu ma thú tồn tại những sinh linh có cảnh giới và thực lực vượt xa các đại năng nhân tộc.
+
+## **3. Hệ thống phòng thủ biên giới nhân tộc**
+
+Tại những khu vực tiếp giáp lãnh địa yêu ma thú, nhân tộc xây dựng các thành trì phòng thủ. Đây không đơn thuần là nơi giao thương mà còn là tuyến phòng ngự bảo vệ lãnh thổ nhân tộc.
+
+Các thành trì thường có:
+
+- Hộ thành đại trận, cảnh giới trận pháp và hệ thống truyền tin.
+- Tu sĩ đóng quân thường trực, lực lượng tuần tra và trinh sát.
+- Các thế lực luân phiên đảm nhiệm nhiệm vụ phòng thủ.
+- Kho dự trữ linh thạch, đan dược, phù lục và pháp bảo.
+- Lực lượng chi viện từ những tông môn, gia tộc phía sau.
+- Cơ chế ban thưởng dựa trên chiến công và đóng góp phòng thủ.
+
+Thực lực của lực lượng phòng thủ phải tương xứng với mức độ nguy hiểm của lãnh địa yêu ma thú tiếp giáp.
+
+Nếu một thành trì thất thủ, yêu ma thú có thể tiến sâu vào lãnh thổ nhân tộc, phá hủy thành thị, chiếm cứ linh mạch và khiến dân cư phải di tản.
+
+## **4. Hoạt động của yêu ma thú**
+
+Yêu ma thú không còn chỉ xuất hiện khi NVC chủ động tiến vào sơn mạch săn bắt. Chúng có hoạt động và mục đích sinh tồn độc lập.
+
+| Sự kiện             | Đặc điểm                                                               |
+| ------------------- | ---------------------------------------------------------------------- |
+| Yêu thú tập kích    | Thường xuyên xảy ra tại biên giới                                      |
+| Thú triều           | Nhiều yêu thú đồng loạt tiến công thành trì                            |
+| Đại thú triều       | Nhiều chủng tộc yêu thú cùng tham chiến                                |
+| Tranh đoạt lãnh địa | Xảy ra giữa nhân tộc và yêu ma thú hoặc giữa các chủng tộc thú         |
+| Yêu vương xuất thế  | Có thể làm thay đổi cục diện một khu vực                               |
+| Xâm chiếm linh mạch | Tranh đoạt tài nguyên tu luyện                                         |
+| Đàm phán            | Các chủng tộc có linh trí có thể thương lượng, giao dịch, lập hiệp ước |
+| Nội chiến yêu tộc   | Tranh giành địa bàn, tài nguyên và quyền thống trị                     |
+
+Không phải tất cả linh thú, yêu thú và ma thú đều thù địch với nhân tộc. Những chủng tộc có linh trí cao có thể xây dựng thế lực, thiết lập trật tự, kết minh hoặc chung sống với nhân tộc.
+
+## **5. Ảnh hưởng đến thế giới quan**
+
+- Các tông môn và gia tộc không chỉ tranh đấu với nhau mà còn phải đối mặt với áp lực sinh tồn từ ngoại tộc.
+- Những thế lực lớn có trách nhiệm và lợi ích gắn liền với việc bảo vệ lãnh thổ.
+- Thành trì biên giới có thể thường xuyên tổn thất tu sĩ, kể cả Kim Đan, Nguyên Anh.
+- Giá cả tài nguyên, hoạt động thương mại, nhiệm vụ tông môn và sự phát triển của các thế lực chịu ảnh hưởng bởi tình hình biên giới.
+- Yêu ma thú có thể chủ động tấn công những thế lực đang suy yếu sau nội chiến.
+- Các sự kiện vẫn diễn ra khi NVC bế quan, du lịch hoặc không có mặt.
+
+## **6. Quy tắc mô phỏng thế giới**
+
+Từ nay, mỗi khi thời gian trong truyện trôi qua một khoảng đáng kể, hệ thống phải xem xét đồng thời tình hình nội bộ nhân tộc, hoạt động của yêu ma thú, biến động biên giới và sự phát triển của các thế lực.
+
+Không xây dựng thế giới chỉ xoay quanh NVC. Các thế lực có thể hưng thịnh, suy yếu, mất lãnh thổ hoặc bị diệt vong mà không cần NVC can thiệp.
+
+Tỷ lệ thương vong mới cũng được áp dụng cho các cuộc chiến giữa nhân tộc và yêu ma thú.
+
+**Chốt thiết lập:** Nhân tộc 30%, yêu ma thú 70%. Đây là tỷ lệ lãnh thổ tại thời điểm hiện tại, có thể biến động theo lịch sử chiến tranh và sự phát triển của các chủng tộc.
+
+Các chi tiết về cơ cấu phòng thủ và hoạt động yêu ma thú là phần hệ thống bổ sung để triển khai thiết lập của người chơi. Chưa thay đổi bản đồ địa lý cụ thể hoặc tự ý tạo thương vong cho những sự kiện đã kết thúc.
+
+Chính thức cập nhật **quy tắc khởi tạo chỉ số yêu thú**. Yêu thú và nhân loại không còn sử dụng cùng mặt bằng chỉ số cơ bản.
+
+## **1. Hệ số chủng tộc yêu thú**
+
+Lấy chỉ số cơ bản của nhân loại làm mốc 1,0.
+
+| Chỉ số | Nhân loại       | Yêu thú thông thường |
+| ------ | --------------- | -------------------- |
+| Máu    | ×1              | ×2–3                 |
+| Giáp   | ×1              | ×2–3                 |
+| Thủ    | ×1              | ×2–3                 |
+| Vật    | ×1              | ×2–3                 |
+| Tốc    | ×1              | ×0,5                 |
+| Liên   | ×1              | ×0,5                 |
+| Linh   | ×1              | Theo thiên phú       |
+| Súc    | ×1              | Theo thiên phú       |
+| Phát   | ×1              | Theo thiên phú       |
+| Công   | ×1              | Theo thiên phú       |
+| Khống  | ×1              | Theo thiên phú       |
+| Ẩn     | ×1              | Theo thiên phú       |
+| Chuẩn  | ×1              | Theo thiên phú       |
+| Thể    | ×1              | Theo đặc tính        |
+| Trí    | ×1              | Theo đặc tính        |
+| Vận    | Theo trạng thái | Theo trạng thái      |
+
+Hệ số chủng tộc được áp dụng tại **mốc chỉ số cơ bản**, trước khi tính tăng trưởng cảnh giới, không nhân lặp lại sau mỗi lần đột phá.
+
+## **2. Phân hóa theo đặc tính yêu thú**
+
+Bảng dưới đây là ví dụ về cách phân bổ hệ số, không phải hệ số cố định bắt buộc cho từng loài.
+
+| Chỉ số | Thể chất nặng | Cân bằng | Nhanh nhẹn | Cực tốc |
+| ------ | ------------- | -------- | ---------- | ------- |
+| Máu    | ×3            | ×2,5     | ×2         | ×1,5    |
+| Giáp   | ×3            | ×2,5     | ×1,8       | ×1,2    |
+| Thủ    | ×3            | ×2,5     | ×1,8       | ×1,2    |
+| Vật    | ×3            | ×2,5     | ×2,2       | ×2      |
+| Tốc    | ×0,3          | ×0,5     | ×1         | ×2      |
+| Liên   | ×0,3          | ×0,5     | ×1         | ×1,5    |
+
+### **So sánh thiên hướng chủng loài**
+
+Thể chất nặng
+
+Nhanh nhẹn
+
+Máu
+
+3× / 2×
+
+Giáp
+
+3× / 1.8×
+
+Thủ
+
+3× / 1.8×
+
+Vật
+
+3× / 2.2×
+
+Tốc
+
+0.3× / 1×
+
+Liên
+
+0.3× / 1×
+
+So với chỉ số cơ bản của nhân loại.
+
+## **3. Nguyên tắc khởi tạo**
+
+Khi tạo một yêu thú, hệ thống phải xét đồng thời chủng loài, huyết mạch, thể chất, thuộc tính linh lực, cấu tạo cơ thể và phương thức chiến đấu.
+
+Yêu thú có tốc độ hoặc tần suất công kích vượt trội phải đánh đổi tương ứng khả năng chịu đựng và phòng ngự. Không mặc định vừa có thể chất cực mạnh vừa có tốc độ cực cao.
+
+Các cá thể sở hữu huyết mạch hoặc thể chất đặc thù tiếp tục được tính theo quy tắc thể chất riêng.
+Các bước khởi tạo:
+Khởi tạo chỉ số cơ bản theo mặt bằng nhân loại.
+
+
+
+Áp dụng hệ số chủng tộc yêu thú.
+
+
+
+Áp dụng đặc tính chủng loài và huyết mạch.
+
+
+
+Tính tăng trưởng qua từng tiểu cảnh giới từ Luyện Khí đến Kim Đan 3.6.
+
+
+
+Áp dụng đầy đủ hệ số đột phá đại cảnh giới.
+
+
+
+Sau đó mới sử dụng bảng chỉ số hoàn chỉnh để tính chiến đấu.
