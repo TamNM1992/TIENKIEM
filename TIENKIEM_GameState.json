@@ -8526,7 +8526,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Thương lượng khả năng cung cấp Tẩy Tủy Đan tại Vạn Bảo thương lâu",
+      "current_activity": "Thương lượng cung ứng Tẩy Tủy Đan qua Trình gia tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -85149,6 +85149,32 @@
         "status": "proposed_not_accepted"
       },
       "provenance": "NPC offer negotiated from local quote 60; no global price rule; player statement of potential supply not a binding commitment.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "tay_tuy_dan_trinh_family_channel_proposal",
+      "event": "Ma Long nói: 'Trước mắt ta có thể giao 10 viên mỗi tháng, nhưng các vị sẽ lấy qua Trình gia.' Quản sự nhận ra Bách Thảo Các là đầu mối của Trình gia, chấp thuận nguyên tắc mua qua trung gian và giữ đề nghị 65 hạ phẩm linh thạch/viên cho 10 viên đạt chuẩn nhất giai thượng phẩm mỗi đợt, thanh toán cho Trình gia khi kiểm phẩm và nhận hàng. Hắn đề nghị trực tiếp gặp người có quyền quyết định của Trình gia để chốt điều khoản; không yêu cầu độc quyền. Linh Tố nói sẽ chuyển lời cho phụ thân, không tự cam kết thay gia chủ. Chưa có hợp đồng ba bên, chưa ấn định ngày giao, giá Ma Long nhận từ Trình gia chưa thỏa thuận, không áp dụng mặc định điều khoản giảm 5% của ba loại đan nhị giai, không thay đổi lịch luyện đan và chưa bán số đan trên bàn.",
+      "proposal": {
+        "item": "tay_tuy_dan",
+        "quality": "nhất giai thượng phẩm",
+        "monthly_quantity": 10,
+        "channel": "Trình gia / Bách Thảo Các",
+        "buyer": "Vạn Bảo thương lâu",
+        "buyer_price_per_unit": 65,
+        "monthly_gross_to_intermediary": 650,
+        "currency": "low_spirit_stone",
+        "payment": "on delivery after inspection to intermediary",
+        "exclusive": false,
+        "producer_net_price": null,
+        "first_delivery": null,
+        "status": "principle_accepted_by_buyer_pending_trinh_family_agreement"
+      },
       "status": "awaiting_player"
     }
   ],
