@@ -85,10 +85,10 @@
         "ho_mach_dan": 10,
         "thanh_doc_dan": 1,
         "tay_tuy_dan": 1,
-        "tu_nguyen_dan": 118,
+        "tu_nguyen_dan": 18,
         "grade2_alchemy_access_token": 1,
-        "ngoc_huyet_dan": 137,
-        "hoi_mach_dan": 129,
+        "ngoc_huyet_dan": 37,
+        "hoi_mach_dan": 29,
         "lenh_ho_xung_sealed_letter": 0,
         "grade2_alchemy_certificate": 1
       },
@@ -8522,8 +8522,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trấn nơi Trình gia cư trú, ngã phố gần chợ",
-      "current_activity": "Nghỉ ngơi tại Trình gia; đi dạo một mình ngoài trấn.",
+      "location": "Trình phủ, đình viện",
+      "current_activity": "Bàn việc cung ứng đan dược nhị giai cho Trình gia, đã giao 300 viên.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -84211,12 +84211,56 @@
       },
       "type": "town_local_reports_on_shiren",
       "event": "Ma Long nói: 'Ta lần đầu đến. Bên ngoài tình hình thi nhân thế nào?' Chủ quán nói trước đây thi nhân thỉnh thoảng xuất hiện ngoài trấn, gần đây người từ các thôn xa đến lánh nạn nhiều hơn, nhưng ông không biết thực lực hoặc số lượng. Người đánh xe kể trực tiếp rằng sáng 06/10, khi chở hàng về trấn trên tuyến phía đông, hắn gặp quân tuần buộc quay đầu vì một đoàn vận tải bị tập kích; hắn thấy xe hỏng và người bị thương được đưa đi, không tận mắt thấy thi nhân tấn công. Có lời đồn xuất hiện thi nhân tu sĩ, chưa kiểm chứng. Chủ quán nói quan phủ tăng tuần tra, chưa đóng hoàn toàn đường chính. Một đội tuần áp tải xe chở người bị thương đi ngang phố về nơi cứu chữa, không xác định nguyên nhân thương tích. Người đánh xe nói nếu Ma Long cần tin chắc chắn, có thể đến điểm tuyển hộ vệ và thông báo nhiệm vụ gần cổng trấn, nhưng hắn không biết tin ở đó cụ thể thế nào. Ma Long chưa đi đâu thêm.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "canon_additions": [
         "Theo lời dân địa phương, lượng người lánh nạn tăng gần đây; chưa có số liệu.",
         "Nhân chứng đánh xe báo bị buộc quay đầu sáng 06/10 trên tuyến phía đông, thấy xe hỏng và người bị thương; không chứng kiến tập kích, tin thi nhân tu sĩ chỉ là lời đồn.",
         "Có điểm tuyển hộ vệ và thông báo nhiệm vụ gần cổng trấn theo lời người đánh xe; chưa đến kiểm chứng."
       ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "trinh_family_alchemy_supply_discussion",
+      "event": "Ma Long nói chỉ đến chơi nhà người quen, hỏi thương hội thu mua đan dược và tình hình Trình gia so với Vạn Bảo thương hội. Dân địa phương kể Vạn Bảo có chi nhánh nhiều thành, Trình gia kinh doanh địa phương qua Bách Thảo Các, nguồn dược liệu gặp khó; thông tin lời lỗ chưa biết. Ma Long trở về Trình phủ, hỏi Linh Tố vì sao không chuyển đan dược về gia tộc bán. Nàng giải thích hạn chế đan dược thuộc tông môn và thời gian tu luyện. Ma Long đề nghị cung cấp nguồn hàng ổn định, nói chỉ mất thêm chút thời gian. Trình gia chủ và quản sự bàn phương thức gia công nguyên liệu hoặc tiêu thụ hộ; chưa chốt giá. Ma Long đưa danh sách 118 Tụ Nguyên Đan, 137 Ngọc Huyết Đan, 129 Hồi Mạch Đan, đều nhị giai hạ phẩm và thuần thục 100%.",
+      "status": "resolved_by_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "trinh_family_initial_grade2_pill_transfer",
+      "event": "Ma Long nói: 'Trước mắt Trình gia cứ cầm 100 viên mỗi loại để lo phần nguồn hàng. Sau này mỗi tháng ta sẽ gửi đều đặn 20–30 viên.' Trình gia chủ tiếp nhận, yêu cầu hạch toán riêng và ưu tiên khách hàng lâu năm; chưa hạ giá để cạnh tranh. Dự kiến bố trí vận chuyển lên Hoa Sơn. Gia chủ hỏi tính theo giá thu mua hay bán rồi thanh toán lại. Chưa xác định tặng, ký gửi hay bán; chưa có thanh toán, chưa chốt 20–30 viên là mỗi loại hay tổng, chưa đổi lịch tu luyện.",
+      "transaction": {
+        "from": "ma_long",
+        "to": "Trình gia / Bách Thảo Các",
+        "items": {
+          "tu_nguyen_dan": 100,
+          "ngoc_huyet_dan": 100,
+          "hoi_mach_dan": 100
+        },
+        "remaining": {
+          "tu_nguyen_dan": 18,
+          "ngoc_huyet_dan": 37,
+          "hoi_mach_dan": 29
+        },
+        "payment": null,
+        "terms": "pending"
+      },
+      "monthly_supply": {
+        "quantity_min": 20,
+        "quantity_max": 30,
+        "scope": "unspecified",
+        "status": "player_intent_pending_terms"
+      },
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
