@@ -3,9 +3,9 @@
   "control": "player",
   "checkpoint": {
     "year": 48,
-    "month": 11,
-    "day": 35,
-    "phase": "end"
+    "month": 12,
+    "day": 1,
+    "phase": "morning"
   },
   "record": {
     "name": "Ma Long",
@@ -8460,17 +8460,24 @@
         "ngoc_huyet_dan": 6,
         "hoi_mach_dan": 6
       },
-      "absorption": 10,
-      "body": 3,
+      "absorption": 8,
+      "body": 1,
       "rest": 1,
       "effective": {
         "year": 48,
-        "month": 10,
-        "day": 2,
-        "phase": "daytime"
+        "month": 12,
+        "day": 1,
+        "phase": "morning"
       },
       "until": "next meaningful event",
-      "allocation_after_mastery": "redistribute to unfinished recipes"
+      "allocation_after_mastery": "redistribute to unfinished recipes",
+      "martial_study": 4,
+      "martial_allocation": {
+        "ngu_hanh_luan_chuyen_quyet": 1,
+        "huyen_bang_kiem_khi": 1,
+        "ngu_hanh_ho_the": 1,
+        "loi_anh_bo": 1
+      }
     },
     "stats_locked": true,
     "stat_lock_date": {
