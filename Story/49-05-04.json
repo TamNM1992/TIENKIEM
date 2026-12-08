@@ -14,7 +14,7 @@
         "phase": "morning"
       },
       "type": "external_deployment_notice",
-      "event": "Ma Long duy trì lịch trình thường lệ tại Hoa Sơn trong ba ngày đầu tháng 5. Sáng mùng 4, Lệnh Hồ Xung gửi tin nhắn: 'A Long, sáng mai ta theo đội của tông môn ra phòng tuyến phía Bắc. Tối nay nếu đệ rảnh, đến chỗ ta uống một chén.' Đây là thông tin do Lệnh Hồ Xung trực tiếp báo; nhiệm vụ cụ thể chưa rõ. Ma Long chưa hồi đáp.",
+      "event": "Ma Long duy trì lịch trình thường lệ tại Hoa Sơn trong ba ngày đầu tháng 5. Sáng mùng 4, Lệnh Hồ Xung sai một đệ tử đến Dược đường chuyển lời: 'Lâm sư huynh, Lệnh Hồ sư huynh nhắn rằng sáng mai huynh ấy sẽ theo đội tông môn ra phòng tuyến phía Bắc. Tối nay nếu huynh rảnh, huynh ấy muốn mời huynh đến uống một chén.' Nguồn thông tin là lời nhắn của Lệnh Hồ Xung qua đệ tử; nhiệm vụ cụ thể chưa rõ. Ma Long chưa hồi đáp.",
       "status": "awaiting_player",
       "routine_progress": {
         "from": {
@@ -35,7 +35,19 @@
           "day": 35
         },
         "schedule_override_unchanged": true
-      }
+      },
+      "delivery_method": "in_person_messenger"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "morning"
+      },
+      "type": "canon_correction",
+      "event": "Hủy chi tiết vòng tay thông minh và việc nhận tin nhắn qua thiết bị chưa được xác lập trong canon Ma Long. Thay bằng đệ tử trực tiếp chuyển lời. Không thay đổi thời gian, chỉ số hay nội dung lời mời.",
+      "status": "completed"
     }
   ]
 }
