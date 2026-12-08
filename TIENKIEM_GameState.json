@@ -84394,6 +84394,17 @@
       "type": "trinh_family_martial_gathering_arrival",
       "event": "Sáng 10/10, Linh Tố cùng cháu gái đến gặp Ma Long, ba người đi qua phố chợ tới quảng trường phía nam xem hội võ. Hai thiếu niên Luyện Khí đang đấu kiếm gỗ. Ba thanh niên mặc phục sức Thanh Thành phái ngồi khán đài đối diện Trình gia, Linh Tố nhận ra qua phục sức; chưa xác định tên, cảnh giới cụ thể hay mục đích. Ma Long chưa tham gia thi đấu. Không phát sinh chi phí cá nhân, vẫn nghỉ tu luyện.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "local_martial_gathering_first_match_and_introduction",
+      "event": "Hội võ: Lý Thành Phong, 17 tuổi, Luyện Khí tầng 6, đánh bại Trình Trọng Minh khoảng 16 tuổi bằng kiếm gỗ sau khi dụ đối phương tấn công và đánh rơi kiếm. Không có thương tích đáng kể. Huynh trưởng Linh Tố nhắc Trọng Minh tự luyện lại kiếm pháp. Một trưởng bối Lý gia cùng Lý Hạo Nhiên, tự giới thiệu là đệ tử nội môn Thanh Thành phái, tới khán đài Trình gia chào hỏi. Chưa xác định cảnh giới Hạo Nhiên. Ma Long chỉ quan sát, không tham chiến, không tiêu hao tài nguyên.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
