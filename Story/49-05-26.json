@@ -1,0 +1,54 @@
+{
+  "date": {
+    "year": 49,
+    "month": 5,
+    "day": 26,
+    "phase": "morning"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 26,
+        "phase": "morning"
+      },
+      "type": "linh_to_farewell",
+      "event": "Ma Long duy trì lịch trình tu luyện từ sau cuộc gặp ngày 23/05 đến hết ngày 25/05. Sáng ngày 26/05, Trình Linh Tố đến Dược đường từ biệt đúng như dự định. Nàng nói riêng với Ma Long: 'A Long, ta phải xuống núi rồi. Đệ cứ yên tâm tu luyện. Khi về đến Trình gia, nếu có chuyện gì, ta sẽ sai người mang thư đến cho đệ.' Nàng nhìn Ma Long, nói nhỏ: 'Chờ ta trở về nhé.' Nàng chưa rời Dược đường; Ma Long chưa đáp.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 24
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 25
+        },
+        "completed_days": 2,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "schedule_override_unchanged": true,
+        "existing_exceptions_retained": true
+      },
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 26,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố đến từ biệt",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true
+      }
+    }
+  ]
+}

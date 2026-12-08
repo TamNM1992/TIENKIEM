@@ -92,6 +92,31 @@
       "type": "relationship_dialogue",
       "event": "Ma Long nói: 'Tỷ đừng lo, cứ về trước, có gì báo ta.' Trình Linh Tố siết nhẹ tay Ma Long, đáp: 'Ừ, ta sẽ báo tin cho đệ. Chuyện này ta muốn tự mình nói rõ với phụ thân trước. Nếu ông ấy nhất quyết không chịu, chúng ta sẽ cùng bàn cách.' Nàng nhìn Ma Long rồi nói: 'Sáng hai mươi sáu, ta sẽ đến từ biệt đệ trước khi xuống núi.' Lịch trình về Trình gia không đổi; chưa công khai quan hệ với gia đình, chưa nhận lời nghị thân. Ma Long chưa thực hiện hành động tiếp theo.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 23,
+        "phase": "evening"
+      },
+      "type": "resume_cultivation",
+      "event": "Ma Long tiếp tục tu luyện theo lịch sau cuộc trò chuyện riêng với Trình Linh Tố. Nàng rời đi để chuẩn bị về Trình gia.",
+      "status": "completed",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 23,
+          "phase": "evening"
+        },
+        "activity": "Trình Linh Tố gặp Ma Long về thư gia đình",
+        "duration_hours": 0.25,
+        "status": "completed",
+        "no_double_count": true,
+        "displaced_activity": "martial_study",
+        "duration_provenance": "Ước lượng 15 phút cho cuộc gặp tối 23/05, trừ thời gian luyện võ kỹ khi quyết toán."
+      }
     }
   ]
 }
