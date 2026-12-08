@@ -1,0 +1,11 @@
+{
+  "effective": "51-02-35",
+  "status": "confirmed",
+  "player_confirmation": "thể chất này không giúp gì cho việc đôt phá",
+  "physique": "Hỗn Độn Tổ Long Ma Thể",
+  "scope": "all minor and major realm breakthrough probabilities",
+  "physique_probability_multiplier": 1,
+  "physique_probability_addition": 0,
+  "formula": "min(1,P0*K_LC*K_CN*K_MM)",
+  "note": "Physique-specific stat growth remains effective; no extra breakthrough chance or automatic success from physique. Existing recorded breakthroughs unchanged."
+}
