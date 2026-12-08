@@ -1,0 +1,22 @@
+{
+  "date": {
+    "year": 50,
+    "month": 4,
+    "day": 8,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/50-04-08.json",
+    "sha": "5db834dfd065a07c22b88a0d6a3a160c9aff4694"
+  },
+  "player_dialogue": "Ta vẫn giữ đây, nhưng ta nghĩ, nên hủy nó đi thì hơn.",
+  "npc_dialogue": "Lệnh Hồ Xung nói tại Phúc Châu đã thấy nhiều người chết vì một bộ kiếm phổ, Thanh Thành phái, Ma giáo và người tự xưng danh môn chính phái tìm kiếm nó. Hắn cho rằng nếu ngọc liên quan thì đề nghị có lý, nhưng không thể quyết định thay Lâm gia; hỏi A Long đã phát hiện gì trong ngọc.",
+  "jade": {
+    "custodian": "ma_long",
+    "destroyed": false,
+    "transferred": false,
+    "contents_disclosed": false
+  },
+  "status": "awaiting_player",
+  "no_quantitative_change": true
+}
