@@ -84049,7 +84049,19 @@
     "npc_shared_environment_absorption": 20,
     "luck_multiplier_all_breakthroughs": true,
     "direct_linh_to_speed": false,
-    "mastery_depends_on_tri": true
+    "mastery_depends_on_tri": true,
+    "narrative_pacing": {
+      "status": "confirmed_by_player",
+      "effective_from": {
+        "year": 49,
+        "month": 10,
+        "day": 7,
+        "phase": "morning"
+      },
+      "style": "Mỗi đoạn diễn biến dài hơn một chút, có nhiều tình tiết có ý nghĩa hơn; mở rộng lời thoại, hành động NPC, bối cảnh, quan hệ xã hội và biến động thế giới phù hợp tình huống. Không kéo dài bằng miêu tả thừa, không xoay mọi tình tiết quanh nghề nghiệp của NVC.",
+      "agency": "Giữ nguyên quyền điều khiển NVC của người chơi; không tự thêm lời nói, suy nghĩ, quyết định hoặc hành động ngoài phạm vi đã xác nhận. NPC và thế giới vận hành độc lập. Dừng ở tình huống cần quyết định của NVC.",
+      "pacing": "Không mặc định dừng sau một câu thoại NPC; phát triển nhiều nhịp trong cùng đoạn khi hợp lý, vẫn giữ mốc thời gian và tính nhất quán."
+    }
   },
   "breakthrough_log": [
     {
