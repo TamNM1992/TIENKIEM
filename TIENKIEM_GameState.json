@@ -8525,8 +8525,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Hoàn tất bán đan dược nhất giai tại Vạn Bảo thương lâu",
+      "location": "Trình gia, chính sảnh",
+      "current_activity": "Trao đổi việc cung ứng Tẩy Tủy Đan với Trình gia chủ",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -71880,7 +71880,33 @@
         },
         "first_monthly_delivery_date": null,
         "production_schedule": "not yet changed",
-        "resale_risk": "Bách Thảo Các"
+        "resale_risk": "Bách Thảo Các",
+        "tay_tuy_dan_agreement": {
+          "status": "confirmed_between_ma_long_and_trinh_family; downstream transaction pending direct confirmation",
+          "confirmed_date": {
+            "year": 49,
+            "month": 10,
+            "day": 10,
+            "phase": "late_afternoon"
+          },
+          "item": "tay_tuy_dan",
+          "quality": "nhất giai thượng phẩm",
+          "monthly_quantity": 10,
+          "producer_price_per_unit": 55,
+          "currency": "low_spirit_stone",
+          "monthly_producer_receivable_at_full_delivery": 550,
+          "downstream_buyer": "Vạn Bảo thương lâu",
+          "downstream_proposed_price_per_unit": 65,
+          "downstream_gross_at_full_delivery": 650,
+          "intermediary_gross_margin_before_costs": 100,
+          "first_delivery": null,
+          "settlement": "monthly reconciliation and remittance to Hoa Sơn alongside existing agreement; payment due for delivered goods",
+          "exclusive": false,
+          "delivery_count": 0,
+          "payment_received": 0,
+          "production_schedule": "not yet changed",
+          "resale_risk": "Bách Thảo Các"
+        }
       },
       "equipment": {
         "huyen_kim_trong_kiem": {
@@ -85171,9 +85197,9 @@
         "currency": "low_spirit_stone",
         "payment": "on delivery after inspection to intermediary",
         "exclusive": false,
-        "producer_net_price": null,
+        "producer_net_price": 55,
         "first_delivery": null,
-        "status": "principle_accepted_by_buyer_pending_trinh_family_agreement"
+        "status": "trinh_family_accepted; downstream confirmation pending"
       },
       "status": "awaiting_player"
     },
@@ -85227,6 +85253,43 @@
         "balance_after": 5881.883,
         "channel": "direct",
         "monthly_supply_fulfillment": 0
+      },
+      "status": "confirmed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "trinh_family_tay_tuy_dan_agreement",
+      "event": "Ma Long trở về Trình gia cùng Trình Linh Tố, giao mối làm ăn Tẩy Tủy Đan cho Trình gia với giá 55 hạ phẩm linh thạch mỗi viên. Linh Tố kể lại đề nghị của Vạn Bảo thương lâu mua 10 viên/tháng giá 65. Trình gia chủ đồng ý mua 10 viên/tháng từ Ma Long giá cố định 55, giao Bách Thảo Các làm đầu mối và cử quản sự sang Vạn Bảo thương lâu chốt điều khoản. Thanh toán theo hàng thực giao, cùng kỳ đối soát chuyển linh thạch lên Hoa Sơn như thỏa thuận trước; không thay đổi giá ba loại đan nhị giai. Chênh lệch gộp dự kiến 100/tháng trước chi phí nếu Vạn Bảo giữ giá. Chưa giao hàng, chưa phát sinh thanh toán, chưa xác định ngày đầu giao, chưa đổi lịch tu luyện. Giữ nguyên mốc cuối buổi chiều do chưa có thời lượng di chuyển chính xác.",
+      "agreement": {
+        "status": "confirmed_between_ma_long_and_trinh_family; downstream transaction pending direct confirmation",
+        "confirmed_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        },
+        "item": "tay_tuy_dan",
+        "quality": "nhất giai thượng phẩm",
+        "monthly_quantity": 10,
+        "producer_price_per_unit": 55,
+        "currency": "low_spirit_stone",
+        "monthly_producer_receivable_at_full_delivery": 550,
+        "downstream_buyer": "Vạn Bảo thương lâu",
+        "downstream_proposed_price_per_unit": 65,
+        "downstream_gross_at_full_delivery": 650,
+        "intermediary_gross_margin_before_costs": 100,
+        "first_delivery": null,
+        "settlement": "monthly reconciliation and remittance to Hoa Sơn alongside existing agreement; payment due for delivered goods",
+        "exclusive": false,
+        "delivery_count": 0,
+        "payment_received": 0,
+        "production_schedule": "not yet changed",
+        "resale_risk": "Bách Thảo Các"
       },
       "status": "confirmed"
     }
