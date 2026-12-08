@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 3,
-    "phase": "morning"
+    "phase": "evening"
   },
   "characters": {
     "ma_long": {
@@ -18,7 +18,7 @@
           "max": 19417.335350679616
         },
         "linh": {
-          "current": 68219.1,
+          "current": 67619.1,
           "max": 86737
         },
         "suc": 2010.6455039999998,
@@ -89,7 +89,8 @@
         "grade2_alchemy_access_token": 1,
         "ngoc_huyet_dan": 137,
         "hoi_mach_dan": 129,
-        "lenh_ho_xung_sealed_letter": 0
+        "lenh_ho_xung_sealed_letter": 0,
+        "grade2_alchemy_certificate": 1
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -1666,7 +1667,7 @@
           }
         ]
       },
-      "alchemy_rank": "1.3",
+      "alchemy_rank": "2.1",
       "garden_delegation": "approved",
       "alchemy_recipes": {
         "tu_khi_dan": {
@@ -8454,11 +8455,11 @@
           "linh_cost": 200,
           "batch_hours": 4,
           "max_yield": 10,
-          "attempts": 363,
-          "successes": 276,
-          "total_pills": 1184,
+          "attempts": 364,
+          "successes": 277,
+          "total_pills": 1185,
           "reward_remainder": 0.40000000000000036,
-          "hours": 480,
+          "hours": 484,
           "failures": 87
         },
         "tay_tuy_dan": {
@@ -8476,11 +8477,11 @@
           "recipe": "Ngọc Huyết Đan",
           "difficulty": 2000,
           "mastery_percent": 100,
-          "hours": 3096,
-          "attempts": 714,
-          "successes": 254,
+          "hours": 3100,
+          "attempts": 715,
+          "successes": 255,
           "failures": 460,
-          "total_pills": 1378,
+          "total_pills": 1387,
           "required_khong": 200,
           "required_roots": [
             "Mộc",
@@ -8499,11 +8500,11 @@
           "recipe": "Hồi Mạch Đan",
           "difficulty": 2000,
           "mastery_percent": 100,
-          "hours": 3095,
-          "attempts": 709,
-          "successes": 251,
+          "hours": 3099,
+          "attempts": 710,
+          "successes": 252,
           "failures": 458,
-          "total_pills": 1292,
+          "total_pills": 1302,
           "required_khong": 200,
           "required_roots": [
             "Mộc",
@@ -8522,7 +8523,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Đến ngày khảo hạch luyện đan sư nhị giai, chưa bắt đầu luyện đan.",
+      "current_activity": "Đã hoàn thành và đạt khảo hạch luyện đan sư nhị giai hạ phẩm, đang tại khảo hạch viện.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -71805,6 +71806,58 @@
         ],
         "status": "completed; applied immediately for exam; exclude these two days from monthly routine settlement",
         "no_double_count": true
+      },
+      "exam_49_10_03": {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "seed": 491003,
+        "results": [
+          {
+            "recipe": "tu_nguyen_dan",
+            "name": "Tụ Nguyên Đan",
+            "roll": 0.5254723499529064,
+            "probability": 0.99,
+            "success": true,
+            "yield_pills": 1,
+            "cost": 200,
+            "hours": 4,
+            "quality": "nhị giai hạ phẩm, đạt chuẩn"
+          },
+          {
+            "recipe": "ngoc_huyet_dan",
+            "name": "Ngọc Huyết Đan",
+            "roll": 0.6353774070739746,
+            "probability": 0.99,
+            "success": true,
+            "yield_pills": 9,
+            "cost": 200,
+            "hours": 4,
+            "quality": "nhị giai hạ phẩm, đạt chuẩn"
+          },
+          {
+            "recipe": "hoi_mach_dan",
+            "name": "Hồi Mạch Đan",
+            "roll": 0.31604011030867696,
+            "probability": 0.99,
+            "success": true,
+            "yield_pills": 10,
+            "cost": 200,
+            "hours": 4,
+            "quality": "nhị giai hạ phẩm, đạt chuẩn"
+          }
+        ],
+        "success": true,
+        "hours": 12,
+        "cost": 600,
+        "linh_before": 68219.1,
+        "linh_after": 67619.1,
+        "probability_provenance": "Tụ Nguyên Đan đã có tỷ lệ 99% trong sổ tháng 11/48; tạm áp dụng cùng tỷ lệ cho Ngọc Huyết và Hồi Mạch khi cả ba đạt 100% thuần thục, cùng giai/phẩm/độ khó/Khống yêu cầu. Chưa có công thức xác suất luyện đan tổng quát được xác nhận. Không thay đổi các kết quả lịch sử.",
+        "pill_disposition": "Dược đường giữ sản phẩm khảo hạch; không tự cộng phần chia vì chưa có điều khoản riêng cho khảo hạch.",
+        "status": "passed"
       }
     },
     "chu_binh": {
@@ -83853,7 +83906,19 @@
       },
       "type": "grade2_exam_due",
       "event": "Sáng 03/10 đến thời điểm khảo hạch. Mạc trưởng lão và Dược đường đã chuẩn bị ba phần dược liệu, đan lô. Chưa bắt đầu luyện, chưa có kết quả.",
-      "status": "awaiting_player"
+      "status": "resolved_by_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 3,
+        "phase": "evening"
+      },
+      "type": "grade2_alchemy_exam_completed",
+      "event": "Ma Long hoàn thành ba lò khảo hạch, tất cả đạt chuẩn. Mạc trưởng lão công nhận luyện đan sư nhị giai hạ phẩm và cấp chứng nhận. Điều khoản luyện đan sau khảo hạch chưa thỏa thuận.",
+      "status": "completed",
+      "record_reference": "exam_49_10_03"
     }
   ],
   "reconstruction": {
@@ -84584,7 +84649,7 @@
     },
     {
       "type": "grade2_alchemy_exam",
-      "status": "due; not started",
+      "status": "passed",
       "registered_at": {
         "year": 49,
         "month": 10,
@@ -84603,7 +84668,60 @@
         "ngoc_huyet_dan",
         "hoi_mach_dan"
       ],
-      "rule": "Mỗi đan phương một lò, cả ba lò phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp nguyên liệu và lò; chưa thi, chưa cấp chứng nhận."
+      "rule": "Mỗi đan phương một lò, cả ba lò phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp nguyên liệu và lò; chưa thi, chưa cấp chứng nhận.",
+      "results": {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "seed": 491003,
+        "results": [
+          {
+            "recipe": "tu_nguyen_dan",
+            "name": "Tụ Nguyên Đan",
+            "roll": 0.5254723499529064,
+            "probability": 0.99,
+            "success": true,
+            "yield_pills": 1,
+            "cost": 200,
+            "hours": 4,
+            "quality": "nhị giai hạ phẩm, đạt chuẩn"
+          },
+          {
+            "recipe": "ngoc_huyet_dan",
+            "name": "Ngọc Huyết Đan",
+            "roll": 0.6353774070739746,
+            "probability": 0.99,
+            "success": true,
+            "yield_pills": 9,
+            "cost": 200,
+            "hours": 4,
+            "quality": "nhị giai hạ phẩm, đạt chuẩn"
+          },
+          {
+            "recipe": "hoi_mach_dan",
+            "name": "Hồi Mạch Đan",
+            "roll": 0.31604011030867696,
+            "probability": 0.99,
+            "success": true,
+            "yield_pills": 10,
+            "cost": 200,
+            "hours": 4,
+            "quality": "nhị giai hạ phẩm, đạt chuẩn"
+          }
+        ],
+        "success": true,
+        "hours": 12,
+        "cost": 600,
+        "linh_before": 68219.1,
+        "linh_after": 67619.1,
+        "probability_provenance": "Tụ Nguyên Đan đã có tỷ lệ 99% trong sổ tháng 11/48; tạm áp dụng cùng tỷ lệ cho Ngọc Huyết và Hồi Mạch khi cả ba đạt 100% thuần thục, cùng giai/phẩm/độ khó/Khống yêu cầu. Chưa có công thức xác suất luyện đan tổng quát được xác nhận. Không thay đổi các kết quả lịch sử.",
+        "pill_disposition": "Dược đường giữ sản phẩm khảo hạch; không tự cộng phần chia vì chưa có điều khoản riêng cho khảo hạch.",
+        "status": "passed"
+      },
+      "certificate_issued": true
     }
   ],
   "age_tracking": {
@@ -84872,6 +84990,22 @@
         ],
         "status": "completed; applied immediately for exam; exclude these two days from monthly routine settlement",
         "no_double_count": true
+      },
+      {
+        "type": "grade2_exam",
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "hours": 12,
+        "cost": 600,
+        "applied_immediately": true,
+        "no_double_count": true,
+        "reference": "exam_49_10_03",
+        "remaining_day_hours": 18,
+        "remaining_day_status": "not simulated; awaiting next player activity"
       }
     ]
   }
