@@ -1,0 +1,16 @@
+{
+  "date": {
+    "year": 50,
+    "month": 7,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-07-35-settlement.json",
+    "sha": "e96c446189090ef3b7d1f62f94b4c9d4d5b33665"
+  },
+  "player_dialogue": "Sư huynh, huynh buồn chuyện Nhạc sư tỉ sao?",
+  "npc_response": "Lệnh Hồ Xung thừa nhận tình cảm với Nhạc Linh San từ thuở nhỏ, không muốn cưỡng cầu nàng nếu nàng thích Lâm Bình Chi. Hắn nói Nhạc Bất Quần gần đây không còn tin lời giải thích của hắn, hỏi A Long nên đi đâu nếu nơi từng coi là nhà không còn chỗ cho mình.",
+  "status": "awaiting_player",
+  "no_quantitative_change": true
+}
