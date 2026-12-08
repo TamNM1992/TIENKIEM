@@ -49,6 +49,31 @@
         "status": "in_progress; settle actual duration after scene",
         "no_double_count": true
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 26,
+        "phase": "morning"
+      },
+      "type": "linh_to_departure",
+      "event": "Ma Long nói: 'Ta sẽ chờ.' Trình Linh Tố mỉm cười, đáp: 'Ừ.' Nàng từ biệt, xuống núi về Trình gia. Ma Long tiếp tục lịch trình tu luyện đã xác nhận.",
+      "status": "completed",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 26,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố đến từ biệt",
+        "duration_hours": 0.1,
+        "status": "completed",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho lời từ biệt ngắn sáng 26/05, quyết toán cuối tháng."
+      }
     }
   ]
 }

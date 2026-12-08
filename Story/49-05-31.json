@@ -1,0 +1,48 @@
+{
+  "date": {
+    "year": 49,
+    "month": 5,
+    "day": 31,
+    "phase": "morning"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 31,
+        "phase": "morning"
+      },
+      "type": "linh_to_letter",
+      "event": "Ma Long duy trì lịch trình đến hết ngày 30/05. Sáng ngày 31/05, một người đưa thư từ Trình gia đến Hoa Sơn, chuyển cho Ma Long phong thư của Trình Linh Tố. Nội dung: A Long, ta đã gặp người của gia tộc kia vào ngày hai mươi tám và từ chối việc nghị thân ngay trước mặt họ. Phụ thân rất tức giận. Ông muốn ta ở lại thêm vài ngày để nói chuyện. Ta vẫn bình an, đệ không cần xuống núi tìm ta. Khi trở về Hoa Sơn, ta sẽ kể rõ cho đệ. — Linh Tố. Người đưa thư nói mình còn phải giao thư ở nơi khác rồi cáo từ. Ma Long chưa hồi đáp.",
+      "status": "awaiting_player",
+      "information_status": "Nội dung là lời Trình Linh Tố viết, chưa xác minh độc lập; không xác định danh tính gia tộc đối phương.",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 26
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 30
+        },
+        "completed_days": 5,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "existing_exceptions_retained": true
+      },
+      "letter": {
+        "sender": "trinh_linh_to",
+        "recipient": "ma_long",
+        "text": "A Long, ta đã gặp người của gia tộc kia vào ngày hai mươi tám và từ chối việc nghị thân ngay trước mặt họ. Phụ thân rất tức giận. Ông muốn ta ở lại thêm vài ngày để nói chuyện. Ta vẫn bình an, đệ không cần xuống núi tìm ta. Khi trở về Hoa Sơn, ta sẽ kể rõ cho đệ. — Linh Tố.",
+        "received": true
+      }
+    }
+  ]
+}
