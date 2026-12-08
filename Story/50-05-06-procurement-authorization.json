@@ -1,0 +1,36 @@
+{
+  "date": {
+    "year": 50,
+    "month": 5,
+    "day": 6,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/50-05-06.json",
+    "sha": "95c3a7d9e82648cc847f1a2097c39fa9d633d165"
+  },
+  "player_rule": {
+    "text": "tự đông phát linh thạch cho đệ tử khi mua bán",
+    "scope": "Routine procurement and sale of four approved pill recipes by disciples on behalf of Ma Long",
+    "automatic_funding": true,
+    "condition": "funds needed for routine authorized transactions; sufficient available personal balance",
+    "record_all": true,
+    "exclude": "personal purchases, borrowing, major new obligations, changes to supply commitments; report insufficient funds",
+    "skip_routine_dialogue": true
+  },
+  "transaction": {
+    "currency": "low_spirit_stone",
+    "amount": 10000,
+    "from": "ma_long",
+    "to": "procurement_fund",
+    "prior_fund": 550,
+    "new_fund": 10550,
+    "personal_balance_estimate_before": 15781.583,
+    "personal_balance_estimate_after": 5781.583,
+    "ownership": "ma_long",
+    "purchase_status": "not yet confirmed"
+  },
+  "supply_increase": "not authorized",
+  "status": "confirmed_narrative_delta",
+  "main_game_state": "not overwritten; quantitative reconciliation pending"
+}
