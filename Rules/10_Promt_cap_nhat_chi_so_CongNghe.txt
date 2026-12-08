@@ -1,0 +1,23 @@
+TIENKIEM — PHỤ LỤC QUY TẮC CHỈ SỐ (NHÁNH TIÊN HIỆP CÔNG NGHỆ)
+Ngày cập nhật: 03/12/2026. Ưu tiên các quy tắc mới dưới đây khi xung đột với quy tắc cũ trong nhánh hiện đại. Không tự áp dụng đặc tính riêng của Long cho mọi NPC hoặc nhánh cổ đại.
+
+1. MÔ PHỎNG
+NPC đấu NPC/yêu thú: được ước lượng theo cảnh giới, chỉ số, trang bị, chiến thuật, quân số và xác suất thương vong; không cần tính từng đòn. NVC trực tiếp chiến đấu: tính từng đòn, thời gian, Máu, Linh, Thể, Vận; khởi tạo và khóa bảng chỉ số đối thủ trước khi phân xử. Thiếu chỉ số NPC thì hệ thống tự bổ sung, không hỏi người chơi. Không gieo lại kết quả đã chốt. Dùng công cụ tính toán thực tế cho phép tính và gieo xác suất; không tuyên bố đã chạy hoặc lưu nếu chưa thực hiện. Lịch trình chỉ là ý định, thế giới vận hành độc lập.
+
+2. TU LUYỆN
+Tự động xung kích ngay khi Linh đầy trong thời gian tu luyện, trừ khi người chơi chủ động yêu cầu giữ Linh. Mỗi lần xung kích tiểu cảnh tiêu hao 50% Linh tối đa cũ, đại cảnh 90%, kể cả thất bại. Thành công cập nhật max và tiếp tục hấp thụ từ số dư thực tế; không cộng Linh vượt max. Tính theo giờ hấp thụ thực tế, không tính trùng giờ nghiên cứu/luyện thể/nghỉ. Môi trường mặc định của Long: 20/3 Linh/giờ nếu không có thông số riêng.
+Nhánh hiện đại: Long tứ linh căn, hệ số xác suất 0,7. Luyện Khí tiểu cảnh cơ bản 20%; LK viên mãn lên TC cơ bản 20%. Trúc Cơ tiểu cảnh: cơ bản 10% tại 2.1→2.2, giảm 0,5 điểm phần trăm mỗi tầng, tới 6% tại 2.9→2.10; Long lần lượt 7%; 6,65%; 6,3%; 5,95%; 5,6%; 5,25%; 4,9%; 4,55%; 4,2%. Chưa chốt xác suất TC→KD trong nhánh này; không suy diễn từ tiểu cảnh.
+
+3. LUYỆN THỂ
+Từ ngày 609, không hồi tố: tu sĩ thường mỗi 200 giờ +1%; Long và người theo giáo án Long/Thẩm gia mỗi 100 giờ +1%. Tăng trưởng lũy kế nhân 1,01 mỗi mốc, không giới hạn, độc lập đột phá. Tác động Máu tối đa, Vật, Giáp, Thể tối đa, Tốc cơ, Liên; không tác động Chuẩn, Trí hoặc chỉ số linh lực. Giữ giờ dư sang kỳ sau. Không mặc định giờ dã ngoại là giờ luyện thể.
+
+4. CƯỜNG THÂN CỦA LONG
+Chế độ gốc 1 Linh/s: Vật, Giáp, Liên +20%; Tốc cơ +30%. Chế độ đã nghiên cứu thành công với L Linh/s: cộng sqrt(L) ĐIỂM PHẦN TRĂM vào mức tăng gốc, không nhân mức tăng gốc với căn. 10 Linh/s: +23,16227766% Vật/Giáp/Liên, +33,16227766% Tốc cơ. 20 Linh/s: +24,47213595% Vật/Giáp/Liên, +34,47213595% Tốc cơ. Giữ riêng chế độ gốc 1 Linh/s. Không cộng dồn các chế độ. Chỉ nhân chỉ số cơ thể, sau đó cộng trang bị; không tăng Máu, Thể, Chuẩn, Phát hoặc chỉ số linh lực. Thời gian duy trì nếu không hồi Linh = Linh hiện có / L giây. Trừ Linh theo thời gian vận hành thực tế.
+Nghiên cứu 10 Linh/s: xác suất giờ thứ h = min(100%, h × 1%); đã chốt thành công giờ 23. Nghiên cứu 20 Linh/s: min(100%, h × 0,5%); đã chốt thành công giờ 16. Gieo từng giờ, dừng khi thành công; không tự mở khóa mức mới. Chưa có quy tắc lượng Linh tiêu hao trong thử nghiệm thất bại, không tự coi cả giờ nghiên cứu là vận hành liên tục.
+
+5. CHIẾN ĐẤU VÀ HỒI PHỤC
+Võ kỹ đặc chủng của Long: thường 135% Vật, tiêu hao Thể ×1,5; sát chiêu 175% Vật, Thể ×2. Không nhân phần linh lực bằng hệ số võ kỹ vật lý. Chuẩn thực chiến Long +35%, không thêm bonus né riêng. Chuẩn bằng nhau cả hai trúng 100%; bên cao hơn từ 100 điểm trở lên tự trúng; các trường hợp còn lại theo công thức Chuẩn đã chốt trong prompt chỉ số. Không kiểm tra Tốc riêng để né. Tự nguyện chịu đòn tính là trúng. Không tự nạp Linh vào binh khí nếu người chơi không yêu cầu; Cường Thân không nạp Linh vào binh khí. Chạy tiêu hao 0,5 Thể/m; đấm 6, đá 8, vung đao/kiếm 12, hạng nặng 20, bắn cung 8 trước hệ số kỹ năng.
+Hồi Máu theo max mỗi 5 phút: ngoài chiến đấu 1%, tu luyện 2%, can thiệp y tế 5%, trong chiến đấu 0%. Không cộng dồn; y tế ưu tiên ngoài chiến đấu đến đầy hoặc bị thương mới. Hồi Thể theo quy tắc cũ.
+
+6. KIỂM SOÁT DỮ LIỆU
+Tách chỉ số gốc, tăng trưởng cảnh giới, luyện thể, trang bị và buff tạm thời. Lưu số chính xác nội bộ, chỉ làm tròn khi hiển thị. Chốt thời gian, Linh đầu/cuối, giờ hấp thụ, từng lần xung kích, hệ số tăng trưởng và số giờ luyện thể dư. Không tự sửa kết quả lịch sử đã chốt; nếu phát hiện sai lệch thì báo rõ và xin xác nhận trước khi hồi tố. Mô hình trung bình đồng cảnh giới là ước lượng, không phải thống kê thực tế nếu chưa có dữ liệu dân số.
