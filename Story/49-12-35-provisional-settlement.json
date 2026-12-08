@@ -14,15 +14,15 @@
   "assumptions": [
     "Tính hết ngày 35/12 theo lịch hiện hành; không tự quyết định tham gia tiệc giao thừa.",
     "Từ 13/10 đến hết 35/12, nghỉ 30/11; cộng 32,34 giờ thổ nạp, thể, võ mỗi loại từ phần chưa quyết toán 03–06/10; phân bổ đều bốn võ kỹ.",
-    "Môi trường 20 Linh/giờ theo phòng riêng; quyền dùng phòng 7 sau khảo hạch chưa xác nhận.",
+    "Người chơi xác nhận phòng luyện đan sư nhị giai hấp thu 100 Linh/giờ; áp dụng hồi tố từ sau khảo hạch ngày 03/10, cả 32,34 giờ chưa quyết toán và 1288 giờ lịch mới.",
     "Đan nhị giai chia đều luân phiên, 99% thành công, 1–10 viên/lò, hưởng 10%, giữ thỏa thuận cũ đến hết năm. Python random.Random(491235), mỗi lò gieo thành công rồi sản lượng nếu thành công.",
     "Tẩy Tủy: giữ nguyên giao dịch 10 viên đã giao; 14 lò trước 35/11 chưa có sổ kết quả, không gieo lại. 9 lò sau mô phỏng tiếp cùng luồng RNG, 31,25% tạm tính, 1–3 viên; nguyên liệu trước lần mua 25/12 chưa xác minh.",
     "Dược đồ: mô hình dự kiến riêng Python random.Random(491235), 23 lò mỗi người tháng 10 và 11, 12 lò mỗi người tháng 12 trước đổi định hướng; xác suất lịch sử tháng 9 lần lượt 0.47831636343172995,0.3728019363222246,0.19116993707756455; 1–5 viên, ưu tiên lương đan rồi bán tối đa 20 viên mỗi loại mỗi tháng. Chưa tính tiến cảnh NPC."
   ],
   "cultivation": {
-    "realm": "2.1",
-    "linh_current_estimate": 68985.9,
-    "linh_max": 86737,
+    "realm": "2.2 (provisional)",
+    "linh_current_estimate": 44507.6,
+    "linh_max": null,
     "body_hours": 39283.62,
     "body_bonus_percent": 13,
     "skill_mastery": {
@@ -38,6 +38,39 @@
       "body": 460,
       "martial": 368,
       "rest": 92
+    },
+    "absorption_correction": {
+      "rate_per_hour": 100,
+      "opening": 62819.1,
+      "additional_hours": 32.34,
+      "scheduled_hours": 1288,
+      "total_absorbed": 132034,
+      "grade2_cost": 18400,
+      "tay_tuy_cost": 1840,
+      "pre_breakthrough_total": 174613.1,
+      "old_max": 86737,
+      "breakthrough_cost_each": 43368.5,
+      "probability_provisional": 0.075,
+      "seed": 491235,
+      "rng": "Python random.Random; separate stream for breakthrough, first three draws",
+      "attempts": [
+        {
+          "date": "49-10-30",
+          "result": "failed"
+        },
+        {
+          "date": "49-11-33",
+          "result": "failed"
+        },
+        {
+          "date": "49-12-34",
+          "result": "success_provisional"
+        }
+      ],
+      "total_breakthrough_cost": 130105.5,
+      "closing": 44507.6,
+      "new_max": null,
+      "notes": "Xác suất 7,5% theo 10% cơ bản x 0,75 linh căn x 1 may mắn; giả định kế thừa luật tiểu cảnh thông thường, không áp ưu đãi A Long cũ. Chưa xác minh mức tăng trưởng tiểu cảnh cụ thể g; không chốt Linh max mới. Ngày xung kích tính với tiêu hao luyện đan trước thổ nạp, Tẩy Tủy hoàn thành mỗi 4 ngày. Giữ nguyên các phần quyết toán khác; chưa sửa GameState chính."
     }
   },
   "alchemy": {
@@ -140,7 +173,8 @@
     }
   },
   "blockers": [
-    "Chưa xác minh công thức xác suất chung đầy đủ, nguồn nguyên liệu Tẩy Tủy cũ, sản lượng thực trước giao hàng, lịch dược đồ sau 20/12, quyền sử dụng phòng 7, chi phí chưa ghi sổ và các diễn biến 11/10–35/12 chưa nhập GameState.",
-    "Không thay thế checkpoint chính bằng số liệu tạm tính."
+    "Chưa xác minh công thức xác suất chung đầy đủ, nguồn nguyên liệu Tẩy Tủy cũ, sản lượng thực trước giao hàng, lịch dược đồ sau 20/12, chi phí chưa ghi sổ và các diễn biến 11/10–35/12 chưa nhập GameState.",
+    "Không thay thế checkpoint chính bằng số liệu tạm tính.",
+    "Cần xác minh g tăng trưởng tiểu cảnh 2.1→2.2 và xác suất chính xác của Ma Long trước khi khóa cảnh giới, Linh max và toàn bộ chỉ số."
   ]
 }
