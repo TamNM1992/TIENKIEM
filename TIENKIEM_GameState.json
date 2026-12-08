@@ -8507,7 +8507,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Tu luyện tại Dược đường; Nhạc Linh San đến tìm.",
+      "current_activity": "Tiếp tục lịch luyện đan và tu luyện đã xác nhận sau khi Nhạc Linh San cáo từ.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -76370,10 +76370,11 @@
           "phase": "morning"
         },
         "activity": "Nhạc Linh San báo tin Lệnh Hồ Xung",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.15,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 9 phút cho toàn bộ cuộc trò chuyện ngày 03/07, trừ vào thời gian luyện đan khi quyết toán."
       }
     },
     {
@@ -76386,6 +76387,17 @@
       "type": "linh_san_martial_guidance_invitation",
       "event": "Ma Long nói: 'Cứ yên tâm, huynh ấy sẽ an toàn thôi. Tỷ buồn thì thi thoảng qua đan phòng chơi với ba dược đồ của ta, chúng cũng cần người chỉ bảo chút võ nghệ.' Nhạc Linh San bật cười: 'Đệ an ủi ta hay đang tìm người dạy võ miễn phí cho ba cô nương ấy vậy?' Nàng nói tiếp: 'Được, hôm nào rảnh ta sẽ sang xem căn cơ của họ. Nhưng phải xem họ có muốn học không, ta không ép.' Nàng nói nếu có giờ tập thì nên ra sân, tránh làm phiền người luyện đan. Chưa xác nhận lịch dạy, võ kỹ, hay thay đổi lịch trình của ba trợ thủ; Ma Long chưa có hành động tiếp theo.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 7,
+        "day": 3,
+        "phase": "morning"
+      },
+      "type": "linh_san_farewell",
+      "event": "Ma Long nói: 'Để khi khác nhé, ta bận luyện đan, ta muốn nhanh chóng lấy được chứng nhận luyện đan sư nhị giai.' Nhạc Linh San đáp: 'Được rồi, ta không tranh thời gian với đệ. Khi nào khảo hạch xong, nhớ báo ta một tiếng.' Nàng cười: 'Còn ba dược đồ của đệ, hôm nào rảnh ta sẽ ghé qua. Đệ cứ làm việc của mình đi.' Nàng cáo từ, không ép Ma Long tỷ thí. Không thay đổi lịch trình tu luyện hay ấn định ngày khảo hạch.",
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -77133,10 +77145,11 @@
           "phase": "morning"
         },
         "activity": "Nhạc Linh San báo tin Lệnh Hồ Xung",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.15,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 9 phút cho toàn bộ cuộc trò chuyện ngày 03/07, trừ vào thời gian luyện đan khi quyết toán."
       }
     ]
   }
