@@ -83919,6 +83919,31 @@
       "event": "Ma Long hoàn thành ba lò khảo hạch, tất cả đạt chuẩn. Mạc trưởng lão công nhận luyện đan sư nhị giai hạ phẩm và cấp chứng nhận. Điều khoản luyện đan sau khảo hạch chưa thỏa thuận.",
       "status": "completed",
       "record_reference": "exam_49_10_03"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 3,
+        "phase": "evening"
+      },
+      "type": "trinh_family_visit_confirmed_in_principle",
+      "event": "Ma Long nói với Trình Linh Tố: 'Ta nhớ chứ. Mấy hôm nữa ta sẽ cùng tỉ về Trình gia.' Nàng đáp: 'Được. Ta sẽ gửi thư về trước, rồi thu xếp công việc ở Dược đường. Khi nào chuẩn bị xong, ta đến báo đệ.' Nàng ngừng một lát, nói nhỏ: 'Lần này đệ đến với tư cách bằng hữu của ta. Chuyện trong nhà, cứ để ta tự nói với họ.' Chưa ấn định ngày khởi hành, không có cam kết hôn sự.",
+      "status": "completed",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "activity": "Trao đổi với Trình Linh Tố sau khảo hạch",
+        "duration_hours": 0.1,
+        "status": "completed",
+        "settled": false,
+        "no_double_count": true,
+        "duration_provenance": "Ước lượng 6 phút; tính vào 18 giờ còn lại của ngày 03/10, không tính trùng 12 giờ khảo hạch."
+      }
     }
   ],
   "reconstruction": {
@@ -84491,7 +84516,7 @@
         "phase": "morning"
       },
       "betrothal_accepted": false,
-      "status": "returned_to_hoa_son; mutual intention to visit after Ma Long passes grade 2 alchemy exam",
+      "status": "visit agreed in principle after exam; departure date pending",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -84502,12 +84527,22 @@
       },
       "last_contact": {
         "year": 49,
-        "month": 6,
-        "day": 4,
-        "phase": "morning"
+        "month": 10,
+        "day": 3,
+        "phase": "evening"
       },
-      "followup_condition": "Ma Long passes grade 2 alchemy exam; exact visit date not agreed",
-      "family_identity_disclosed": false
+      "followup_condition": "fulfilled; exam passed 49-10-03",
+      "family_identity_disclosed": false,
+      "player_confirmation": {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "words": "Ta nhớ chứ. Mấy hôm nữa ta sẽ cùng tỉ về Trình gia."
+      },
+      "npc_intent": "Trình Linh Tố sẽ gửi thư báo trước cho gia đình, thu xếp việc Dược đường rồi báo ngày khởi hành; chưa chốt ngày."
     },
     {
       "type": "uyen_nhi_merchant_departure",
@@ -84927,6 +84962,20 @@
         "duration_provenance": "Ước lượng 30 phút cho toàn bộ trao đổi, đi lại và đăng ký; quyết toán cuối tháng.",
         "settled": true,
         "settlement_reference": "pre_exam_training_49_10"
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "activity": "Trao đổi với Trình Linh Tố sau khảo hạch",
+        "duration_hours": 0.1,
+        "status": "completed",
+        "settled": false,
+        "no_double_count": true,
+        "duration_provenance": "Ước lượng 6 phút; tính vào 18 giờ còn lại của ngày 03/10, không tính trùng 12 giờ khảo hạch."
       }
     ],
     "partial_settlements": [
