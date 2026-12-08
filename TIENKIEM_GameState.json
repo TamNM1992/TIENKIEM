@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": {
     "year": 49,
-    "month": 8,
-    "day": 35,
-    "phase": "end"
+    "month": 9,
+    "day": 1,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8517,7 +8517,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Hoàn thành lịch tu luyện tháng 8.",
+      "current_activity": "Gặp Tô Tiểu Nguyệt tại Dược đường về nguyên liệu Thanh Độc Đan.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -81349,6 +81349,30 @@
       "type": "monthly_settlement",
       "event": "Quyết toán tháng 8 năm 49; khấu trừ 0,4 giờ ngoại lệ đã ghi nhận; đối chiếu tồn kho dược liệu theo số đã lưu.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 9,
+        "day": 1,
+        "phase": "morning"
+      },
+      "type": "assistant_material_shortage_report",
+      "event": "Sáng 01/09, Tô Tiểu Nguyệt đến báo Ma Long: 'Sư phụ, nguyên liệu Thanh Độc Đan đã hết. Tháng vừa rồi chúng con chỉ giao được mười ba viên, còn thiếu bảy viên so với định mức. Hai loại còn lại vẫn đủ. Người có định nhập thêm dược liệu không?' Không tự mua nguyên liệu, không xác định giá mới. Ma Long chưa đáp.",
+      "status": "awaiting_player",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 9,
+          "day": 1,
+          "phase": "morning"
+        },
+        "activity": "Tô Tiểu Nguyệt báo hết nguyên liệu Thanh Độc Đan",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
+      }
     }
   ],
   "reconstruction": {
@@ -82210,6 +82234,19 @@
         "displaced_activity": "grade2_alchemy",
         "duration_provenance": "Ước lượng 6 phút cho toàn bộ cuộc trao đổi; trừ vào luyện đan khi quyết toán.",
         "settled": true
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 9,
+          "day": 1,
+          "phase": "morning"
+        },
+        "activity": "Tô Tiểu Nguyệt báo hết nguyên liệu Thanh Độc Đan",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
       }
     ]
   }
