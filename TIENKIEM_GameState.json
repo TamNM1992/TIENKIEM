@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 10,
-    "day": 3,
-    "phase": "evening"
+    "day": 6,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8522,33 +8522,29 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Đã hoàn thành và đạt khảo hạch luyện đan sư nhị giai hạ phẩm, đang tại khảo hạch viện.",
+      "location": "Hoa Sơn, phòng riêng Dược đường",
+      "current_activity": "Đang tu luyện tại phòng riêng; Trình Linh Tố tới báo đề nghị sáng 07/10 khởi hành về Trình gia.",
       "daily_schedule_override": {
-        "grade2_alchemy": 16,
-        "allocation": {
-          "tu_nguyen_dan": 4,
-          "ngoc_huyet_dan": 6,
-          "hoi_mach_dan": 6
-        },
-        "absorption": 8,
-        "body": 1,
-        "rest": 1,
-        "effective": {
-          "year": 48,
-          "month": 12,
-          "day": 1,
-          "phase": "morning"
-        },
-        "until": "next meaningful event",
-        "allocation_after_mastery": "redistribute to unfinished recipes",
-        "martial_study": 4,
+        "grade2_alchemy": 0,
+        "absorption": 9,
+        "martial_study": 9,
+        "body": 9,
+        "rest": 3,
         "martial_allocation": {
-          "ngu_hanh_luan_chuyen_quyet": 1,
-          "huyen_bang_kiem_khi": 1,
-          "ngu_hanh_ho_the": 1,
-          "loi_anh_bo": 1
-        }
+          "ngu_hanh_luan_chuyen_quyet": 2.25,
+          "huyen_bang_kiem_khi": 2.25,
+          "ngu_hanh_ho_the": 2.25,
+          "loi_anh_bo": 2.25
+        },
+        "effective": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "until": "player changes or meaningful event interrupts; resumes when appropriate",
+        "environment_linh_per_hour": 20,
+        "environment": "phòng riêng đã giữ lại; chưa thỏa thuận quyền sử dụng phòng 7 sau khảo hạch"
       },
       "stats_locked": true,
       "stat_lock_date": {
@@ -15476,12 +15472,7 @@
           "cost": 32
         }
       ],
-      "alchemy_plan_paused": [
-        "bo_huyet_dan",
-        "tu_khi_dan",
-        "duong_mach_dan",
-        "tu_linh_dan"
-      ],
+      "alchemy_plan_paused": true,
       "emergency_alchemy_agreement": {
         "agreed_date": "43-08-27",
         "pay_start": "43-09-01",
@@ -83944,6 +83935,29 @@
         "no_double_count": true,
         "duration_provenance": "Ước lượng 6 phút; tính vào 18 giờ còn lại của ngày 03/10, không tính trùng 12 giờ khảo hạch."
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 3,
+        "phase": "evening"
+      },
+      "type": "post_exam_training_schedule",
+      "event": "Ma Long trở về phòng riêng, ngừng luyện đan, chuyển sang thổ nạp 9 giờ, luyện võ kỹ 9 giờ, luyện thể 9 giờ, nghỉ 3 giờ mỗi ngày.",
+      "status": "completed",
+      "progress_reference": "pending_schedule_segments"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 6,
+        "phase": "morning"
+      },
+      "type": "trinh_family_departure_proposal",
+      "event": "Sáng 06/10, Trình Linh Tố đến gặp Ma Long. Nàng nói: 'A Long, ta đã thu xếp xong công việc ở Dược đường, thư cũng đã gửi đi rồi. Nếu không có gì thay đổi, sáng mai chúng ta xuống núi.' Chưa khởi hành.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
@@ -84516,7 +84530,7 @@
         "phase": "morning"
       },
       "betrothal_accepted": false,
-      "status": "visit agreed in principle after exam; departure date pending",
+      "status": "NPC ready to depart; proposed 49-10-07 morning; awaiting player's response",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -84528,8 +84542,8 @@
       "last_contact": {
         "year": 49,
         "month": 10,
-        "day": 3,
-        "phase": "evening"
+        "day": 6,
+        "phase": "morning"
       },
       "followup_condition": "fulfilled; exam passed 49-10-03",
       "family_identity_disclosed": false,
@@ -84542,7 +84556,13 @@
         },
         "words": "Ta nhớ chứ. Mấy hôm nữa ta sẽ cùng tỉ về Trình gia."
       },
-      "npc_intent": "Trình Linh Tố sẽ gửi thư báo trước cho gia đình, thu xếp việc Dược đường rồi báo ngày khởi hành; chưa chốt ngày."
+      "npc_intent": "Trình Linh Tố sẽ gửi thư báo trước cho gia đình, thu xếp việc Dược đường rồi báo ngày khởi hành; chưa chốt ngày.",
+      "proposed_departure": {
+        "year": 49,
+        "month": 10,
+        "day": 7,
+        "phase": "morning"
+      }
     },
     {
       "type": "uyen_nhi_merchant_departure",
@@ -85055,6 +85075,99 @@
         "reference": "exam_49_10_03",
         "remaining_day_hours": 18,
         "remaining_day_status": "not simulated; awaiting next player activity"
+      }
+    ],
+    "pending_schedule_segments": [
+      {
+        "type": "schedule_segment_pending_monthly_settlement",
+        "from": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "evening"
+        },
+        "to": {
+          "year": 49,
+          "month": 10,
+          "day": 6,
+          "phase": "morning"
+        },
+        "previous_schedule": {
+          "grade2_alchemy": 16,
+          "allocation": {
+            "tu_nguyen_dan": 4,
+            "ngoc_huyet_dan": 6,
+            "hoi_mach_dan": 6
+          },
+          "absorption": 8,
+          "body": 1,
+          "rest": 1,
+          "effective": {
+            "year": 48,
+            "month": 12,
+            "day": 1,
+            "phase": "morning"
+          },
+          "until": "next meaningful event",
+          "allocation_after_mastery": "redistribute to unfinished recipes",
+          "martial_study": 4,
+          "martial_allocation": {
+            "ngu_hanh_luan_chuyen_quyet": 1,
+            "huyen_bang_kiem_khi": 1,
+            "ngu_hanh_ho_the": 1,
+            "loi_anh_bo": 1
+          }
+        },
+        "schedule": {
+          "grade2_alchemy": 0,
+          "absorption": 9,
+          "martial_study": 9,
+          "body": 9,
+          "rest": 3,
+          "martial_allocation": {
+            "ngu_hanh_luan_chuyen_quyet": 2.25,
+            "huyen_bang_kiem_khi": 2.25,
+            "ngu_hanh_ho_the": 2.25,
+            "loi_anh_bo": 2.25
+          },
+          "effective": {
+            "year": 49,
+            "month": 10,
+            "day": 3,
+            "phase": "evening"
+          },
+          "until": "player changes or meaningful event interrupts; resumes when appropriate",
+          "environment_linh_per_hour": 20,
+          "environment": "phòng riêng đã giữ lại; chưa thỏa thuận quyền sử dụng phòng 7 sau khảo hạch"
+        },
+        "day3": {
+          "exam_hours": 12,
+          "dialogue_hours": 0.1,
+          "remaining_hours": 17.9,
+          "allocation": {
+            "absorption": 5.37,
+            "martial_study": 5.37,
+            "body": 5.37,
+            "rest": 1.79
+          }
+        },
+        "full_days": [
+          4,
+          5
+        ],
+        "total_hours": {
+          "absorption": 23.37,
+          "martial_study": 23.37,
+          "body": 23.37,
+          "rest": 7.79
+        },
+        "status": "elapsed; not applied; settle at month end or when required",
+        "no_double_count": true,
+        "assumptions": [
+          "Ngày 03/10 phân bổ 17,9 giờ còn lại theo tỷ lệ lịch mới; không cộng trùng 12 giờ khảo hạch và 0,1 giờ nói chuyện.",
+          "Giữ phòng riêng 20 Linh/giờ vì quyền dùng phòng 7 sau khảo hạch chưa thỏa thuận; bốn võ kỹ chia đều theo lịch trước.",
+          "NPC tiếp tục lịch riêng, quyết toán cuối tháng."
+        ]
       }
     ]
   }
