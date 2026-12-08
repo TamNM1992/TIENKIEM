@@ -68,7 +68,7 @@
         "loi_anh_bo": 46.06063194444455
       },
       "inventory": {
-        "low_spirit_stone": 23037.383,
+        "low_spirit_stone": 16537.383,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -90,7 +90,9 @@
         "ngoc_huyet_dan": 37,
         "hoi_mach_dan": 29,
         "lenh_ho_xung_sealed_letter": 0,
-        "grade2_alchemy_certificate": 1
+        "grade2_alchemy_certificate": 1,
+        "huyen_kim_trong_kiem": 1,
+        "huyen_kim_trong_kiem_scabbard": 1
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -8522,8 +8524,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Quảng trường phía nam trấn nơi Trình gia cư trú",
-      "current_activity": "Nghỉ ngơi tại hội võ; Linh Tố đã đi trạm kiểm soát riêng.",
+      "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
+      "current_activity": "Mua Huyền Kim Trọng Kiếm",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -71878,6 +71880,43 @@
         "first_monthly_delivery_date": null,
         "production_schedule": "not yet changed",
         "resale_risk": "Bách Thảo Các"
+      },
+      "equipment": {
+        "huyen_kim_trong_kiem": {
+          "id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+          "name": "Huyền Kim Trọng Kiếm",
+          "grade": "Nhị giai thượng phẩm",
+          "realm_grade": "2.8",
+          "type": "attack_heavy_sword",
+          "length_cm": 165,
+          "weight_kg": 42,
+          "element": "neutral",
+          "materials": [
+            "Huyền Kim",
+            "Hắc Thiết Tinh"
+          ],
+          "stats": {
+            "vat_add": 650,
+            "cong_percentage_points_add": 24,
+            "suc": 4800,
+            "linh_current": 0,
+            "the_base_per_strike": 20
+          },
+          "price": 6500,
+          "currency": "low_spirit_stone",
+          "owner": "ma_long",
+          "status": "owned",
+          "provenance": "New item instance initialized for inspection; base properties locked, no global price/stat standard. Effective realm adjustment not calculated. Heavy weapon base stamina and independent weapon Súc consistent with Rules/05_Promt_vo_ki(4).txt and Rules/04_Promt_chi_so(2).txt; active branch mechanics take priority if conflicting.",
+          "acquired_date": {
+            "year": 49,
+            "month": 10,
+            "day": 10,
+            "phase": "late_afternoon"
+          },
+          "accessories": [
+            "custom_scabbard"
+          ]
+        }
       }
     },
     "chu_binh": {
@@ -84798,6 +84837,60 @@
         "provisional": true
       },
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "huyen_kim_trong_kiem_purchase",
+      "event": "Ma Long nói: 'Quản sự, thanh kiếm này ta mua.' Quản sự chấp thuận giá niêm yết 6500 hạ phẩm linh thạch, cho gia nhân làm giấy giao nhận, tặng kèm bao kiếm riêng. Hoàn tất thanh toán và chuyển quyền sở hữu, Ma Long nhận kiếm và bao kiếm. Linh Tố đề nghị sau khi về Hoa Sơn tìm trọng kiếm võ kỹ ở Võ đường; quản sự giới thiệu còn có công pháp, võ kỹ và vật tư xuất thành. Không tự mua thêm, không tự học kỹ năng hoặc cộng chỉ số pháp khí vào chỉ số cơ bản. Linh trong kiếm 0; giữ nguyên thông số đã khóa.",
+      "transaction": {
+        "item_id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "amount": 6500,
+        "currency": "low_spirit_stone",
+        "balance_before": 23037.383,
+        "balance_after": 16537.383,
+        "accessory_free": "bao kiếm riêng"
+      },
+      "item": {
+        "id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "name": "Huyền Kim Trọng Kiếm",
+        "grade": "Nhị giai thượng phẩm",
+        "realm_grade": "2.8",
+        "type": "attack_heavy_sword",
+        "length_cm": 165,
+        "weight_kg": 42,
+        "element": "neutral",
+        "materials": [
+          "Huyền Kim",
+          "Hắc Thiết Tinh"
+        ],
+        "stats": {
+          "vat_add": 650,
+          "cong_percentage_points_add": 24,
+          "suc": 4800,
+          "linh_current": 0,
+          "the_base_per_strike": 20
+        },
+        "price": 6500,
+        "currency": "low_spirit_stone",
+        "owner": "ma_long",
+        "status": "owned",
+        "provenance": "New item instance initialized for inspection; base properties locked, no global price/stat standard. Effective realm adjustment not calculated. Heavy weapon base stamina and independent weapon Súc consistent with Rules/05_Promt_vo_ki(4).txt and Rules/04_Promt_chi_so(2).txt; active branch mechanics take priority if conflicting.",
+        "acquired_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        },
+        "accessories": [
+          "custom_scabbard"
+        ]
+      },
+      "status": "confirmed"
     }
   ],
   "reconstruction": {
