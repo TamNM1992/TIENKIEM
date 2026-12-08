@@ -8522,8 +8522,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trình phủ, đình viện",
-      "current_activity": "Đã thống nhất cung ứng đan dược cho Trình gia; đang nghỉ tại Trình phủ.",
+      "location": "Trình phủ, vườn sau",
+      "current_activity": "Nghỉ ngơi, vui chơi cùng Trình Linh Tố; chưa xác định thời hạn nghỉ.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -84328,6 +84328,17 @@
         "hoi_mach_dan": 10,
         "total": 30
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "trinh_family_leisure_and_garden",
+      "event": "Ma Long nói: 'Chúng ta cứ nghỉ ngơi, vui chơi. Sư tỉ cứ thoải mái.' Linh Tố muốn dẫn hắn thăm những nơi thời nhỏ, đề nghị không nhắc luyện đan trong kỳ nghỉ. Trình phu nhân nói ngày mai có phiên chợ lớn và khuyến khích hai người đi chơi. Gia chủ trở về thư phòng chuẩn bị cuộc gặp tối. Linh Tố dẫn Ma Long ra vườn sau, có hồ nhỏ và hàng liễu; trẻ trong gia tộc tập kiếm dưới sự hướng dẫn của một nam tử trung niên. Bé gái khoảng tám tuổi gọi Linh Tố là cô cô, nói hai năm không gặp; hỏi Ma Long có phải cô phụ tương lai, Linh Tố cười không phủ nhận. Nam tử trung niên đang tiến tới. Chưa xác định tên, tu vi hay thân phận cụ thể của hai NPC mới.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
