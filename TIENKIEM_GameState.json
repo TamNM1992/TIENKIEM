@@ -75926,7 +75926,18 @@
           "day": 5,
           "phase": "morning"
         },
-        "observed_condition": "left arm bandaged; ambulatory; exact injury unknown"
+        "observed_condition": "left arm bandaged; ambulatory; exact injury unknown",
+        "reported_injury": {
+          "date": {
+            "year": 49,
+            "month": 8,
+            "day": 5,
+            "phase": "morning"
+          },
+          "source": "lenh_ho_xung",
+          "description": "Gãy xương cẳng tay trái và tổn thương kinh mạch nhẹ theo lời kể; quân y đã xử lý",
+          "recovery_duration": null
+        }
       }
     }
   },
@@ -78893,6 +78904,17 @@
         "no_double_count": true,
         "displaced_activity": "grade2_alchemy"
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 5,
+        "phase": "morning"
+      },
+      "type": "lenh_ho_xung_injury_dialogue",
+      "event": "Ma Long nói: 'Ta vẫn giữ. Huynh bị thương nặng không?' Lệnh Hồ Xung nhìn cánh tay trái, đáp: 'Xương cẳng tay bị gãy, kinh mạch cũng tổn thương một chút. Quân y đã xử lý rồi, nghỉ ngơi một thời gian là được.' Hắn kể: 'Một toán thi nhân đột nhập vào khu vực trú quân. Ta bị thương khi cùng đồng môn chặn chúng lại. May mà không phải bỏ mạng ở đó.' Hắn cười nhạt, nói thêm: 'Có hai sư đệ cùng đội không trở về được.' Sau một lúc im lặng, hắn nói: 'Phong thư ấy đệ cứ trả lại ta. Linh San không cần biết chuyện này.' Tình trạng thương thế và sự kiện chiến đấu là lời kể trực tiếp của Lệnh Hồ Xung; chưa xác định chỉ số Máu hay thời hạn hồi phục chính xác. Ma Long chưa giao thư.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
