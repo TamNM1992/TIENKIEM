@@ -1,0 +1,16 @@
+{
+  "date": {
+    "year": 50,
+    "month": 7,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-07-35-lenh-ho-xung-sect-philosophy.json",
+    "sha": "0bf7179d2f6487663268556a57c794ffbc0185ec"
+  },
+  "player_dialogue": "Ta đang nhắc huynh về cách huynh nhìn nhận người xung quanh. Huynh nghĩ chưởng môn sẽ giống huynh, hay giống ta?",
+  "npc_response": "Lệnh Hồ Xung hiểu lời Ma Long là lời nhắc về cách đánh giá người khác, thừa nhận không còn chắc Nhạc Bất Quần hành sự theo đạo nghĩa giống mình. Hắn suy xét lại việc trọng dụng Lâm Bình Chi, sự xa cách của Nhạc Linh San và các lần chịu phạt; hỏi Ma Long trên người Lâm Bình Chi có thứ gì khiến chưởng môn coi trọng. Đây là suy đoán NPC, không xác nhận động cơ của Nhạc Bất Quần.",
+  "status": "awaiting_player",
+  "no_quantitative_change": true
+}
