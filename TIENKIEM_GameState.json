@@ -84626,6 +84626,68 @@
       "type": "ly_hao_nhien_departure_and_linh_to_return",
       "event": "Ma Long đáp Lý Hạo Nhiên: 'Điều đó phụ thuộc vào sư tỉ. Ta sẽ chờ tỉ ấy.' Hạo Nhiên cáo từ, mời nếu có dịp đến Thanh Thành phái tìm hắn, cùng hai đồng môn rời thương lâu. Hội võ kết thúc, thiếu nữ Trần gia đoạt quán quân, nhận trường kiếm nhất giai và khoản linh thạch do các gia tộc góp (chưa xác định phẩm và số lượng). Cuối chiều Linh Tố hỏi quản sự rồi tìm Ma Long tại thương lâu. Nàng báo ba người bị thương đã tỉnh, quan phủ chưa phát hiện dấu hiệu thi hóa nhưng vẫn giữ theo dõi; theo lời họ, thi nhân xuất hiện tại dược điền giữa ban ngày, hộ vệ phụ trách chưa trở về. Đại ca muốn phái người đi tìm nhưng gia chủ không đồng ý. Gia đình người làm thuê chờ ngoài nha môn. Các thông tin trạm kiểm soát là lời Linh Tố kể, chưa kiểm chứng độc lập. Nàng đề nghị ở Trình gia thêm năm ngày rồi cùng về Hoa Sơn; Ma Long chưa xác nhận ngày trở về, không có chi tiêu hoặc tu luyện mới.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "van_bao_weapon_shop_inquiry",
+      "event": "Ma Long đáp Linh Tố: 'Tỉ cứ thoải mái ở lại.' Nàng nói sẽ dẫn đệ đi thăm vài nơi trong những ngày tới. Ma Long tìm quản sự thương lâu hỏi mua một kiện vũ khí. Quản sự dẫn hai người lên khu pháp khí tầng hai (từ đại sảnh đấu giá tầng ba đi xuống), giới thiệu bảy pháp khí nhị giai bán trực tiếp, có nhận đặt luyện riêng theo trọng lượng, thuộc tính và khả năng chứa Linh. Linh Tố nhận xét từ lúc Trúc Cơ hình như Ma Long chưa sắm binh khí tử tế. Quản sự hỏi loại binh khí thường dùng và thuộc tính công pháp để lấy hàng thử. Ma Long chưa chọn, chưa mua, chưa tiết lộ thuộc tính, không tiêu hao. Chấp thuận để Linh Tố thoải mái lưu lại, chưa ấn định giờ xuất phát về Hoa Sơn. Giá và hàng tồn là thiết lập cửa hàng này; thông số cụ thể chưa khởi tạo.",
+      "stock": [
+        {
+          "name": "Thanh Minh Kiếm",
+          "grade": "Nhị giai hạ phẩm",
+          "price": 750,
+          "currency": "low_spirit_stone",
+          "stats": null
+        },
+        {
+          "name": "Hàn Nguyệt Kiếm",
+          "grade": "Nhị giai trung phẩm",
+          "price": 2400,
+          "currency": "low_spirit_stone",
+          "stats": null
+        },
+        {
+          "name": "Ngũ Hành Kiếm",
+          "grade": "Nhị giai trung phẩm",
+          "price": 3200,
+          "currency": "low_spirit_stone",
+          "stats": null
+        },
+        {
+          "name": "Huyết Nha Đao",
+          "grade": "Nhị giai trung phẩm",
+          "price": 2200,
+          "currency": "low_spirit_stone",
+          "stats": null
+        },
+        {
+          "name": "Phá Sơn Thương",
+          "grade": "Nhị giai trung phẩm",
+          "price": 2600,
+          "currency": "low_spirit_stone",
+          "stats": null
+        },
+        {
+          "name": "Truy Phong Cung",
+          "grade": "Nhị giai trung phẩm",
+          "price": 2800,
+          "currency": "low_spirit_stone",
+          "stats": null
+        },
+        {
+          "name": "Huyền Kim Trọng Kiếm",
+          "grade": "Nhị giai thượng phẩm",
+          "price": 6500,
+          "currency": "low_spirit_stone",
+          "stats": null
+        }
+      ],
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
