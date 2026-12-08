@@ -1,0 +1,67 @@
+{
+  "status": "narrative_delta_pending_quantitative_reconciliation",
+  "date": {
+    "year": 50,
+    "month": 3,
+    "day": 32,
+    "phase": "afternoon"
+  },
+  "base": "GameState 49-10-11; year49 provisional reconciliation separately saved",
+  "name": "Ma Long",
+  "confirmed_schedule": {
+    "grade2_alchemy": 4,
+    "tay_tuy_alchemy": 2,
+    "absorption": 14,
+    "body": 5,
+    "martial": 4,
+    "rest": 1,
+    "absorption_linh_per_hour": 100,
+    "private_output_share": 1
+  },
+  "recent_confirmed": [
+    {
+      "date": "49-12-20",
+      "event": "Ma Long allocated 5000 low stones to assistants for four recipe ingredients; previous fund 200."
+    },
+    {
+      "date": "49-12-25",
+      "event": "Purchased 50 batches of each recipe for 4650, remaining fund 550."
+    },
+    {
+      "date": "50-01-01",
+      "event": "Rest with Trinh Linh To; resumes training 02/01."
+    },
+    {
+      "date": "50-01-12",
+      "event": "Received cracked jade pendant from Lenh Ho Xung for safekeeping, requested handover to Ninh Trung Tac if absent two months."
+    },
+    {
+      "date": "50-02-07",
+      "event": "Received 12825 low stones settling initial 300 grade2 pills with Trinh family."
+    },
+    {
+      "date": "50-02-28",
+      "event": "Player instructs continued merchant procurement, proposed 10% price increase, assistants to request more funds when depleted."
+    },
+    {
+      "date": "50-03-12",
+      "event": "Opened pendant, found silk: Phúc Châu, Hướng Dương hạng, Lâm thị tổ trạch. Phật đường hướng đông, vật cũ còn đó. Hậu nhân Lâm thị, tuyệt đối không được tu luyện. Player chose to keep it."
+    },
+    {
+      "date": "50-03-22",
+      "event": "Nhac Linh San asks about Lenh Ho Xung; Ma Long says 'Không có gì, chia tay thôi.' She departs. Player continues training."
+    },
+    {
+      "date": "50-03-27",
+      "event": "Hanh Son found two missing Hoa Son disciples, no news of Lenh Ho Xung; Lam Binh Chi trains alone, disagreement with Nhac Linh San; court announces northern evacuation, some clans resist."
+    },
+    {
+      "date": "50-03-32",
+      "event": "Trinh Linh To visits Ma Long, invites him to hear Ninh Trung Tac explain situation of northern refugees and possible admission of new disciples; no commitment or action by Ma Long."
+    }
+  ],
+  "pending": [
+    "Reconcile cultivation, inventory, sales and NPC advancement for months 1–3; no invented additional payment or stock",
+    "Main GameState remains stale; this is narrative delta, not full state"
+  ]
+}
