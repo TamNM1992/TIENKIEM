@@ -1,0 +1,31 @@
+{
+  "date": {
+    "year": 51,
+    "month": 1,
+    "day": 2,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/50-12-35-new-year-eve.json",
+    "sha": "fa1f68c5c3b27e688778f318b09ccb3132271e9d"
+  },
+  "player_action": "sau đó chúng tôi dành 1 ngày để thân mật",
+  "event": "Ma Long and Trinh Linh To spend the first day of year 51 together privately, resting and sharing intimacy; fade to black.",
+  "schedule_exception": {
+    "year": 51,
+    "month": 1,
+    "day": 1,
+    "rest_hours": 30,
+    "alchemy_hours": 0,
+    "absorption_hours": 0,
+    "body_training_hours": 0,
+    "martial_hours": 0
+  },
+  "age": {
+    "ma_long": 24,
+    "trinh_linh_to": 39
+  },
+  "relationship": "partners, not formally married",
+  "status": "narrative_delta",
+  "main_game_state": "not overwritten"
+}
