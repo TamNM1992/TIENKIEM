@@ -8523,7 +8523,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Trình phủ, đình viện",
-      "current_activity": "Bàn việc cung ứng đan dược nhị giai cho Trình gia, đã giao 300 viên.",
+      "current_activity": "Đã thống nhất cung ứng đan dược cho Trình gia; đang nghỉ tại Trình phủ.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -71849,6 +71849,35 @@
         "probability_provenance": "Tụ Nguyên Đan đã có tỷ lệ 99% trong sổ tháng 11/48; tạm áp dụng cùng tỷ lệ cho Ngọc Huyết và Hồi Mạch khi cả ba đạt 100% thuần thục, cùng giai/phẩm/độ khó/Khống yêu cầu. Chưa có công thức xác suất luyện đan tổng quát được xác nhận. Không thay đổi các kết quả lịch sử.",
         "pill_disposition": "Dược đường giữ sản phẩm khảo hạch; không tự cộng phần chia vì chưa có điều khoản riêng cho khảo hạch.",
         "status": "passed"
+      },
+      "trinh_family_alchemy_agreement": {
+        "status": "active",
+        "confirmed_date": {
+          "year": 49,
+          "month": 10,
+          "day": 9,
+          "phase": "afternoon"
+        },
+        "counterparty": "Trình gia / Bách Thảo Các",
+        "monthly_supply": {
+          "tu_nguyen_dan": 10,
+          "ngoc_huyet_dan": 10,
+          "hoi_mach_dan": 10,
+          "total": 30
+        },
+        "purchase_price_multiplier": 0.95,
+        "reference_price": "prevailing market purchase price at delivery",
+        "settlement": "monthly reconciliation and remittance to Hoa Sơn",
+        "initial_delivery": {
+          "tu_nguyen_dan": 100,
+          "ngoc_huyet_dan": 100,
+          "hoi_mach_dan": 100,
+          "payment_status": "pending",
+          "unit_prices": null
+        },
+        "first_monthly_delivery_date": null,
+        "production_schedule": "not yet changed",
+        "resale_risk": "Bách Thảo Các"
       }
     },
     "chu_binh": {
@@ -84279,9 +84308,26 @@
         "resale_risk": "Bách Thảo Các",
         "payment_status": "pending",
         "unit_prices": null,
-        "monthly_supply_scope": "unspecified"
+        "monthly_supply_scope": "10 pills per recipe, 30 total"
       },
-      "status": "awaiting_player"
+      "status": "resolved_by_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "trinh_family_monthly_pill_supply_confirmed",
+      "event": "Ma Long nói: 'Chắc sẽ là 30 viên tổng ba loại, mỗi loại 10 viên. Vậy có đủ không?' Quản sự đánh giá đủ duy trì nguồn hàng nhị giai và khôi phục khách cũ, chưa đủ cạnh tranh toàn diện với Vạn Bảo; 300 viên giao trước bằng 10 tháng định mức cung ứng, không phải dự báo tốc độ bán. Trình gia chủ chấp thuận 30 viên/tháng, mỗi loại 10; nếu nhu cầu tăng sẽ tìm thêm luyện đan sư. Giá và phương thức thanh toán giữ nguyên 95% giá thu mua thị trường. Gia chủ nhắc cuộc gặp thương nhân tối nay. Linh Tố đề nghị để Ma Long nghỉ ngơi. Chưa xác định ngày giao định kỳ đầu tiên, chưa thanh toán, chưa đổi lịch tu luyện.",
+      "status": "confirmed",
+      "monthly_supply": {
+        "tu_nguyen_dan": 10,
+        "ngoc_huyet_dan": 10,
+        "hoi_mach_dan": 10,
+        "total": 30
+      }
     }
   ],
   "reconstruction": {
