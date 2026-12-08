@@ -1,0 +1,390 @@
+{
+  "date": {
+    "year": 51,
+    "month": 2,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "status": "authoritative_growth_correction_and_recomputed_linh_overlay",
+  "player_confirmation": "thể chất đột phá chính là Hỗn Độn Tổ Long Ma Thể",
+  "supersedes": "ordinary body inference and 20% Linh growth in Rules/RealmGrowthSourceAudit.json and monthly provisional settlements",
+  "source": "Promt.txt section Thể Chất Đỉnh Phong Đứng Đầu — Hỗn Độn Tổ Long Ma Thể",
+  "growth": {
+    "TC_minor": {
+      "hp": 0.4,
+      "linh": 0.36,
+      "phat": 0.36,
+      "thu": 0.38,
+      "cong": 0.28,
+      "khong": 0.26,
+      "an": 0.26,
+      "toc": 0.28,
+      "chuan": 0.26
+    },
+    "TC_to_KD": {
+      "hp": 4,
+      "linh": 3.6,
+      "phat": 3.6,
+      "thu": 3.8,
+      "cong": 0.95,
+      "khong": 0.9,
+      "an": 0.9,
+      "toc": 0.95,
+      "chuan": 0.9
+    }
+  },
+  "sources": [
+    {
+      "path": "Story/49-12-35-provisional-settlement.json",
+      "sha": "546df78714f4498201387eb953096af36f9ca866"
+    },
+    {
+      "path": "Story/50-04-35-settlement.json",
+      "sha": "bd7d1242f633abc5a5f9415c349537d0a335b033"
+    },
+    {
+      "path": "Story/50-05-35-settlement.json",
+      "sha": "cb818cdbf2ce40e053cd8103578f79ded965e37d"
+    },
+    {
+      "path": "Story/50-06-35-settlement.json",
+      "sha": "f110655ebbf514cb518136ee9477c3f94e1462d6"
+    },
+    {
+      "path": "Story/50-07-35-settlement.json",
+      "sha": "e96c446189090ef3b7d1f62f94b4c9d4d5b33665"
+    },
+    {
+      "path": "Story/50-08-35-settlement.json",
+      "sha": "bcdaa6d9f07aa1876fd7cc1c9ee6d31e2b97bb12"
+    },
+    {
+      "path": "Story/50-09-35-settlement.json",
+      "sha": "063430ceddece782047fdc10c708ba78f0a460aa"
+    },
+    {
+      "path": "Story/50-10-35-settlement.json",
+      "sha": "42df741015ad364a6f49a76dd0e622d2154c53f8"
+    },
+    {
+      "path": "Story/50-11-35-settlement.json",
+      "sha": "29a7a2ca2236ea255ab4e850aa1d2290d9206fa7"
+    },
+    {
+      "path": "Story/50-12-35-settlement.json",
+      "sha": "75e4037e4c42846c09fb2f81b342a67aca60c482"
+    },
+    {
+      "path": "Story/51-01-35-settlement.json",
+      "sha": "cb2e8c5c1b153a981101aa232f8795a31d461a6f"
+    },
+    {
+      "path": "Story/51-02-35-settlement.json",
+      "sha": "c98ddde90ab94187a2ede26d7bc8f1c4a41f605c"
+    },
+    {
+      "path": "Rules/RealmGrowthSourceAudit.json",
+      "sha": "e72e6e6587e54fc3d513a60a587e01d9cc042cf8"
+    }
+  ],
+  "recalculation": {
+    "method": "Preserve prior provisional TC2.1->2.2 success and opening current Linh; replay actual recorded daily alchemy costs and training days with corrected max; reuse ordered existing breakthrough outcomes without reroll, retain fractional half cost convention in prior ledger.",
+    "months": [
+      {
+        "year": 50,
+        "month": 1,
+        "opening": 44507.6,
+        "absorbed": 47600,
+        "alchemy_cost": 7440,
+        "closing": 84667.6,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 2,
+        "opening": 84667.6,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 66966.44,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 3,
+        "opening": 66966.44,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 108246.44,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 4,
+        "opening": 108246.44,
+        "absorbed": 49000,
+        "alchemy_cost": 7640,
+        "closing": 90625.28,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 5,
+        "opening": 90625.28,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 72924.12,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 6,
+        "opening": 72924.12,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 114204.12,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 7,
+        "opening": 114204.12,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 96502.95999999999,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 8,
+        "opening": 96502.95999999999,
+        "absorbed": 49000,
+        "alchemy_cost": 7640,
+        "closing": 78881.79999999999,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 9,
+        "opening": 78881.79999999999,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 61180.639999999985,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 10,
+        "opening": 61180.639999999985,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 102460.63999999998,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 11,
+        "opening": 102460.63999999998,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 84759.47999999998,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 50,
+        "month": 12,
+        "opening": 84759.47999999998,
+        "absorbed": 49000,
+        "alchemy_cost": 7640,
+        "closing": 67138.31999999998,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 51,
+        "month": 1,
+        "opening": 67138.31999999998,
+        "absorbed": 47600,
+        "alchemy_cost": 7520,
+        "closing": 107218.31999999998,
+        "realm": "2.2",
+        "max": 117962.32
+      },
+      {
+        "year": 51,
+        "month": 2,
+        "opening": 107218.31999999998,
+        "absorbed": 49000,
+        "alchemy_cost": 7720,
+        "closing": 89517.15999999997,
+        "realm": "2.2",
+        "max": 117962.32
+      }
+    ],
+    "attempts": [
+      {
+        "year": 50,
+        "month": 2,
+        "day": 29,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "month": 2,
+          "day": 17,
+          "from": "2.2",
+          "success": false,
+          "cost": 52042.2,
+          "probability": 0.07125000000000001
+        }
+      },
+      {
+        "year": 50,
+        "month": 4,
+        "day": 9,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "month": 3,
+          "day": 26,
+          "from": "2.2",
+          "success": false,
+          "cost": 52042.2,
+          "probability": 0.07125000000000001
+        }
+      },
+      {
+        "year": 50,
+        "month": 5,
+        "day": 24,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "month": 4,
+          "day": 35,
+          "from": "2.2",
+          "success": false,
+          "cost": 52042.2,
+          "probability": 0.07125000000000001
+        }
+      },
+      {
+        "year": 50,
+        "month": 7,
+        "day": 4,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "day": 9,
+          "from": "2.2",
+          "cost": 52042.2,
+          "probability": 0.07125000000000001,
+          "roll": 0.35661471472121775,
+          "success": false
+        }
+      },
+      {
+        "year": 50,
+        "month": 8,
+        "day": 19,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "day": 18,
+          "from": "2.2",
+          "cost": 52042.2,
+          "probability": 0.07125000000000001,
+          "roll": 0.19013053830713034,
+          "success": false
+        }
+      },
+      {
+        "year": 50,
+        "month": 9,
+        "day": 34,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "day": 27,
+          "from": "2.2",
+          "cost": 52042.2,
+          "probability": 0.07125000000000001,
+          "roll": 0.8474000291898847,
+          "success": false
+        }
+      },
+      {
+        "year": 50,
+        "month": 11,
+        "day": 14,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "day": 2,
+          "from": "2.2",
+          "cost": 52042.2,
+          "probability": 0.07125000000000001,
+          "roll": 0.9831934655085206,
+          "success": false
+        }
+      },
+      {
+        "year": 50,
+        "month": 12,
+        "day": 29,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "day": 11,
+          "from": "2.2",
+          "cost": 52042.2,
+          "probability": 0.07125000000000001,
+          "roll": 0.831321197329089,
+          "success": false
+        }
+      },
+      {
+        "year": 51,
+        "month": 2,
+        "day": 10,
+        "from": "2.2",
+        "success": false,
+        "cost": 58981.16,
+        "original_attempt": {
+          "day": 20,
+          "from": "2.2",
+          "cost": 52042.2,
+          "probability": 0.07125000000000001,
+          "roll": 0.4101036807987839,
+          "success": false
+        }
+      }
+    ],
+    "unused_previous_attempts": 1,
+    "closing": {
+      "realm": "2.2",
+      "linh": 89517.16,
+      "max": 117962.32,
+      "previous_linh": 99925.60000000003
+    }
+  },
+  "unchanged": "Inventory, finance, alchemy mastery, body training, martial mastery, probability multiplier for breakthroughs; no new realm success or narrative time advance.",
+  "limitations": "Prior 49 year-end success was provisional; no other stats recalculated here; main GameState not overwritten; this overlay supersedes earlier Linh figures. Newer point formulas and separate body bonuses must apply to other stats; no unstated physique perks introduced."
+}
