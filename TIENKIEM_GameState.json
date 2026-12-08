@@ -61909,6 +61909,17 @@
       "type": "social_outing",
       "event": "Ma Long nói đã trưởng thành, từ lâu không còn coi Linh Tố đơn thuần là sư tỷ. Linh Tố nhắc chênh lệch 15 tuổi và 12 năm đồng môn, vẫn nắm tay Ma Long, hỏi hắn có muốn nàng trở thành đạo lữ hay không.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "relationship",
+      "event": "Ma Long nói chênh lệch tuổi chỉ là con số với tu sĩ, luôn sẵn sàng trở thành đạo lữ của Linh Tố nếu nàng muốn. Linh Tố đồng ý, hai người xác lập quan hệ tình cảm hướng tới đạo lữ, chưa cử hành nghi thức. Nàng muốn tạm giữ kín vì phụ thân có dự tính riêng về hôn sự, gọi Ma Long là phu quân tương lai và mời uống rượu.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
