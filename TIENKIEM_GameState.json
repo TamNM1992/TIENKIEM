@@ -40,7 +40,7 @@
         "vat": 1941.694881553398,
         "giap": 1109.484713009708,
         "the": {
-          "current": 13869.473712466015,
+          "current": 13849.473712466015,
           "max": 13869.473712466015
         },
         "lien": {
@@ -84736,6 +84736,33 @@
       "type": "huyen_kim_trong_kiem_handling_trial",
       "event": "Ma Long cầm Huyền Kim Trọng Kiếm lên thử bằng một tay, nhấc dễ dàng với căn cơ luyện thể. Kiếm nặng 42 kg, trọng tâm hơi lệch phía mũi, thiên về chém mạnh. Quản sự hỏi có luyện thể không; Linh Tố nói hắn là luyện đan sư nhưng dành nhiều thời gian luyện thể. Quản sự giới thiệu phòng thử có bia dành cho Trúc Cơ. Ma Long đang cầm kiếm thử, chưa vung, chưa nạp Linh, chưa mua. Không ghi tiêu hao đáng kể cho thao tác nhấc ngắn, chưa xác định hiệu suất chiến đấu.",
       "item_id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "huyen_kim_trong_kiem_physical_test",
+      "event": "Ma Long yêu cầu thử kiếm, theo quản sự tới phòng thử có vách hợp kim, ba bia đo lực. Quản sự chỉ bia giữa dành cho nhị giai. Ma Long thực hiện một đòn chém thường vào bia, không nạp Linh, không võ kỹ. Bia rung mạnh; quản sự khen nhục thân, Linh Tố xem vết chém hỏi cảm giác, quản sự mời thử truyền Linh. Chưa mua. Tiêu hao 20 Thể theo hạng nặng; không trừ Linh, không tính hồi phục hay thời gian di chuyển không xác định. Kết quả là ước tính đầu ra trên bia, không phải sát thương sau giáp hoặc trận chiến với NPC. Áp dụng tạm hiệu suất kích hoạt 75% lên Vật cộng thêm của kiếm để tính thử; chưa xác nhận phạm vi hiệu suất đối với Vật cộng thêm, không sửa quy tắc chung, combat_ready vẫn false.",
+      "test": {
+        "item_id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "efficiency": 0.7500000000000001,
+        "efficiency_formula": "(2.1/2.8)^(1+(2-2))",
+        "vat_base": 1941.694881553398,
+        "vat_add_effective": 487.50000000000006,
+        "ki_percent": 100,
+        "van_percent": 100,
+        "suc_seconds": 0,
+        "linh_spent": 0,
+        "physical_output_estimate": 2429.1948815533983,
+        "the_before": 13869.473712466015,
+        "the_spent": 20,
+        "the_after": 13849.473712466015,
+        "provisional": true
+      },
       "status": "awaiting_player"
     }
   ],
