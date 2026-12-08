@@ -84252,13 +84252,34 @@
           "hoi_mach_dan": 29
         },
         "payment": null,
-        "terms": "pending"
+        "terms": "purchase at 95% of prevailing market purchase price; payment pending"
       },
       "monthly_supply": {
         "quantity_min": 20,
         "quantity_max": 30,
         "scope": "unspecified",
         "status": "player_intent_pending_terms"
+      },
+      "status": "resolved_by_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "trinh_family_alchemy_purchase_terms",
+      "event": "Ma Long nói: 'Mọi người cứ tính theo giá thu mua, bớt lại nửa thành rồi gửi lại cho ta. Như vậy hai bên đều thuận tiện.' Trình gia chủ chấp thuận mức giảm 5% trên giá thu mua thị trường tại thời điểm giao, áp dụng cả 300 viên ban đầu; Bách Thảo Các tự chịu lợi nhuận/lỗ khi bán, đối chiếu sổ và chuyển linh thạch lên Hoa Sơn hằng tháng. Quản sự hỏi 20–30 viên mỗi tháng là mỗi loại hay tổng ba loại. Chưa có đơn giá xác nhận và chưa thanh toán; không thay đổi lịch tu luyện.",
+      "terms": {
+        "purchase_price_multiplier": 0.95,
+        "reference_price": "prevailing market purchase price at delivery",
+        "initial_transfer_included": true,
+        "settlement": "monthly reconciliation and remittance to Hoa Sơn",
+        "resale_risk": "Bách Thảo Các",
+        "payment_status": "pending",
+        "unit_prices": null,
+        "monthly_supply_scope": "unspecified"
       },
       "status": "awaiting_player"
     }
