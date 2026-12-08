@@ -84725,6 +84725,18 @@
         "provenance": "New item instance initialized for inspection; base properties locked, no global price/stat standard. Effective realm adjustment not calculated. Heavy weapon base stamina and independent weapon Súc consistent with Rules/05_Promt_vo_ki(4).txt and Rules/04_Promt_chi_so(2).txt; active branch mechanics take priority if conflicting."
       },
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "huyen_kim_trong_kiem_handling_trial",
+      "event": "Ma Long cầm Huyền Kim Trọng Kiếm lên thử bằng một tay, nhấc dễ dàng với căn cơ luyện thể. Kiếm nặng 42 kg, trọng tâm hơi lệch phía mũi, thiên về chém mạnh. Quản sự hỏi có luyện thể không; Linh Tố nói hắn là luyện đan sư nhưng dành nhiều thời gian luyện thể. Quản sự giới thiệu phòng thử có bia dành cho Trúc Cơ. Ma Long đang cầm kiếm thử, chưa vung, chưa nạp Linh, chưa mua. Không ghi tiêu hao đáng kể cho thao tác nhấc ngắn, chưa xác định hiệu suất chiến đấu.",
+      "item_id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
