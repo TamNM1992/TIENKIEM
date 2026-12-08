@@ -3,7 +3,7 @@
     "year": 49,
     "month": 5,
     "day": 4,
-    "phase": "morning"
+    "phase": "evening"
   },
   "events": [
     {
@@ -48,6 +48,29 @@
       "type": "canon_correction",
       "event": "Hủy chi tiết vòng tay thông minh và việc nhận tin nhắn qua thiết bị chưa được xác lập trong canon Ma Long. Thay bằng đệ tử trực tiếp chuyển lời. Không thay đổi thời gian, chỉ số hay nội dung lời mời.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "visit_lenh_ho_xung",
+      "event": "Theo lời mời, tối ngày 04/05/49, Ma Long đến nơi ở của Lệnh Hồ Xung tại Hoa Sơn. Lệnh Hồ Xung đang thu xếp hành trang, trên bàn đã đặt một vò rượu và hai chiếc chén. Hắn thấy Ma Long đến thì đặt thanh kiếm đang lau xuống, mời ngồi: 'A Long, đệ đến rồi. Ngồi đi. Lần này ta đi theo đoàn tiếp viện của tông môn, chưa biết bao giờ mới trở về.' Hắn rót rượu vào hai chén rồi nói: 'Ba tháng qua, tin tức từ phía Bắc rất ít. Mấy vị sư huynh từng ra đó cũng chưa trở về. Sáng mai tập hợp ở Chính Khí Phong, đến lúc ấy mới biết nhiệm vụ cụ thể.' Thông tin quân sự là lời Lệnh Hồ Xung biết hoặc nghe được, chưa xác minh độc lập; Ma Long chưa nói gì hoặc uống rượu.",
+      "status": "awaiting_player",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 4,
+          "phase": "evening"
+        },
+        "activity": "Đến gặp Lệnh Hồ Xung theo lời mời",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true
+      }
     }
   ]
 }
