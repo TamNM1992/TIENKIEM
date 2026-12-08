@@ -68,7 +68,7 @@
         "loi_anh_bo": 44.58459027777789
       },
       "inventory": {
-        "low_spirit_stone": 23868.383,
+        "low_spirit_stone": 22868.383,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -8517,7 +8517,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Gặp Tô Tiểu Nguyệt tại Dược đường về nguyên liệu Thanh Độc Đan.",
+      "current_activity": "Tại Dược đường, cuộc trao đổi về nguyên liệu đã kết thúc.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -25937,6 +25937,19 @@
           "status": "active",
           "surplus_owner": "ma_long",
           "coordination": "flexible shared quota"
+        },
+        "procurement_fund": {
+          "allocated": 1000,
+          "spent": 0,
+          "remaining": 1000,
+          "custodian": "to_tieu_nguyet",
+          "date": {
+            "year": 49,
+            "month": 9,
+            "day": 1,
+            "phase": "morning"
+          },
+          "status": "active"
         }
       },
       "cycle_46_48": [
@@ -81359,7 +81372,7 @@
       },
       "type": "assistant_material_shortage_report",
       "event": "Sáng 01/09, Tô Tiểu Nguyệt đến báo Ma Long: 'Sư phụ, nguyên liệu Thanh Độc Đan đã hết. Tháng vừa rồi chúng con chỉ giao được mười ba viên, còn thiếu bảy viên so với định mức. Hai loại còn lại vẫn đủ. Người có định nhập thêm dược liệu không?' Không tự mua nguyên liệu, không xác định giá mới. Ma Long chưa đáp.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "schedule_exception": {
         "date": {
           "year": 49,
@@ -81368,11 +81381,31 @@
           "phase": "morning"
         },
         "activity": "Tô Tiểu Nguyệt báo hết nguyên liệu Thanh Độc Đan",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho toàn bộ cuộc trao đổi và bàn giao linh thạch.",
+        "settled": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 9,
+        "day": 1,
+        "phase": "morning"
+      },
+      "type": "assistant_procurement_fund_allocated",
+      "event": "Ma Long giao cho ba dược đồ 1000 linh thạch hạ phẩm: 'Hãy xuống thành tìm thương hội mua nguyên liệu. Hết thì báo ta.' Tô Tiểu Nguyệt nhận tiền thay nhóm, đáp: 'Vâng, sư phụ. Chúng con sẽ đến các thương hội hỏi giá trước, sau đó mua đủ nguyên liệu dự trữ. Mọi khoản chi tiêu đều sẽ được ghi lại.' Nàng cáo lui đi tìm Lục Tuyết và Bạch Linh để bàn bạc. Chưa mua nguyên liệu; tiền là quỹ mua hàng của Ma Long, không phải quà tặng.",
+      "transfer": {
+        "from": "ma_long.inventory",
+        "to": "assistant_procurement_fund",
+        "quantity": 1000,
+        "before": 23868.383,
+        "after": 22868.383
+      },
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -82060,6 +82093,31 @@
           "phase": "afternoon"
         }
       }
+    },
+    {
+      "type": "assistant_material_procurement",
+      "date": {
+        "year": 49,
+        "month": 9,
+        "day": 1,
+        "phase": "morning"
+      },
+      "participants": [
+        "luc_tuyet",
+        "bach_linh",
+        "to_tieu_nguyet"
+      ],
+      "custodian": "to_tieu_nguyet",
+      "funding": {
+        "owner": "ma_long",
+        "currency": "low_spirit_stone",
+        "allocated": 1000,
+        "spent": 0,
+        "remaining": 1000
+      },
+      "authorization": "Travel to Vinh An, compare merchant prices, buy alchemy materials as needed within budget; report when funds or materials run out; record expenses.",
+      "status": "authorized; travel and purchases pending",
+      "purchase_log": []
     }
   ],
   "age_tracking": {
@@ -82243,10 +82301,12 @@
           "phase": "morning"
         },
         "activity": "Tô Tiểu Nguyệt báo hết nguyên liệu Thanh Độc Đan",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho toàn bộ cuộc trao đổi và bàn giao linh thạch.",
+        "settled": false
       }
     ]
   }
