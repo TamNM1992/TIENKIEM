@@ -1,0 +1,32 @@
+{
+  "id": "nhac_linh_san",
+  "control": "npc",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "record": {
+    "name": "Nhạc Linh San",
+    "realm": "2.1",
+    "combat_ready": false,
+    "known": {
+      "breakthrough": "42-12",
+      "attempts": 3,
+      "pills_used": 3
+    },
+    "luck_multiplier": 0.66
+  },
+  "personality_profile": {
+    "traits": null,
+    "motives": null,
+    "goals": null,
+    "values": null,
+    "speech_style": null,
+    "relationships": null,
+    "knowledge": null,
+    "behavior_constraints": null,
+    "status": "not separately established; consult canon record and story; do not invent retrospectively"
+  }
+}
