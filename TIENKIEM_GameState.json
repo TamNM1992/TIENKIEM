@@ -68,7 +68,7 @@
         "loi_anh_bo": 46.06063194444455
       },
       "inventory": {
-        "low_spirit_stone": 16537.383,
+        "low_spirit_stone": 5737.383,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -92,7 +92,8 @@
         "lenh_ho_xung_sealed_letter": 0,
         "grade2_alchemy_certificate": 1,
         "huyen_kim_trong_kiem": 1,
-        "huyen_kim_trong_kiem_scabbard": 1
+        "huyen_kim_trong_kiem_scabbard": 1,
+        "tu_linh_chien_giap": 1
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -8525,7 +8526,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Xem hộ giáp nhị giai tại Vạn Bảo thương lâu",
+      "current_activity": "Hoàn tất mua Tử Linh Chiến Giáp tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -71916,6 +71917,34 @@
           "accessories": [
             "custom_scabbard"
           ]
+        },
+        "tu_linh_chien_giap": {
+          "id": "van_bao_tu_linh_chien_giap_49_10_10",
+          "name": "Tử Linh Chiến Giáp",
+          "grade": "Nhị giai cực phẩm",
+          "realm_grade": "2.10",
+          "type": "defense_medium_armor",
+          "weight_kg": 24,
+          "materials": [
+            "Tử Linh Kim",
+            "Linh Tàm Ti"
+          ],
+          "stats": {
+            "giap_add": 510,
+            "thu_add": 850
+          },
+          "special": "Có thể dẫn Linh gia cường phòng ngự; hiệu quả bổ sung và tiêu hao chưa xác định, không tự kích hoạt.",
+          "price": 10800,
+          "currency": "low_spirit_stone",
+          "owner": "ma_long",
+          "status": "owned",
+          "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule.",
+          "acquired_date": {
+            "year": 49,
+            "month": 10,
+            "day": 10,
+            "phase": "late_afternoon"
+          }
         }
       }
     },
@@ -84965,11 +84994,57 @@
           "price": 10800,
           "currency": "low_spirit_stone",
           "owner": "Vạn Bảo thương lâu",
-          "status": "offered",
+          "status": "sold",
           "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule."
         }
       ],
-      "status": "awaiting_player"
+      "status": "resolved"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "tu_linh_chien_giap_purchase",
+      "event": "Ma Long nói: 'Ta lấy bộ Tử Linh giáp này.' Quản sự chấp thuận giá niêm yết 10.800 hạ phẩm linh thạch, hoàn tất giao dịch và giao Tử Linh Chiến Giáp cho Ma Long. Linh Tố nhắc chưa cần kích hoạt khả năng dẫn Linh khi chưa biết cách sử dụng. Quản sự giao giáp và giới thiệu cần thử vừa người trước khi xuất thành. Không tự mặc, kích hoạt, thử giáp hay cộng chỉ số vào chỉ số cơ bản. Hiệu suất theo cảnh giới và cơ chế gia cường chưa xác định.",
+      "transaction": {
+        "item_id": "van_bao_tu_linh_chien_giap_49_10_10",
+        "amount": 10800,
+        "currency": "low_spirit_stone",
+        "balance_before": 16537.383,
+        "balance_after": 5737.383
+      },
+      "item": {
+        "id": "van_bao_tu_linh_chien_giap_49_10_10",
+        "name": "Tử Linh Chiến Giáp",
+        "grade": "Nhị giai cực phẩm",
+        "realm_grade": "2.10",
+        "type": "defense_medium_armor",
+        "weight_kg": 24,
+        "materials": [
+          "Tử Linh Kim",
+          "Linh Tàm Ti"
+        ],
+        "stats": {
+          "giap_add": 510,
+          "thu_add": 850
+        },
+        "special": "Có thể dẫn Linh gia cường phòng ngự; hiệu quả bổ sung và tiêu hao chưa xác định, không tự kích hoạt.",
+        "price": 10800,
+        "currency": "low_spirit_stone",
+        "owner": "ma_long",
+        "status": "owned",
+        "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule.",
+        "acquired_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        }
+      },
+      "status": "confirmed"
     }
   ],
   "reconstruction": {
