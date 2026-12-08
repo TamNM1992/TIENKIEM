@@ -8526,7 +8526,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Hoàn tất mua Tử Linh Chiến Giáp tại Vạn Bảo thương lâu",
+      "current_activity": "Bày đan dược nhất giai cho quản sự xem tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -85045,6 +85045,39 @@
         }
       },
       "status": "confirmed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "first_grade_pills_display",
+      "event": "Ma Long bày số đan dược nhất giai đang sở hữu lên bàn cho quản sự xem. Quản sự nhận ra Sinh Huyết Đan, Hộ Mạch Đan, Thanh Độc Đan và Tẩy Tủy Đan; hỏi công tử có ý bán hay không, chưa kiểm phẩm hoặc báo giá. Trình Linh Tố đứng bên cạnh. Chưa chuyển quyền sở hữu, không tự bán hay trừ tồn kho.",
+      "items": [
+        {
+          "id": "sinh_huyet_dan",
+          "name": "Sinh Huyết Đan",
+          "quantity": 13
+        },
+        {
+          "id": "ho_mach_dan",
+          "name": "Hộ Mạch Đan",
+          "quantity": 10
+        },
+        {
+          "id": "thanh_doc_dan",
+          "name": "Thanh Độc Đan",
+          "quantity": 1
+        },
+        {
+          "id": "tay_tuy_dan",
+          "name": "Tẩy Tủy Đan",
+          "quantity": 1
+        }
+      ],
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
