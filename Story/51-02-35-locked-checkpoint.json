@@ -1,0 +1,389 @@
+{
+  "date": {
+    "year": 51,
+    "month": 2,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "status": "locked_player_checkpoint_with_disclosed_reconstruction_choices",
+  "previous_checkpoint": {
+    "path": "TIENKIEM_GameState.json",
+    "sha": "8646eeb71f63fa55469f099569a3449c54490140",
+    "date": {
+      "year": 49,
+      "month": 10,
+      "day": 11,
+      "phase": "morning"
+    }
+  },
+  "sources": [
+    {
+      "path": "TIENKIEM_GameState.json",
+      "sha": "8646eeb71f63fa55469f099569a3449c54490140"
+    },
+    {
+      "path": "Story/51-02-35-settlement.json",
+      "sha": "c98ddde90ab94187a2ede26d7bc8f1c4a41f605c"
+    },
+    {
+      "path": "Rules/MaLongPhysiqueGrowthCorrection-51-02-35.json",
+      "sha": "07455e611ef0d23f0dba38d0ba2f518dfc077916"
+    },
+    {
+      "path": "Rules/GrowthFallback-51-02-35.json",
+      "sha": "32107402dcab44d9d0ac19aca50ee7566174e8ef"
+    },
+    {
+      "path": "Rules/AlchemySuccess-51-02-35.json",
+      "sha": "a53218fe4d953a26afcb2d379250d9431f311c6e"
+    },
+    {
+      "path": "Rules/AlchemyYieldRounding-51-02-35.json",
+      "sha": "6d2c3d28061635866665ae6259911e6a263a2065"
+    },
+    {
+      "path": "Rules/PhysiqueBreakthroughProbability-51-02-35.json",
+      "sha": "2374b6833f6938a0fcf9ec5677df9c943a064c87"
+    },
+    {
+      "path": "Story/49-12-35-provisional-settlement.json",
+      "sha": "546df78714f4498201387eb953096af36f9ca866"
+    },
+    {
+      "path": "Rules/04_Promt_chi_so(2).txt",
+      "sha": "7da88d3f591bed6bcd23c4198547dd3036c829e3"
+    }
+  ],
+  "character": {
+    "name": "Ma Long",
+    "age": 24,
+    "realm": "2.2",
+    "physique_growth": "Hỗn Độn Tổ Long Ma Thể",
+    "root": "Thập linh căn",
+    "stats": {
+      "hp": {
+        "current": 27669.70287472,
+        "max": 27669.70287472
+      },
+      "linh": {
+        "current": 89517.16,
+        "max": 117962.32
+      },
+      "suc": 2412.7746048,
+      "phat": 701.73012787,
+      "cong_percent": 104.39564594,
+      "thu": 851.6026368,
+      "khong": 1166.3253504,
+      "an": 1166.3253504,
+      "toc": {
+        "points": 2859.48740643,
+        "muscle_m_s": 57.37388321,
+        "base_points": 2508.32228634,
+        "body_multiplier": 1.14,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 1956.4167168,
+      "vat": 2371.64160533,
+      "giap": 1355.15632803,
+      "the": {
+        "current": 16940.57146308,
+        "max": 16940.57146308
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 2508.32228634,
+        "points": 2859.48740643,
+        "per_second": 4.81940619,
+        "interval_seconds": 0.20749444,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.14
+      },
+      "tri": 6500
+    },
+    "van_percent": 100,
+    "body_hours": 42699.62,
+    "body_bonus_percent": 14,
+    "alchemy_rank": "nhị giai",
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 60.56773125000002,
+      "huyen_bang_kiem_khi": 80.75664166666665,
+      "ngu_hanh_ho_the": 60.56773125000002,
+      "loi_anh_bo": 67.2970347222222
+    },
+    "alchemy_mastery": {
+      "tu_khi_dan": 96.2,
+      "bo_huyet_dan": 100,
+      "tu_linh_dan": 81.9,
+      "duong_mach_dan": 100,
+      "giai_doc_dan": 100,
+      "sinh_huyet_dan": 100,
+      "ho_mach_dan": 100,
+      "thanh_doc_dan": 100,
+      "tu_nguyen_dan": 100,
+      "tay_tuy_dan": 38.54499999999999,
+      "ngoc_huyet_dan": 100,
+      "hoi_mach_dan": 100,
+      "hoi_linh_dan": 16.64
+    },
+    "inventory": {
+      "low_spirit_stone": 26629.083,
+      "cuong_cot_tan": 0,
+      "cash_wen": null,
+      "disciple_uniform": 1,
+      "disciple_token": 1,
+      "cash_wen_confirmed_increment": 75910,
+      "tu_khi_dan": 0,
+      "alchemy_token": 1,
+      "bo_huyet_dan": 0,
+      "tu_linh_dan": 0,
+      "duong_mach_dan": 0,
+      "truc_co_dan": 0,
+      "giai_doc_dan": 0,
+      "sinh_huyet_dan": 12,
+      "ho_mach_dan": 0,
+      "thanh_doc_dan": 0,
+      "tay_tuy_dan": 0,
+      "tu_nguyen_dan": 521,
+      "grade2_alchemy_access_token": 1,
+      "ngoc_huyet_dan": 588,
+      "hoi_mach_dan": 509,
+      "lenh_ho_xung_sealed_letter": 0,
+      "grade2_alchemy_certificate": 1,
+      "huyen_kim_trong_kiem": 1,
+      "huyen_kim_trong_kiem_scabbard": 1,
+      "tu_linh_chien_giap": 1,
+      "hoi_linh_dan": 218
+    },
+    "material_stock_batches": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 29,
+      "ngoc_huyet_dan": 28,
+      "hoi_mach_dan": 33,
+      "tay_tuy_dan": 25,
+      "hoi_linh_dan": 22
+    },
+    "equipment": {
+      "huyen_kim_trong_kiem": {
+        "id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "name": "Huyền Kim Trọng Kiếm",
+        "grade": "Nhị giai thượng phẩm",
+        "realm_grade": "2.8",
+        "type": "attack_heavy_sword",
+        "length_cm": 165,
+        "weight_kg": 42,
+        "element": "neutral",
+        "materials": [
+          "Huyền Kim",
+          "Hắc Thiết Tinh"
+        ],
+        "stats": {
+          "vat_add": 650,
+          "cong_percentage_points_add": 24,
+          "suc": 4800,
+          "linh_current": 0,
+          "the_base_per_strike": 20
+        },
+        "price": 6500,
+        "currency": "low_spirit_stone",
+        "owner": "ma_long",
+        "status": "owned",
+        "provenance": "New item instance initialized for inspection; base properties locked, no global price/stat standard. Effective realm adjustment not calculated. Heavy weapon base stamina and independent weapon Súc consistent with Rules/05_Promt_vo_ki(4).txt and Rules/04_Promt_chi_so(2).txt; active branch mechanics take priority if conflicting.",
+        "acquired_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        },
+        "accessories": [
+          "custom_scabbard"
+        ]
+      },
+      "tu_linh_chien_giap": {
+        "id": "van_bao_tu_linh_chien_giap_49_10_10",
+        "name": "Tử Linh Chiến Giáp",
+        "grade": "Nhị giai cực phẩm",
+        "realm_grade": "2.10",
+        "type": "defense_medium_armor",
+        "weight_kg": 24,
+        "materials": [
+          "Tử Linh Kim",
+          "Linh Tàm Ti"
+        ],
+        "stats": {
+          "giap_add": 510,
+          "thu_add": 850
+        },
+        "special": "Có thể dẫn Linh gia cường phòng ngự; hiệu quả bổ sung và tiêu hao chưa xác định, không tự kích hoạt.",
+        "price": 10800,
+        "currency": "low_spirit_stone",
+        "owner": "ma_long",
+        "status": "owned",
+        "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule.",
+        "acquired_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        }
+      }
+    },
+    "other_items": [
+      {
+        "name": "Mặt nạ quỷ đen",
+        "quantity": 1,
+        "from": "Trình Linh Tố",
+        "date": {
+          "year": 49,
+          "month": 1,
+          "day": 10,
+          "phase": "morning"
+        }
+      }
+    ],
+    "procurement_fund": 0,
+    "receivable": 2136.75,
+    "cash_wen_total": null,
+    "cash_wen_recorded_increment": 75910,
+    "carry_tay_tuy_hours": 0,
+    "schedule": {
+      "effective": "50-09-01",
+      "daily_hours": {
+        "grade2_alchemy": 4,
+        "tay_tuy_alchemy": 2,
+        "absorption": 14,
+        "body": 5,
+        "martial": 4,
+        "rest": 1
+      },
+      "absorption_linh_hour": 100,
+      "monthly_new_production_min_each": 20,
+      "monthly_trinh_delivery_each_old_grade2": 10,
+      "new_recipe_research": {
+        "name": "Hồi Linh Đan",
+        "hours": 512,
+        "month_hours": 104,
+        "mastery": 16.64,
+        "acquired": 1,
+        "target_count": 10
+      }
+    }
+  },
+  "rules": {
+    "physique_growth": {
+      "hp": 0.4,
+      "linh": 0.36,
+      "phat": 0.36,
+      "thu": 0.38,
+      "cong": 0.28,
+      "khong": 0.26,
+      "an": 0.26,
+      "toc": 0.28,
+      "chuan": 0.26
+    },
+    "default_growth_TC_for_missing_stats": 0.2,
+    "alchemy_success": {
+      "effective": "51-02-35",
+      "status": "confirmed",
+      "player_confirmation": "chốt xác suất luyện đan",
+      "base_probability_by_mastery": [
+        {
+          "rank": "Sơ Nhập",
+          "mastery": "0–20%",
+          "p0": 0.25
+        },
+        {
+          "rank": "Tiểu Thành",
+          "mastery": "21–50%",
+          "p0": 0.45
+        },
+        {
+          "rank": "Đại Thành",
+          "mastery": "51–80%",
+          "p0": 0.65
+        },
+        {
+          "rank": "Viên Mãn",
+          "mastery": "81–99%",
+          "p0": 0.85
+        },
+        {
+          "rank": "Xuất Thần",
+          "mastery": "100%",
+          "p0": 0.95
+        }
+      ],
+      "control_multiplier": "min(1.25,sqrt(actual_khong/required_khong))",
+      "success_formula": "min(0.99,P0*K_Khong)",
+      "notes": [
+        "Retain existing 99% final cap used in prior simulation; no hard Khống requirement.",
+        "No extra luck factor introduced for alchemy by this update; existing breakthrough luck rules unaffected.",
+        "Existing fractional mastery thresholds preserved; no retroactive rerolls or inventory changes.",
+        "Yield per successful batch remains separate unresolved rule."
+      ],
+      "ma_long_examples": [
+        0.3125,
+        0.5625,
+        0.8125,
+        0.99,
+        0.99
+      ]
+    },
+    "alchemy_yield": {
+      "effective": "51-02-35",
+      "status": "confirmed",
+      "player_confirmation": "phần thập phân là xác suất ra 1 viên",
+      "previous": {
+        "path": "Rules/AlchemyYield-51-02-35.json",
+        "sha": "52b48ad03f8aa30a097a079a7599749546958a00"
+      },
+      "formula": "on successful batch x=max_yield*mastery_percent/100; yield=floor(x)+Bernoulli(x-floor(x)); on failed batch yield=0",
+      "fractional_roll": "independent uniform draw conditional on success, skipped if fraction=0",
+      "minimum_yield": 0,
+      "examples": [
+        {
+          "raw_yield": 3.7,
+          "distribution": {
+            "3": 0.3,
+            "4": 0.7
+          }
+        },
+        {
+          "raw_yield": 0.4,
+          "distribution": {
+            "0": 0.6,
+            "1": 0.4
+          }
+        }
+      ],
+      "historical_ledger": "unchanged; no retrospective recalculation performed"
+    },
+    "physique_breakthrough": {
+      "effective": "51-02-35",
+      "status": "confirmed",
+      "player_confirmation": "thể chất này không giúp gì cho việc đôt phá",
+      "physique": "Hỗn Độn Tổ Long Ma Thể",
+      "scope": "all minor and major realm breakthrough probabilities",
+      "physique_probability_multiplier": 1,
+      "physique_probability_addition": 0,
+      "formula": "min(1,P0*K_LC*K_CN*K_MM)",
+      "note": "Physique-specific stat growth remains effective; no extra breakthrough chance or automatic success from physique. Existing recorded breakthroughs unchanged."
+    }
+  },
+  "reconstruction_choices": [
+    "Apply 20% lower bound of general Truc Co growth to Súc/Vật/Giáp/Thể where no specific physique rate exists, continuing the prior 20% baseline; general prompt gives 20–40%, no separate individual rate recovered.",
+    "Apply new body modifier 1.14/1.12 to Máu/Vật/Giáp/Thể, and recalculate Tốc/Liên points from old unmodified base points. Keep latest saved log10 point conversion; keep base B=12 and F0=0.7.",
+    "Apply explicit Công growth 28% multiplicatively as physique-specific override of general Công rule.",
+    "Set current HP and Thể full as month-end recovery, no recorded injury or exertion pending.",
+    "Inventory and finance locked to latest monthly ledgers, not retrospectively re-simulated under newly confirmed alchemy yield; grade1 stocks carried from last estimate, old cash actual total remains unknown; no unrecorded NPC production or sale invented.",
+    "Equipment base stats locked; special enhancement and realm effectiveness not yet defined. Other NPC numerical checkpoints unchanged."
+  ],
+  "combat_note": "Character intrinsic stats locked for subsequent simulation; equipment effectiveness still needs rules if relevant. No direct additive weapon Súc to character Súc."
+}
