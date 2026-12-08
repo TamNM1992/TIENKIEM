@@ -18,7 +18,7 @@
           "max": 19417.335350679616
         },
         "linh": {
-          "current": 67619.1,
+          "current": 62819.100000000006,
           "max": 86737
         },
         "suc": 2010.6455039999998,
@@ -40,7 +40,7 @@
         "vat": 1941.694881553398,
         "giap": 1109.484713009708,
         "the": {
-          "current": 13849.473712466015,
+          "current": 13829.473712466015,
           "max": 13869.473712466015
         },
         "lien": {
@@ -84761,6 +84761,40 @@
         "the_before": 13869.473712466015,
         "the_spent": 20,
         "the_after": 13849.473712466015,
+        "provisional": true
+      },
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "huyen_kim_trong_kiem_full_charge_test",
+      "event": "Ma Long quán đầy 4800 Linh vào kho riêng Huyền Kim Trọng Kiếm, vượt 75% gây dao động rõ rệt; quản sự và Linh Tố lùi sang bên. Sau 9.30 giây, chém thường toàn lực vào bia (Kĩ 100%, Vận 100%, không tự chọn võ kỹ). Bia chấn động, có vết chém sâu. Quản sự khen dẫn truyền ổn định, Linh Tố nhận xét trọng kiếm võ kỹ có thể tăng uy lực. Tiêu hao toàn bộ Linh trong kiếm khi đánh bia và 20 Thể; kho kiếm còn 0, chưa mua. Không áp dụng giáp hoặc xác định độ bền bia bằng số. Tiếp tục giả định 75% hiệu suất áp dụng Vật/Công cộng thêm, không giảm Súc riêng; không sửa quy tắc chung. Chỉ số Ma Long vẫn chưa đủ xác minh chiến đấu, kết quả là ước tính thử bia, không phải trận chiến NPC. Không ghi hồi phục trong quá trình súc lực.",
+      "test": {
+        "item_id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "efficiency": 0.7500000000000001,
+        "charge": 4800,
+        "suc_seconds": 9.302721574455113,
+        "phat": 515.9780352,
+        "cong_base": 81.55909839168001,
+        "cong_add_effective": 18.000000000000004,
+        "cong_total": 99.55909839168001,
+        "ki_percent": 100,
+        "van_percent": 100,
+        "physical_output": 2429.1948815533983,
+        "spirit_output": 4778.83672280064,
+        "total_output": 7208.031604354039,
+        "linh_before": 67619.1,
+        "linh_spent": 4800,
+        "linh_after": 62819.100000000006,
+        "weapon_linh_after": 0,
+        "the_before": 13849.473712466015,
+        "the_spent": 20,
+        "the_after": 13829.473712466015,
         "provisional": true
       },
       "status": "awaiting_player"
