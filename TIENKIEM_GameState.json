@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 10,
-    "phase": "late_morning"
+    "phase": "noon"
   },
   "characters": {
     "ma_long": {
@@ -84448,6 +84448,17 @@
       },
       "type": "linh_to_leaves_for_checkpoint_and_auction_rumor",
       "event": "Ma Long đáp Linh Tố: 'Tỉ cứ đi đi.' Nàng rời quảng trường tới trạm kiểm soát, dự định chiều về tìm hắn hoặc nhờ người báo nếu công việc kéo dài. Hội võ tiếp tục, Trình gia thắng hai trận, bán kết dự kiến sau giờ nghỉ trưa. Đoàn xe treo cờ Vạn Bảo thương hội tới phố chợ gần trưa; hai tu sĩ bàn về phiên đấu giá chiều nay và tin có pháp khí nhị giai, công pháp Trúc Cơ, chưa xác minh danh mục. Ma Long chưa quyết định đi đâu hoặc mua gì, không tiêu hao tài nguyên.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "noon"
+      },
+      "type": "martial_gathering_lunch_and_north_gate_notice",
+      "event": "Hội võ nghỉ trưa, bán kết vẫn dự kiến chiều. Vạn Bảo thương hội niêm yết danh mục đấu giá tại sảnh, mở phiên đầu giờ chiều; chưa xác định vật phẩm hay giá. Sai dịch công bố từ chiều kiểm tra lại giấy thông hành xe qua cửa bắc, người từ dược điền bên ngoài phải khai báo tại trạm kiểm soát. Một thương nhân phản đối vì lo hàng hỏng, sai dịch chỉ dẫn đến nha môn. Quản sự Trình gia báo đại công tử và Linh Tố chưa về, mời Ma Long dùng cơm tại khán đài hoặc tự do đi dạo. Ma Long chưa nhận lời, không tự hành động, không giao dịch hay tiêu hao; nguyên nhân lệnh quan phủ chưa xác minh.",
       "status": "awaiting_player"
     }
   ],

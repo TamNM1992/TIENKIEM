@@ -1,0 +1,22 @@
+{
+  "date": {
+    "year": 49,
+    "month": 10,
+    "day": 10,
+    "phase": "noon"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "noon"
+      },
+      "type": "martial_gathering_lunch_and_north_gate_notice",
+      "event": "Hội võ nghỉ trưa, bán kết vẫn dự kiến chiều. Vạn Bảo thương hội niêm yết danh mục đấu giá tại sảnh, mở phiên đầu giờ chiều; chưa xác định vật phẩm hay giá. Sai dịch công bố từ chiều kiểm tra lại giấy thông hành xe qua cửa bắc, người từ dược điền bên ngoài phải khai báo tại trạm kiểm soát. Một thương nhân phản đối vì lo hàng hỏng, sai dịch chỉ dẫn đến nha môn. Quản sự Trình gia báo đại công tử và Linh Tố chưa về, mời Ma Long dùng cơm tại khán đài hoặc tự do đi dạo. Ma Long chưa nhận lời, không tự hành động, không giao dịch hay tiêu hao; nguyên nhân lệnh quan phủ chưa xác minh.",
+      "status": "awaiting_player"
+    }
+  ],
+  "narrative": "Gần trưa, ngày 10/10/49.\n\nTrên võ đài, hai thiếu niên vừa phân thắng bại. Người phụ trách hội võ tuyên bố nghỉ trưa, bán kết sẽ bắt đầu sau khi các đấu thủ dùng cơm.\n\nTiếng bánh xe trên đường đá át cả tiếng rao hàng. Đoàn xe Vạn Bảo thương hội dừng trước một tòa thương lâu bên phố chợ. Người làm công dựng bảng thông báo: phiên đấu giá mở cửa vào đầu giờ chiều, danh mục vật phẩm được niêm yết tại sảnh, khách có thể đến xem trước.\n\nMột hồi chuông từ phía cổng trấn vọng lại. Một đội lính tuần tra đi qua quảng trường, dẫn theo mấy chiếc xe chở hàng phủ bạt. Viên sai dịch đứng đầu đội dừng trước đám đông:\n\n— Theo lệnh quan phủ, từ chiều nay tất cả xe hàng đi qua cửa bắc phải kiểm tra lại giấy thông hành. Những người từ các dược điền phía ngoài trở về phải đến trạm kiểm soát khai báo.\n\nMột thương nhân đang thu dọn quầy hàng lập tức phản đối:\n\n— Hàng của ta đã nộp thuế rồi, sao còn giữ xe? Dược liệu để qua đêm hỏng mất thì ai chịu?\n\n— Ta chỉ truyền lệnh. Muốn khiếu nại, đến nha môn.\n\nĐám đông bắt đầu bàn tán. Một số người vội vã thu dọn hàng hóa, số khác vẫn ngồi ăn uống như thường. Hội võ chưa bị đình chỉ, nhưng các hộ vệ của những gia tộc có mặt tại quảng trường đều chú ý đến đoàn lính.\n\nTại khán đài Trình gia, một người quản sự cho gia nhân mang cơm trưa đến, rồi nói với Ma Long:\n\n— Lâm công tử, đại công tử và tiểu thư vẫn chưa trở về. Nếu công tử muốn nghỉ tại đây, Trình gia đã chuẩn bị chỗ dùng cơm. Còn nếu muốn đi dạo, cứ tự nhiên. Đại công tử đã dặn không cần câu nệ lễ tiết.\n\nBên kia đường, cửa thương lâu vừa mở. Khách bắt đầu vào xem danh mục đấu giá."
+}
