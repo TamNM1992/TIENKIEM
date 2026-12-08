@@ -84187,7 +84187,7 @@
       },
       "type": "town_guard_fee_paid_by_ma_long",
       "event": "Ma Long đến nơi tranh cãi, nói: 'Đừng làm khó họ. Còn thiếu bao nhiêu tiền, ta trả giúp.' Người cầm sổ báo khoản còn thiếu 30 văn. Theo ý định đã xác nhận, Ma Long trả 30 văn thay chủ quán. Người thu phí nhận tiền, ghi vào sổ và để lại biên nhận, hai người tiếp tục sang quầy khác. Chủ quán cảm tạ, mời Ma Long uống trà, nói phí mới được thu từ ba ngày trước; ông chưa biết là thu một lần hay định kỳ. Một khách đánh xe đang uống nước nói đường bị chặn khiến dân và hàng hóa ùn ứ, nhưng không biết khi nào mở lại. Chủ quán hỏi Ma Long có phải khách phương xa mới đến hay không. Chưa có lời đáp.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "transaction": {
         "currency": "cash_wen",
         "amount": 30,
@@ -84200,6 +84200,22 @@
       },
       "canon_additions": [
         "Phí an phòng chủ quán còn thiếu 30 văn, đã trả; có biên nhận. Theo lời chủ quán, việc thu bắt đầu ba ngày trước, chu kỳ thu và căn cứ pháp lý chưa xác minh."
+      ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "town_local_reports_on_shiren",
+      "event": "Ma Long nói: 'Ta lần đầu đến. Bên ngoài tình hình thi nhân thế nào?' Chủ quán nói trước đây thi nhân thỉnh thoảng xuất hiện ngoài trấn, gần đây người từ các thôn xa đến lánh nạn nhiều hơn, nhưng ông không biết thực lực hoặc số lượng. Người đánh xe kể trực tiếp rằng sáng 06/10, khi chở hàng về trấn trên tuyến phía đông, hắn gặp quân tuần buộc quay đầu vì một đoàn vận tải bị tập kích; hắn thấy xe hỏng và người bị thương được đưa đi, không tận mắt thấy thi nhân tấn công. Có lời đồn xuất hiện thi nhân tu sĩ, chưa kiểm chứng. Chủ quán nói quan phủ tăng tuần tra, chưa đóng hoàn toàn đường chính. Một đội tuần áp tải xe chở người bị thương đi ngang phố về nơi cứu chữa, không xác định nguyên nhân thương tích. Người đánh xe nói nếu Ma Long cần tin chắc chắn, có thể đến điểm tuyển hộ vệ và thông báo nhiệm vụ gần cổng trấn, nhưng hắn không biết tin ở đó cụ thể thế nào. Ma Long chưa đi đâu thêm.",
+      "status": "awaiting_player",
+      "canon_additions": [
+        "Theo lời dân địa phương, lượng người lánh nạn tăng gần đây; chưa có số liệu.",
+        "Nhân chứng đánh xe báo bị buộc quay đầu sáng 06/10 trên tuyến phía đông, thấy xe hỏng và người bị thương; không chứng kiến tập kích, tin thi nhân tu sĩ chỉ là lời đồn.",
+        "Có điểm tuyển hộ vệ và thông báo nhiệm vụ gần cổng trấn theo lời người đánh xe; chưa đến kiểm chứng."
       ]
     }
   ],
