@@ -1,0 +1,117 @@
+{
+  "date": {
+    "year": 50,
+    "month": 8,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "effective": "50-09-01",
+  "previous": {
+    "path": "Story/50-08-35-settlement.json",
+    "sha": "bcdaa6d9f07aa1876fd7cc1c9ee6d31e2b97bb12"
+  },
+  "player_order": "chuyển sang học luyện thêm 10 loại đan nhị giai khác, sau khi luyện đủ 20 viên mỗi loại nhị giai mỗi tháng hiện có thì chuyển qua học đan phương nhị giai mới",
+  "schedule": {
+    "grade2_alchemy": 4,
+    "tay_tuy_alchemy": 2,
+    "absorption": 14,
+    "body": 5,
+    "martial": 4,
+    "rest": 1
+  },
+  "monthly_priority": {
+    "tu_nguyen_dan": 20,
+    "ngoc_huyet_dan": 20,
+    "hoi_mach_dan": 20,
+    "quota_measure": "new successful pills produced during current month, not inventory or sales; complete current batch and retain excess",
+    "after_all_quotas": "use remaining grade2 alchemy hours to study and practice new recipes sequentially",
+    "reset": "first day each month",
+    "sales_quota_unchanged": 10
+  },
+  "new_research_targets": [
+    {
+      "name": "Hồi Linh Đan",
+      "effect": "Khôi phục linh lực",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Bích Độc Đan",
+      "effect": "Hóa giải độc tố",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Hộ Tâm Đan",
+      "effect": "Bảo vệ tâm mạch",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Dưỡng Hồn Đan",
+      "effect": "Điều dưỡng thần hồn",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Thanh Tâm Đan",
+      "effect": "Ổn định tâm thần, giảm tâm ma",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Cường Cốt Đan",
+      "effect": "Hỗ trợ luyện thể",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Bạo Linh Đan",
+      "effect": "Tạm tăng vận dụng linh lực",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Ẩn Tức Đan",
+      "effect": "Che giấu khí tức",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Tục Cốt Đan",
+      "effect": "Điều trị tổn thương xương cốt",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    },
+    {
+      "name": "Trúc Cơ Đan",
+      "effect": "Hỗ trợ đột phá Trúc Cơ",
+      "grade": 2,
+      "acquired": false,
+      "mastery": 0,
+      "parameters_pending": true
+    }
+  ],
+  "research_acquisition": "seek through sect alchemy hall; routine authorized procurement applies to ingredients after recipe acquisition, prices and access not yet determined",
+  "tay_tuy": "unchanged separate 2 hours/day, deliver actual output",
+  "status": "plan_confirmed_no_time_advance",
+  "main_game_state": "not overwritten; prior settlements provisional"
+}
