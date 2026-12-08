@@ -76375,6 +76375,17 @@
         "no_double_count": true,
         "displaced_activity": "grade2_alchemy"
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 7,
+        "day": 3,
+        "phase": "morning"
+      },
+      "type": "linh_san_martial_guidance_invitation",
+      "event": "Ma Long nói: 'Cứ yên tâm, huynh ấy sẽ an toàn thôi. Tỷ buồn thì thi thoảng qua đan phòng chơi với ba dược đồ của ta, chúng cũng cần người chỉ bảo chút võ nghệ.' Nhạc Linh San bật cười: 'Đệ an ủi ta hay đang tìm người dạy võ miễn phí cho ba cô nương ấy vậy?' Nàng nói tiếp: 'Được, hôm nào rảnh ta sẽ sang xem căn cơ của họ. Nhưng phải xem họ có muốn học không, ta không ép.' Nàng nói nếu có giờ tập thì nên ra sân, tránh làm phiền người luyện đan. Chưa xác nhận lịch dạy, võ kỹ, hay thay đổi lịch trình của ba trợ thủ; Ma Long chưa có hành động tiếp theo.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
@@ -76981,6 +76992,22 @@
         "year": 49,
         "month": 6,
         "day": 13,
+        "phase": "morning"
+      }
+    },
+    {
+      "type": "optional_martial_guidance",
+      "teacher": "nhac_linh_san",
+      "prospective_students": [
+        "luc_tuyet",
+        "bach_linh",
+        "to_tieu_nguyet"
+      ],
+      "status": "tentative; Linh San willing to visit when free; students' consent and schedule unconfirmed",
+      "proposed_at": {
+        "year": 49,
+        "month": 7,
+        "day": 3,
         "phase": "morning"
       }
     }
