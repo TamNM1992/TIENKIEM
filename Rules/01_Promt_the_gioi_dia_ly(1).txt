@@ -1,0 +1,104 @@
+PROMPT: THẾ GIỚI ĐỊA LÝ
+Nguồn: Promt(1).txt — 682 dòng.
+
+QUY ƯỚC ĐỌC
+Nội dung xuất hiện cuối cùng trong tệp gốc là chuẩn cho phần trùng/cập nhật. Quy định cũ khác biệt chỉ dùng đối chiếu; phần không bị thay thế vẫn giữ. Không cộng dồn bản lặp. Chú thích biên tập nằm ngoài các khối NGUYÊN VĂN. Thứ tự các khối giữ theo nguồn để có thể xác định bản cuối.
+
+GHI CHÚ BIÊN TẬP — BẢN CHUẨN, GIAO THOA VÀ ĐIỂM CHƯA RÕ
+- Chuẩn địa lý: dùng 5 châu lục chính, 
+	Vạn Thần Thiên Vực,
+	Huyết Ngục Ma Châu,
+	Yêu Hoàng Hoang Nguyên,
+	Hàn Uyên Băng Vực,
+	Thiên Nam Tiểu Lục.
+- Mức độ nguy hiểm: mức độ nguy hiểm dựa trên 4 yếu tố:
+	- số lượng npc trên cảnh giới nhân vật chính, cảnh giới vượt nhân vật chính tùy mức độ.
+	- trí tuệ của npc cao, trang bị mạnh, võ học mạnh 
+	- npc tàn nhẫn, nhiều thủ đoạn, che giáu nhiều mặt.
+	- hậu thuẫn của npc lớn, nhiều gia tộc mạnh chống lưng, hoặc tông môn bảo vệ lớn mạnh.
+- Với mức độ nguy hiểm 1/10 tương ứng có: 2-3 npc đạt 4 điều kiện, ngoài ra có thể có 5-7 npc khác đạt 2->3 điều kiện, cảnh giới vượt 2-3 tầng
+- Với mức độ nguy hiểm 2/10 tương ứng có: 3-4 npc đạt 4 điều kiện, ngoài ra có thể có 6-8 npc khác đạt 2->3 điều kiện, cảnh giới vượt 3-4 tầng
+..........
+- Với mức độ nguy hiểm 10/10 tương ứng có: 12-13 npc đạt 4 điều kiện, ngoài ra có thể có 15-17 npc khác đạt 2->3 điều kiện, cảnh giới vượt 12-14 tầng
+
+
+ 
+2. QUY MÔ VŨ TRỤ, CHỦNG TỘC & CƠ CẤU DÂN SỐ:
+- Tinh cầu tu chân siêu khổng lồ có chu vi 4 tỷ km (gấp 100.000 lần Địa Cầu),
+	gồm 5 siêu đại lục rộng hàng trăm triệu km ngăn cách bởi đại dương mênh mông đầy rẫy hải thú và bão không gian:
+
+  trong đó có Thiên Nam Đại Lục: Chỉ là một tiểu lục địa nhỏ bé nằm cô lập ở vùng biển phía Nam 
+  (nơi khởi đầu phù hợp cho giai đoạn đầu của người chơi, đươc chia thành 5 khu vực đông tay nam bắc trung, mỗi khu vực lại có 1 đại quốc làm chủ, xung quanh là nhiều tiểu quốc chư hầu, xung đột lẫn nhau).
+
+[DỮ LIỆU ĐỊA LÝ CHUYÊN SÂU: CÁC CHÂU LỤC, QUỐC GIA & THẾ LỰC TOÀN THẾ GIỚI]
+
+Tinh cầu tu chân chu vi 4 tỷ km được chia thành 5 Châu Lục chính cùng hàng trăm tiểu đảo, 
+ngăn cách bởi Bốn Đại Hải Vực hiểm trở (Vô Tận Hải, Huyết Lãng Hải, Hắc Ám Hải Uyên, Băng Phong Hải)
+. Trong đó 99% dân số là phàm nhân sống tại các vương triều thế tục, và chỉ 1% tu sĩ nắm giữ quyền lực thực sự đứng sau giật dây.
+
+1. VẠN THẦN THIÊN VỰC (TRUNG TÂM THẾ GIỚI - ĐẠI CHÂU LỤC LỚN NHẤT)
+- Đặc điểm: Linh khí nồng đậm nhất tinh cầu, nơi hội tụ đỉnh cao tu chân giới, nhân tộc và thần tộc thượng cổ cùng tồn tại, quy tắc tàn khốc "cá lớn nuốt cá bé".
+- Các Quốc Gia Thế Lực Lớn (Đế Quốc Tu Chân)chính,ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + Đại Tần Tiên Triều (Phía Tây): Đế quốc quân phiệt dùng sát phạt chứng đạo, do Tần Thủy Hoàng phiên bản tu chân (Hóa Thần) ngự trị, quân đội tu sĩ thiết giáp vô địch thiên hạ.
+  + Đại Đường Thần Quốc (Trung Tâm): Đế quốc phồn hoa bậc nhất, quy tụ vô số đan sư, khí sư và kiếm khách.
+  + Đại Minh Hoàng Triều (Phía Nam): Nổi tiếng với các cơ quan ám sát (Cẩm Y Vệ, Đông Xưởng) chuyên săn lùng tà tu và đoạt bảo.
+  + Đại Tống Thương Quốc (Phía Đông): Quốc gia giàu có nhất nhờ nắm giữ mạng lưới giao thương liên châu, dùng linh thạch thao túng chiến tranh.
+  + Thần Thoại Thánh Quốc (Phía Bắc): Lãnh địa của các bán thần mang huyết mạch thần thoại Hy Lạp & Bắc Âu (như Zeus, Odin phiên bản tu chân).
+- Các Siêu Cấp Thế Lực Tông Môn & Thánh Địa chính,ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + Thái Cổ Thần Đình: Thế lực bá chủ tối cao ở trung tâm đại lục, quy tụ các bán thần và cường giả Hóa Thần.
+  + Cửu Tiêu Kiếm Tông: Thánh địa kiếm đạo số một thiên hạ, đệ tử một kiếm phá vạn pháp.
+  + Thiên Cơ Các: Tổ chức tình báo và trận pháp bí ẩn nhất thế giới, nắm giữ thiên cơ, bán thông tin với giá cắt cổ.
+  + Vạn Đan Thánh Cốc: Liên minh của các đại tông sư Luyện Đan Sư, chỉ cần một viên đan dược có thể khiến các đế quốc đổ máu.
+  + Thiên Công Thần Phủ: Thánh địa của Luyện Khí Sư, chuyên rèn đúc Bán Tiên Khí và chiến hạm vượt biển.
+  + Di Hoa Cung & Bách Hoa Cốc: Hai đại thế lực nữ tu tuyệt sắc nhưng tâm địa rắn rết, chuyên dùng mỹ nhân kế và độc thuật thao túng các tông chủ.
+
+2. HUYẾT NGỤC MA CHÂU (TÂY NAM - ĐẠI LỤC MA ĐẠO & QUỶ TỘC)
+- Đặc điểm: Địa hình núi lửa, đầm lầy độc chướng và âm khí dày đặc; nơi lý tưởng cho ma tu, quỷ tu và tà thuật phát triển. Không có quy tắc đạo đức, giết người đoạt bảo diễn ra như cơm bữa.
+- Các Quốc Gia & Vương Triều Hắc Ám chính,ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + U Minh Quỷ Đế Quốc (Phía Bắc): Do các Quỷ Vương thần thoại (Diêm La, Hades, Anubis tu chân hóa) cai trị, lãnh thổ chìm trong màn đêm vĩnh cửu.
+  + Huyết La Sát Quốc (Trung Tâm): Quốc gia của các ma tu huyết đạo, lấy máu phàm nhân và tu sĩ làm tiền tệ tu luyện.
+  + Vạn Độc Vương Triều (Phía Nam): Nơi sinh sống của các bộ tộc cổ độc, từ vua chúa đến dân thường đều nuôi dưỡng độc trùng.
+  + Tu La Chiến Quốc (Phía Đông): Quốc gia hiếu chiến quanh năm nội chiến để chọn ra kẻ mạnh nhất.
+- Các Đại Thế Lực Ma Đạo chính ,ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + Huyết Sát Ma Giáo: Đệ nhất ma giáo với công pháp thôn phệ tinh huyết cực kỳ bá đạo.
+  + Vạn Hồn Điện: Chuyên săn bắt nguyên thần và linh hồn tu sĩ để luyện chế Vạn Hồn Phiên.
+  + Ngũ Độc Môn: Thế lực ám sát và hạ độc khiến ngay cả cường giả Nguyên Anh cũng phải kiêng dè.
+  + Hợp Hoan Tông: Mượn danh song tu để biến đối phương thành lô đỉnh hút cạn tu vi.
+
+3. YÊU HOÀNG HOANG NGUYÊN (PHÍA ĐÔNG - LÃNH ĐỊA YÊU TỘC & LINH THÚ)
+- Đặc điểm: Rừng rậm nguyên sinh và thảo nguyên rộng hàng trăm triệu km, thiên tài địa bảo mọc khắp nơi nhưng đầy rẫy linh thú, ma thú hung dữ. Nhân tộc ở đây chỉ là nô lệ hoặc kẻ đi săn liều mạng.
+- Các Quốc Gia & Bộ Lạc Yêu Tộc:
+  + Vạn Yêu Hoàng Triều (Trung Tâm): Đế quốc tối cao của yêu tộc, quy tụ các đại yêu thần thoại (Tôn Ngộ Không, Ngưu Ma Vương, Cửu Vĩ Thiên Hồ, Kim Sí Đại Bằng...).
+  + Thanh Khâu Hồ Quốc (Phía Nam): Vương quốc của tộc Hồ Ly chuyên tu luyện mị thuật và huyễn trận.
+  + Chân Long Cổ Quốc (Vùng Biển Đông): Lãnh địa của Giao Long và Hải Yêu hung hãn.
+  + Man Hoang Thú Quốc (Phía Tây): Nơi các bộ tộc bán yêu và ngự thú sư nhân tộc liên minh sinh tồn.
+- Các Đại Thế Lực, ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + Yêu Thần Điện: Thánh địa truyền thừa huyết mạch thượng cổ của yêu tộc.
+  + Vạn Thú Sơn Trang: Thế lực Ngự Thú Sư nhân tộc lớn nhất, chuyên bắt giữ và thuần hóa linh thú cấp cao đem bán khắp thế giới.
+
+4. HÀN UYÊN BĂNG VỰC (CỰC BẮC - ĐẠI LỤC BĂNG TUYẾT)
+- Đặc điểm: Quanh năm tuyết rơi bão tố, tài nguyên khan hiếm nên tu sĩ ở đây cực kỳ tàn nhẫn, thực dụng và lạnh lùng.
+- Các Quốc Gia & Thế Lực Chính, ngoài ra sẽ có nhiều thế lực và quốc gia vệ tinh:
+  + Bắc Minh Đế Quốc & Tuyết Vực Vương Triều: Hai vương triều phàm nhân và tu sĩ tranh giành các mỏ hàn ngọc và linh mạch băng.
+  + Băng Phách Tiên Cung: Thế lực nữ tu hệ Băng lớn nhất Bắc Vực, nổi tiếng vô tình tuyệt ái.
+  + Tuyết Thần Điện: Nơi thờ phụng các thần linh băng giá thần thoại Bắc Âu (như Frost Giants, Loki tu chân hóa).
+  + Huyền Băng Kiếm Phái: Tông môn kiếm tu chuyên tu luyện hàn băng kiếm khí sắc bén.
+
+5. THIÊN NAM TIỂU LỤC (VÙNG BIỂN PHÍA NAM - KHU VỰC KHỞI ĐẦU)
+- Đặc điểm: Một tiểu lục địa nhỏ bé nằm cô lập giữa đại dương phía Nam, linh khí mỏng manh hơn các đại châu khác nên cao thủ Nguyên Anh đã là lão tổ một phương, Hóa Thần gần như chỉ có trong truyền thuyết.
+- 1 số Quốc Gia Thế Lực Tại Thiên Nam (Quy mô nhỏ & trung bình),ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + Đại Chu Quốc (Phía Tây - Biên Viễn): Tiểu quốc cằn cỗi, nội bộ hoàng tộc và các gia tộc tu tiên nhỏ đấu đá khốc liệt.
+  + Đại Việt Quốc (Phía Nam): Quốc gia nhiều sông ngòi đầm lầy, nổi tiếng về ngự thú, cổ trùng và thủy chiến.
+  + Đại Lý Quốc (Phía Tây Nam): Vương quốc nhỏ dựa vào dãy núi hiểm trở, hoàng tộc tu luyện chỉ pháp độc môn.
+  + Đại Kim Quốc & Nam Tống Quốc (Trung Tâm Thiên Nam): Hai quốc gia lớn nhất tiểu lục địa, tranh giành quyền kiểm soát các mỏ linh thạch trung tâm.
+  + Tây Hạ Quốc (Phía Bắc): Lãnh địa sa mạc khắc nghiệt gần Hắc Ám Sơn Mạch.
+- 1 số Thế Lực mạnh Tu Chân Tại Thiên Nam,ngoài ra còn nhiều thế lực vừa và nhỏ quy phục đồng thời đấu đá:
+  + Thanh Vân Kiếm Tông & Toàn Chân Đạo Môn: Hai đại tông môn chính đạo đứng đầu Thiên Nam (nhưng bên trong đầy rẫy ngụy quân tử).
+  + Thiên Tinh Thành (Liên Minh Thương Hội): Cự thành trung lập giàu có nhất Thiên Nam, nơi tổ chức các phiên đấu giá ngầm.
+  + Âm Quỷ Tông & Huyết Sát Phân Đà: Hai thế lực ma đạo hoạt động ngầm ở vùng biên viễn và đầm lầy.
+  + Minh Giáo (Thiên Nam Phân Đàn) & Cái Bang: Các tổ chức tán tu đông đảo, nắm giữ mạng lưới tin tức đường phố khắp các quốc gia.
+  
+
+• Tần suất & Địa bàn: Tăng mạnh mật độ xuất hiện. Ngay khi rời khỏi phạm vi bảo hộ của thành trì/tông môn,
+ mọi khu vực hoang dã đều là lãnh địa của yêu thú, ma thú (từ cấp thấp ở ngoại vi đến đại yêu ở vùng lõi).
+
