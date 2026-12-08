@@ -8522,7 +8522,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Trình Linh Tố đến đan phòng trao đổi về khảo hạch luyện đan sư nhị giai.",
+      "current_activity": "Đã đăng ký khảo hạch nhị giai, đang ở chỗ Mạc trưởng lão.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -71721,6 +71721,29 @@
           "Prior August delivery shortfall not carried as debt because no penalty or backlog rule established"
         ],
         "status": "completed"
+      },
+      "grade2_exam_registration": {
+        "type": "grade2_alchemy_exam",
+        "status": "registered",
+        "registered_at": {
+          "year": 49,
+          "month": 10,
+          "day": 1,
+          "phase": "morning"
+        },
+        "exam_date": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "morning"
+        },
+        "examiner": "mac_truong_lao",
+        "recipes": [
+          "tu_nguyen_dan",
+          "ngoc_huyet_dan",
+          "hoi_mach_dan"
+        ],
+        "rule": "Mỗi đan phương một lò, cả ba lò phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp nguyên liệu và lò; chưa thi, chưa cấp chứng nhận."
       }
     },
     "chu_binh": {
@@ -83719,7 +83742,7 @@
       },
       "type": "grade2_exam_readiness_dialogue",
       "event": "Sáng 01/10, Trình Linh Tố đến đan phòng. Sau khi xem sổ luyện đan, nàng nói: 'A Long, cả ba đan phương đệ đã nắm vững. Ta thấy đệ có thể đăng ký khảo hạch luyện đan sư nhị giai rồi. Nếu đệ muốn, ta sẽ dẫn đệ đến gặp Mạc trưởng lão.' Đây là đề nghị của Trình Linh Tố, chưa đăng ký, chưa xác định lịch hoặc điều kiện khảo hạch.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "schedule_exception": {
         "date": {
           "year": 49,
@@ -83727,12 +83750,25 @@
           "day": 1,
           "phase": "morning"
         },
-        "activity": "Trình Linh Tố trao đổi về khảo hạch nhị giai",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "activity": "Trình Linh Tố trao đổi và dẫn Ma Long đến gặp Mạc trưởng lão đăng ký khảo hạch",
+        "duration_hours": 0.5,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 30 phút cho toàn bộ trao đổi, đi lại và đăng ký; quyết toán cuối tháng.",
+        "settled": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 1,
+        "phase": "morning"
+      },
+      "type": "grade2_exam_registered",
+      "event": "Ma Long theo Trình Linh Tố đến gặp Mạc trưởng lão, đăng ký khảo hạch luyện đan sư nhị giai. Mạc trưởng lão kiểm tra lệnh bài và sổ luyện đan, ghi danh cho Ma Long vào sáng 03/10. Ông thông báo khảo hạch ba đan phương Tụ Nguyên Đan, Ngọc Huyết Đan và Hồi Mạch Đan, mỗi loại một lò, đều phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp lò và nguyên liệu. Trình Linh Tố nhắc Ma Long đến đúng giờ. Chưa tiến hành khảo hạch.",
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -84460,6 +84496,29 @@
           "price_provenance": "NPC simulated negotiated spot price; prior contract 6.5, not renewed"
         }
       ]
+    },
+    {
+      "type": "grade2_alchemy_exam",
+      "status": "registered",
+      "registered_at": {
+        "year": 49,
+        "month": 10,
+        "day": 1,
+        "phase": "morning"
+      },
+      "exam_date": {
+        "year": 49,
+        "month": 10,
+        "day": 3,
+        "phase": "morning"
+      },
+      "examiner": "mac_truong_lao",
+      "recipes": [
+        "tu_nguyen_dan",
+        "ngoc_huyet_dan",
+        "hoi_mach_dan"
+      ],
+      "rule": "Mỗi đan phương một lò, cả ba lò phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp nguyên liệu và lò; chưa thi, chưa cấp chứng nhận."
     }
   ],
   "age_tracking": {
@@ -84657,11 +84716,13 @@
           "day": 1,
           "phase": "morning"
         },
-        "activity": "Trình Linh Tố trao đổi về khảo hạch nhị giai",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "activity": "Trình Linh Tố trao đổi và dẫn Ma Long đến gặp Mạc trưởng lão đăng ký khảo hạch",
+        "duration_hours": 0.5,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 30 phút cho toàn bộ trao đổi, đi lại và đăng ký; quyết toán cuối tháng.",
+        "settled": false
       }
     ]
   }
