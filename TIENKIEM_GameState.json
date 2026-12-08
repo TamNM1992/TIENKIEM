@@ -62,10 +62,10 @@
         "thap_tam_kiem": 100,
         "thiet_cot_cong": 100,
         "dan_khi_quyet": null,
-        "ngu_hanh_luan_chuyen_quyet": 31.325,
-        "huyen_bang_kiem_khi": 41.312999999999995,
-        "ngu_hanh_ho_the": 31.325,
-        "loi_anh_bo": 34.653999999999996
+        "ngu_hanh_luan_chuyen_quyet": 32.17499999999993,
+        "huyen_bang_kiem_khi": 42.89966666666651,
+        "ngu_hanh_ho_the": 32.17499999999993,
+        "loi_anh_bo": 35.74955555555569
       },
       "inventory": {
         "low_spirit_stone": 22807.783,
@@ -51558,7 +51558,8 @@
           "Độ thuần thục luyện đan nhị giai tăng 0,0325 điểm phần trăm/giờ luyện đan/phân tích, dựa trên Trí 6500 và độ khó 2000.",
           "Độ thuần thục bốn pháp môn tăng 0,02 điểm phần trăm/giờ là tạm tính (chưa có công thức tốc độ đang áp dụng trong GitHub); ghi rõ để điều chỉnh nếu có quy tắc mới.",
           "Không định lượng tiêu hao Linh của bốn pháp môn khi thiếu đơn giá đã khóa; không tự dùng đan dược, Linh thạch hay bán sản lượng vượt hợp đồng.",
-          "Không thêm biến động quân sự, chính trị, ngoại giao chưa được chứng thực vào canon."
+          "Không thêm biến động quân sự, chính trị, ngoại giao chưa được chứng thực vào canon.",
+          "Correction: martial mastery provisional 0.02 superseded by Tri/(100*difficulty)."
         ],
         "status": "completed",
         "quota_complete_day": 18,
@@ -51566,30 +51567,34 @@
           "ngu_hanh_luan_chuyen_quyet": {
             "before": 29.964999999999936,
             "studied_hours": 35,
-            "after": 30.665,
-            "mastery_rate_percent_per_hour": 0.02,
-            "provisional": true
+            "after": 31.102499999999935,
+            "mastery_rate_percent_per_hour": 0.0325,
+            "provisional": false,
+            "difficulty": 2000
           },
           "huyen_bang_kiem_khi": {
             "before": 39.95299999999985,
             "studied_hours": 35,
-            "after": 40.653,
-            "mastery_rate_percent_per_hour": 0.02,
-            "provisional": true
+            "after": 41.46966666666651,
+            "mastery_rate_percent_per_hour": 0.043333333333333335,
+            "provisional": false,
+            "difficulty": 1500
           },
           "ngu_hanh_ho_the": {
             "before": 29.964999999999936,
             "studied_hours": 35,
-            "after": 30.665,
-            "mastery_rate_percent_per_hour": 0.02,
-            "provisional": true
+            "after": 31.102499999999935,
+            "mastery_rate_percent_per_hour": 0.0325,
+            "provisional": false,
+            "difficulty": 2000
           },
           "loi_anh_bo": {
             "before": 33.29400000000013,
             "studied_hours": 35,
-            "after": 33.994,
-            "mastery_rate_percent_per_hour": 0.02,
-            "provisional": true
+            "after": 34.55788888888902,
+            "mastery_rate_percent_per_hour": 0.03611111111111111,
+            "provisional": false,
+            "difficulty": 1800
           }
         },
         "linh": {
@@ -53713,9 +53718,40 @@
         "cost": 22880,
         "net": 169,
         "assumptions": [
-          "NPC hoạt động 35 ngày độc lập; xác suất luyện đan lấy tháng trước, thiếu cặp thì dùng 0.191169937; tăng thuần thục NPC tạm tính; phân bổ 8/8 sau khi Tụ Nguyên đạt 100%; giữ chi phí 180/200/80 như tháng trước; không tính tiêu hao pháp môn chưa có đơn giá"
+          "NPC hoạt động 35 ngày độc lập; xác suất luyện đan lấy tháng trước, thiếu cặp thì dùng 0.191169937; tăng thuần thục NPC tạm tính; phân bổ 8/8 sau khi Tụ Nguyên đạt 100%; giữ chi phí 180/200/80 như tháng trước; không tính tiêu hao pháp môn chưa có đơn giá",
+          "Correction: martial mastery uses Tri/(100*difficulty) per hour; supersedes provisional 0.02."
         ],
-        "status": "completed"
+        "status": "completed",
+        "skills": {
+          "ngu_hanh_luan_chuyen_quyet": {
+            "before": 31.102499999999935,
+            "after": 32.17499999999993,
+            "studied_hours": 33,
+            "difficulty": 2000,
+            "mastery_rate_percent_per_hour": 0.0325
+          },
+          "huyen_bang_kiem_khi": {
+            "before": 41.46966666666651,
+            "after": 42.89966666666651,
+            "studied_hours": 33,
+            "difficulty": 1500,
+            "mastery_rate_percent_per_hour": 0.043333333333333335
+          },
+          "ngu_hanh_ho_the": {
+            "before": 31.102499999999935,
+            "after": 32.17499999999993,
+            "studied_hours": 33,
+            "difficulty": 2000,
+            "mastery_rate_percent_per_hour": 0.0325
+          },
+          "loi_anh_bo": {
+            "before": 34.55788888888902,
+            "after": 35.74955555555569,
+            "studied_hours": 33,
+            "difficulty": 1800,
+            "mastery_rate_percent_per_hour": 0.03611111111111111
+          }
+        }
       }
     },
     "chu_binh": {
@@ -63897,6 +63933,35 @@
       "type": "monthly_settlement",
       "event": "Hoàn tất quyết toán tháng 1 năm 49, nghỉ ngày 1 và 10.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 35,
+        "phase": "end"
+      },
+      "type": "mechanics_correction",
+      "event": "Cập nhật công thức thuần thục theo Trí và độ khó; hiệu chỉnh tháng 48-12 và 49-01, không hồi tố trước đó.",
+      "status": "completed",
+      "changes": {
+        "ngu_hanh_luan_chuyen_quyet": {
+          "old": 31.325,
+          "new": 32.17499999999993
+        },
+        "huyen_bang_kiem_khi": {
+          "old": 41.312999999999995,
+          "new": 42.89966666666651
+        },
+        "ngu_hanh_ho_the": {
+          "old": 31.325,
+          "new": 32.17499999999993
+        },
+        "loi_anh_bo": {
+          "old": 34.653999999999996,
+          "new": 35.74955555555569
+        }
+      }
     }
   ],
   "reconstruction": {
@@ -63953,7 +64018,8 @@
     "alchemy_khong_hard_requirement": false,
     "npc_shared_environment_absorption": 20,
     "luck_multiplier_all_breakthroughs": true,
-    "direct_linh_to_speed": false
+    "direct_linh_to_speed": false,
+    "mastery_depends_on_tri": true
   },
   "breakthrough_log": [
     {
@@ -64344,6 +64410,18 @@
       },
       "skill_parameters": "defined per skill; mastery rules apply",
       "stacking": "not yet defined"
+    },
+    "mastery": {
+      "formula": "min(100, mastery + hours * tri / (100 * difficulty))",
+      "unit": "percentage_points",
+      "difficulty": {
+        "ngu_hanh_luan_chuyen_quyet": 2000,
+        "huyen_bang_kiem_khi": 1500,
+        "ngu_hanh_ho_the": 2000,
+        "loi_anh_bo": 1800
+      },
+      "scope": "martial arts and alchemy",
+      "effective": "confirmed correction"
     }
   },
   "pending_events": [
