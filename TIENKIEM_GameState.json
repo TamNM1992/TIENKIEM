@@ -84405,6 +84405,17 @@
       "type": "local_martial_gathering_first_match_and_introduction",
       "event": "Hội võ: Lý Thành Phong, 17 tuổi, Luyện Khí tầng 6, đánh bại Trình Trọng Minh khoảng 16 tuổi bằng kiếm gỗ sau khi dụ đối phương tấn công và đánh rơi kiếm. Không có thương tích đáng kể. Huynh trưởng Linh Tố nhắc Trọng Minh tự luyện lại kiếm pháp. Một trưởng bối Lý gia cùng Lý Hạo Nhiên, tự giới thiệu là đệ tử nội môn Thanh Thành phái, tới khán đài Trình gia chào hỏi. Chưa xác định cảnh giới Hạo Nhiên. Ma Long chỉ quan sát, không tham chiến, không tiêu hao tài nguyên.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "martial_gathering_ma_long_alchemy_introduction",
+      "event": "Ma Long đáp Lý Hạo Nhiên: 'Tiểu đệ làm việc dưới Mạc trưởng lão ở Đan đường.' Hạo Nhiên nói Thanh Thành phái thiếu luyện đan sư, chuẩn bị đan dược cho nhiệm vụ khó khăn. Linh Tố giới thiệu Ma Long vừa đạt chứng nhận luyện đan sư nhị giai; trưởng bối Lý gia chúc mừng, huynh trưởng nàng nhắc hôn sự chưa định ngày. Lý Hạo Nhiên nói Thanh Thành phái vừa nhận công văn triều đình yêu cầu hỗ trợ phòng thủ một số thành trì phía bắc, nhiều đồng môn xuống núi; đây là lời kể NPC, chưa xác minh độc lập. Hắn hỏi Hoa Sơn có nhận lệnh tương tự không. Ma Long chưa trả lời, không phát sinh giao dịch hay tiêu hao.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
