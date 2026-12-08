@@ -1,0 +1,23 @@
+{
+  "date": {
+    "year": 50,
+    "month": 4,
+    "day": 8,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/50-04-08-jade-discussion.json",
+    "sha": "569f12559bccbc5c084a5f7bc0fbf3bfdc582580"
+  },
+  "player_dialogue": "Dù là gì thì vẫn là thứ không tốt. Tốt nhất huynh hãy quên đi, ta sẽ bảo quản nó.",
+  "npc_response": "Lệnh Hồ Xung đồng ý không hỏi thêm và tiếp tục gửi ngọc ở chỗ Ma Long, nhưng vẫn giữ trách nhiệm giải thích với Lâm Bình Chi nếu hắn hỏi về di vật. Hắn uống một chén rượu, nói về động cơ luyện kiếm rồi cáo biệt để đến gặp sư phụ.",
+  "jade": {
+    "custodian": "ma_long",
+    "destroyed": false,
+    "transferred": false,
+    "contents_disclosed": false,
+    "custody_continues_with_sender_consent": true
+  },
+  "no_quantitative_change": true,
+  "status": "completed_conversation"
+}
