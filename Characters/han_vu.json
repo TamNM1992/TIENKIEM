@@ -1,0 +1,53 @@
+{
+  "id": "han_vu",
+  "control": "npc",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "record": {
+    "name": "Hàn Vũ",
+    "known": {
+      "age": 17,
+      "realm": "1.6",
+      "hp_max": 1500,
+      "giap": 75,
+      "thu": 65
+    },
+    "combat_ready": false,
+    "stats": {
+      "hp": {
+        "max": 1500,
+        "current": null
+      },
+      "linh": null,
+      "suc": null,
+      "phat": null,
+      "cong_percent": null,
+      "thu": 65,
+      "khong": null,
+      "an": null,
+      "toc": null,
+      "chuan": null,
+      "vat": null,
+      "giap": 75,
+      "the": null,
+      "lien": null,
+      "tri": null
+    },
+    "luck_multiplier": 0.12
+  },
+  "personality_profile": {
+    "traits": null,
+    "motives": null,
+    "goals": null,
+    "values": null,
+    "speech_style": null,
+    "relationships": null,
+    "knowledge": null,
+    "behavior_constraints": null,
+    "status": "not separately established; consult canon record and story; do not invent retrospectively"
+  }
+}
