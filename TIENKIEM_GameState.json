@@ -8526,7 +8526,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Bày đan dược nhất giai cho quản sự xem tại Vạn Bảo thương lâu",
+      "current_activity": "Thương lượng giá thu mua đan dược nhất giai tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -85077,6 +85077,54 @@
           "quantity": 1
         }
       ],
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "first_grade_pills_valuation",
+      "event": "Ma Long nói: 'Các vị cứ định giá. Tẩy Tủy Đan này giá bao nhiêu?' Quản sự cho kiểm phẩm, xác nhận 25 viên nhất giai thượng phẩm, báo giá thu mua Sinh Huyết Đan 3,5; Hộ Mạch Đan 3,5; Thanh Độc Đan 4; Tẩy Tủy Đan 60 hạ phẩm linh thạch mỗi viên. Tổng 144,5. Tẩy Tủy Đan có giá cao hơn vì nguồn hàng hạn chế và nhu cầu gia tộc. Chưa bán, chưa chuyển quyền sở hữu, chưa trừ tồn kho.",
+      "items": [
+        {
+          "id": "sinh_huyet_dan",
+          "name": "Sinh Huyết Đan",
+          "quantity": 13,
+          "quality": "nhất giai thượng phẩm",
+          "unit_purchase_price": 3.5,
+          "subtotal": 45.5
+        },
+        {
+          "id": "ho_mach_dan",
+          "name": "Hộ Mạch Đan",
+          "quantity": 10,
+          "quality": "nhất giai thượng phẩm",
+          "unit_purchase_price": 3.5,
+          "subtotal": 35
+        },
+        {
+          "id": "thanh_doc_dan",
+          "name": "Thanh Độc Đan",
+          "quantity": 1,
+          "quality": "nhất giai thượng phẩm",
+          "unit_purchase_price": 4,
+          "subtotal": 4
+        },
+        {
+          "id": "tay_tuy_dan",
+          "name": "Tẩy Tủy Đan",
+          "quantity": 1,
+          "quality": "nhất giai thượng phẩm",
+          "unit_purchase_price": 60,
+          "subtotal": 60
+        }
+      ],
+      "total": 144.5,
+      "currency": "low_spirit_stone",
+      "provenance": "Giá thu mua tại chỗ do NPC định giá; tham chiếu giá hợp đồng cũ 3,2 cho nhóm đan nhất giai thượng phẩm, không áp dụng thành giá toàn thế giới. Chưa có giá Tẩy Tủy Đan xác nhận trước trong GameState; khởi tạo báo giá địa phương 60.",
       "status": "awaiting_player"
     }
   ],
