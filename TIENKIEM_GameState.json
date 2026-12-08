@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 10,
-    "day": 9,
-    "phase": "evening"
+    "day": 10,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8522,8 +8522,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trình phủ, tiểu viện huynh trưởng Trình Linh Tố",
-      "current_activity": "Nghỉ ngơi cùng Trình Linh Tố, dùng bữa tối với gia đình huynh trưởng nàng.",
+      "location": "Quảng trường phía nam trấn nơi Trình gia cư trú",
+      "current_activity": "Cùng Trình Linh Tố và cháu gái tham quan hội võ hậu bối trong kỳ nghỉ.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -84371,6 +84371,28 @@
       },
       "type": "trinh_family_dinner_discussion_on_peers",
       "event": "Ma Long đáp về thực lực đồng môn: 'Có lẽ cũng ngang và hơn đệ. Ta không ra ngoài thường xuyên nên thực ra cũng ít bạn bè đồng môn.' Huynh trưởng Linh Tố nhận xét hắn chuyên tâm tu luyện; Linh Tố kể thường phải chủ động tới dược viện gặp hắn, tẩu tử trêu chuyện thành gia. Huynh trưởng nói hội võ ngày mai có hậu bối các gia tộc lân cận, nghe nói có người Thanh Thành phái về thăm thân; thông tin chưa kiểm chứng. Cuối bữa, bé gái xin Linh Tố đưa đi xem hội võ; nàng đồng ý sẽ dẫn cháu đi nếu gia đình cho phép. Chưa quyết định lịch tham dự của Ma Long.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "evening"
+      },
+      "type": "trinh_family_martial_gathering_acceptance",
+      "event": "Ma Long đáp: 'Được, mai cùng đi.' Sau bữa tối, Linh Tố và Ma Long trở về tiểu viện, nàng chúc hắn nghỉ sớm rồi về phòng riêng. Không tu luyện hay phát sinh giao dịch.",
+      "status": "confirmed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "trinh_family_martial_gathering_arrival",
+      "event": "Sáng 10/10, Linh Tố cùng cháu gái đến gặp Ma Long, ba người đi qua phố chợ tới quảng trường phía nam xem hội võ. Hai thiếu niên Luyện Khí đang đấu kiếm gỗ. Ba thanh niên mặc phục sức Thanh Thành phái ngồi khán đài đối diện Trình gia, Linh Tố nhận ra qua phục sức; chưa xác định tên, cảnh giới cụ thể hay mục đích. Ma Long chưa tham gia thi đấu. Không phát sinh chi phí cá nhân, vẫn nghỉ tu luyện.",
       "status": "awaiting_player"
     }
   ],
