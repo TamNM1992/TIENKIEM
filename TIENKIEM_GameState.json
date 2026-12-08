@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 9,
-    "phase": "afternoon"
+    "phase": "evening"
   },
   "characters": {
     "ma_long": {
@@ -8522,8 +8522,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trình phủ, vườn sau",
-      "current_activity": "Nghỉ ngơi, vui chơi cùng Trình Linh Tố; chưa xác định thời hạn nghỉ.",
+      "location": "Trình phủ, tiểu viện huynh trưởng Trình Linh Tố",
+      "current_activity": "Nghỉ ngơi cùng Trình Linh Tố, dùng bữa tối với gia đình huynh trưởng nàng.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -84349,6 +84349,17 @@
       },
       "type": "trinh_family_elder_brother_meeting",
       "event": "Huynh trưởng Trình Linh Tố tới chào Ma Long tại vườn sau. Ma Long nói: 'Chào đại ca. Ta và sư tỉ cũng chỉ là đồng đạo cùng nhau lâu năm, nảy sinh tình cảm, không có gì đặc biệt.' Huynh trưởng đáp tình cảm lâu bền không dễ, cho biết phụ trách huấn luyện hộ vệ và con cháu trong tộc; bé gái khoảng tám tuổi là con gái hắn. Hắn mời hai người xem hội võ hậu bối các gia tộc trong trấn ngày mai, cùng ngày phiên chợ lớn; bản thân dẫn đội Trình gia. Linh Tố tỏ vẻ hứng thú. Ma Long chưa xác nhận tham dự. Chưa xác định tên và tu vi huynh trưởng hay con gái.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "evening"
+      },
+      "type": "trinh_family_brother_dinner_and_refugees",
+      "event": "Linh Tố chỉ điểm kiếm pháp cho cháu gái tại sân tập; cuối buổi chiều nàng và huynh trưởng dẫn Ma Long đến tiểu viện dùng bữa theo lời mời trước đó. Gặp tẩu tử Linh Tố, chưa xác định tên hoặc tu vi. Bữa cơm thân mật, huynh trưởng kể chuyện thời nhỏ của nàng. Một hộ vệ báo có 17 người làm thuê tại một dược điền gia tộc chạy về trấn, quan phủ đã tiếp nhận, 3 người mang thương tích chưa rõ nguyên nhân; người Trình gia chờ ngoài trạm kiểm soát. Huynh trưởng yêu cầu tuân thủ quy định, không đưa người vào phủ khi chưa được phép, dự định xử lý sáng mai. Chưa xác định nguyên nhân thương tích hoặc thi hóa. Ma Long chưa có hành động đáng kể mới, không phát sinh chi phí hay tu luyện.",
       "status": "awaiting_player"
     }
   ],
