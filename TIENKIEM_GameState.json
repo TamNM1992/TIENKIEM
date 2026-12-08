@@ -71175,6 +71175,17 @@
         "status": "in_progress; settle actual duration after scene",
         "no_double_count": true
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "visit_dialogue",
+      "event": "Ma Long nói: 'Hãy cố giữ an toàn.' Lệnh Hồ Xung nhìn Ma Long, khẽ gật đầu: 'Ta biết. Ta cũng chẳng muốn bỏ mạng ngoài thành. Linh San còn đang giận ta vì chuyện này.' Hắn nâng chén rượu của mình: 'A Long, nếu lần này đi lâu, thỉnh thoảng đệ ghé thăm muội ấy giúp ta. Ta sợ muội ấy nóng lòng, lại tự ý chạy ra ngoài tìm ta.' Ma Long chưa trả lời lời nhờ vả.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
