@@ -71369,6 +71369,38 @@
         "status": "in_progress; settle actual duration after scene",
         "no_double_count": true
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 23,
+        "phase": "evening"
+      },
+      "type": "relationship_dialogue",
+      "event": "Ma Long hỏi: 'Ngày hẹn về là hôm nào?' Trình Linh Tố đáp: 'Ngày hai mươi tám tháng này. Phụ thân muốn ta có mặt trước hôm ấy một ngày. Ta định sáng hai mươi sáu xuống núi.' Nàng nói thêm: 'Ta chưa biết sẽ phải ở nhà bao lâu, nhưng ta không có ý định nhận lời nghị thân.' Ma Long chưa đáp.",
+      "status": "awaiting_player",
+      "information_status": "Ngày hẹn và dự định do Trình Linh Tố trực tiếp cung cấp.",
+      "family_appointment": {
+        "meeting_date": {
+          "year": 49,
+          "month": 5,
+          "day": 28
+        },
+        "requested_arrival": {
+          "year": 49,
+          "month": 5,
+          "day": 27
+        },
+        "planned_departure": {
+          "year": 49,
+          "month": 5,
+          "day": 26,
+          "phase": "morning"
+        },
+        "return_date": null,
+        "betrothal_accepted": false
+      }
     }
   ],
   "reconstruction": {
@@ -71891,6 +71923,29 @@
       },
       "status": "pending",
       "sealed": true
+    },
+    {
+      "type": "linh_to_family_appointment",
+      "character": "trinh_linh_to",
+      "meeting_date": {
+        "year": 49,
+        "month": 5,
+        "day": 28
+      },
+      "requested_arrival": {
+        "year": 49,
+        "month": 5,
+        "day": 27
+      },
+      "planned_departure": {
+        "year": 49,
+        "month": 5,
+        "day": 26,
+        "phase": "morning"
+      },
+      "return_date": null,
+      "betrothal_accepted": false,
+      "status": "planned"
     }
   ],
   "age_tracking": {
