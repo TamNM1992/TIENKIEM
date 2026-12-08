@@ -89,7 +89,7 @@
         "grade2_alchemy_access_token": 1,
         "ngoc_huyet_dan": 111,
         "hoi_mach_dan": 99,
-        "lenh_ho_xung_sealed_letter": 1
+        "lenh_ho_xung_sealed_letter": 0
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -8512,7 +8512,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Gặp Lệnh Hồ Xung tại Dược đường sau khi hắn trở về.",
+      "current_activity": "Tại Dược đường, cuộc gặp Lệnh Hồ Xung đã kết thúc.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -78914,7 +78914,25 @@
       },
       "type": "lenh_ho_xung_injury_dialogue",
       "event": "Ma Long nói: 'Ta vẫn giữ. Huynh bị thương nặng không?' Lệnh Hồ Xung nhìn cánh tay trái, đáp: 'Xương cẳng tay bị gãy, kinh mạch cũng tổn thương một chút. Quân y đã xử lý rồi, nghỉ ngơi một thời gian là được.' Hắn kể: 'Một toán thi nhân đột nhập vào khu vực trú quân. Ta bị thương khi cùng đồng môn chặn chúng lại. May mà không phải bỏ mạng ở đó.' Hắn cười nhạt, nói thêm: 'Có hai sư đệ cùng đội không trở về được.' Sau một lúc im lặng, hắn nói: 'Phong thư ấy đệ cứ trả lại ta. Linh San không cần biết chuyện này.' Tình trạng thương thế và sự kiện chiến đấu là lời kể trực tiếp của Lệnh Hồ Xung; chưa xác định chỉ số Máu hay thời hạn hồi phục chính xác. Ma Long chưa giao thư.",
-      "status": "awaiting_player"
+      "status": "resolved_by_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 5,
+        "phase": "morning"
+      },
+      "type": "lenh_ho_xung_letter_return",
+      "event": "Ma Long trao lại phong thư cho Lệnh Hồ Xung: 'Mừng huynh trở lại. Lần này đừng để sư muội của huynh phải chờ nữa.' Lệnh Hồ Xung nhận và cất thư vào áo: 'Ừ, lần này ta cũng có vài lời muốn nói với nàng.' Hắn vỗ nhẹ vai Ma Long bằng tay phải: 'Đa tạ đệ. Đợi cánh tay này lành lại, chúng ta sẽ xuống núi uống vài vò rượu.' Hắn cáo từ, rời đan phòng. Ma Long chưa nhận lời uống rượu.",
+      "letter_transfer": {
+        "item": "lenh_ho_xung_sealed_letter",
+        "from": "ma_long",
+        "to": "lenh_ho_xung",
+        "quantity": 1,
+        "sealed": true
+      },
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -79421,7 +79439,7 @@
     {
       "type": "conditional_letter_delivery",
       "item": "lenh_ho_xung_sealed_letter",
-      "owner": "ma_long",
+      "owner": "lenh_ho_xung",
       "recipient": "nhac_linh_san",
       "sender": "lenh_ho_xung",
       "condition": "Ba tháng kể từ chuyến xuất thành mà vẫn không có tin Lệnh Hồ Xung; nếu hắn trở về thì trả lại hắn.",
@@ -79435,7 +79453,7 @@
         "month": 8,
         "day": 5
       },
-      "status": "sender returned; return to sender pending player action",
+      "status": "completed; sealed letter returned to sender",
       "sealed": true,
       "last_reported_news": {
         "date": {
@@ -79449,6 +79467,12 @@
         "verified_by_ma_long": false
       },
       "sender_return_date": {
+        "year": 49,
+        "month": 8,
+        "day": 5,
+        "phase": "morning"
+      },
+      "completed_date": {
         "year": 49,
         "month": 8,
         "day": 5,
@@ -79683,10 +79707,12 @@
           "phase": "morning"
         },
         "activity": "Lệnh Hồ Xung gặp Ma Long sau chuyến xuất chinh",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.15,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 9 phút cho toàn bộ cuộc trò chuyện sáng 05/08; trừ vào thời gian luyện đan khi quyết toán.",
+        "settled": false
       }
     ]
   }
