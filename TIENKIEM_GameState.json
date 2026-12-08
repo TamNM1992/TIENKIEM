@@ -61876,6 +61876,17 @@
       "type": "social_outing",
       "event": "Linh Tố nâng chén chúc Ma Long sớm ngày Kim Đan. Ma Long đáp: Cái gì vậy, ta mới Trúc Cơ còn chưa lên nổi 2.2 đây, ít nhất cũng 100 năm nữa. Linh Tố bật cười, giải thích chỉ là lời chúc, rồi đổi sang chúc hai người bình an sống đến ngày ấy.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "social_outing",
+      "event": "Ma Long nói: Vậy thì tỷ đừng đi đâu nữa, ở lại với ta rồi cùng chờ ngày kết đan. Linh Tố ngừng đũa, hỏi đệ muốn nàng ở lại Hoa Sơn hay ở bên đệ; nàng chưa hứa hẹn.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
