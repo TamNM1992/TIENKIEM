@@ -3,7 +3,7 @@
   "date": {
     "year": 49,
     "month": 1,
-    "day": 10,
+    "day": 11,
     "phase": "morning"
   },
   "characters": {
@@ -61920,6 +61920,28 @@
       "type": "relationship",
       "event": "Ma Long nói chênh lệch tuổi chỉ là con số với tu sĩ, luôn sẵn sàng trở thành đạo lữ của Linh Tố nếu nàng muốn. Linh Tố đồng ý, hai người xác lập quan hệ tình cảm hướng tới đạo lữ, chưa cử hành nghi thức. Nàng muốn tạm giữ kín vì phụ thân có dự tính riêng về hôn sự, gọi Ma Long là phu quân tương lai và mời uống rượu.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 10,
+        "phase": "end"
+      },
+      "type": "social_outing",
+      "event": "Ma Long và Trình Linh Tố ở bên nhau cả ngày, xem kiếm vũ, hoa đăng, uống trà rồi trở về Hoa Sơn. Linh Tố ôm Ma Long trước khi chia tay. Quan hệ giữ kín.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 11,
+        "phase": "morning"
+      },
+      "type": "resume_schedule",
+      "event": "Ma Long và Linh Tố trở lại công việc thường ngày. Chấp Pháp đường thông báo tạm ngừng nhiệm vụ ngoại thành hướng Bắc, điều động bổ sung đội tuần tra, chưa công bố nguyên nhân.",
+      "status": "in_progress"
     }
   ],
   "reconstruction": {
@@ -62443,8 +62465,9 @@
       },
       {
         "day": 10,
-        "type": "outing",
-        "status": "in_progress"
+        "type": "full_day_rest",
+        "status": "completed",
+        "reason": "outing with Trinh Linh To"
       }
     ]
   }
