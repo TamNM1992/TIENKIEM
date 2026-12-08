@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 6,
-    "day": 4,
-    "phase": "morning"
+    "day": 11,
+    "phase": "evening"
   },
   "characters": {
     "ma_long": {
@@ -8502,7 +8502,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Gặp Trình Linh Tố tại Dược đường sau khi nàng trở về.",
+      "current_activity": "Gặp Tần Phong tại Dược đường.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -73800,10 +73800,11 @@
           "phase": "morning"
         },
         "activity": "Trình Linh Tố trở về, gặp Ma Long",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.15,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 9 phút cho cuộc gặp và trao đổi ngắn sáng 04/06; trừ vào thời gian luyện đan khi quyết toán."
       }
     },
     {
@@ -73816,6 +73817,61 @@
       "type": "relationship_dialogue",
       "event": "Ma Long nói: 'Đợi ta qua khảo hạch luyện đan nhị giai, ta sẽ cùng tỷ về.' Trình Linh Tố đáp: 'Được. Ta sẽ nói với phụ thân rằng người ấy hiện còn việc ở tông môn, chưa thể tới Trình gia.' Nàng nhìn Ma Long: 'Nhưng A Long, đệ không cần trở thành nhị giai luyện đan sư mới có tư cách gặp phụ thân ta. Ta chọn đệ, chứ không phải thân phận ấy.' Nàng nói thêm: 'Khi nào đệ chuẩn bị tốt, chúng ta cùng về.' Không xác định ngày khảo hạch hay ngày về Trình gia; Ma Long chưa có hành động tiếp theo.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 4,
+        "phase": "morning"
+      },
+      "type": "resume_cultivation",
+      "event": "Ma Long tiếp tục tu luyện theo lịch đã xác nhận sau cuộc gặp Trình Linh Tố.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 11,
+        "phase": "evening"
+      },
+      "type": "tan_phong_farewell_invitation",
+      "event": "Ma Long duy trì lịch trình đã xác nhận sau cuộc gặp ngày 04/06 đến tối ngày 11/06. Tần Phong đến Dược đường tìm Ma Long, nói: 'A Long, Uyển Nhi đã nhận lời làm việc cho thương hội rồi. Sáng ngày mười ba nàng sẽ xuống núi cùng đoàn thương nhân.' Hắn nói tiếp: 'Ta định mời mấy người chúng ta một bữa vào tối mai ở Vĩnh An, coi như tiễn nàng. Đại sư huynh còn chưa về, chắc lần này không đủ mặt.' Hắn hỏi: 'Đệ có rảnh không?' Đây là thông tin và lời mời từ Tần Phong; Ma Long chưa đáp. Chưa xác lập tên thương hội hay điều khoản khế ước.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 6,
+          "day": 4
+        },
+        "through": {
+          "year": 49,
+          "month": 6,
+          "day": 10
+        },
+        "completed_days": 7,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 5,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 6,
+          "day": 11,
+          "phase": "evening"
+        },
+        "activity": "Tần Phong gặp Ma Long về buổi tiễn Lâm Uyển Nhi",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "martial_study"
+      }
     }
   ],
   "reconstruction": {
@@ -74382,6 +74438,30 @@
       },
       "followup_condition": "Ma Long passes grade 2 alchemy exam; exact visit date not agreed",
       "family_identity_disclosed": false
+    },
+    {
+      "type": "uyen_nhi_merchant_departure",
+      "character": "lam_uyen_nhi",
+      "reported_by": "tan_phong",
+      "status": "reported; departure planned",
+      "departure_date": {
+        "year": 49,
+        "month": 6,
+        "day": 13,
+        "phase": "morning"
+      },
+      "farewell_invitation": {
+        "date": {
+          "year": 49,
+          "month": 6,
+          "day": 12,
+          "phase": "evening"
+        },
+        "place": "Vĩnh An",
+        "host": "tan_phong",
+        "ma_long_response": "pending"
+      },
+      "contract_details": "unknown"
     }
   ],
   "age_tracking": {
@@ -74475,10 +74555,24 @@
           "phase": "morning"
         },
         "activity": "Trình Linh Tố trở về, gặp Ma Long",
+        "duration_hours": 0.15,
+        "status": "completed",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 9 phút cho cuộc gặp và trao đổi ngắn sáng 04/06; trừ vào thời gian luyện đan khi quyết toán."
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 6,
+          "day": 11,
+          "phase": "evening"
+        },
+        "activity": "Tần Phong gặp Ma Long về buổi tiễn Lâm Uyển Nhi",
         "duration_hours": null,
         "status": "in_progress; settle actual duration after scene",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "martial_study"
       }
     ]
   }
