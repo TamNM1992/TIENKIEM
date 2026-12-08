@@ -1,0 +1,35 @@
+{
+  "date": {
+    "year": 50,
+    "month": 4,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-04-08-jade-retained.json",
+    "sha": "456845b1ac7cf5b516b8e32a19669a47b596eeff"
+  },
+  "player_action": "continues cultivation",
+  "events": [
+    {
+      "date": "50-04-09",
+      "event": "Lenh Ho Xung receives three months confinement at Tu Qua Nhai; Nhac Linh San petitions unsuccessfully."
+    },
+    {
+      "date": "50-04-18",
+      "event": "Refugee settlement grows, Hoa Son recruits over 100 disciples; Tan Phong patrols, Bach Linh assists injured; Luc Tuyet and To Tieu Nguyet manage materials."
+    },
+    {
+      "date": "50-04-35",
+      "event": "Trinh Linh To introduces incomplete Bich Hai Trieu Sinh cultivation text up to peak Truc Co, acquired at Lac An; intends to enter seclusion for roughly half a year, invites Ma Long on a one-day outing before seclusion. No player decision yet."
+    }
+  ],
+  "training": {
+    "schedule_unchanged": true,
+    "absorption_linh_per_hour": 100,
+    "private_output_share": 1,
+    "settlement_pending": true
+  },
+  "status": "awaiting_player",
+  "game_state": "narrative delta only; quantitative checkpoint not overwritten"
+}
