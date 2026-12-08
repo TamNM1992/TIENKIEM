@@ -81,6 +81,17 @@
         "return_date": null,
         "betrothal_accepted": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 23,
+        "phase": "evening"
+      },
+      "type": "relationship_dialogue",
+      "event": "Ma Long nói: 'Tỷ đừng lo, cứ về trước, có gì báo ta.' Trình Linh Tố siết nhẹ tay Ma Long, đáp: 'Ừ, ta sẽ báo tin cho đệ. Chuyện này ta muốn tự mình nói rõ với phụ thân trước. Nếu ông ấy nhất quyết không chịu, chúng ta sẽ cùng bàn cách.' Nàng nhìn Ma Long rồi nói: 'Sáng hai mươi sáu, ta sẽ đến từ biệt đệ trước khi xuống núi.' Lịch trình về Trình gia không đổi; chưa công khai quan hệ với gia đình, chưa nhận lời nghị thân. Ma Long chưa thực hiện hành động tiếp theo.",
+      "status": "awaiting_player"
     }
   ]
 }
