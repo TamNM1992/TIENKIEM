@@ -48,6 +48,32 @@
         "schedule_override_unchanged": true
       },
       "information_status": "Đoàn thương binh đã về; lời Nhạc Linh San về việc hỏi danh sách là thông tin NPC; tình trạng Lệnh Hồ Xung chưa xác nhận."
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 12,
+        "phase": "morning"
+      },
+      "type": "linh_san_dialogue",
+      "event": "Ma Long nói: 'Huynh ấy nhắn tỷ đừng lo lắng quá. Huynh ấy sẽ an toàn thôi.' Nhạc Linh San đáp: 'Huynh ấy lúc nào cũng nói như vậy. Lần trước bị thương trở về còn giấu ta suốt mấy ngày.' Nàng im lặng một lát rồi nói: 'Ta nghe một người trong đoàn thương binh kể rằng họ bị cắt đường rút, nhưng hắn không thuộc đội của đại sư huynh. Ta định đến chỗ phụ thân hỏi cho rõ. Nếu có tin gì, ta sẽ báo cho đệ.' Nàng cáo từ và rời Dược đường. Lời kể về đường rút là thông tin gián tiếp chưa xác minh; tình trạng Lệnh Hồ Xung vẫn chưa rõ. Ma Long không tiết lộ phong thư.",
+      "status": "completed",
+      "information_status": "NPC hearsay; unverified",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 12,
+          "phase": "morning"
+        },
+        "activity": "Nhạc Linh San đến gặp Ma Long",
+        "duration_hours": 0.1,
+        "status": "completed",
+        "no_double_count": true,
+        "duration_provenance": "Ước lượng 6 phút cho cuộc trao đổi ngắn; quyết toán cuối tháng.",
+        "displaced_activity": "grade2_alchemy"
+      }
     }
   ]
 }
