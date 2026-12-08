@@ -1,0 +1,127 @@
+PROMPT: THỂ CHẤT
+
+
+ [HỆ THỐNG 100 LOẠI THỂ CHẤT ĐẶC THÙ & CHỈ SỐ GIA TĂNG]
+
+==================================================
+NHÓM 1: THẦN THỂ & THÁI CỔ THỂ CHẤT (1 - 15) - CỰC HIẾM, TĂNG TOÀN DIỆN
+==================================================
+01. Hỗn Độn Tổ Long Ma Thể: Tăng tối đa mọi giai đoạn , áp chế huyết mạch yêu/long tộc.
+02. Thái Cổ Thần Vương Thể: Máu/Thủ +60% mỗi tầng; Công +50%; miễn nhiễm 30% sát thương phép thuật; tăng +25% tỷ lệ kết anh.
+03. Hồng Mông Đạo Thể: Trí tăng thêm 20% mỗi giai; Linh +50% mỗi tầng; thời gian lĩnh ngộ công pháp giảm một nửa; không có bình cảnh trước Hóa Thần.
+04. Tiên Thiên Thánh Thể: Toàn bộ 4 chỉ số cơ bản +45% mỗi tầng; Vận cố định 100%; khắc chế 40% ma khí, quỷ khí.
+05. Cửu Chuyển Luân Hồi Thể: Máu +80% mỗi tầng; khi tử vong có 1 lần tái tạo nhục thân (hồi 50% Máu, giảm 1 đại cảnh giới); Trí +50%.
+06. Bất Diệt Kim Cương Thể: Thủ +80% mỗi tầng; Máu +60%; giảm 35% sát thương vật lý nhận vào; Tốc -10%.
+07. Hư Không Thần Thể: Tốc +60%; Ẩn +50%; có thể bỏ qua 30% cấm chế không gian; Công +30%.
+08. Thiên Cơ Đạo Thể: Trí tăng thêm 20% mỗi giai; Chuẩn +50%; Vận +20%; nhìn thấu sơ hở địch thủ giúp tăng +35% sát thương chí mạng.
+09. Vạn Pháp Bất Xâm Thể: Thủ +50%; kháng 40% hiệu ứng Khống chế và độc tố; Phát +40% mỗi tầng.
+10. Thái Sơ Nguyên Thủy Thể: Linh +70% mỗi tầng; Phát +60%; tốc độ hồi phục linh khí gấp 3 lần tu sĩ thường.
+11. Cửu Khiếu Linh Lung Thể: Trí tăng thêm 20% mỗi giai; Chuẩn +40%; cực kỳ phù hợp nghề Luyện Đan và Trận Pháp (tăng +25% tỷ lệ thành phẩm).
+12. Bát Hoang Lục Hợp Thể: Công +45%; Thủ +45%; càng giao chiến lâu sát thương càng tăng (tối đa +30%).
+13. Vô Cực Tinh Thần Thể: Linh +55% mỗi tầng; Chuẩn +60%; tăng 40% uy lực công pháp ban đêm.
+14. Đại Nhật Như Lai Thể: Máu +50%; Công +45%; sát thương gây lên Quỷ/Ma/Yêu tộc tăng thêm +50%.
+15. Thái Âm Ngọc Thỏ Thể: Tốc +50%; Ẩn +45%; Linh +40% mỗi tầng; tốc độ hấp thu linh khí ban đêm gấp đôi.
+
+==================================================
+NHÓM 2: KIẾM THỂ & BINH KHÍ THỂ (16 - 30) - CHUYÊN CÔNG SÁT & CHUẨN XÁC
+==================================================
+16. Thái Ất Thuần Dương Kiếm Thể: Công +50%; Chuẩn +40%; Tốc +25%; tăng 30% uy lực kiếm quyết hệ Hỏa/Dương.
+17. Vô Thượng Kiếm Tâm Thể: Công +60%; Chuẩn +50%; hiệu quả kích hoạt vũ khí vượt giai tăng thêm +15%.
+18. Cửu Kiếp Sát Lục Kiếm Thể: Công +65%; cứ hạ sát 1 kẻ địch cùng giai tăng +5% Công trong trận (tối đa +30%).
+19. Băng Phách Hàn Quang Kiếm Thể: Công +45%; Khống +35%; đòn đánh kèm hiệu ứng đóng băng làm giảm 20% Tốc của địch.
+20. Lôi Đình Vạn Quân Kiếm Thể: Công +50%; Tốc +40%; Phát +45% mỗi tầng; xuyên phá 20% hộ thân linh khí.
+21. Táng Thiên Cổ Kiếm Thể: Công +55%; Máu +35%; tiêu hao 10% Máu để tăng +40% sát thương 1 chiêu.
+22. Hư Vô Ảnh Kiếm Thể: Ẩn +45%; Chuẩn +45%; Công +40%; đòn đánh lén tăng thêm +35% sát thương.
+23. Bá Vương Thần Thương Thể: Công +55%; Thủ +30%; tăng 35% sát thương khi dùng trường binh (thương, kích).
+24. Tu La Huyết Đao Thể: Công +50%; hút lại 10% sát thương gây ra chuyển hóa thành Máu.
+25. Thiên Công Thần Tượng Thể: Trí tăng thêm 30% mỗi giai; Thủ +40%; chuyên nghề Luyện Khí Sư (tăng +30% phẩm cấp vũ khí rèn đúc).
+26. Vạn Kiếm Quy Tông Thể: Phát +55% mỗi tầng; Chuẩn +35%; điều khiển nhiều phi kiếm cùng lúc không giảm Vận%.
+27. Phá Quân Chiến Thần Thể: Công +50%; Máu +45%; miễn nhiễm hiệu ứng sợ hãi và uy áp tinh thần.
+28. Lưu Tinh Phi Tiễn Thể: Chuẩn +70%; Tốc +35%; tầm bắn ám khí và cung tiễn tăng gấp đôi.
+29. Thiết Cốt Đồng Bì Thể: Thủ +50%; Máu +40%; giảm 25% sát thương từ vũ khí sắc bén.
+30. Xích Huyết Chiến Cuồng Thể: Khi Máu dưới 30%, Công tăng +60% và Phát tăng +50%.
+
+==================================================
+NHÓM 3: MA THỂ, QUỶ THỂ & TÀ ĐẠO THỂ CHẤT (31 - 50) - THÂM ĐỘC, HÚT MÁU, KHỐNG CHẾ
+==================================================
+31. Cửu U Huyết Hoàng Thể: Máu +50%; Công +45%; hồi phục 15% Máu từ sát thương gây ra; Ẩn +30%.
+32. Huyền Âm Quỷ Sát Thể: Khống +45%; Ẩn +40%; Công +35%; đòn đánh gây sát thương trực tiếp lên thần hồn.
+33. Thôn Thiên Ma Thể: Linh +65% mỗi tầng; có thể thôn phệ linh lực và đan điền của tu sĩ bại trận để tu luyện.
+34. Vạn Độc Bất Xâm Thể: Thủ +35%; miễn nhiễm 90% độc tố; đòn đánh kèm kịch độc rút 5% Máu địch mỗi giây.
+35. Cửu U Minh Vương Thể: Khống +55%; Linh +45% mỗi tầng; tăng 40% uy lực triệu hồi và khống chế quỷ hồn.
+36. Thiên Ma Mị Hoặc Thể: Khống +60%; Ẩn +35%; dễ dàng mê hoặc tu sĩ có Trí thấp hơn; tăng hiệu quả Song Tu.
+37. Huyết Hải Tu La Thể: Máu +55%; Phát +50% mỗi tầng; càng nhiều máu đổ trên chiến trường, Linh hồi phục càng nhanh.
+38. Bạch Cốt Âm Ma Thể: Thủ +45%; Khống +35%; điều khiển thi khôi và khôi lỗi tăng +30% chỉ số.
+39. Thực Hồn Ác Quỷ Thể:Trí tăng thêm 15% mỗi giai; Khống +45%; có thể nuốt chửng nguyên thần kẻ địch để tăng vĩnh viễn Trí và Khống.
+40. U Minh Quỷ Ảnh Thể: Ẩn +65%; Tốc +45%; di chuyển trong bóng tối không tiêu hao Linh lực.
+41. Lục Dục Tâm Ma Thể: Khống +50%; Vận địch thủ giảm 15% khi đối đầu trực diện.
+42. Huyết Tế Ma Thể: Đốt cháy 20% Máu để tăng gấp đôi chỉ số Phát trong 3 giây.
+43. Hắc Ám Thôn Phệ Thể: Thủ +40%; hấp thu 20% sát thương phép thuật của địch chuyển thành Linh của bản thân.
+44. Cửu Tử Oán Linh Thể: Khống +50%; Máu +35%; phát ra tiếng rít thần hồn làm choáng kẻ địch 1-2 giây.
+45. Xích Luyện Độc Long Thể: Công +40%; Khống +30%; chuyên luyện chế cổ trùng và độc đan.
+46. Tà Thần Ký Sinh Thể: Máu +60%; tốc độ tự chữa lành vết thương vật lý tăng gấp 4 lần.
+47. Vô Tướng Ma Thể: Ẩn +70%; Trí +35%; có thể thay đổi dung mạo và khí tức hoàn hảo, khó bị thần thức phát hiện.
+48. Họa Thủy Hồng Nhan Thể: Khống +55%; Vận +20%; dễ dàng thao túng tâm trí và gây chia rẽ nội bộ kẻ thù.
+49. Luyện Ngục Hỏa Ma Thể: Công +50%; Phát +40% mỗi tầng; tăng 35% sát thương hệ Hỏa tà ác.
+50. Tử Khí Đông Lai Ma Thể: Linh +50% mỗi tầng; Thủ +35%; tích tụ tử khí ăn mòn pháp bảo đối phương.
+
+==================================================
+NHÓM 4: NGŨ HÀNH & NGUYÊN TỐ TỰ NHIÊN THỂ (51 - 75) - CỘNG HƯỞNG LINH CĂN & ĐỘT PHÁ
+==================================================
+51. Cửu Tiêu Thần Lôi Thể: Công +55%; Tốc +45%; Phát +45% mỗi tầng; khắc chế cực mạnh ma tu và yêu quái.
+52. Huyền Băng Tuyết Phách Thể: Thủ +45%; Khống +40%; giảm 25% tốc độ thi triển chiêu thức của kẻ địch xung quanh.
+53. Nam Minh Ly Hỏa Thể: Công +50%; Trí +35%; tăng +30% tỷ lệ thành công khi Luyện Đan và Luyện Khí.
+54. Thanh Linh Tiên Thể: Linh +50% mỗi tầng; tốc độ hồi phục Linh lực và giải độc tăng gấp đôi; cộng +15% tỷ lệ kết anh.
+55. Hậu Thổ Hoàng Thiên Thể: Thủ +70% mỗi tầng; Máu +55%; đứng trên mặt đất nhận thêm +25% phòng ngự.
+56. Cửu Thiên Cương Phong Thể: Tốc +65%; Chuẩn +35%; thân pháp né tránh tăng +30%.
+57. Canh Kim Bạch Hổ Thể: Công +55%; Chuẩn +40%; đòn đánh mang tính sắc bén xuyên phá 25% giáp.
+58. Nhâm Thủy Huyền Vũ Thể: Thủ +60%; Máu +50%; Khống +25%; cực kỳ bền bỉ trong các trận chiến kéo dài.
+59. Ất Mộc Trường Sinh Thể: Máu +65% mỗi tầng; tuổi thọ cơ bản tăng thêm +30%; hồi phục 3% Máu mỗi giây.
+60. Tử Tiêu Lôi Đình Thể: Phát +55% mỗi tầng; Công +45%; tăng +20% tỷ lệ vượt qua lôi kiếp khi đột phá.
+61. Hàn Băng Ngọc Cốt Thể: Thủ +40%; Ẩn +35%; miễn nhiễm sát thương hệ Hỏa cấp thấp.
+62. Xích Viêm Phần Thiên Thể: Công +55%; diện tích sát thương của mọi chiêu thức mở rộng thêm +40%.
+63. Bích Hải Triều Sinh Thể: Linh +55% mỗi tầng; chiến đấu tại vùng sông biển tăng +35% toàn bộ chỉ số.
+64. Sơn Nhạc Cự Linh Thể: Máu +60%; Thủ +50%; sức mạnh cơ bắp thuần túy tăng gấp 3 lần.
+65. Truy Phong Trục Nguyệt Thể: Tốc +70%; Ẩn +30%; tiêu hao Linh lực khi di chuyển giảm 30%.
+66. Liệt Dương Chân Hỏa Thể: Công +50%; tiêu hao thêm 20% Linh để tăng +35% sát thương bạo kích.
+67. Sương Hàn Băng Phách Thể: Khống +45%; Chuẩn +30%; làm chậm tốc độ di chuyển của địch đi 30%.
+68. Thần Mộc Vương Đỉnh Thể: Trí +45%; Linh +40% mỗi tầng; nhận biết mọi loại linh thảo trong bán kính 10 dặm.
+69. Lưu Sa Hoàng Kim Thể: Thủ +45%; Ẩn +40%; độn thổ dưới lòng đất nhanh gấp 3 lần bình thường.
+70. Cuồng Lôi Bá Thể: Công +50%; Máu +40%; đòn đánh có 20% xác suất gây tê liệt kẻ địch trong 1 giây.
+71. Tinh Thần Chi Thủy Thể: Linh +50% mỗi tầng; Trí +40%; thanh lọc tâm ma, tăng +15% tỷ lệ kết đan.
+72. Địa Tâm Dung Nham Thể: Thủ +50%; Công +40%; phản lại 15% sát thương cận chiến bằng lửa dung nham.
+73. Thanh Phong Minh Nguyệt Thể: Tốc +45%; Trí +35%; thân pháp linh hoạt, giảm 20% sát thương tầm xa.
+74. Huyền Kim Thiết Giáp Thể: Thủ +55%; Chuẩn +25%; tăng độ bền và uy lực của pháp bảo hệ Kim.
+75. Vạn Vật Sinh Trưởng Thể: Máu +50%; hỗ trợ đồng đội xung quanh hồi phục Linh lực nhanh hơn +20%.
+
+==================================================
+NHÓM 5: YÊU THÚ, THẦN THOẠI & DỊ BIẾN ĐẶC THÙ (76 - 100) - NĂNG LỰC KỲ DỊ
+==================================================
+76. Cửu Vĩ Thiên Hồ Thể: Khống +60%; Trí +45%; Ẩn +40%; tinh thông huyễn thuật và mị thuật bậc thầy.
+77. Kim Sí Đại Bằng Thể: Tốc +80%; Công +45%; Chuẩn +40%; tốc độ phi hành vô địch cùng cảnh giới.
+78. Thao Thiết Thôn Phệ Thể: Máu +60%; Linh +50% mỗi tầng; ăn thịt yêu thú hoặc nuốt pháp bảo để tăng chỉ số.
+79. Bạch Trạch Thông Thiên Thể: Trí +90%; Chuẩn +50%; nhìn thấu điểm yếu của mọi loại yêu thú và trận pháp.
+80. Phượng Hoàng Niết Bàn Thể: Công +50%; Máu +50%; mỗi đại cảnh giới có 1 lần hồi sinh từ tro tàn với 100% trạng thái.
+81. Kỳ Lân Thụy Thú Thể: Vận +30%; Thủ +45%; Máu +45%; cực kỳ dễ gặp cơ duyên và nhặt được bảo vật.
+82. Hắc Ám Ác Ma Thể (Thần thoại Tây Phương): Công +50%; Thủ +40%; hấp thu sát khí và oán niệm để tăng Linh.
+83. Quang Minh Thiên Sứ Thể (Thần thoại Tây Phương): Tốc +50%; Công +45%; sát thương hệ Quang khắc chế 50% tà ma.
+
+84. Medusa Thạch Hóa Thể (Thần thoại Hy Lạp): Khống +65%; ánh nhìn có thể làm cứng đờ mục tiêu có Khống thấp hơn.
+85. Bất Tử Xác Ướp Thể (Thần thoại Ai Cập): Thủ +55%; Khống +35%; miễn nhiễm độc tố và bệnh tật, chịu đòn cực dai.
+86. Bát Kỳ Đại Xà Thể (Thần thoại Nhật Bản): Máu +70% mỗi tầng; hồi phục cực nhanh, sử dụng 8 loại thuộc tính khác nhau.
+87. Thiên Cẩu Thực Nguyệt Thể: Công +45%; Ẩn +45%; cắn nuốt linh lực từ các đòn tấn công tầm xa của địch.
+88. Ngưu Ma Đại Lực Thể: Máu +65%; Thủ +55%; đòn đánh cận chiến có lực đẩy lùi và phá vỡ phòng ngự cực mạnh.
+89. Linh Minh Thạch Hầu Thể: Trí +65%; Tốc +55%; Công +45%; học võ kỹ nhanh gấp đôi, biến hóa khôn lường.
+90. Huyền Minh Tổ Vu Thể: Máu +80% mỗi tầng; Thủ +65%; không tu luyện nguyên thần, chỉ luyện nhục thân đạt cực hạn.
+91. Vạn Thú Chi Vương Thể: Khống +55%; chuyên nghề Ngự Thú Sư, tăng +40% tỷ lệ thu phục linh thú/ma thú.
+92. Thiên Nhãn Thông Minh Thể: Chuẩn +80%; Trí +40%; nhìn xuyên qua màn sương, trận pháp ẩn thân và ảo ảnh.
+93. Bách Độc Kim Tằm Thể: Thủ +40%; Khống +45%; nhả tơ trói buộc kẻ địch cực kỳ bền chắc.
+94. Huyết Bức Dạ Hành Thể: Tốc +50%; Ẩn +50%; hút máu kẻ địch để hồi phục thương thế ngay lập tức.
+95. Cổ Thần Cự Nhân Thể: Máu +75%; Công +50%; có thể hóa khổng lồ tăng gấp đôi sức mạnh vật lý trong 10 giây.
+96. Thiên Sư Đạo Tâm Thể: Trí +60%; Khống +40%; chuyên nghề Trận Pháp Sư và vẽ phù chú (uy lực phù tăng +35%).
+97. Phệ Linh Trùng Mẫu Thể: Linh +45%; điều khiển bầy linh trùng cắn nuốt hộ thân tráo và linh khí của đối thủ.
+98. Vô Danh Phàm Thể (Biến Dị): Không có tăng trưởng ban đầu, nhưng mỗi lần sống sót qua cửa tử sẽ ngẫu nhiên nhận +20% một chỉ số vĩnh viễn.
+99. Âm Dương Song Sinh Thể: Phát +50%; có thể phân tách ra một phân thân có 50% thực lực bản thể trong chiến đấu.
+100. Hỗn Nguyên Vô Cực Thể: Toàn bộ 12 chỉ số tăng đều +35% mỗi cảnh giới; tương thích với mọi loại công pháp và linh căn trên thế gian.
+
+
