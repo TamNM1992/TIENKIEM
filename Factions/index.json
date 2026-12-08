@@ -1,15 +1,1 @@
-{
-  "checkpoint": {
-    "year": 48,
-    "month": 11,
-    "day": 35,
-    "phase": "end"
-  },
-  "factions": [
-    {
-      "id": "hoa_son",
-      "name": "Hoa Sơn",
-      "path": "Factions/hoa_son.json"
-    }
-  ]
-}
+{"checkpoint":{"year":48,"month":12,"day":35,"phase":"end"},"factions":[{"id":"hoa_son","name":"Hoa Sơn","path":"Factions/hoa_son.json"}]}
