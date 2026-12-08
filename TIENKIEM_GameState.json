@@ -3,7 +3,7 @@
   "date": {
     "year": 49,
     "month": 10,
-    "day": 6,
+    "day": 7,
     "phase": "morning"
   },
   "characters": {
@@ -8522,8 +8522,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Hoa Sơn, phòng riêng Dược đường",
-      "current_activity": "Đang tu luyện tại phòng riêng; Trình Linh Tố tới báo đề nghị sáng 07/10 khởi hành về Trình gia.",
+      "location": "Đường xuống núi Hoa Sơn",
+      "current_activity": "Cùng Trình Linh Tố xuống núi đi Trình gia; lịch tu luyện tạm gián đoạn khi di chuyển.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -83957,7 +83957,44 @@
       },
       "type": "trinh_family_departure_proposal",
       "event": "Sáng 06/10, Trình Linh Tố đến gặp Ma Long. Nàng nói: 'A Long, ta đã thu xếp xong công việc ở Dược đường, thư cũng đã gửi đi rồi. Nếu không có gì thay đổi, sáng mai chúng ta xuống núi.' Chưa khởi hành.",
-      "status": "awaiting_player"
+      "status": "accepted_by_player",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 6,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố báo ngày khởi hành",
+        "duration_hours": 0.1,
+        "status": "completed",
+        "settled": false,
+        "no_double_count": true,
+        "already_deducted_from_pending_segment": true,
+        "duration_provenance": "Ước lượng 6 phút"
+      }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 6,
+        "phase": "morning"
+      },
+      "type": "train_until_departure",
+      "event": "Ma Long tiếp tục lịch tu luyện ngày 06/10, xác nhận cùng Trình Linh Tố xuống núi ngày 07/10.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 7,
+        "phase": "morning"
+      },
+      "type": "trinh_family_joint_departure",
+      "event": "Sáng 07/10 Ma Long cùng Trình Linh Tố xuống núi. Trên đường nàng nói: 'Phụ thân ta tính tình khá cứng rắn. Lần trước ông ấy không vui vì ta từ chối hôn sự. Lần này ta sẽ tự nói rõ với ông ấy.' Hai người đang trên đường, chưa đến Trình gia.",
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -84530,7 +84567,7 @@
         "phase": "morning"
       },
       "betrothal_accepted": false,
-      "status": "NPC ready to depart; proposed 49-10-07 morning; awaiting player's response",
+      "status": "departed Hoa Son with Ma Long; traveling to Trinh family",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -84542,7 +84579,7 @@
       "last_contact": {
         "year": 49,
         "month": 10,
-        "day": 6,
+        "day": 7,
         "phase": "morning"
       },
       "followup_condition": "fulfilled; exam passed 49-10-03",
@@ -84562,6 +84599,18 @@
         "month": 10,
         "day": 7,
         "phase": "morning"
+      },
+      "current_visit_departure": {
+        "year": 49,
+        "month": 10,
+        "day": 7,
+        "phase": "morning"
+      },
+      "travel_plan": {
+        "status": "in_progress",
+        "destination": "Trình gia",
+        "estimated_arrival": "49-10-09",
+        "provenance": "Dựa vào chuyến đi trước ngày 26/05, lịch đến 27/05 và gặp gia đình 28/05; chưa xác định địa danh hoặc tuyến đường cụ thể."
       }
     },
     {
@@ -84996,6 +85045,21 @@
         "settled": false,
         "no_double_count": true,
         "duration_provenance": "Ước lượng 6 phút; tính vào 18 giờ còn lại của ngày 03/10, không tính trùng 12 giờ khảo hạch."
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 6,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố báo ngày khởi hành",
+        "duration_hours": 0.1,
+        "status": "completed",
+        "settled": false,
+        "no_double_count": true,
+        "already_deducted_from_pending_segment": true,
+        "duration_provenance": "Ước lượng 6 phút"
       }
     ],
     "partial_settlements": [
@@ -85089,7 +85153,7 @@
         "to": {
           "year": 49,
           "month": 10,
-          "day": 6,
+          "day": 7,
           "phase": "morning"
         },
         "previous_schedule": {
@@ -85153,21 +85217,32 @@
         },
         "full_days": [
           4,
-          5
+          5,
+          6
         ],
         "total_hours": {
-          "absorption": 23.37,
-          "martial_study": 23.37,
-          "body": 23.37,
-          "rest": 7.79
+          "absorption": 32.34,
+          "martial_study": 32.34,
+          "body": 32.34,
+          "rest": 10.780000000000001
         },
         "status": "elapsed; not applied; settle at month end or when required",
         "no_double_count": true,
         "assumptions": [
           "Ngày 03/10 phân bổ 17,9 giờ còn lại theo tỷ lệ lịch mới; không cộng trùng 12 giờ khảo hạch và 0,1 giờ nói chuyện.",
           "Giữ phòng riêng 20 Linh/giờ vì quyền dùng phòng 7 sau khảo hạch chưa thỏa thuận; bốn võ kỹ chia đều theo lịch trước.",
-          "NPC tiếp tục lịch riêng, quyết toán cuối tháng."
-        ]
+          "NPC tiếp tục lịch riêng, quyết toán cuối tháng.",
+          "Ngày 06/10 trừ 0,1 giờ trao đổi với Linh Tố, phân bổ 29,9 giờ còn lại theo tỷ lệ lịch mới."
+        ],
+        "day6": {
+          "dialogue_hours": 0.1,
+          "allocation": {
+            "absorption": 8.97,
+            "martial_study": 8.97,
+            "body": 8.97,
+            "rest": 2.99
+          }
+        }
       }
     ]
   }
