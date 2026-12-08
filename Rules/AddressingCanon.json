@@ -1,0 +1,68 @@
+{
+  "effective_from": "50-03-22",
+  "scope": "Current feudal Hoa Son branch; corrections apply retroactively to wrong name/addressing in recent scenes.",
+  "protagonist": {
+    "name": "Ma Long",
+    "familiar_name": "A Long",
+    "invalid_in_current_narrative": [
+      "Lâm Long",
+      "Lâm sư đệ",
+      "Lâm sư huynh"
+    ],
+    "note": "Use Ma Long for narration and formal address; A Long in established familiar relationships."
+  },
+  "principles": [
+    "Respect sect hierarchy, seniority, actual relationship, and context; age alone does not override established martial lineage.",
+    "Preserve player-authored wording; never impose a new form of address on the player.",
+    "Do not infer marriage or use sư nương as a fixed title for Trình Linh Tố before confirmed marriage/dao companion status."
+  ],
+  "pairs": [
+    {
+      "npc": "Nhạc Linh San",
+      "npc_to_ma_long": "A Long / Ma sư đệ / đệ; self ta",
+      "ma_long_to_npc": "sư tỉ / Linh San sư tỉ",
+      "evidence": "GameState events 49-05-12 and 49-07-03; player calls her tỷ, she calls him đệ."
+    },
+    {
+      "npc": "Trình Linh Tố",
+      "npc_to_ma_long": "A Long / đệ; self ta or tỉ",
+      "ma_long_to_npc": "sư tỉ / tỉ; preserve player self-address"
+    },
+    {
+      "npc": "Lệnh Hồ Xung",
+      "npc_to_ma_long": "Ma sư đệ / A Long / đệ; self ta",
+      "ma_long_to_npc": "đại sư huynh / sư huynh"
+    },
+    {
+      "npc": "Nhạc Bất Quần",
+      "npc_to_ma_long": "Ma Long / ngươi; self ta or bổn tọa as appropriate",
+      "ma_long_to_npc": "chưởng môn / chưởng môn sư bá only if lineage confirmed; đệ tử"
+    },
+    {
+      "npc": "Ninh Trung Tắc",
+      "npc_to_ma_long": "Ma Long / A Long / ngươi; self ta",
+      "ma_long_to_npc": "Ninh tiền bối / existing established sect title; đệ tử; do not assume direct master's wife"
+    },
+    {
+      "npc": "Mạc trưởng lão",
+      "npc_to_ma_long": "Ma Long / ngươi; self lão phu or ta",
+      "ma_long_to_npc": "Mạc trưởng lão; đệ tử"
+    },
+    {
+      "npc": "Lục Tuyết, Bạch Linh, Tô Tiểu Nguyệt",
+      "npc_to_ma_long": "sư phụ; self đệ tử",
+      "ma_long_to_npc": "name / ngươi / các ngươi; self vi sư or ta"
+    }
+  ],
+  "scene_correction": {
+    "date": "50-03-22",
+    "npc": "Nhạc Linh San",
+    "dialogue": [
+      "A Long, ta có chuyện muốn hỏi đệ.",
+      "Trước khi xuống núi, đại sư huynh từng đến đây gặp đệ phải không?",
+      "Hôm chúng ta bị phục kích tại Phúc Châu, đại sư huynh một mình dẫn dụ địch nhân rời đi. Đến giờ vẫn chưa tìm được tung tích.",
+      "Huynh ấy có nói gì với đệ trước khi đi không?"
+    ],
+    "no_time_advance": true
+  }
+}
