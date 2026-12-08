@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 10,
-    "phase": "morning"
+    "phase": "late_morning"
   },
   "characters": {
     "ma_long": {
@@ -8523,7 +8523,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Quảng trường phía nam trấn nơi Trình gia cư trú",
-      "current_activity": "Cùng Trình Linh Tố và cháu gái tham quan hội võ hậu bối trong kỳ nghỉ.",
+      "current_activity": "Nghỉ ngơi tại hội võ; Linh Tố đã đi trạm kiểm soát riêng.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -84437,6 +84437,17 @@
       },
       "type": "martial_gathering_pet_stall_and_injured_workers_update",
       "event": "Linh Tố được cháu gái kéo tới quầy linh thú cạnh khán đài. Chủ quầy rao bạch hồ là Tuyết Vĩ Hồ giá 8 linh thạch, Linh Tố chỉ ra đồng tử không phù hợp, chủ quầy hạ xuống 2; nàng không mua. Hội võ chuẩn bị tiếp tục. Huynh trưởng Linh Tố nhận tin, giao dẫn đội cho người trong tộc rồi rời khán đài. Hộ vệ báo đại công tử nhờ đưa con gái về phủ; trong ba người làm thuê bị thương tại trạm kiểm soát tối qua, hai người không có dấu hiệu thi hóa, một người chưa tỉnh; quan phủ đang tìm y sư có kinh nghiệm, đại công tử đã liên hệ Bách Thảo Các. Lời báo chưa xác minh độc lập. Linh Tố nhờ hộ vệ đưa cháu về, dự định đến hỏi thăm tình trạng người làm thuê; chưa yêu cầu Ma Long tham gia chữa trị. Ma Long chưa nhận lời dự tụ họp Lý gia, không có giao dịch hay tiêu hao.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_morning"
+      },
+      "type": "linh_to_leaves_for_checkpoint_and_auction_rumor",
+      "event": "Ma Long đáp Linh Tố: 'Tỉ cứ đi đi.' Nàng rời quảng trường tới trạm kiểm soát, dự định chiều về tìm hắn hoặc nhờ người báo nếu công việc kéo dài. Hội võ tiếp tục, Trình gia thắng hai trận, bán kết dự kiến sau giờ nghỉ trưa. Đoàn xe treo cờ Vạn Bảo thương hội tới phố chợ gần trưa; hai tu sĩ bàn về phiên đấu giá chiều nay và tin có pháp khí nhị giai, công pháp Trúc Cơ, chưa xác minh danh mục. Ma Long chưa quyết định đi đâu hoặc mua gì, không tiêu hao tài nguyên.",
       "status": "awaiting_player"
     }
   ],
