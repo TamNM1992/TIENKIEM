@@ -8526,7 +8526,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Thương lượng giá thu mua đan dược nhất giai tại Vạn Bảo thương lâu",
+      "current_activity": "Thương lượng khả năng cung cấp Tẩy Tủy Đan tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -85125,6 +85125,30 @@
       "total": 144.5,
       "currency": "low_spirit_stone",
       "provenance": "Giá thu mua tại chỗ do NPC định giá; tham chiếu giá hợp đồng cũ 3,2 cho nhóm đan nhất giai thượng phẩm, không áp dụng thành giá toàn thế giới. Chưa có giá Tẩy Tủy Đan xác nhận trước trong GameState; khởi tạo báo giá địa phương 60.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "tay_tuy_dan_supply_negotiation",
+      "event": "Ma Long nói: 'Ta có thể cung cấp Tẩy Tủy Đan số lượng lớn hơn.' Quản sự tỏ ý muốn mua trước 10 viên đạt chuẩn nhất giai thượng phẩm, đề nghị giá 65 hạ phẩm linh thạch/viên cho lô từ 10 viên trở lên, thanh toán khi giao nhận và kiểm phẩm; không yêu cầu độc quyền. Hỏi khả năng cung ứng thực tế và thời hạn giao. Trình Linh Tố lưu ý tránh nhận hạn giao khi chưa chắc sản lượng. Chưa có hợp đồng, chưa đặt cọc, chưa bán 25 viên trên bàn, không thay đổi lịch tu luyện hay thỏa thuận Trình gia.",
+      "proposal": {
+        "item": "tay_tuy_dan",
+        "quality": "nhất giai thượng phẩm",
+        "initial_quantity": 10,
+        "minimum_quantity_for_offer": 10,
+        "unit_price": 65,
+        "currency": "low_spirit_stone",
+        "payment": "on delivery after inspection",
+        "exclusive": false,
+        "deadline": null,
+        "status": "proposed_not_accepted"
+      },
+      "provenance": "NPC offer negotiated from local quote 60; no global price rule; player statement of potential supply not a binding commitment.",
       "status": "awaiting_player"
     }
   ],
