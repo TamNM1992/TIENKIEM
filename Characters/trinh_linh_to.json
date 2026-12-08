@@ -1,0 +1,47 @@
+{
+  "id": "trinh_linh_to",
+  "control": "npc",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "record": {
+    "name": "Trình Linh Tố",
+    "known": {},
+    "combat_ready": false,
+    "stats": {
+      "hp": null,
+      "linh": null,
+      "suc": null,
+      "phat": null,
+      "cong_percent": null,
+      "thu": null,
+      "khong": null,
+      "an": null,
+      "toc": null,
+      "chuan": null,
+      "vat": null,
+      "giap": null,
+      "the": null,
+      "lien": null,
+      "tri": null
+    },
+    "age": 32,
+    "realm": "2.4",
+    "alchemy_rank": "2",
+    "luck_multiplier": 0.81
+  },
+  "personality_profile": {
+    "traits": null,
+    "motives": null,
+    "goals": null,
+    "values": null,
+    "speech_style": null,
+    "relationships": null,
+    "knowledge": null,
+    "behavior_constraints": null,
+    "status": "not separately established; consult canon record and story; do not invent retrospectively"
+  }
+}
