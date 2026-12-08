@@ -1,0 +1,31 @@
+{
+  "id": "hua_thanh",
+  "control": "npc",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "record": {
+    "name": "Hứa Thanh",
+    "age": 13,
+    "realm": "1.1",
+    "status": "Đệ tử học tập Dược đường",
+    "mentor": "Lâm Uyển Nhi",
+    "supervisor": "Ma Long",
+    "ginseng_access": false,
+    "luck_multiplier": 0.12
+  },
+  "personality_profile": {
+    "traits": null,
+    "motives": null,
+    "goals": null,
+    "values": null,
+    "speech_style": null,
+    "relationships": null,
+    "knowledge": null,
+    "behavior_constraints": null,
+    "status": "not separately established; consult canon record and story; do not invent retrospectively"
+  }
+}
