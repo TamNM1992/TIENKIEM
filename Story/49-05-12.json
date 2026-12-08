@@ -1,0 +1,53 @@
+{
+  "date": {
+    "year": 49,
+    "month": 5,
+    "day": 12,
+    "phase": "morning"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 5,
+        "phase": "morning"
+      },
+      "type": "npc_departure",
+      "event": "Đoàn tiếp viện Hoa Sơn, trong đó có Lệnh Hồ Xung, rời tông môn đi phòng tuyến phía Bắc. Thông tin xuất phát được công bố tại tông môn; vị trí triển khai cụ thể không được thông báo.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 12,
+        "phase": "morning"
+      },
+      "type": "northern_front_news",
+      "event": "Ma Long duy trì lịch trình thường lệ đến hết ngày 11/05. Sáng ngày 12/05, một đoàn tu sĩ bị thương từ phía Bắc trở về Hoa Sơn. Chưa có danh sách đầy đủ công bố. Nhạc Linh San đến Dược đường gặp Ma Long. Nàng nói: 'A Long, sáng nay có người từ phía Bắc trở về. Ta đã đến Chấp Pháp đường hỏi, nhưng họ không chịu cho ta xem danh sách. Đệ có nghe đại sư huynh nói gì trước khi đi không?' Chưa có thông tin xác nhận Lệnh Hồ Xung bị thương hoặc mất tích; Ma Long chưa đáp.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 5
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 11
+        },
+        "completed_days": 7,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "information_status": "Đoàn thương binh đã về; lời Nhạc Linh San về việc hỏi danh sách là thông tin NPC; tình trạng Lệnh Hồ Xung chưa xác nhận."
+    }
+  ]
+}

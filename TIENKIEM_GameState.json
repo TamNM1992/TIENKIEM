@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 5,
-    "day": 4,
-    "phase": "evening"
+    "day": 12,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8496,8 +8496,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Hoa Sơn, nơi ở của Lệnh Hồ Xung",
-      "current_activity": "Gặp Lệnh Hồ Xung trước chuyến xuất thành, đang trò chuyện.",
+      "location": "Hoa Sơn, Dược đường",
+      "current_activity": "Tiếp tục tu luyện; Nhạc Linh San đến hỏi thăm tin tức Lệnh Hồ Xung.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -68905,7 +68905,17 @@
       "name": "Lệnh Hồ Xung",
       "age": 34,
       "birth_year": 15,
-      "age_as_of_year": 49
+      "age_as_of_year": 49,
+      "deployment": {
+        "departure_date": {
+          "year": 49,
+          "month": 5,
+          "day": 5,
+          "phase": "morning"
+        },
+        "destination": "phòng tuyến phía Bắc",
+        "status": "departed; current whereabouts not disclosed to player"
+      }
     }
   },
   "events": [
@@ -71221,6 +71231,74 @@
         "condition": "Sau ba tháng kể từ chuyến xuất thành nếu vẫn không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại hắn.",
         "sealed": true
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "resume_cultivation",
+      "event": "Ma Long rời nơi ở của Lệnh Hồ Xung, trở về Dược đường và tiếp tục lịch trình tu luyện đã xác nhận. Phong thư niêm kín vẫn được giữ. Không xác nhận uống rượu.",
+      "status": "completed",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 4,
+          "phase": "evening"
+        },
+        "activity": "Đến gặp Lệnh Hồ Xung theo lời mời",
+        "duration_hours": 1,
+        "status": "completed",
+        "no_double_count": true,
+        "duration_provenance": "Ước lượng một giờ cho cả chuyến đi và cuộc gặp do không có giờ bắt đầu/kết thúc chính xác; trừ vào thời gian võ kỹ ngày 04/05 khi quyết toán.",
+        "displaced_activity": "martial_study"
+      }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 5,
+        "phase": "morning"
+      },
+      "type": "npc_departure",
+      "event": "Đoàn tiếp viện Hoa Sơn, trong đó có Lệnh Hồ Xung, rời tông môn đi phòng tuyến phía Bắc. Thông tin xuất phát được công bố tại tông môn; vị trí triển khai cụ thể không được thông báo.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 12,
+        "phase": "morning"
+      },
+      "type": "northern_front_news",
+      "event": "Ma Long duy trì lịch trình thường lệ đến hết ngày 11/05. Sáng ngày 12/05, một đoàn tu sĩ bị thương từ phía Bắc trở về Hoa Sơn. Chưa có danh sách đầy đủ công bố. Nhạc Linh San đến Dược đường gặp Ma Long. Nàng nói: 'A Long, sáng nay có người từ phía Bắc trở về. Ta đã đến Chấp Pháp đường hỏi, nhưng họ không chịu cho ta xem danh sách. Đệ có nghe đại sư huynh nói gì trước khi đi không?' Chưa có thông tin xác nhận Lệnh Hồ Xung bị thương hoặc mất tích; Ma Long chưa đáp.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 5
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 11
+        },
+        "completed_days": 7,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "information_status": "Đoàn thương binh đã về; lời Nhạc Linh San về việc hỏi danh sách là thông tin NPC; tình trạng Lệnh Hồ Xung chưa xác nhận."
     }
   ],
   "reconstruction": {
@@ -71776,6 +71854,20 @@
           "phase": "evening"
         },
         "activity": "Đến gặp Lệnh Hồ Xung theo lời mời",
+        "duration_hours": 1,
+        "status": "completed",
+        "no_double_count": true,
+        "duration_provenance": "Ước lượng một giờ cho cả chuyến đi và cuộc gặp do không có giờ bắt đầu/kết thúc chính xác; trừ vào thời gian võ kỹ ngày 04/05 khi quyết toán.",
+        "displaced_activity": "martial_study"
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 12,
+          "phase": "morning"
+        },
+        "activity": "Nhạc Linh San đến gặp Ma Long",
         "duration_hours": null,
         "status": "in_progress; settle actual duration after scene",
         "no_double_count": true

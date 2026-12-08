@@ -116,6 +116,31 @@
         "condition": "Sau ba tháng kể từ chuyến xuất thành nếu vẫn không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại hắn.",
         "sealed": true
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "resume_cultivation",
+      "event": "Ma Long rời nơi ở của Lệnh Hồ Xung, trở về Dược đường và tiếp tục lịch trình tu luyện đã xác nhận. Phong thư niêm kín vẫn được giữ. Không xác nhận uống rượu.",
+      "status": "completed",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 4,
+          "phase": "evening"
+        },
+        "activity": "Đến gặp Lệnh Hồ Xung theo lời mời",
+        "duration_hours": 1,
+        "status": "completed",
+        "no_double_count": true,
+        "duration_provenance": "Ước lượng một giờ cho cả chuyến đi và cuộc gặp do không có giờ bắt đầu/kết thúc chính xác; trừ vào thời gian võ kỹ ngày 04/05 khi quyết toán.",
+        "displaced_activity": "martial_study"
+      }
     }
   ]
 }
