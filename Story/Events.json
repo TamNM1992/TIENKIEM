@@ -1676,5 +1676,15 @@
       "ho_mach_dan": 20,
       "thanh_doc_dan": 4
     }
+  },
+  {
+    "date": {
+      "year": 48,
+      "month": 12,
+      "day": 1,
+      "phase": "morning"
+    },
+    "type": "day_opening",
+    "description": "Bắt đầu ngày mới tại Hoa Sơn; chưa thực hiện hành động hoặc mô phỏng thời gian trong ngày."
   }
 ]
