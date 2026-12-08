@@ -84093,11 +84093,26 @@
       },
       "type": "trinh_family_audience_shared_responsibility",
       "event": "Ma Long đáp: 'Chỉ là vài chục năm thôi, tiểu bối có thể cùng sư tỉ gánh vác.' Trình phụ nói lời hứa vài chục năm không nhẹ, không có ý bắt Ma Long bỏ tu luyện để lo việc Trình gia. Linh Tố nói nàng muốn hai người cùng bàn bạc khi gặp khó khăn, không muốn một người phải hy sinh thay người kia. Trình phụ chấp nhận Ma Long là người Linh Tố lựa chọn, đồng ý về nguyên tắc cho hai người kết thành đạo lữ, nhưng không quyết định ngày hay lễ thức thay họ. Một quản sự đến báo đoàn xe hàng của Trình gia từ ngoài thành về thiếu hai xe, người hộ tống báo tuyến đường bị phong tỏa; chưa rõ người mất tích hay hàng hóa ra sao. Trình phụ bảo quản sự đưa người dẫn đoàn vào thư phòng, chưa nhờ hai người can thiệp. Trước khi rời chính sảnh ông mời Ma Long ở lại ăn cơm cùng gia đình trưa nay và nói muốn giới thiệu hắn với mẫu thân Linh Tố. Linh Tố nói phụ thân đã đồng ý, rồi hỏi Ma Long có muốn nàng dẫn đi xem nơi nàng sống trước khi nhập môn hay không.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "canon_additions": [
         "Phụ thân đồng ý về nguyên tắc việc hai người kết thành đạo lữ; không ấn định hôn lễ hay cam kết thay người chơi.",
         "Trình gia có đoàn xe hàng; báo cáo của quản sự sáng 09/10: đoàn về thiếu hai xe, tuyến đường bị phong tỏa theo lời hộ tống; nguyên nhân và tình trạng người/hàng chưa xác minh.",
         "Mẫu thân Linh Tố được Trình phụ nhắc đến; chưa gặp, chưa xác định tên/tuổi/tu vi."
+      ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "morning"
+      },
+      "type": "trinh_family_childhood_courtyard_visit",
+      "event": "Ma Long đáp: 'Được.' Linh Tố dẫn hắn qua hành lang đến tiểu viện nơi nàng sống trước khi nhập môn. Nàng chỉ cây quế cạnh giếng và căn phòng cũ còn giữ bàn đọc sách, tủ gỗ, vài cuốn y thư thời nhỏ; kể hồi nhỏ từng lén hái dược thảo ở vườn, bị mẫu thân phạt chép sách. Một nữ nhân đến thăm viện, Linh Tố gọi mẫu thân và giới thiệu Ma Long là sư đệ, người nàng muốn kết thành đạo lữ, phụ thân đã đồng ý. Mẫu thân đón tiếp ôn hòa, trêu con gái nhiều lần nhắc A Long trong thư nhưng không nói rõ chuyện tình cảm. Bà hỏi Ma Long quê quán ở đâu, trong nhà còn những ai. Chưa có lời đáp.",
+      "status": "awaiting_player",
+      "canon_additions": [
+        "Trình gia có tiểu viện cũ của Linh Tố, cây quế cạnh giếng, phòng cũ giữ sách và đồ dùng.",
+        "Mẫu thân Linh Tố xuất hiện, chưa xác định tên, tuổi hoặc tu vi; đã nghe con gái giới thiệu Ma Long và ý định kết đạo lữ."
       ]
     }
   ],
