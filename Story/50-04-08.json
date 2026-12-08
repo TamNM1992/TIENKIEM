@@ -1,0 +1,42 @@
+{
+  "date": {
+    "year": 50,
+    "month": 4,
+    "day": 8,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/50-03-32-catchup.json",
+    "sha": "d3fb2ec480226780a0a11997583b860d5f1613cc"
+  },
+  "status": "narrative_delta_pending_quantitative_reconciliation",
+  "events": [
+    {
+      "date": "50-03-32",
+      "player": "Ta không",
+      "action": "continues existing cultivation schedule",
+      "npc": "Trinh Linh To attends meeting alone"
+    },
+    {
+      "date": "50-03-35",
+      "event": "Hoa Son accepts refugees with spiritual roots after infection screening, establishes temporary settlement; Ninh Trung Tac oversees recruitment; Bach Linh volunteers to assist Dược đường. Trinh family accepts proposed 10% new sale prices effective next shipment.",
+      "prices": {
+        "tu_nguyen_dan": 41.8,
+        "ngoc_huyet_dan": 52.25,
+        "hoi_mach_dan": 47.025,
+        "tay_tuy_dan": 60.5
+      },
+      "new_payment": 0
+    },
+    {
+      "date": "50-04-08",
+      "event": "Lenh Ho Xung returns alive and visits Ma Long before seeing his master, asks if jade pendant remains in his possession. Player has not replied or transferred pendant."
+    }
+  ],
+  "training": {
+    "schedule_unchanged": true,
+    "absorption_linh_per_hour": 100,
+    "settlement": "pending; no quantitative rolls applied"
+  },
+  "game_state": "main checkpoint not overwritten"
+}
