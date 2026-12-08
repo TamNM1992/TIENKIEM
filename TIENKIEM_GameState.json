@@ -68,7 +68,7 @@
         "loi_anh_bo": 46.06063194444455
       },
       "inventory": {
-        "low_spirit_stone": 5737.383,
+        "low_spirit_stone": 5881.883,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -81,10 +81,10 @@
         "duong_mach_dan": 0,
         "truc_co_dan": 0,
         "giai_doc_dan": 0,
-        "sinh_huyet_dan": 13,
-        "ho_mach_dan": 10,
-        "thanh_doc_dan": 1,
-        "tay_tuy_dan": 1,
+        "sinh_huyet_dan": 0,
+        "ho_mach_dan": 0,
+        "thanh_doc_dan": 0,
+        "tay_tuy_dan": 0,
         "tu_nguyen_dan": 18,
         "grade2_alchemy_access_token": 1,
         "ngoc_huyet_dan": 37,
@@ -8526,7 +8526,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Thương lượng cung ứng Tẩy Tủy Đan qua Trình gia tại Vạn Bảo thương lâu",
+      "current_activity": "Hoàn tất bán đan dược nhất giai tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -85125,7 +85125,7 @@
       "total": 144.5,
       "currency": "low_spirit_stone",
       "provenance": "Giá thu mua tại chỗ do NPC định giá; tham chiếu giá hợp đồng cũ 3,2 cho nhóm đan nhất giai thượng phẩm, không áp dụng thành giá toàn thế giới. Chưa có giá Tẩy Tủy Đan xác nhận trước trong GameState; khởi tạo báo giá địa phương 60.",
-      "status": "awaiting_player"
+      "status": "accepted_and_settled"
     },
     {
       "date": {
@@ -85176,6 +85176,59 @@
         "status": "principle_accepted_by_buyer_pending_trinh_family_agreement"
       },
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "first_grade_pills_sale",
+      "event": "Ma Long nói: 'Xem như chuyến đầu, ta bán cả cho các vị.' Quản sự chấp thuận mua toàn bộ 25 viên theo báo giá đã kiểm phẩm: 13 Sinh Huyết Đan, 10 Hộ Mạch Đan, 1 Thanh Độc Đan, 1 Tẩy Tủy Đan, tổng 144,5 hạ phẩm linh thạch. Thanh toán trực tiếp và nhận hàng. Lô này chỉ có một Tẩy Tủy Đan nên áp dụng giá lẻ đã báo 60, không áp dụng mức 65 dành cho lô từ 10 viên. Đây là giao dịch mở đầu trực tiếp, không tính là hoàn thành định mức 10 viên/tháng qua Trình gia; điều khoản hợp tác dài hạn vẫn chờ Trình gia thống nhất.",
+      "transaction": {
+        "items": [
+          {
+            "id": "sinh_huyet_dan",
+            "name": "Sinh Huyết Đan",
+            "quantity": 13,
+            "quality": "nhất giai thượng phẩm",
+            "unit_purchase_price": 3.5,
+            "subtotal": 45.5
+          },
+          {
+            "id": "ho_mach_dan",
+            "name": "Hộ Mạch Đan",
+            "quantity": 10,
+            "quality": "nhất giai thượng phẩm",
+            "unit_purchase_price": 3.5,
+            "subtotal": 35
+          },
+          {
+            "id": "thanh_doc_dan",
+            "name": "Thanh Độc Đan",
+            "quantity": 1,
+            "quality": "nhất giai thượng phẩm",
+            "unit_purchase_price": 4,
+            "subtotal": 4
+          },
+          {
+            "id": "tay_tuy_dan",
+            "name": "Tẩy Tủy Đan",
+            "quantity": 1,
+            "quality": "nhất giai thượng phẩm",
+            "unit_purchase_price": 60,
+            "subtotal": 60
+          }
+        ],
+        "total": 144.5,
+        "currency": "low_spirit_stone",
+        "balance_before": 5737.383,
+        "balance_after": 5881.883,
+        "channel": "direct",
+        "monthly_supply_fulfillment": 0
+      },
+      "status": "confirmed"
     }
   ],
   "reconstruction": {
