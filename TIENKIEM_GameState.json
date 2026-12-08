@@ -8525,7 +8525,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Phòng thử binh khí, Vạn Bảo thương lâu, trấn nơi Trình gia cư trú",
-      "current_activity": "Mua Huyền Kim Trọng Kiếm",
+      "current_activity": "Xem hộ giáp nhị giai tại Vạn Bảo thương lâu",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -84891,6 +84891,85 @@
         ]
       },
       "status": "confirmed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "armor_stock_offer",
+      "event": "Ma Long nói: 'Ta cần một bộ giáp.' Quản sự cho mang ba kiện giáp nhị giai vào phòng thử: Hắc Lân Nhuyễn Giáp, Huyền Thiết Hộ Thân Giáp và Tử Linh Chiến Giáp. Trình Linh Tố nhận xét nên cân nhắc khả năng phòng ngự trước thi nhân và tính cơ động. Quản sự báo giá và giới thiệu công dụng từng bộ; chưa thử, chưa mua, không trừ tài sản hoặc tự trang bị. Giá và thông số gốc khóa theo từng vật phẩm, chưa tính hiệu suất cảnh giới.",
+      "items": [
+        {
+          "id": "van_bao_hac_lan_nhuyen_giap_49_10_10",
+          "name": "Hắc Lân Nhuyễn Giáp",
+          "grade": "Nhị giai trung phẩm",
+          "realm_grade": "2.5",
+          "type": "defense_light_armor",
+          "weight_kg": 8,
+          "materials": [
+            "Hắc Lân yêu thú",
+            "Linh Tàm Ti"
+          ],
+          "stats": {
+            "giap_add": 280,
+            "thu_add": 200
+          },
+          "special": "Mềm dẻo, mặc dưới trường bào; không có mũ bảo vệ.",
+          "price": 3200,
+          "currency": "low_spirit_stone",
+          "owner": "Vạn Bảo thương lâu",
+          "status": "offered",
+          "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule."
+        },
+        {
+          "id": "van_bao_huyen_thiet_ho_than_giap_49_10_10",
+          "name": "Huyền Thiết Hộ Thân Giáp",
+          "grade": "Nhị giai thượng phẩm",
+          "realm_grade": "2.8",
+          "type": "defense_heavy_armor",
+          "weight_kg": 46,
+          "materials": [
+            "Huyền Thiết",
+            "Thổ Tinh"
+          ],
+          "stats": {
+            "giap_add": 720,
+            "thu_add": 430
+          },
+          "special": "Bảo vệ thân, vai, tay và chân; khớp giáp linh hoạt, có mũ tháo rời.",
+          "price": 6800,
+          "currency": "low_spirit_stone",
+          "owner": "Vạn Bảo thương lâu",
+          "status": "offered",
+          "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule."
+        },
+        {
+          "id": "van_bao_tu_linh_chien_giap_49_10_10",
+          "name": "Tử Linh Chiến Giáp",
+          "grade": "Nhị giai cực phẩm",
+          "realm_grade": "2.10",
+          "type": "defense_medium_armor",
+          "weight_kg": 24,
+          "materials": [
+            "Tử Linh Kim",
+            "Linh Tàm Ti"
+          ],
+          "stats": {
+            "giap_add": 510,
+            "thu_add": 850
+          },
+          "special": "Có thể dẫn Linh gia cường phòng ngự; hiệu quả bổ sung và tiêu hao chưa xác định, không tự kích hoạt.",
+          "price": 10800,
+          "currency": "low_spirit_stone",
+          "owner": "Vạn Bảo thương lâu",
+          "status": "offered",
+          "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule."
+        }
+      ],
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
