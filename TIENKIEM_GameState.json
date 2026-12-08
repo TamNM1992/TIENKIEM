@@ -84361,6 +84361,17 @@
       "type": "trinh_family_brother_dinner_and_refugees",
       "event": "Linh Tố chỉ điểm kiếm pháp cho cháu gái tại sân tập; cuối buổi chiều nàng và huynh trưởng dẫn Ma Long đến tiểu viện dùng bữa theo lời mời trước đó. Gặp tẩu tử Linh Tố, chưa xác định tên hoặc tu vi. Bữa cơm thân mật, huynh trưởng kể chuyện thời nhỏ của nàng. Một hộ vệ báo có 17 người làm thuê tại một dược điền gia tộc chạy về trấn, quan phủ đã tiếp nhận, 3 người mang thương tích chưa rõ nguyên nhân; người Trình gia chờ ngoài trạm kiểm soát. Huynh trưởng yêu cầu tuân thủ quy định, không đưa người vào phủ khi chưa được phép, dự định xử lý sáng mai. Chưa xác định nguyên nhân thương tích hoặc thi hóa. Ma Long chưa có hành động đáng kể mới, không phát sinh chi phí hay tu luyện.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "evening"
+      },
+      "type": "trinh_family_dinner_discussion_on_peers",
+      "event": "Ma Long đáp về thực lực đồng môn: 'Có lẽ cũng ngang và hơn đệ. Ta không ra ngoài thường xuyên nên thực ra cũng ít bạn bè đồng môn.' Huynh trưởng Linh Tố nhận xét hắn chuyên tâm tu luyện; Linh Tố kể thường phải chủ động tới dược viện gặp hắn, tẩu tử trêu chuyện thành gia. Huynh trưởng nói hội võ ngày mai có hậu bối các gia tộc lân cận, nghe nói có người Thanh Thành phái về thăm thân; thông tin chưa kiểm chứng. Cuối bữa, bé gái xin Linh Tố đưa đi xem hội võ; nàng đồng ý sẽ dẫn cháu đi nếu gia đình cho phép. Chưa quyết định lịch tham dự của Ma Long.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
