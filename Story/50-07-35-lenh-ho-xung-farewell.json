@@ -1,0 +1,16 @@
+{
+  "date": {
+    "year": 50,
+    "month": 7,
+    "day": 35,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/50-07-35-lenh-ho-xung-perception.json",
+    "sha": "cc7c26ec18c98919314621ee492a0f8a46fc39b8"
+  },
+  "player_dialogue": "Sư huynh, đừng nghĩ về nó nữa.",
+  "npc_response": "Lệnh Hồ Xung chấp nhận dừng bàn chuyện, nói sẽ cẩn trọng hơn, chuyển chủ đề sang chuyện lịch luyện rồi cáo biệt khi trời tối. Không xác nhận Ma Long uống rượu hay tiết lộ ngọc bội.",
+  "status": "conversation_completed",
+  "no_quantitative_change": true
+}
