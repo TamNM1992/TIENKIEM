@@ -3,7 +3,7 @@
   "date": {
     "year": 49,
     "month": 8,
-    "day": 18,
+    "day": 28,
     "phase": "afternoon"
   },
   "characters": {
@@ -8512,7 +8512,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Tại Dược đường, cuộc gặp Tần Phong đã kết thúc.",
+      "current_activity": "Tạm dừng lịch tu luyện khi Tần Phong trở lại Dược đường.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -67661,7 +67661,18 @@
           "repayment_required": false
         }
       ],
-      "confirmed_low_spirit_stone_gift_increment": 100
+      "confirmed_low_spirit_stone_gift_increment": 100,
+      "family_relocation": {
+        "status": "relocated to Vinh An according to own report",
+        "reported_date": {
+          "year": 49,
+          "month": 8,
+          "day": 28,
+          "phase": "afternoon"
+        },
+        "housing": "rented small house away from center",
+        "actual_expenditure": null
+      }
     },
     "lam_uyen_nhi": {
       "name": "Lâm Uyển Nhi",
@@ -79010,11 +79021,11 @@
           "phase": "afternoon"
         },
         "activity": "Tần Phong đến Dược đường trao đổi về gia đình",
-        "duration_hours": 0.1,
+        "duration_hours": 0.15,
         "status": "completed",
         "no_double_count": true,
         "displaced_activity": "grade2_alchemy",
-        "duration_provenance": "Ước lượng 6 phút cho cuộc trao đổi; khấu trừ vào luyện đan khi quyết toán.",
+        "duration_provenance": "Ước lượng tổng cộng 9 phút, gồm lời khuyên và trao 100 linh thạch; thay thế 6 phút trước, không cộng trùng.",
         "settled": false
       }
     },
@@ -79047,6 +79058,83 @@
         "after": 23721.783
       },
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 18,
+        "phase": "afternoon"
+      },
+      "type": "resume_cultivation",
+      "event": "Ma Long tiếp tục lịch trình tu luyện đã xác nhận sau cuộc gặp Tần Phong.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 19,
+        "phase": "morning"
+      },
+      "type": "tan_phong_departure_to_find_family",
+      "event": "Tần Phong được phép xuống núi, theo đoàn thương nhân rời Vĩnh An tìm gia đình.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 28,
+        "phase": "morning"
+      },
+      "type": "vinh_an_refugee_admission_policy",
+      "event": "Trong khoảng 19–28/08, phủ chủ thành Vĩnh An ban hành quy định tạm thời: ưu tiên nhập thành cho người tị nạn có thân nhân bảo lãnh, bắt buộc kiểm tra thi hóa; những người còn lại được bố trí khu tạm cư ngoài tường thành. Giá thuê nhà tăng mạnh, chưa định lượng. Ngày ban hành chính xác chưa xác định.",
+      "status": "public_information"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "type": "tan_phong_family_relocation_report",
+      "event": "Ma Long tiếp tục lịch trình đến hết ngày 27/08. Chiều 28/08, Tần Phong trở lại Hoa Sơn, gặp Ma Long tại Dược đường: 'A Long, người nhà ta đều bình an. Ta đã thuê được một căn nhà nhỏ trong thành, tuy hơi xa trung tâm nhưng cũng đủ sống.' Hắn mỉm cười: 'Nhờ có số linh thạch của đệ mà mọi chuyện thuận lợi hơn nhiều. Phụ mẫu ta muốn mời đệ một bữa cơm để cảm tạ.' Nội dung là lời kể trực tiếp của Tần Phong; chưa xác định chi phí hoặc ngày hẹn. Ma Long chưa nhận lời.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 8,
+          "day": 1
+        },
+        "through": {
+          "year": 49,
+          "month": 8,
+          "day": 27
+        },
+        "completed_days": 27,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 7,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 8,
+          "day": 28,
+          "phase": "afternoon"
+        },
+        "activity": "Tần Phong báo tin gia đình đã ổn định và chuyển lời mời ăn cơm",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
+      }
     }
   ],
   "reconstruction": {
@@ -79692,13 +79780,38 @@
         "month": 8,
         "day": 19
       },
-      "status": "intends to apply for permission; family location, admission and travel outcome unconfirmed",
+      "status": "family relocated to Vinh An; safe and rented housing according to Tan Phong",
       "player_commitment": false,
       "player_gift": {
         "item": "low_spirit_stone",
         "quantity": 100,
         "received": true,
         "repayment_required": false
+      },
+      "departure_date": {
+        "year": 49,
+        "month": 8,
+        "day": 19
+      },
+      "return_date": {
+        "year": 49,
+        "month": 8,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "family_relocation_report": {
+        "date": {
+          "year": 49,
+          "month": 8,
+          "day": 28,
+          "phase": "afternoon"
+        },
+        "source": "tan_phong",
+        "family_safe": true,
+        "rented_house": "small house away from city center",
+        "gift_assisted": true,
+        "actual_expenditure": null,
+        "verified_by_ma_long": false
       }
     }
   ],
@@ -79859,6 +79972,19 @@
         "displaced_activity": "grade2_alchemy",
         "duration_provenance": "Ước lượng tổng cộng 9 phút, gồm lời khuyên và trao 100 linh thạch; thay thế 6 phút trước, không cộng trùng.",
         "settled": false
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 8,
+          "day": 28,
+          "phase": "afternoon"
+        },
+        "activity": "Tần Phong báo tin gia đình đã ổn định và chuyển lời mời ăn cơm",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
       }
     ]
   }
