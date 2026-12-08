@@ -8512,7 +8512,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Tạm dừng lịch tu luyện khi Tần Phong trở lại Dược đường.",
+      "current_activity": "Tại Dược đường, cuộc gặp Tần Phong đã kết thúc.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -67671,7 +67671,17 @@
           "phase": "afternoon"
         },
         "housing": "rented small house away from center",
-        "actual_expenditure": null
+        "actual_expenditure": null,
+        "younger_sister": {
+          "reported_by": "tan_phong",
+          "status": "seeking employment in Vinh An",
+          "reported_date": {
+            "year": 49,
+            "month": 8,
+            "day": 28,
+            "phase": "afternoon"
+          }
+        }
       }
     },
     "lam_uyen_nhi": {
@@ -79101,7 +79111,7 @@
       },
       "type": "tan_phong_family_relocation_report",
       "event": "Ma Long tiếp tục lịch trình đến hết ngày 27/08. Chiều 28/08, Tần Phong trở lại Hoa Sơn, gặp Ma Long tại Dược đường: 'A Long, người nhà ta đều bình an. Ta đã thuê được một căn nhà nhỏ trong thành, tuy hơi xa trung tâm nhưng cũng đủ sống.' Hắn mỉm cười: 'Nhờ có số linh thạch của đệ mà mọi chuyện thuận lợi hơn nhiều. Phụ mẫu ta muốn mời đệ một bữa cơm để cảm tạ.' Nội dung là lời kể trực tiếp của Tần Phong; chưa xác định chi phí hoặc ngày hẹn. Ma Long chưa nhận lời.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "routine_progress": {
         "from": {
           "year": 49,
@@ -79130,11 +79140,24 @@
           "phase": "afternoon"
         },
         "activity": "Tần Phong báo tin gia đình đã ổn định và chuyển lời mời ăn cơm",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho toàn bộ cuộc trao đổi; trừ vào luyện đan khi quyết toán.",
+        "settled": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "type": "tan_phong_meal_invitation_deferred",
+      "event": "Ma Long nói: 'Cứ để mọi người ổn định, rồi ta đến gặp sau.' Tần Phong đáp: 'Được, phụ mẫu ta cũng còn nhiều việc phải thu xếp. Tiểu muội ta đang tìm việc trong thành, không biết có nơi nào chịu nhận người mới đến hay không.' Hắn nói: 'Khi nào mọi chuyện ổn thỏa, ta sẽ báo đệ.' Hắn mỉm cười, ôm quyền cáo từ rồi trở về nơi ở. Chưa ấn định ngày gặp, Ma Long không cam kết tìm việc cho tiểu muội.",
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -79812,6 +79835,15 @@
         "gift_assisted": true,
         "actual_expenditure": null,
         "verified_by_ma_long": false
+      },
+      "meal_invitation": {
+        "status": "deferred until family settles; no fixed date",
+        "response_date": {
+          "year": 49,
+          "month": 8,
+          "day": 28,
+          "phase": "afternoon"
+        }
       }
     }
   ],
@@ -79981,10 +80013,12 @@
           "phase": "afternoon"
         },
         "activity": "Tần Phong báo tin gia đình đã ổn định và chuyển lời mời ăn cơm",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho toàn bộ cuộc trao đổi; trừ vào luyện đan khi quyết toán.",
+        "settled": false
       }
     ]
   }
