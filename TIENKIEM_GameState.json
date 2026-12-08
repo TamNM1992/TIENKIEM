@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 10,
-    "day": 10,
-    "phase": "late_afternoon"
+    "day": 11,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8525,8 +8525,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trình gia, chính sảnh",
-      "current_activity": "Trao đổi việc cung ứng Tẩy Tủy Đan với Trình gia chủ",
+      "location": "Nghị sự đường, phủ trấn thủ của trấn nơi Trình gia cư trú",
+      "current_activity": "Theo Trình gia chủ dự nghe cuộc họp tình hình thi nhân phía bắc",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -85292,6 +85292,46 @@
         "resale_risk": "Bách Thảo Các"
       },
       "status": "confirmed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "north_thi_nhan_emergency_summons",
+      "event": "Sau khi thống nhất mối Tẩy Tủy Đan, gia nhân báo phủ trấn thủ triệu tập các gia tộc vào sáng hôm sau về tình hình thi nhân phía bắc; Trình gia chủ nhận thiếp mời. Khôi phục chi tiết đã kể ở lượt trước nhưng chưa ghi GameState.",
+      "meeting_date": {
+        "year": 49,
+        "month": 10,
+        "day": 11,
+        "phase": "morning"
+      },
+      "status": "confirmed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 11,
+        "phase": "morning"
+      },
+      "type": "north_thi_nhan_security_briefing",
+      "event": "Ma Long muốn đi theo nghe tình hình. Trình gia chủ đồng ý cho Ma Long và Trình Linh Tố theo dự với tư cách khách của Trình gia, không đại diện Hoa Sơn, chỉ nghe. Sáng 11/10 họ tới phủ trấn thủ. Trấn thủ báo theo tin trinh sát: hai trạm cảnh giới phía bắc mất liên lạc trong hai ngày gần đây; một đội tuần tra 12 người chỉ có 4 trở về, những người này kể đã thấy nhiều thi nhân tụ tập và di chuyển cùng hướng về vùng đường vận tải phía bắc; chưa xác nhận số lượng, cấp bậc hoặc nguyên nhân. Cửa bắc vẫn an toàn, phủ tạm dừng đoàn vận tải dân sự trên tuyến bắc, đề nghị các gia tộc hỗ trợ lực lượng cảnh giới; chưa trưng binh hoặc cưỡng chế. Một gia tộc phản đối đưa người đi nếu không có thông tin rõ hơn. Trấn thủ hỏi các gia tộc có thể cung ứng bao nhiêu nhân lực, Trình gia chủ yêu cầu làm rõ nhiệm vụ và rủi ro trước khi cam kết. Ma Long chưa phát biểu hay nhận nhiệm vụ.",
+      "known_reports": {
+        "outposts_lost_contact": 2,
+        "patrol_size": 12,
+        "patrol_returned": 4,
+        "missing_status": "unknown",
+        "thi_nhan_numbers": null,
+        "thi_nhan_realm": null,
+        "north_gate": "safe as reported",
+        "north_civilian_transport": "temporarily suspended"
+      },
+      "player_role": "observer accompanying Trinh family",
+      "status": "awaiting_player",
+      "time_accounting": "Advance overnight to explicitly anticipated meeting; no routine training credited during visit, exact durations not established; no stat or resource changes."
     }
   ],
   "reconstruction": {
