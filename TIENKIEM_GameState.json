@@ -64003,13 +64003,10 @@
     "monthly_pay_day": 35,
     "monthly_pay_automatic": true,
     "mandatory_immediate_persistence": {
-      "scope": "all game state and rule changes",
-      "read_latest_before_change": true,
-      "python_calculation": true,
-      "atomic_write": true,
-      "verify_readback": true,
-      "stop_on_failure": true,
-      "no_exceptions": true
+      "required": true,
+      "no_exceptions": true,
+      "scope": "all confirmed data, formulas, rules, narrative and state changes",
+      "workflow": "fetch latest, apply, commit immediately, verify readback; stop on failure; never wait for player reminder"
     },
     "progression_mode": "Continuous until meaningful external event; automatic minor and major breakthroughs at full linh; no automatic consumables",
     "truc_co_daily_rest_hours": 1,
