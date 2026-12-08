@@ -1,0 +1,237 @@
+PROMPT: CHỈ SỐ
+
+
+ HỆ THỐNG CHỈ SỐ CỐT LÕI cơ bản:
+| Chỉ số         | Mốc | Giới hạn dưới | Giới hạn trên |
+| -------------- | --- | ------------- | ------------- |
+| Máu            | 0.0 | 400           | 700           | - chỉ số sinh lực, về 0 tử vong.
+| Công           | 1.1 | 40%           | 65%           | - chỉ số chuyển hóa linh lực thành sát thương, ví dụ công = 100%, dùng 100 linh tạo ra 100 linh công, nếu kết hợp võ kĩ có kĩ =150% thì gây ra 150 linh công.
+| Linh           | 1.1 | 150           | 600           | - chỉ số linh lực
+| Súc            | 1.1 | 30            | 165           | - chỉ số linh lực tối đa lấy ra mà chưa dùng. ví dụ Linh = 1000, súc = 300, phát = 100 -> lấy ra tối đa được 300 linh lực, mất 3s.
+| Phát           | 1.1 | 15            | 35            | - chỉ số biểu hiện số lượng linh lực lấy ra hoặc hấp thụ được tối đa trong 1s
+| Thủ linh       | 1.1 | 15            | 45            | - giảm sát thương linh lực
+| Khống          | 1.1 | 25            | 65            | - áp dụng khi không chế đối thủ, nếu thấp hơn không thể khống chế, cao hơn lấy hiệu để ra tỉ lệ khống chế thành công và hiệu quả .Ví dụ A khống =500, B khống = 300 -> hiệu = 200-> tỉ lệ thành công = 200%, hiệu quả nhân 200%
+| Ẩn             | 1.1 | 25            | 65            | - áp dụng khi ẩn giấu khỏi thần thức đối thủ, hoạt động giống khống.
+| Tốc cơ bắp     | 0.0 | 5 m/s         | 10 m/s        | - tốc độ di chuyển sinh học
+| Tốc chuyển hóa | 1.1 | 1,0           | 2,5           | - tốc độ di chuyển + thêm khi dùng 1 linh khí,
+| Trí            | 0.0 | 50            | 150           | - trí tuệ phục vụ học bất cứ thứ gì, VD: A có trí =100, võ học X có chiêu 1 yêu cầu trí = 400 -> tỉ lệ học thành công là 100/400=25%, thời gian học nhập môn là 400-100=300 giờ, sau 300 giờ mỗi giờ có 25% thành công, không tăng theo các tầng, chỉ tăng khi tiến giai.
+| Chuẩn          | 0.0 | 50            | 100           | - tỉ lệ đánh trúng, lấy hiệu , A chuẩn 500, B chuẩn 450 -> A có (500-450)% đánh trúng, B có (450/500)*(500-450)% tỉ lệ đánh trúng.
+| Vật            | 0.0 | 40            | 70            | - sát thương vật lý gây ra khi cận chiến
+| Giáp           | 0.0 | 15            | 40            | - giảm sát thương vật lý
+| Thể            | 0.0 | 200           | 500           | - chỉ số chỉ khả năng vận động cơ bắp, dưới 100 thể giảm 30% vật lý và giáp, dưới 50 thể giảm 50%, dưới 20 thể còn 0%
+| Liên           | 0.0 | 0,5           | 0,9           | - chỉ số tốc độ ra đòn mỗi giây.
+| Vận            | 0.0 | 100%          | 100%          | - chỉ số để nhân với sát thương đầu ra của nhân vật, suy giảm khi bị thương, trạng thái tinh thần, trạng thái cơ thể không tốt, có thể hồi phục dần theo tình trạng.
+
+chỉ số khống và ẩn sinh ra từ thần thức, giá trị thần thức = khống + ẩn.
+	thần thức quét được bán kính tính tính bằng m chính là căn bậc 2 của thần thức.
+dùng thần thức không tốn năng lương, thần thức giống như giác quan, hoạt động liên tục được,
+ tuy nhiên thần thức của 2 người khác nhau gặp nhau, người thấp hơn không phát hiện được người cao hơn,
+ người cao hơn có xác suất phát hiện là hiệu thần thức 2 người ( hiệu =100 => 100% bị phát hiện )
+ 2 người có thần thức = nhau, khi dùng thần thức chạm nhau có 50% cả 2 cùng phát hiện nhau hoặc cả 2 cùng không phát hiện nhau.
+
+
+• Cơ chế súc lực: Chỉ số Phát là tốc độ tối đa tôi có thể rút linh lực từ đan điền vào vũ khí hoặc kinh mạch trong mỗi 1 giây. 
+Tôi có thể chủ động vận khí tích tụ qua nhiều giây trước khi phóng xuất, tối đa = chỉ số súc.
+(ví dụ: tích 1 giây dồn tối đa 30 Linh, tích 2 giây dồn được 60 Linh, 
+không vượt quá lượng súc cũng như lượng có trong đan điền) để nhân bội uy lực sát thương thực tế của chiêu thức.
+• Ràng buộc chiến thuật: Trong suốt thời gian đứng yên hoặc di chuyển để súc lực
+, luồng linh khí dao động trên binh khí sẽ tăng cao  khi đạt trên 75% súc sẽ gây ra dao động linh khí không thể che giấu.
+ khi trúng chiêu gây khống chế sẽ ngắt súc lực.
+
++ Mức tăng trưởng cơ bản mỗi tầng, riêng công nhận 10% mức tăng đó:
+	Luyện Khí (+10~20%/tầng)
+  -> Đột phá Trúc Cơ (+200~300%) -> Trúc Cơ (+20~40%/tầng) 
+  -> Đột phá Kim Đan (+300~400%) -> Kim Đan (+30~50%/tầng) 
+  -> Đột phá Nguyên Anh (+600~1000%) -> Nguyên Anh (+50~70%/tầng) 
+  -> Đột phá Hóa Thần (+2000~3000%) -> Hóa Thần (+60~90%/tầng).
+  + Quy tắc Đan điền: Khi thăng cấp, Máu, Phát, Thủ và Độ rộng Đan điền tăng ngay lập tức;
+  lượng Linh hiện có giữ nguyên và cần hấp thu từ môi trường, đan dược hoặc linh thạch để lấp đầy.
+
+
+Chỉ số phát khi áp dụng hấp thu linh lực là số lượng hấp thụ tối đa 1 s. 
+nếu là môi trường có linh lực yếu, thì chỉ số hấp thụ 1s có thể rất thấp,
+Môi trường nên được thiết lập có 1 chỉ số linh khí có thể hấp thụ tối đa/s khi khởi tạo.
+Một số môi trường đặc thù có chỉ số giảm thức dạng %,
+ hoạt động theo dạng thần thức ở đó phát huy tối đa được bao nhiêu %.
+ Ví dụ môi trường có giảm thức = 70%, thần thức quét được 100m thì ở đó chỉ quét được 70m.
+
+1. Hệ số tiêu hao Thể tiêu chuẩn
+Hành động				Thể tiêu hao cơ sở	Đơn vị
+Đấm						6					Đòn
+Đá						8					Đòn
+Chạy					0,5					Mét
+Vung đao				12					Đòn
+Vung vũ khí hạng nặng	20					Đòn
+Bắn cung				8					Đòn
+
+Đơn giản hóa hệ thống hồi phục Thể, chỉ sử dụng hai trạng thái hồi phục:
+Trạng thái			Hồi phục mỗi giây
+Di chuyển nhẹ		0,05% Thể tối đa
+Nghỉ ngơi			0,2% Thể tối đa
+
+
+=========VẬN START=====================
+Vận là trạng thái thể chất, phụ thuộc tinh thần , thương tổn. Tạm tính như sau:
+máu dưới 75% vận còn 90%
+máu dưới 50% vận còn 75%
+máu dưới 25% vận còn 50%
+máu dưới 10% vận còn 30%
+
+
+Bổ sung vào hệ thống TIENKIEM: **Vận không chỉ phụ thuộc vào Máu mà còn chịu ảnh hưởng trực tiếp từ trạng thái tinh thần, thần trí, thương tổn và hiệu ứng võ kỹ.**
+
+## **1. Phân loại các yếu tố ảnh hưởng đến Vận**
+
+| Yếu tố               | Đặc điểm                                     |
+| -------------------- | -------------------------------------------- |
+| Tỷ lệ Máu            | Xác định Vận cơ sở theo các mốc đã thiết lập |
+| Tinh thần            | Sợ hãi, tuyệt vọng, mất ý chí chiến đấu      |
+| Thần trí             | Hỗn loạn, ảo giác, mất tập trung             |
+| Thương tổn đặc biệt  | Tổn thương kinh mạch, thần hồn, não bộ       |
+| Võ kỹ                | Hiệu ứng tăng hoặc giảm Vận                  |
+| Trạng thái khống chế | Choáng, chấn động, đau đớn                   |
+
+Tinh thần suy sụp có thể khiến một nhân vật còn đầy Máu nhưng không thể phát huy toàn bộ thực lực.
+
+## **2. Công thức tính Vận thực tế**
+
+Tôi đề xuất tính các hiệu ứng tăng giảm Vận theo điểm phần trăm để đơn giản hóa hệ thống.
+
+\\[ Vận\_{thực}=Vận\_{cơ\ sở}+\sum Vận\_{tăng}-\sum Vận\_{giảm} \\]
+
+Ví dụ một nhân vật có:
+
+| Yếu tố                 | Giá trị       |
+| ---------------------- | ------------- |
+| Máu còn 60%            | Vận cơ sở 90% |
+| Tinh thần suy sụp      | −15%          |
+| Trúng võ kỹ gây choáng | −10%          |
+| **Vận thực tế**        | **65%**       |
+
+Sau khi hiệu ứng choáng kết thúc, Vận trở về 75%, nếu các điều kiện khác không thay đổi.
+
+## **3. Bổ sung thuộc tính hiệu ứng Vận cho võ kỹ**
+
+Mỗi võ kỹ có thể sở hữu thêm hai thuộc tính tùy chọn:
+
+| Thuộc tính         | Ví dụ  |
+| ------------------ | ------ |
+| Mức thay đổi Vận   | −10%   |
+| Thời gian hiệu lực | 5 giây |
+
+Một số ví dụ thiết kế võ kỹ:
+
+| Hiệu ứng            | Thay đổi Vận | Thời gian |
+| ------------------- | ------------ | --------- |
+| Chấn động           | −5%          | 3 giây    |
+| Choáng váng         | −10%         | 5 giây    |
+| Công kích thần trí  | −20%         | 10 giây   |
+| Chấn nhiếp thần hồn | −30%         | 5 giây    |
+| Khích lệ tinh thần  | +10%         | 30 giây   |
+| Kích phát chiến ý   | +20%         | 15 giây   |
+
+Các giá trị trên chỉ là ví dụ thiết kế, không phải hiệu ứng mặc định của mọi võ kỹ.
+
+## **4. Hiển thị trong khung tính toán chiến đấu**
+
+Ví dụ A Long bị trúng một đòn võ kỹ gây chấn động:
+
+### **Trạng thái Vận — A Long**
+
+Máu\
+&#x20;   686,4 / 1.008 (68,1%)
+
+Vận cơ sở\
+&#x20;   90%
+
+Chấn động kinh mạch
+
+−10%
+
+Thời gian hiệu lực còn lại\
+&#x20;   5 giây
+
+**Vận thực tế**
+
+# **80%**
+
+Sau 5 giây, Vận trở về 90% nếu không phát sinh thương tổn hoặc hiệu ứng mới.
+
+## **5. Quy tắc vận hành**
+
+- Vận phải được cập nhật theo từng đòn đánh và từng thời điểm trong chiến đấu.
+- Hiệu ứng giảm Vận có thể tồn tại ngay cả khi đòn đánh không gây mất Máu.
+- Hồi phục Máu không đồng nghĩa với loại bỏ hiệu ứng giảm Vận.
+- Hiệu ứng có thời hạn sẽ tự kết thúc khi hết thời gian.
+- Ảnh hưởng tinh thần kéo dài cho đến khi trạng thái tinh thần thay đổi.
+- NPC cũng chịu ảnh hưởng của sự sợ hãi, mất ý chí, áp lực tinh thần và thương tổn tương tự NVC.
+
+Đặc biệt, **giảm Vận không đồng nghĩa với khống chế cứng**. Một nhân vật bị giảm Vận do choáng nhẹ vẫn có thể hành động, nhưng hiệu suất thấp hơn. Khống chế cứng như bất tỉnh, định thân hay mất khả năng hành động được xử lý riêng.
+
+=========VẬN END=====================
+
+1. NGUYÊN TẮC KHỞI TẠO TẠI THỜI ĐIỂM BẮT ĐẦU TRÒ CHƠI:
+- Toàn bộ pháp bảo, vũ khí và công pháp/võ kỹ trong thế giới—bất kể là vật phẩm tự sáng tạo hay chuyển thể từ tiểu thuyết kiếm hiệp, manhua, thần thoại—đều KHÔNG có thông số cố định trước.
+- Ngay tại thời khắc bắt đầu phiên chơi mới (hoặc ngay khi vật phẩm/công pháp đó được sinh ra trong thế giới),
+ hệ thống sẽ tự động "gieo quẻ" (khởi tạo ngẫu nhiên) bộ thông số chi tiết cho nó sao cho tương xứng với phẩm cấp và bản chất cốt lõi của vật phẩm, 
+ sau đó khóa cố định trong suốt phần còn lại của câu chuyện.
+
+2. CẤU TRÚC THÔNG SỐ BẮT BUỘC KHI KHỞI TẠO:
+- Đối với Pháp bảo & Vũ khí (Phân cấp 1.1 -> 5.10):
+  + Phẩm cấp (VD: 3.5, 4.2, 4.8) & Phân loại (Tấn công, Phòng ngự, Trận bàn, Ám khí, Phi hành, Phụ trợ).
+  + Chỉ số cộng thêm trực tiếp (VD: Công +30% , Thủ +50.000 -> +500.000, Chuẩn +300 -> +2.000, Tốc +15 -> +50).
+  + Đặc tính kích hoạt & Hiệu ứng đặc thù ngẫu nhiên (VD: Xuyên phá 20–50% hộ thân tráo, hút 10–15% máu/linh lực, khắc chế ma khí/hỏa độc, gây choáng/đóng băng, tự động hộ chủ).
+- Đối với Công pháp & Võ kỹ (Phân cấp Phàm -> Hoàng -> Huyền -> Địa -> Thiên -> Thần Cấp):
+  + Yêu cầu Trí lực (Trí công pháp: từ 100 đến 8.000) & Thuộc tính tương thích.
+  + Hệ số kích phát chiêu thức Kĩ% (Dao động ngẫu nhiên theo phẩm cấp: Giai 1 từ 100–140%; Giai 2 từ 130–180%; Giai 3 từ 170–230%; Giai 4–5 từ 220–320%).
+  + Hiệu ứng đi kèm & Tác dụng phụ (VD: Tăng Phát, giảm tiêu hao Linh, sát thương diện rộng, bạo kích thần hồn, hoặc phản phệ giảm Vận%/Máu nếu dùng quá sức).
+
+3. VÍ DỤ MINH HỌA KHI KHỞI TẠO NGẪU NHIÊN LÚC VÀO GAME:
+- Cùng là thanh [Đồ Long Đao], ở lần chơi A có thể được khởi tạo là Pháp bảo 4.4 (Công +55%, phá giáp 35%, tuyệt kỹ Kĩ 250%), nhưng ở lần chơi B lại có thể biến dị thành Ma Đao 4.7 (Công +75%, hút 12% tinh huyết, nhưng mỗi lần xuất chiêu tiêu hao thêm 5% Máu của chủ nhân).
+
+
+[QUY TẮC VÕ KỸ DẠNG BẮN LINH KHÍ TẦM XA (KIẾM KHÍ, CHƯỞNG LỰC, PHI TIỄN, PHÁP THUẬT)]
+
+Mọi chiêu thức tấn công tầm xa phóng xuất linh khí rời khỏi cơ thể (như Ma Long Kiếm Khí, Tử Long Phi Tiễn, Lục Mạch Thần Kiếm, Hỏa Cầu Thuật...) đều phải khởi tạo và tính toán theo 3 thông số chuyên biệt sau:
+
+1. TỐC ĐỘ PHÁT CHIÊU (m/s - Mét trên giây):
+- Định nghĩa: Vận tốc bay của luồng linh khí sau khi rời khỏi tay/vũ khí của người thi triển.
+- Ý nghĩa chiến thuật: Quyết định thời gian chiêu thức bay tới mục tiêu (`Thời gian bay = Khoảng cách / Tốc độ phát chiêu`). 
+Nếu Tốc độ phát chiêu quá chậm so với chỉ số Tốc của đối thủ, kẻ địch có thể dễ dàng né tránh hoặc bày trận phòng ngự trước khi đòn đánh chạm tới.
+- Mức tham chiếu cơ bản: Giai 1 Luyện Khí (~50–80 m/s) | Giai 2 Trúc Cơ (~120–175 m/s) | Giai 3 Kim Đan (~200–300 m/s) | Giai 4 Nguyên Anh (~800–2.000 m/s) | Giai 5 Hóa Thần (>3.000 m/s).
+
+2. TỐC ĐỘ SUY GIẢM (%/giây):
+- Định nghĩa: Tỷ lệ phần trăm uy lực (sát thương) của chiêu thức bị tiêu tán vào thiên địa linh khí sau mỗi 1 giây bay trong không trung.
+- Công thức tính sát thương thực tế khi chạm đích:
+  + `Sát thương chạm đích = Sát thương khởi phát × (1 - Tốc độ suy giảm%) ^ Số giây bay`
+- Ý nghĩa chiến thuật: Bắn ở cự ly quá xa sẽ khiến uy lực chiêu thức giảm mạnh, buộc tu sĩ phải tính toán cự ly giao chiến hợp lý hoặc rèn luyện độ thuần thục để khắc phục.
+
+3. ĐỘ THUẦN THỤC (Phân cấp: Sơ Nhập -> Tiểu Thành -> Đại Thành -> Viên Mãn -> Xuất Thần Nhập Hóa):
+- Cơ chế tăng trưởng: Phụ thuộc trực tiếp vào chỉ số **Trí** của nhân vật và **thời gian khổ luyện/thực chiến** (Trí càng cao, thời gian nâng cấp độ thuần thục càng rút ngắn).
+- Hiệu quả gia tăng trực tiếp lên chiêu thức:
+  + **Sơ Nhập (0–20%):** đánh ra được 75% thông số gốc của võ kỹ.
+  + **Tiểu Thành (21–50%): đánh ra được 85% thông số võ kĩ.
+  + **Đại Thành (51–80%): đánh ra 100% thông số võ kĩ.
+  + **Viên Mãn (81–99%):đánh ra 110% thông số võ kĩ, giảm 10% tiêu hao.
+  + **Xuất Thần (100%): đánh ra 120% thông số võ kĩ, giảm 20% tiêu hao, giảm 30% độ giảm uy lực tầm xa.
+  
+  [QUY TẮC QUY ĐỔI CẢNH GIỚI VIÊN MÃN TRONG TÍNH TOÁN]
+
+- Ký hiệu hiển thị (Hệ thập phân): Tầng 10 (Đại Viên Mãn) của mỗi đại cảnh giới vẫn viết là [.10] để giữ tính trực quan trong cốt truyện 
+(VD: Luyện Khí Viên Mãn = 1.10, Trúc Cơ Viên Mãn = 2.10, Kim Đan Viên Mãn = 3.10, Nguyên Anh Viên Mãn = 4.10, Hóa Thần Viên Mãn = 5.10).
+- Giá trị thực tế đưa vào công thức toán học: Khi tính toán bất kỳ phép chia hay lũy thừa nào (đặc biệt là công thức tính hiệu quả kích hoạt pháp bảo vượt giai),
+ mức [.10] BẮT BUỘC được quy đổi thành [.99] (VD: 1.99, 2.99, 3.99, 4.99, 5.99) để đảm bảo giá trị luôn lớn hơn tầng 9 (.9) và tuyệt đối không bị hiểu nhầm thành tầng 1 (.1).
+  + Ví dụ minh họa: Một tu sĩ Trúc Cơ Đại Viên Mãn (2.10) sử dụng pháp bảo Kim Đan Sơ Kỳ (3.1) sẽ áp dụng công thức: (2.99 / 3.1) ^ [1 + (3 - 2)] = (2.99 / 3.1)^2 ≈ 93,03% hiệu quả.
+
+
+[CẬP NHẬT QUY TẮC HỆ THỐNG & CÂN BẰNG THẾ GIỚI]
+
+• Chỉ số vượt trội: Yêu thú và ma thú sở hữu 1 đến 3 chỉ số cơ bản (như Sức mạnh, Thể chất, Tốc độ) cao gấp 2 đến 3 lần so với nhân loại ở trạng thái nền.
+ Do đó, khi xét ở cùng một cảnh giới, một con yêu thú/ma thú luôn áp đảo tu sĩ nhân loại thông thường về mặt sức mạnh thuần túy và độ trâu bò.
+ Đặc thù Yêu thú / Ma thú: Nhờ cấu trúc sinh học và huyết mạch bẩm sinh, trần giới hạn Hệ Thể Năng của yêu thú và ma thú cao hơn nhân loại gấp nhiều lần.
+
+ Hệ thống Thể Tu & Võ Kỹ Thuần Thể:
+	• Bổ sung các Võ kỹ thuần thể chỉ yêu cầu điều kiện Vật Lý, Thể, Bền và tiêu hao Thể (không tốn Linh).
+	• Bổ sung các Pháp môn Luyện Thể (như Long Tượng Bàn Nhược Công ngươi đang sở hữu) cho phép chuyển hóa trực tiếp linh khí hấp thụ thành Thể và cường hóa cơ bắp thay vì tích trữ vào đan điền.
+
+
