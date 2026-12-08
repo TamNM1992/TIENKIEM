@@ -68,7 +68,7 @@
         "loi_anh_bo": 43.320701388889006
       },
       "inventory": {
-        "low_spirit_stone": 23821.783,
+        "low_spirit_stone": 23721.783,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -67645,7 +67645,23 @@
       "luck_multiplier": 0.31,
       "age": 26,
       "birth_year": 23,
-      "age_as_of_year": 49
+      "age_as_of_year": 49,
+      "received_gifts": [
+        {
+          "date": {
+            "year": 49,
+            "month": 8,
+            "day": 18,
+            "phase": "afternoon"
+          },
+          "from": "ma_long",
+          "item": "low_spirit_stone",
+          "quantity": 100,
+          "purpose": "family housing and relocation",
+          "repayment_required": false
+        }
+      ],
+      "confirmed_low_spirit_stone_gift_increment": 100
     },
     "lam_uyen_nhi": {
       "name": "Lâm Uyển Nhi",
@@ -79012,6 +79028,25 @@
       "type": "tan_phong_family_advice",
       "event": "Ma Long nói: 'Ngươi hãy đón họ về thành này. Ít nhất cũng gần nhau và an toàn hơn một chút.' Tần Phong gật đầu: 'Ta cũng có ý đó. Tiền tích góp những năm qua đủ để thuê một căn nhà cho họ trong thành. Chỉ sợ lúc này giấy phép nhập thành không dễ xin như trước.' Hắn nói: 'Ngày mai ta sẽ đến Chấp Pháp đường xin phép xuống núi. Nếu thuận lợi, ta muốn đón họ về trước khi đường sá bị phong tỏa.' Hắn cáo từ: 'Đệ cứ tu luyện đi. Ta còn phải thu xếp một số việc.' Ma Long không nhận nhiệm vụ hay cam kết tài chính.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 18,
+        "phase": "afternoon"
+      },
+      "type": "tan_phong_family_gift",
+      "event": "Trước khi Tần Phong rời đi, Ma Long trao 100 linh thạch hạ phẩm: 'Cầm lấy mà lo chỗ ở cho gia đình, dùng linh thạch dễ nói chuyện với quan phủ chủ thành hơn.' Tần Phong nhận: 'A Long, ân tình này ta ghi nhớ. Hiện giờ ta cũng không khách sáo với đệ nữa.' Hắn ôm quyền: 'Đợi gia đình ổn định, ta sẽ đưa họ đến gặp đệ.' Đây là quà tặng, không phải khoản vay; chưa xác nhận chi tiêu hoặc kết quả di chuyển.",
+      "transfer": {
+        "from": "ma_long",
+        "to": "tan_phong",
+        "item": "low_spirit_stone",
+        "quantity": 100,
+        "before": 23821.783,
+        "after": 23721.783
+      },
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -79658,7 +79693,13 @@
         "day": 19
       },
       "status": "intends to apply for permission; family location, admission and travel outcome unconfirmed",
-      "player_commitment": false
+      "player_commitment": false,
+      "player_gift": {
+        "item": "low_spirit_stone",
+        "quantity": 100,
+        "received": true,
+        "repayment_required": false
+      }
     }
   ],
   "age_tracking": {
@@ -79812,11 +79853,11 @@
           "phase": "afternoon"
         },
         "activity": "Tần Phong đến Dược đường trao đổi về gia đình",
-        "duration_hours": 0.1,
+        "duration_hours": 0.15,
         "status": "completed",
         "no_double_count": true,
         "displaced_activity": "grade2_alchemy",
-        "duration_provenance": "Ước lượng 6 phút cho cuộc trao đổi; khấu trừ vào luyện đan khi quyết toán.",
+        "duration_provenance": "Ước lượng tổng cộng 9 phút, gồm lời khuyên và trao 100 linh thạch; thay thế 6 phút trước, không cộng trùng.",
         "settled": false
       }
     ]
