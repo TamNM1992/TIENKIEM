@@ -3,7 +3,7 @@
   "date": {
     "year": 49,
     "month": 10,
-    "day": 7,
+    "day": 9,
     "phase": "morning"
   },
   "characters": {
@@ -8522,8 +8522,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Đường xuống núi Hoa Sơn",
-      "current_activity": "Cùng Trình Linh Tố xuống núi đi Trình gia; lịch tu luyện tạm gián đoạn khi di chuyển.",
+      "location": "Trình gia, chính sảnh",
+      "current_activity": "Đến Trình gia cùng Trình Linh Tố; đang gặp phụ thân nàng.",
       "daily_schedule_override": {
         "grade2_alchemy": 0,
         "absorption": 9,
@@ -80540,6 +80540,34 @@
           "recovery_duration": null
         }
       }
+    },
+    "trinh_linh_to_father": {
+      "name": "Phụ thân Trình Linh Tố",
+      "birth_year": -18,
+      "age": 67,
+      "age_as_of_year": 49,
+      "known": {
+        "relationship": "phụ thân Trình Linh Tố",
+        "temperament": "cứng rắn, coi trọng lợi ích gia tộc; chưa xác định chức vụ, tu vi hoặc tên"
+      },
+      "combat_ready": false,
+      "stats": {
+        "hp": null,
+        "linh": null,
+        "suc": null,
+        "phat": null,
+        "cong_percent": null,
+        "thu": null,
+        "khong": null,
+        "an": null,
+        "toc": null,
+        "chuan": null,
+        "vat": null,
+        "giap": null,
+        "the": null,
+        "lien": null,
+        "tri": null
+      }
     }
   },
   "events": [
@@ -83995,6 +84023,40 @@
       "type": "trinh_family_joint_departure",
       "event": "Sáng 07/10 Ma Long cùng Trình Linh Tố xuống núi. Trên đường nàng nói: 'Phụ thân ta tính tình khá cứng rắn. Lần trước ông ấy không vui vì ta từ chối hôn sự. Lần này ta sẽ tự nói rõ với ông ấy.' Hai người đang trên đường, chưa đến Trình gia.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "morning"
+      },
+      "type": "trinh_family_arrival_and_audience",
+      "event": "Ma Long và Trình Linh Tố tiếp tục lên đường về Trình gia. Ngày 07/10 đi qua trạm kiểm soát, gặp đoàn xe hàng phải chờ kiểm tra sau khi một đoạn đường ngoại thành bị phong tỏa vì có dấu hiệu thi nhân; lính gác nói tuyến chính vẫn đi được. Linh Tố nói phụ thân nàng coi trọng quan hệ giữa các gia tộc, không chỉ chuyện hôn sự. Hai người nghỉ dọc đường, tiếp tục hành trình ngày 08/10. Sáng 09/10 tới Trình gia. Người nhà nhận ra Linh Tố, đưa hai người vào chính sảnh. Phụ thân nàng nói: 'Con về rồi đấy à. Vị này là ai?' Linh Tố đáp: 'Đây là Ma Long, sư đệ của con ở Hoa Sơn. Cũng là người con đã nhắc với phụ thân lần trước.' Ông im lặng, bảo người hầu dâng trà, nói: 'Linh Tố, ta đã từ chối không ít lời chất vấn từ bên kia vì chuyện của con. Hôm nay con đưa người về, vậy ta cũng muốn nghe chính miệng hắn nói.' Ông nhìn Ma Long: 'Ma công tử, ngươi và con gái ta quen biết nhau bao lâu rồi?' Chưa có lời đáp của Ma Long; chưa xác định tên, chức vụ, tu vi phụ thân hoặc gia tộc từng nghị thân.",
+      "status": "awaiting_player",
+      "travel": {
+        "from": {
+          "year": 49,
+          "month": 10,
+          "day": 7,
+          "phase": "morning"
+        },
+        "to": {
+          "year": 49,
+          "month": 10,
+          "day": 9,
+          "phase": "morning"
+        },
+        "elapsed_days": 2,
+        "training_schedule": "suspended; no cultivation/skill/body credit for travel without separately confirmed time",
+        "expenses": "unpriced; no deduction, no spending beyond travel intent",
+        "no_double_count": true
+      },
+      "canon_additions": [
+        "Trình gia có chính sảnh tiếp khách; địa danh chưa xác định.",
+        "Ngày 07/10 có trạm kiểm soát và tuyến chính thông hành; tin thi nhân là lời lính gác, chưa xác minh.",
+        "Phụ thân Linh Tố 67 tuổi (NPC generation; birth_year=-18)."
+      ]
     }
   ],
   "reconstruction": {
@@ -84579,7 +84641,7 @@
         "phase": "morning"
       },
       "betrothal_accepted": false,
-      "status": "departed Hoa Son with Ma Long; traveling to Trinh family",
+      "status": "arrived Trinh family; received in main hall; awaiting Ma Long reply",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -84591,11 +84653,11 @@
       "last_contact": {
         "year": 49,
         "month": 10,
-        "day": 7,
+        "day": 9,
         "phase": "morning"
       },
       "followup_condition": "fulfilled; exam passed 49-10-03",
-      "family_identity_disclosed": false,
+      "family_identity_disclosed": true,
       "player_confirmation": {
         "date": {
           "year": 49,
@@ -84619,11 +84681,18 @@
         "phase": "morning"
       },
       "travel_plan": {
-        "status": "in_progress",
+        "status": "completed",
         "destination": "Trình gia",
         "estimated_arrival": "49-10-09",
-        "provenance": "Dựa vào chuyến đi trước ngày 26/05, lịch đến 27/05 và gặp gia đình 28/05; chưa xác định địa danh hoặc tuyến đường cụ thể."
-      }
+        "provenance": "Dựa vào chuyến đi trước ngày 26/05, lịch đến 27/05 và gặp gia đình 28/05; chưa xác định địa danh hoặc tuyến đường cụ thể.",
+        "actual_arrival": {
+          "year": 49,
+          "month": 10,
+          "day": 9,
+          "phase": "morning"
+        }
+      },
+      "visit_disclosure": "Trình Linh Tố giới thiệu Ma Long là sư đệ ở Hoa Sơn và là người nàng từng nhắc tới, trước mặt phụ thân."
     },
     {
       "type": "uyen_nhi_merchant_departure",
@@ -85255,6 +85324,29 @@
             "rest": 2.99
           }
         }
+      },
+      {
+        "type": "travel_segment",
+        "from": {
+          "year": 49,
+          "month": 10,
+          "day": 7,
+          "phase": "morning"
+        },
+        "to": {
+          "year": 49,
+          "month": 10,
+          "day": 9,
+          "phase": "morning"
+        },
+        "elapsed_days": 2,
+        "training_hours": {
+          "absorption": 0,
+          "martial_study": 0,
+          "body": 0
+        },
+        "status": "elapsed; exclude routine training on 07–08/10",
+        "no_double_count": true
       }
     ]
   }
