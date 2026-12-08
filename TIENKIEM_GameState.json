@@ -61887,6 +61887,17 @@
       "type": "social_outing",
       "event": "Ma Long nói: Vậy thì tỷ đừng đi đâu nữa, ở lại với ta rồi cùng chờ ngày kết đan. Linh Tố ngừng đũa, hỏi đệ muốn nàng ở lại Hoa Sơn hay ở bên đệ; nàng chưa hứa hẹn.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "social_outing",
+      "event": "Ma Long nói: Ta muốn tỷ ở lại bên cạnh ta. Linh Tố đỏ mặt, im lặng một lát rồi thừa nhận nàng cũng muốn ở bên đệ, nhưng không hứa trước một trăm năm; nàng đưa tay nắm tay Ma Long trên bàn.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
