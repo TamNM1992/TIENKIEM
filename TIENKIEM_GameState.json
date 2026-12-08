@@ -84033,7 +84033,7 @@
       },
       "type": "trinh_family_arrival_and_audience",
       "event": "Ma Long và Trình Linh Tố tiếp tục lên đường về Trình gia. Ngày 07/10 đi qua trạm kiểm soát, gặp đoàn xe hàng phải chờ kiểm tra sau khi một đoạn đường ngoại thành bị phong tỏa vì có dấu hiệu thi nhân; lính gác nói tuyến chính vẫn đi được. Linh Tố nói phụ thân nàng coi trọng quan hệ giữa các gia tộc, không chỉ chuyện hôn sự. Hai người nghỉ dọc đường, tiếp tục hành trình ngày 08/10. Sáng 09/10 tới Trình gia. Người nhà nhận ra Linh Tố, đưa hai người vào chính sảnh. Phụ thân nàng nói: 'Con về rồi đấy à. Vị này là ai?' Linh Tố đáp: 'Đây là Ma Long, sư đệ của con ở Hoa Sơn. Cũng là người con đã nhắc với phụ thân lần trước.' Ông im lặng, bảo người hầu dâng trà, nói: 'Linh Tố, ta đã từ chối không ít lời chất vấn từ bên kia vì chuyện của con. Hôm nay con đưa người về, vậy ta cũng muốn nghe chính miệng hắn nói.' Ông nhìn Ma Long: 'Ma công tử, ngươi và con gái ta quen biết nhau bao lâu rồi?' Chưa có lời đáp của Ma Long; chưa xác định tên, chức vụ, tu vi phụ thân hoặc gia tộc từng nghị thân.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "travel": {
         "from": {
           "year": 49,
@@ -84057,6 +84057,17 @@
         "Ngày 07/10 có trạm kiểm soát và tuyến chính thông hành; tin thi nhân là lời lính gác, chưa xác minh.",
         "Phụ thân Linh Tố 67 tuổi (NPC generation; birth_year=-18)."
       ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "morning"
+      },
+      "type": "trinh_family_audience_relationship_question",
+      "event": "Ma Long đáp: 'Mười hai năm, thưa bá phụ.' Phụ thân Linh Tố ngạc nhiên, hỏi có phải quen từ khi nhập môn. Linh Tố giải thích khi ấy Ma Long còn nhỏ, tình cảm chỉ hình thành sau khi trưởng thành. Ông nói hiểu rằng nàng không nhất thời bốc đồng, nhưng việc chọn đạo lữ ảnh hưởng cả cuộc đời và không thể chỉ dựa vào tình cảm. Linh Tố khẳng định không muốn lấy người khác để đổi lấy quan hệ giữa hai gia tộc. Ông đáp chưa nói buộc nàng phải gả, muốn biết người nàng chọn có dự định gì. Ông hỏi Ma Long: 'Ngươi đến đây hôm nay, là muốn ta đồng ý cho hai đứa kết thành đạo lữ, hay chỉ muốn gặp mặt người nhà của Linh Tố?' Chưa có lời đáp, chưa chấp thuận hay bác bỏ hôn sự.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
@@ -84641,7 +84652,7 @@
         "phase": "morning"
       },
       "betrothal_accepted": false,
-      "status": "arrived Trinh family; received in main hall; awaiting Ma Long reply",
+      "status": "audience ongoing; father asks Ma Long purpose of visit",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -84692,7 +84703,12 @@
           "phase": "morning"
         }
       },
-      "visit_disclosure": "Trình Linh Tố giới thiệu Ma Long là sư đệ ở Hoa Sơn và là người nàng từng nhắc tới, trước mặt phụ thân."
+      "visit_disclosure": "Trình Linh Tố giới thiệu Ma Long là sư đệ ở Hoa Sơn và là người nàng từng nhắc tới, trước mặt phụ thân.",
+      "known_to_father": {
+        "acquaintance_years": 12,
+        "source": "Ma Long",
+        "relationship_formed_after_adulthood": true
+      }
     },
     {
       "type": "uyen_nhi_merchant_departure",
