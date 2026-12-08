@@ -84427,6 +84427,17 @@
       "type": "martial_gathering_frontier_discussion_and_invitation",
       "event": "Ma Long nói: 'Cũng mong là hệ thống phòng thủ có thể ngăn được. Bản thân tiểu đệ chỉ biết luyện đan, chuyện chiến đấu vẫn phải phiền các huynh đệ đây xông pha.' Lý Hạo Nhiên đáp người chiến đấu cần luyện đan sư; trưởng bối Lý gia nhận xét nếu tiền tuyến thất thủ dân thường cũng khó tránh tai họa. Huynh trưởng Linh Tố chuyển lại chủ đề hội võ. Một thiếu nữ Trần gia thắng hai đối thủ, hội võ nghỉ giữa buổi. Cháu gái Linh Tố muốn xem linh thú nhỏ ở quầy hàng, Linh Tố đồng ý dẫn đi xem, không tự ý mua. Hạo Nhiên mời hai người dự buổi tụ họp tu sĩ trẻ của Lý gia chiều nay. Ma Long chưa nhận lời, chưa phát sinh giao dịch hay tiêu hao.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "martial_gathering_pet_stall_and_injured_workers_update",
+      "event": "Linh Tố được cháu gái kéo tới quầy linh thú cạnh khán đài. Chủ quầy rao bạch hồ là Tuyết Vĩ Hồ giá 8 linh thạch, Linh Tố chỉ ra đồng tử không phù hợp, chủ quầy hạ xuống 2; nàng không mua. Hội võ chuẩn bị tiếp tục. Huynh trưởng Linh Tố nhận tin, giao dẫn đội cho người trong tộc rồi rời khán đài. Hộ vệ báo đại công tử nhờ đưa con gái về phủ; trong ba người làm thuê bị thương tại trạm kiểm soát tối qua, hai người không có dấu hiệu thi hóa, một người chưa tỉnh; quan phủ đang tìm y sư có kinh nghiệm, đại công tử đã liên hệ Bách Thảo Các. Lời báo chưa xác minh độc lập. Linh Tố nhờ hộ vệ đưa cháu về, dự định đến hỏi thăm tình trạng người làm thuê; chưa yêu cầu Ma Long tham gia chữa trị. Ma Long chưa nhận lời dự tụ họp Lý gia, không có giao dịch hay tiêu hao.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
