@@ -73,7 +73,7 @@
         "cash_wen": null,
         "disciple_uniform": 1,
         "disciple_token": 1,
-        "cash_wen_confirmed_increment": 75940,
+        "cash_wen_confirmed_increment": 75910,
         "tu_khi_dan": 0,
         "alchemy_token": 1,
         "bo_huyet_dan": 0,
@@ -84171,11 +84171,35 @@
       },
       "type": "trinh_family_town_walk",
       "event": "Ma Long đi dạo quanh Trình phủ rồi ra ngoài trấn. Trong phủ hắn đi qua sân tập nơi hộ vệ luyện thương và kho hàng đang kiểm đếm; ngoài trấn có phố chợ, tiệm rèn, quán ăn, xe vận tải và lính tuần. Ở đầu phố có cáo thị quan phủ yêu cầu người từ tuyến đường bị phong tỏa báo danh, không tự ý đưa người có dấu hiệu thi hóa vào khu dân cư. Một đoàn dân ngoại trấn có trẻ em và người già đứng cạnh xe hàng xin vào trấn; lính tuần giữ họ lại để kiểm tra giấy tờ, không có xung đột với Ma Long. Tại ngã phố gần chợ, một chủ quán nước cãi với hai người thu phí của đội tuần về khoản phí an phòng mới; chủ quán nói đã nộp thuế tháng, người thu phí nói là khoản riêng để tăng cường phòng vệ. Chưa xác định tính hợp pháp của khoản phí. Ma Long đang trên phố chợ, chưa tham gia tranh cãi, chưa mua gì.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "canon_additions": [
         "Trình phủ có sân tập hộ vệ và kho hàng; trấn có phố chợ, tiệm rèn, quán ăn, xe vận tải, lính tuần và cáo thị quan phủ; tên trấn chưa xác định.",
         "Cáo thị yêu cầu báo danh người từ tuyến bị phong tỏa, không đưa người có dấu hiệu thi hóa vào khu dân cư.",
         "Một vụ tranh cãi về khoản phí an phòng trên phố chợ; căn cứ pháp lý chưa biết."
+      ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "afternoon"
+      },
+      "type": "town_guard_fee_paid_by_ma_long",
+      "event": "Ma Long đến nơi tranh cãi, nói: 'Đừng làm khó họ. Còn thiếu bao nhiêu tiền, ta trả giúp.' Người cầm sổ báo khoản còn thiếu 30 văn. Theo ý định đã xác nhận, Ma Long trả 30 văn thay chủ quán. Người thu phí nhận tiền, ghi vào sổ và để lại biên nhận, hai người tiếp tục sang quầy khác. Chủ quán cảm tạ, mời Ma Long uống trà, nói phí mới được thu từ ba ngày trước; ông chưa biết là thu một lần hay định kỳ. Một khách đánh xe đang uống nước nói đường bị chặn khiến dân và hàng hóa ùn ứ, nhưng không biết khi nào mở lại. Chủ quán hỏi Ma Long có phải khách phương xa mới đến hay không. Chưa có lời đáp.",
+      "status": "awaiting_player",
+      "transaction": {
+        "currency": "cash_wen",
+        "amount": 30,
+        "from": "ma_long",
+        "purpose": "Trả thay phí an phòng của chủ quán nước",
+        "confirmed_increment_before": 75940,
+        "confirmed_increment_after": 75910,
+        "actual_cash_balance": null,
+        "provenance": "30 văn là mức phí NPC phát sinh trong tình huống; trừ vào phần tiền văn tăng ròng đã xác nhận, tổng tiền văn thực tế chưa đối soát."
+      },
+      "canon_additions": [
+        "Phí an phòng chủ quán còn thiếu 30 văn, đã trả; có biên nhận. Theo lời chủ quán, việc thu bắt đầu ba ngày trước, chu kỳ thu và căn cứ pháp lý chưa xác minh."
       ]
     }
   ],
