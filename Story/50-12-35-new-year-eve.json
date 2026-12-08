@@ -1,0 +1,17 @@
+{
+  "date": {
+    "year": 50,
+    "month": 12,
+    "day": 35,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/50-12-35-settlement.json",
+    "sha": "75e4037e4c42846c09fb2f81b342a67aca60c482"
+  },
+  "player_dialogue": "Được, vậy hôm nay tỉ ở lại với ta.",
+  "event": "Trình Linh Tố ở lại động phủ Ma Long đón giao thừa, chuẩn bị thức ăn và rượu, nhắc lại những năm tháng quen biết và mong tiếp tục ở bên nhau. Ba dược đồ xuống núi vui chơi. Chưa xác nhận Ma Long uống rượu, nghỉ thêm ngày đầu năm, hoặc có hành động khác.",
+  "time_accounting": "Evening scene after month-end settlement; do not double count training or advance into year 51 yet.",
+  "status": "awaiting_player",
+  "main_game_state": "not overwritten; narrative delta only"
+}
