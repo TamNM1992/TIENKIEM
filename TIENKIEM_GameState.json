@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 10,
-    "phase": "mid_afternoon"
+    "phase": "late_afternoon"
   },
   "characters": {
     "ma_long": {
@@ -84615,6 +84615,17 @@
       "currency": "low_spirit_stone",
       "status": "awaiting_player",
       "auction_status": "closed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "late_afternoon"
+      },
+      "type": "ly_hao_nhien_departure_and_linh_to_return",
+      "event": "Ma Long đáp Lý Hạo Nhiên: 'Điều đó phụ thuộc vào sư tỉ. Ta sẽ chờ tỉ ấy.' Hạo Nhiên cáo từ, mời nếu có dịp đến Thanh Thành phái tìm hắn, cùng hai đồng môn rời thương lâu. Hội võ kết thúc, thiếu nữ Trần gia đoạt quán quân, nhận trường kiếm nhất giai và khoản linh thạch do các gia tộc góp (chưa xác định phẩm và số lượng). Cuối chiều Linh Tố hỏi quản sự rồi tìm Ma Long tại thương lâu. Nàng báo ba người bị thương đã tỉnh, quan phủ chưa phát hiện dấu hiệu thi hóa nhưng vẫn giữ theo dõi; theo lời họ, thi nhân xuất hiện tại dược điền giữa ban ngày, hộ vệ phụ trách chưa trở về. Đại ca muốn phái người đi tìm nhưng gia chủ không đồng ý. Gia đình người làm thuê chờ ngoài nha môn. Các thông tin trạm kiểm soát là lời Linh Tố kể, chưa kiểm chứng độc lập. Nàng đề nghị ở Trình gia thêm năm ngày rồi cùng về Hoa Sơn; Ma Long chưa xác nhận ngày trở về, không có chi tiêu hoặc tu luyện mới.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
