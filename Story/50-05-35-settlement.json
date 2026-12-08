@@ -1,0 +1,413 @@
+{
+  "date": {
+    "year": 50,
+    "month": 5,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-05-06-procurement-authorization.json",
+    "sha": "2e79eb2f5109774a615ee41f6d75106120ebf7ee"
+  },
+  "status": "provisional_monthly_settlement_narrative_delta",
+  "assumptions": [
+    "Continue prior provisional model; 35 full days, brief dialogue ignored; 100 Linh/hour; 20% max growth provisional, 31.25% Tẩy Tủy probability provisional; LCG seed 500535.",
+    "Local merchant price after increase set at 24,30,27,20 per batch; 100 each arrives 10/05 within authorized fund.",
+    "NPC remits previous allocated four months' receivable 6385.75 on 10/05; month 5 delivery allocated at end of month, awaiting remittance; no increased grade2 quota.",
+    "No additional grade1 production, NPC advancement not reconciled."
+  ],
+  "events": [
+    {
+      "date": "50-05-10",
+      "event": "Merchant delivers 100 batches of each approved recipe, Trinh family remits 6385.75 for previous four months."
+    },
+    {
+      "date": "50-05-24",
+      "event": "Northern refugee settlement disputes land use with local farmers; Tan Phong patrol intervenes; matter referred to Hoa Son and local magistrate."
+    },
+    {
+      "date": "50-05-35",
+      "event": "Mac elder sends notice that the annual inner disciple martial assessment is scheduled for 15/06; participation mandatory for ordinary disciples, alchemy specialists may request exemption under existing assignment; no choice made by Ma Long."
+    }
+  ],
+  "alchemy": {
+    "counts": [
+      11,
+      12,
+      12,
+      9
+    ],
+    "success": [
+      11,
+      12,
+      12,
+      5
+    ],
+    "output": [
+      55,
+      72,
+      52,
+      9
+    ],
+    "inventory": [
+      290,
+      371,
+      261,
+      0
+    ],
+    "stock": [
+      92,
+      92,
+      92,
+      104
+    ],
+    "carry": 4,
+    "delivery": [
+      10,
+      10,
+      10,
+      9
+    ],
+    "rolls": [
+      {
+        "day": 1,
+        "recipe": 1,
+        "roll": 0.21962208533659577,
+        "success": true,
+        "yield": 7
+      },
+      {
+        "day": 1,
+        "recipe": 3,
+        "roll": 0.27462934982031584,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 2,
+        "recipe": 2,
+        "roll": 0.07240915251895785,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 3,
+        "recipe": 0,
+        "roll": 0.4646773263812065,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 4,
+        "recipe": 1,
+        "roll": 0.23708224715664983,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 5,
+        "recipe": 2,
+        "roll": 0.36412007082253695,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 5,
+        "recipe": 3,
+        "roll": 0.8534817337058485,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 6,
+        "recipe": 0,
+        "roll": 0.9188647002447397,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 7,
+        "recipe": 1,
+        "roll": 0.4878235624637455,
+        "success": true,
+        "yield": 8
+      },
+      {
+        "day": 8,
+        "recipe": 2,
+        "roll": 0.5996173063758761,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 9,
+        "recipe": 0,
+        "roll": 0.43631156790070236,
+        "success": true,
+        "yield": 8
+      },
+      {
+        "day": 9,
+        "recipe": 3,
+        "roll": 0.0737309951800853,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 10,
+        "recipe": 1,
+        "roll": 0.32022916129790246,
+        "success": true,
+        "yield": 7
+      },
+      {
+        "day": 11,
+        "recipe": 2,
+        "roll": 0.17778818891383708,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 12,
+        "recipe": 0,
+        "roll": 0.5862146883737296,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 13,
+        "recipe": 1,
+        "roll": 0.49498767335899174,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 13,
+        "recipe": 3,
+        "roll": 0.16766568063758314,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 14,
+        "recipe": 2,
+        "roll": 0.02317438297905028,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 15,
+        "recipe": 0,
+        "roll": 0.8192725467961282,
+        "success": true,
+        "yield": 9
+      },
+      {
+        "day": 16,
+        "recipe": 1,
+        "roll": 0.6485332485754043,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 17,
+        "recipe": 2,
+        "roll": 0.6087788266595453,
+        "success": true,
+        "yield": 9
+      },
+      {
+        "day": 17,
+        "recipe": 3,
+        "roll": 0.190572107443586,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 18,
+        "recipe": 0,
+        "roll": 0.9565930075477809,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 19,
+        "recipe": 1,
+        "roll": 0.03401867602951825,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 20,
+        "recipe": 2,
+        "roll": 0.8638769031967968,
+        "success": true,
+        "yield": 10
+      },
+      {
+        "day": 21,
+        "recipe": 0,
+        "roll": 0.6132565850857645,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 21,
+        "recipe": 3,
+        "roll": 0.21973559516482055,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 22,
+        "recipe": 1,
+        "roll": 0.26492547732777894,
+        "success": true,
+        "yield": 4
+      },
+      {
+        "day": 23,
+        "recipe": 2,
+        "roll": 0.32813393673859537,
+        "success": true,
+        "yield": 4
+      },
+      {
+        "day": 24,
+        "recipe": 0,
+        "roll": 0.2143101675901562,
+        "success": true,
+        "yield": 9
+      },
+      {
+        "day": 25,
+        "recipe": 1,
+        "roll": 0.04516461933963001,
+        "success": true,
+        "yield": 9
+      },
+      {
+        "day": 25,
+        "recipe": 3,
+        "roll": 0.7111438654828817,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 26,
+        "recipe": 2,
+        "roll": 0.9787608664482832,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 27,
+        "recipe": 0,
+        "roll": 0.2863689907826483,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 28,
+        "recipe": 1,
+        "roll": 0.5389109356328845,
+        "success": true,
+        "yield": 10
+      },
+      {
+        "day": 29,
+        "recipe": 2,
+        "roll": 0.49434371246024966,
+        "success": true,
+        "yield": 8
+      },
+      {
+        "day": 29,
+        "recipe": 3,
+        "roll": 0.5103111937642097,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 30,
+        "recipe": 0,
+        "roll": 0.9758683440741152,
+        "success": true,
+        "yield": 5
+      },
+      {
+        "day": 31,
+        "recipe": 1,
+        "roll": 0.1983584484551102,
+        "success": true,
+        "yield": 9
+      },
+      {
+        "day": 32,
+        "recipe": 2,
+        "roll": 0.5274818919133395,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 33,
+        "recipe": 0,
+        "roll": 0.3040884614456445,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 33,
+        "recipe": 3,
+        "roll": 0.497850509127602,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 34,
+        "recipe": 1,
+        "roll": 0.854773594532162,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 35,
+        "recipe": 2,
+        "roll": 0.3422508528456092,
+        "success": true,
+        "yield": 4
+      }
+    ]
+  },
+  "cultivation": {
+    "opening": 52461.000000000015,
+    "absorbed": 49000,
+    "alchemy_cost": 7720,
+    "attempts": [],
+    "closing": 93741.00000000001,
+    "max": 104084.4,
+    "realm": "2.2",
+    "body_hours": 40501.62,
+    "tay_mastery": 18.134999999999998,
+    "skills": {
+      "ngu_hanh_luan_chuyen_quyet": 50.36273125,
+      "huyen_bang_kiem_khi": 67.149975,
+      "ngu_hanh_ho_the": 50.36273125,
+      "loi_anh_bo": 55.95814583333333
+    }
+  },
+  "finance": {
+    "purchase_prices": [
+      24,
+      30,
+      27,
+      20
+    ],
+    "purchase_total": 10100,
+    "fund": 450,
+    "confirmed_previous_receipt": 6385.75,
+    "direct_estimate": 12144.332999999999,
+    "month5_receivable": 1955.25
+  },
+  "main_game_state": "not overwritten; provisional calculations remain separate"
+}
