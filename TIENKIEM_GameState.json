@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 8,
-    "day": 5,
-    "phase": "morning"
+    "day": 18,
+    "phase": "afternoon"
   },
   "characters": {
     "ma_long": {
@@ -8512,7 +8512,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Tại Dược đường, cuộc gặp Lệnh Hồ Xung đã kết thúc.",
+      "current_activity": "Tạm dừng lịch tu luyện khi Tần Phong đến Dược đường trao đổi.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -78933,6 +78933,72 @@
         "sealed": true
       },
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 5,
+        "phase": "morning"
+      },
+      "type": "resume_cultivation",
+      "event": "Ma Long tiếp tục lịch tu luyện đã xác nhận sau khi Lệnh Hồ Xung rời đi.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 18,
+        "phase": "morning"
+      },
+      "type": "refugee_pressure_public_notice",
+      "event": "Thông cáo Chấp Pháp đường: do tình hình phòng tuyến phía Bắc, Vĩnh An hạn chế tiếp nhận dân tị nạn; một số đoàn người chuyển hướng tới khu vực Hoa Sơn quản lý. Tông môn đang tranh luận việc tiếp nhận hay trục xuất; chưa công bố quyết định cuối cùng.",
+      "status": "public_notice"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 18,
+        "phase": "afternoon"
+      },
+      "type": "tan_phong_family_displacement",
+      "event": "Ma Long duy trì lịch trình đến hết ngày 17/08. Chiều 18/08, Tần Phong tới Dược đường, nói: 'A Long, ta vừa nhận được tin từ quê nhà. Gia đình ta cũng nằm trong số những người đang tìm đường di chuyển về phía nam.' Hắn có vẻ mệt mỏi: 'Ta định xin phép xuống núi đón họ. Nhưng hiện giờ những con đường bên ngoài chẳng có nơi nào thực sự an toàn.' Đây là lời kể của Tần Phong, chưa xác minh độc lập. Ma Long chưa đáp, chưa nhận bất kỳ nhiệm vụ nào.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 8,
+          "day": 1
+        },
+        "through": {
+          "year": 49,
+          "month": 8,
+          "day": 17
+        },
+        "completed_days": 17,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 7,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 8,
+          "day": 18,
+          "phase": "afternoon"
+        },
+        "activity": "Tần Phong đến Dược đường trao đổi về gia đình",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
+      }
     }
   ],
   "reconstruction": {
@@ -79713,6 +79779,19 @@
         "displaced_activity": "grade2_alchemy",
         "duration_provenance": "Ước lượng 9 phút cho toàn bộ cuộc trò chuyện sáng 05/08; trừ vào thời gian luyện đan khi quyết toán.",
         "settled": false
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 8,
+          "day": 18,
+          "phase": "afternoon"
+        },
+        "activity": "Tần Phong đến Dược đường trao đổi về gia đình",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
       }
     ]
   }
