@@ -1,0 +1,49 @@
+{
+  "date": {
+    "year": 51,
+    "month": 5,
+    "day": 22,
+    "phase": "morning"
+  },
+  "events": [
+    {
+      "date": "51-05-01",
+      "event": "Trình Linh Tố leaves for Bạch Vân sơn mạch with her master; Ma Long maintains established routine."
+    },
+    {
+      "date": "51-05-08",
+      "event": "Lệnh Hồ Xung's confinement ends; he spends more time practicing swordsmanship."
+    },
+    {
+      "date": "51-05-10",
+      "event": "Expedition reports delay."
+    },
+    {
+      "date": "51-05-14",
+      "event": "Trình Linh Tố returns and reports unusual northward movement of beasts; cause unknown."
+    },
+    {
+      "date": "51-05-22",
+      "event": "Sect notice announces temporary suspension of civilian trade on southern road following disappearance of two convoys. At morning, a disciple delivers notice to Ma Long's residence; no compulsory mission or action assigned to Ma Long."
+    }
+  ],
+  "pending": {
+    "type": "routine_training",
+    "from": {
+      "year": 51,
+      "month": 5,
+      "day": 1,
+      "phase": "morning"
+    },
+    "to": {
+      "year": 51,
+      "month": 5,
+      "day": 22,
+      "phase": "morning"
+    },
+    "full_days": 21,
+    "status": "elapsed; numerical settlement pending at month end",
+    "no_double_count": true,
+    "baseline": "Story/51-04-35-settlement.json"
+  }
+}
