@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 9,
-    "phase": "morning"
+    "phase": "noon"
   },
   "characters": {
     "ma_long": {
@@ -84139,10 +84139,27 @@
       },
       "type": "trinh_family_origin_acceptance_and_tea",
       "event": "Ma Long nói: 'Ta chưa từng, dù sao xuất thân như vậy, cha mẹ chắc cũng đã mất từ lâu hoặc quá khó khăn để nuôi ta. Âu cũng là duyên phận.' Linh Tố đáp nàng hiểu và không muốn ép hắn tìm kiếm quá khứ, nếu sau này hắn đổi ý nàng sẽ cùng đi. Nàng dẫn hắn ra hậu sảnh theo lời mời dùng trà đã có. Trình phu nhân đang xem sổ chi tiêu cùng một nữ tỳ, cất sổ khi hai người đến. Bà nói Linh Tố đã lâu không ở nhà, hỏi hai người dự tính ở Trình gia bao lâu. Linh Tố nói nàng chưa định ngày về Hoa Sơn, quay sang Ma Long để cùng thống nhất. Chưa có quyết định về thời gian lưu lại.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "canon_additions": [
         "Ma Long chưa từng có ý định tìm lại thân thế; nhận định về cha mẹ chỉ là suy đoán của hắn, không xác nhận số phận thật.",
         "Trình phu nhân hỏi về thời gian lưu lại; chưa có lịch trở về hoặc cam kết ở lại."
+      ]
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "noon"
+      },
+      "type": "trinh_family_lunch_and_rest",
+      "event": "Ma Long đáp: 'Không sao, ta cũng muốn dành thời gian nghỉ ngơi.' Linh Tố vui vẻ đồng ý ở lại, chưa ấn định ngày về. Trình phu nhân sai người chuẩn bị phòng khách cạnh tiểu viện cho Ma Long. Đến trưa Trình phụ trở lại dùng cơm cùng mọi người, nói hai xe hàng bị giữ tại trạm kiểm soát ngoài thành, người đi theo vẫn còn sống theo tin vừa nhận; quan phủ chưa cho thông hành vì đang điều tra một vụ thi hóa gần tuyến đường. Ông không yêu cầu Ma Long giúp việc. Bữa cơm diễn ra trong không khí gia đình, Linh Tố kể chuyện các đồng môn và hỏi thăm người nhà. Trình phụ nhắc tối nay có cuộc họp các nhà buôn, sẽ vắng mặt. Sau bữa trưa Linh Tố nói sẽ dành buổi chiều cho mẫu thân, chỉ phòng khách đã chuẩn bị và nói Ma Long có thể nghỉ ngơi hoặc tự do đi dạo trong phủ. Chưa có hành động tiếp theo của Ma Long.",
+      "status": "awaiting_player",
+      "canon_additions": [
+        "Ma Long đồng ý lưu lại nghỉ ngơi, không xác định thời hạn hay lịch tu luyện mới.",
+        "Trình gia bố trí phòng khách cạnh tiểu viện Linh Tố, chưa xác nhận Ma Long vào phòng.",
+        "Theo báo cáo Trình phụ, hai xe bị giữ tại trạm kiểm soát, người hộ tống còn sống; việc thi hóa đang được quan phủ điều tra, chưa xác minh độc lập.",
+        "Trình phụ dự định họp các nhà buôn tối 09/10."
       ]
     }
   ],
