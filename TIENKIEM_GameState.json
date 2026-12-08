@@ -3,7 +3,7 @@
   "date": {
     "year": 49,
     "month": 10,
-    "day": 1,
+    "day": 3,
     "phase": "morning"
   },
   "characters": {
@@ -18,7 +18,7 @@
           "max": 19417.335350679616
         },
         "linh": {
-          "current": 65019.1,
+          "current": 68219.1,
           "max": 86737
         },
         "suc": 2010.6455039999998,
@@ -62,10 +62,10 @@
         "thap_tam_kiem": 100,
         "thiet_cot_cong": 100,
         "dan_khi_quyet": null,
-        "ngu_hanh_luan_chuyen_quyet": 41.26403124999995,
-        "huyen_bang_kiem_khi": 55.018374999999835,
-        "ngu_hanh_ho_the": 41.26403124999995,
-        "loi_anh_bo": 45.84847916666678
+        "ngu_hanh_luan_chuyen_quyet": 41.45496874999995,
+        "huyen_bang_kiem_khi": 55.27295833333317,
+        "ngu_hanh_ho_the": 41.45496874999995,
+        "loi_anh_bo": 46.06063194444455
       },
       "inventory": {
         "low_spirit_stone": 23037.383,
@@ -8522,7 +8522,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Đã đăng ký khảo hạch nhị giai, đang ở chỗ Mạc trưởng lão.",
+      "current_activity": "Đến ngày khảo hạch luyện đan sư nhị giai, chưa bắt đầu luyện đan.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -71744,6 +71744,67 @@
           "hoi_mach_dan"
         ],
         "rule": "Mỗi đan phương một lò, cả ba lò phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp nguyên liệu và lò; chưa thi, chưa cấp chứng nhận."
+      },
+      "pre_exam_training_49_10": {
+        "type": "temporary_pre_exam_training",
+        "from": {
+          "year": 49,
+          "month": 10,
+          "day": 1,
+          "phase": "morning"
+        },
+        "to": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "morning"
+        },
+        "requested_daily": {
+          "absorption": 16,
+          "martial_study": 12,
+          "rest": 2
+        },
+        "actual_hours": {
+          "absorption": 32,
+          "martial": 23.5,
+          "rest": 4,
+          "registration": 0.5
+        },
+        "absorption_environment": "phòng 7 Dược đường, theo quyền sử dụng hiện hành",
+        "absorption_rate_per_hour": 100,
+        "linh": {
+          "before": 65019.1,
+          "after": 68219.1
+        },
+        "skills": {
+          "ngu_hanh_luan_chuyen_quyet": {
+            "before": 41.26403124999995,
+            "after": 41.45496874999995,
+            "hours": 5.875
+          },
+          "huyen_bang_kiem_khi": {
+            "before": 55.018374999999835,
+            "after": 55.27295833333317,
+            "hours": 5.875
+          },
+          "ngu_hanh_ho_the": {
+            "before": 41.26403124999995,
+            "after": 41.45496874999995,
+            "hours": 5.875
+          },
+          "loi_anh_bo": {
+            "before": 45.84847916666678,
+            "after": 46.06063194444455,
+            "hours": 5.875
+          }
+        },
+        "assumptions": [
+          "Giữ môi trường thổ nạp đang dùng tháng trước (100 Linh/giờ); chưa chuyển phòng riêng.",
+          "Chia đều giờ võ kỹ cho bốn võ kỹ đang tu tập như lịch trước.",
+          "Trừ 0,5 giờ đăng ký đã ghi nhận vào võ kỹ ngày 01/10 để không vượt 30 giờ/ngày."
+        ],
+        "status": "completed; applied immediately for exam; exclude these two days from monthly routine settlement",
+        "no_double_count": true
       }
     },
     "chu_binh": {
@@ -83754,9 +83815,10 @@
         "duration_hours": 0.5,
         "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy",
+        "displaced_activity": "martial_study",
         "duration_provenance": "Ước lượng 30 phút cho toàn bộ trao đổi, đi lại và đăng ký; quyết toán cuối tháng.",
-        "settled": false
+        "settled": true,
+        "settlement_reference": "pre_exam_training_49_10"
       }
     },
     {
@@ -83769,6 +83831,29 @@
       "type": "grade2_exam_registered",
       "event": "Ma Long theo Trình Linh Tố đến gặp Mạc trưởng lão, đăng ký khảo hạch luyện đan sư nhị giai. Mạc trưởng lão kiểm tra lệnh bài và sổ luyện đan, ghi danh cho Ma Long vào sáng 03/10. Ông thông báo khảo hạch ba đan phương Tụ Nguyên Đan, Ngọc Huyết Đan và Hồi Mạch Đan, mỗi loại một lò, đều phải thành đan đạt phẩm chất nhị giai tiêu chuẩn; Dược đường cấp lò và nguyên liệu. Trình Linh Tố nhắc Ma Long đến đúng giờ. Chưa tiến hành khảo hạch.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 1,
+        "phase": "morning"
+      },
+      "type": "temporary_pre_exam_training_confirmed",
+      "event": "Ma Long trở về, thổ nạp 16 giờ, luyện võ kỹ 12 giờ và nghỉ ngơi 2 giờ mỗi ngày đến ngày khảo hạch; ngày 01/10 trừ 30 phút đăng ký vào võ kỹ.",
+      "status": "completed",
+      "progress_reference": "pre_exam_training_49_10"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 3,
+        "phase": "morning"
+      },
+      "type": "grade2_exam_due",
+      "event": "Sáng 03/10 đến thời điểm khảo hạch. Mạc trưởng lão và Dược đường đã chuẩn bị ba phần dược liệu, đan lô. Chưa bắt đầu luyện, chưa có kết quả.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
@@ -84499,7 +84584,7 @@
     },
     {
       "type": "grade2_alchemy_exam",
-      "status": "registered",
+      "status": "due; not started",
       "registered_at": {
         "year": 49,
         "month": 10,
@@ -84720,9 +84805,73 @@
         "duration_hours": 0.5,
         "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy",
+        "displaced_activity": "martial_study",
         "duration_provenance": "Ước lượng 30 phút cho toàn bộ trao đổi, đi lại và đăng ký; quyết toán cuối tháng.",
-        "settled": false
+        "settled": true,
+        "settlement_reference": "pre_exam_training_49_10"
+      }
+    ],
+    "partial_settlements": [
+      {
+        "type": "temporary_pre_exam_training",
+        "from": {
+          "year": 49,
+          "month": 10,
+          "day": 1,
+          "phase": "morning"
+        },
+        "to": {
+          "year": 49,
+          "month": 10,
+          "day": 3,
+          "phase": "morning"
+        },
+        "requested_daily": {
+          "absorption": 16,
+          "martial_study": 12,
+          "rest": 2
+        },
+        "actual_hours": {
+          "absorption": 32,
+          "martial": 23.5,
+          "rest": 4,
+          "registration": 0.5
+        },
+        "absorption_environment": "phòng 7 Dược đường, theo quyền sử dụng hiện hành",
+        "absorption_rate_per_hour": 100,
+        "linh": {
+          "before": 65019.1,
+          "after": 68219.1
+        },
+        "skills": {
+          "ngu_hanh_luan_chuyen_quyet": {
+            "before": 41.26403124999995,
+            "after": 41.45496874999995,
+            "hours": 5.875
+          },
+          "huyen_bang_kiem_khi": {
+            "before": 55.018374999999835,
+            "after": 55.27295833333317,
+            "hours": 5.875
+          },
+          "ngu_hanh_ho_the": {
+            "before": 41.26403124999995,
+            "after": 41.45496874999995,
+            "hours": 5.875
+          },
+          "loi_anh_bo": {
+            "before": 45.84847916666678,
+            "after": 46.06063194444455,
+            "hours": 5.875
+          }
+        },
+        "assumptions": [
+          "Giữ môi trường thổ nạp đang dùng tháng trước (100 Linh/giờ); chưa chuyển phòng riêng.",
+          "Chia đều giờ võ kỹ cho bốn võ kỹ đang tu tập như lịch trước.",
+          "Trừ 0,5 giờ đăng ký đã ghi nhận vào võ kỹ ngày 01/10 để không vượt 30 giờ/ngày."
+        ],
+        "status": "completed; applied immediately for exam; exclude these two days from monthly routine settlement",
+        "no_double_count": true
       }
     ]
   }
