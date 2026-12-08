@@ -1,0 +1,21 @@
+{
+  "effective": "51-02-35",
+  "player_confirmation": "độ thuần thục chính là tỉ lệ ra số lượng đan còn gì nữa",
+  "status": "confirmed_formula",
+  "formula": "on success: raw_yield = max_yield * mastery_percent / 100; on failure: 0",
+  "supersedes": "uniform random 1..max_yield",
+  "integer_conversion": "rounding method and minimum yield not yet verified; do not silently invent",
+  "examples": [
+    {
+      "mastery_percent": 50,
+      "max_yield": 10,
+      "yield": 5
+    },
+    {
+      "mastery_percent": 100,
+      "max_yield": 10,
+      "yield": 10
+    }
+  ],
+  "historical_ledger": "not recomputed in this rule-only update"
+}
