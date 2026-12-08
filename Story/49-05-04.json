@@ -1,0 +1,41 @@
+{
+  "date": {
+    "year": 49,
+    "month": 5,
+    "day": 4,
+    "phase": "morning"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "morning"
+      },
+      "type": "external_deployment_notice",
+      "event": "Ma Long duy trì lịch trình thường lệ tại Hoa Sơn trong ba ngày đầu tháng 5. Sáng mùng 4, Lệnh Hồ Xung gửi tin nhắn: 'A Long, sáng mai ta theo đội của tông môn ra phòng tuyến phía Bắc. Tối nay nếu đệ rảnh, đến chỗ ta uống một chén.' Đây là thông tin do Lệnh Hồ Xung trực tiếp báo; nhiệm vụ cụ thể chưa rõ. Ma Long chưa hồi đáp.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 1
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 3
+        },
+        "completed_days": 3,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      }
+    }
+  ]
+}

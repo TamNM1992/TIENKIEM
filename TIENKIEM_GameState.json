@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": {
     "year": 49,
-    "month": 4,
-    "day": 35,
-    "phase": "end"
+    "month": 5,
+    "day": 4,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8495,8 +8495,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Vĩnh An, quảng trường",
-      "current_activity": "Dạo chơi cùng Trình Linh Tố",
+      "location": "Hoa Sơn, Dược đường",
+      "current_activity": "Duy trì lịch trình tu luyện thường lệ; nhận tin nhắn của Lệnh Hồ Xung, chưa hồi đáp.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -71109,6 +71109,37 @@
       "type": "monthly_settlement",
       "event": "Hoàn tất tu luyện tháng 4 năm 49.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "morning"
+      },
+      "type": "external_deployment_notice",
+      "event": "Ma Long duy trì lịch trình thường lệ tại Hoa Sơn trong ba ngày đầu tháng 5. Sáng mùng 4, Lệnh Hồ Xung gửi tin nhắn: 'A Long, sáng mai ta theo đội của tông môn ra phòng tuyến phía Bắc. Tối nay nếu đệ rảnh, đến chỗ ta uống một chén.' Đây là thông tin do Lệnh Hồ Xung trực tiếp báo; nhiệm vụ cụ thể chưa rõ. Ma Long chưa hồi đáp.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 1
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 3
+        },
+        "completed_days": 3,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      }
     }
   ],
   "reconstruction": {
