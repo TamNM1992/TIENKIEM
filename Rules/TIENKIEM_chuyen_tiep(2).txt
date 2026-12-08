@@ -1,0 +1,37 @@
+TIENKIEM — HỒ SƠ CHUYỂN TIẾP
+Bản tổng hợp dữ liệu truy xuất được, không phải transcript nguyên văn đầy đủ.
+
+QUY TẮC TIẾP DIỄN
+Người chơi độc quyền điều khiển A Long (các thân phận Ma Long, Lâm Phong). AI điều khiển NPC và thế giới. Diễn giải đầy đủ lời nói, hành động, suy nghĩ do người chơi cung cấp, không tự thêm hoặc quyết định thay. Giữ nguyên ý và lời thoại, chỉ sửa lỗi chính tả hoặc diễn đạt tự nhiên. Không dán nguyên văn đầu lượt như một đoạn riêng. Kể ngắn, tập trung vào NPC, không đưa lựa chọn, không hỏi hành động tiếp theo, không tiêu đề chương, không nút Copy text. Không hiển thị chỉ số NVC nếu không được yêu cầu. NPC không tự biết bí mật hoặc thân phận khác của NVC. Tài sản NPC phù hợp tu vi, thân phận, lịch sử; không hợp thức hóa hậu nghiệm. Không tự tiêu hao tài nguyên NVC.
+
+THẾ GIỚI VÀ DIỄN BIẾN MỚI NHẤT
+Tây Hoang có sáu thế lực lớn đã chốt: Thanh Lam Tông, Huyết Sát Tông, Triệu gia, Thiết Kiếm Môn, Bạch Vân Tông, Lục gia. Cái Bang là môn phái lớn nhưng không tự tiện chèn vào Tây Hoang; cần giải thích hợp lý sự xuất hiện và đan xen. Khi đến vùng đất mới có thể ngẫu nhiên sinh ra thế lực.
+Mốc cũ: ngày thứ 5414, 11/12/12435 niên lịch Tiên Đạo, 22:10, Hắc Vụ Sơn Mạch, sau khi chia tay Thiên Cơ và U Minh. Đây không phải ngày hiện tại.
+Ngày 02/02/12436: tại Triệu Thị Khách Điếm, A Long dùng thân phận tán tu Lâm Phong, áp chế tu vi ở Kim Đan tầng một, điều tra nội đấu Triệu gia. Có cuộc nói chuyện ở tửu lâu giữa người Lục gia và Triệu gia. Sau bữa cơm, Lục Thanh Dao dẫn Lâm Phong đến Thanh Vân Hồ, cho hộ vệ lui, chuẩn bị tham quan. Chi tiết đầy đủ của cuộc nói chuyện chưa truy xuất được.
+Diễn biến sau đó: tại Bách Hoa Thương Hội, thanh toán khoản nợ, yêu cầu lợi nhuận sau này chuyển tới động phủ ở Thanh Lam Tông. Cảm ơn Từ quản sự rồi rời đi, tới sơn môn Triệu gia bằng thân phận Ma Long. Triệu Đức Thành là gia chủ, cha ông là đại trưởng lão Triệu gia, chưa xác minh tên. Không mặc định Triệu gia nhận ra Ma Long là Lâm Phong hay A Long.
+Điểm dừng: Ma Long hỏi thăm cha Triệu Đức Thành; gia chủ đáp gia phụ vẫn khỏe và sẽ sai người báo tin. Người chơi đáp: “vậy phiền gia chủ.” Tiếp tục từ phản ứng của gia chủ, không tự thêm hành động của Ma Long. Ngày giờ chính xác của cảnh này chưa xác minh được.
+
+CÁC LỜI NGƯỜI CHƠI TRUY XUẤT ĐƯỢC TỪ CUỘC TRÒ CHUYỆN GẦN NHẤT (không đầy đủ)
+“bổ sung: câu chuyện đang ngày” [đoạn bị thiếu]
+“Các thế lực ở tây hoang đã chốt gồm 6 thế lực lớn rồi. Cái bang là 1 môn phái lớn, cần mô tả sự xuất hệ , đan xen của họ nơi tây hoang này 1 cách hợp lý. không phải cứ chèn vô tội vạ. khi đến 1 vùng đất mới, có thể ngẫu nhiên sinh ra các thế lực”
+“ta đến vì việc đó, khoản nợ ta sẽ thanh oán luôn, lợi nhuận sau này hãy cho người mang đến thanh lam tông gửi vào động phủ của ta.”
+“tôi cảm ơn từ quản sự rồi rời bách hoa thương hội. sau đó di chuyển đến sơn môn triệu gia, lần này là thân phận Ma Long”
+“nói với người triệu gia, Ma long xin cầu kiến”
+“tôi theo tên đệ tử vào trong...”
+“Triệu gia chủ, triệu đạo hữ cha ngài vẫn khỏe chứ”
+“hãy xem lại cuộc trò chuyện trước, đoạn tôi bắt đầu dùng thân phận tán tu lâm phong tiếp cận cuộc nói chuyện ở tửu lâu của Lục gia và triệu gia”
+“vậy phiền gia chủ.”
+
+HỆ THỐNG THIẾT LẬP ĐÃ LƯU (có thể là phiên bản cũ, ưu tiên prompt mới hơn nếu có xung đột)
+15 chỉ số: Máu, Linh, Phát, Công, Thủ, Khống, Ẩn, Tốc, Chuẩn, Vật, Giáp, Thể, Liên, Trí, Vận. Trí tăng 10–20% ở đại cảnh giới. Vận theo % Máu: >=75%:100%; 50–<75%:90%; 25–<50%:75%; 10–<25%:50%; <10%:30%. Hiệu ứng bổ sung theo thời gian.
+Thần thức R(m)=sqrt(Khống+Ẩn)×Giảm thức/100. Bằng tổng chỉ số: 50% cả hai phát hiện, 50% cả hai không; thấp không phát hiện cao; cao có xác suất theo chênh lệch %. Thụ động, không tốn Linh. Mỗi khu vực có trần hấp thu/s và Giảm thức cố định. Linh thạch hạ/trung/cao: 100/10000/1000000.
+Thể hồi khi di chuyển nhẹ 0.05% max/s, nghỉ 0.2% max/s; không hồi khi chiến đấu/chạy nhanh/lao động nặng. Chi phí C0: đấm 6, đá 8, kiếm 12, đòn nặng 20, cung 8 mỗi lần; chạy 0.5/m.
+Kĩ theo từng kỹ năng: giai 1 100–140%, giai 2 150–210%, giai 3 220–300%. Súc thực=min(Súc NV,Súc binh khí,Phát×thời gian nạp).
+Khi NVC gây sát thương: hiển thị khung từng đòn, thời gian tụ, Linh tích lũy, Công%, Vận%, bước linh/vật, sát thương cuối. Giấu chỉ số NPC và roll. NPC đánh NVC trượt/né chỉ kể; trúng/đỡ hiển thị đầu ra vật/linh, né/đỡ, khiên hấp thụ, Giáp/Thủ linh giảm, Máu mất; cập nhật Máu/Vận ngay.
+Cảnh giới LK 1.1–1.10; TC 2.1–2.10; KD 3.1–3.10; NA 4.1–4.10; HT 5.1–5.10. Hệ số đại cảnh LK→TC 2–3 (tb 2.5), TC→KD 3–5 (tb 4), KD→NA 6–10 (tb 8), NA→HT 12–20 (tb 16). Đại cảnh có xác suất riêng. Cập nhật xác suất tiểu cảnh mới truy xuất được: NPC/A Long LK 20%/100%, TC 10%/50%, KD 5%/10% ở 3.1→3.2; phần giảm xác suất sau đó chưa truy xuất đủ. Không dùng tỷ lệ cũ để ghi đè.
+Đột phá: hấp thu đầy Linh tối đa, tiêu hao 50% max cũ để xung kích; thành công tăng max, Linh còn max cũ trừ chi phí. Chỉ số hiển thị lấy phần nguyên. Công tăng cộng tuyến tính, không trần đại cảnh, biên độ 10% thông thường. Phát là giới hạn phát lực/s và hấp thu/s.
+A Long có Hỗn Độn Tổ Long Ma Thể, Thập Linh Căn Hoàn Hảo (10 loại mỗi loại 10%, chuyển hóa 100%). Công pháp Hỗn Độn Ma Nguyên Quyết; bộ võ kỹ Ma Long Thần Quyết gồm 5 giai theo 5 đại cảnh, mỗi giai 5 chiêu. Chi tiết nằm trong Promt.txt và 05_Promt_vo_ki.txt, không được tự tái tạo khi thiếu.
+Dữ liệu A Long thời Luyện Khí 1.4 đã lỗi thời so với diễn biến mới, không dùng làm chỉ số hiện tại. Chưa xác minh tu vi thực tế, chỉ số, tài sản, công pháp đầy đủ hiện tại. Không đồng nhất tu vi giả Lâm Phong với tu vi thực.
+
+LƯU Ý CHO CHAT MỚI
+Đây là hồ sơ chuyển tiếp, không phải bản ghi toàn bộ. Những dữ kiện chưa xác minh phải giữ là chưa biết. Ưu tiên các file prompt chính thức và lịch sử nguyên văn nếu người chơi cung cấp. Không tự dựng lại lịch sử đã thiếu.
