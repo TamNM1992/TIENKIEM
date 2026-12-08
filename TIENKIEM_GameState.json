@@ -8512,7 +8512,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Tạm dừng lịch tu luyện khi Tần Phong đến Dược đường trao đổi.",
+      "current_activity": "Tại Dược đường, cuộc gặp Tần Phong đã kết thúc.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -78965,7 +78965,7 @@
       },
       "type": "tan_phong_family_displacement",
       "event": "Ma Long duy trì lịch trình đến hết ngày 17/08. Chiều 18/08, Tần Phong tới Dược đường, nói: 'A Long, ta vừa nhận được tin từ quê nhà. Gia đình ta cũng nằm trong số những người đang tìm đường di chuyển về phía nam.' Hắn có vẻ mệt mỏi: 'Ta định xin phép xuống núi đón họ. Nhưng hiện giờ những con đường bên ngoài chẳng có nơi nào thực sự an toàn.' Đây là lời kể của Tần Phong, chưa xác minh độc lập. Ma Long chưa đáp, chưa nhận bất kỳ nhiệm vụ nào.",
-      "status": "awaiting_player",
+      "status": "resolved_by_player",
       "routine_progress": {
         "from": {
           "year": 49,
@@ -78994,11 +78994,24 @@
           "phase": "afternoon"
         },
         "activity": "Tần Phong đến Dược đường trao đổi về gia đình",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho cuộc trao đổi; khấu trừ vào luyện đan khi quyết toán.",
+        "settled": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 8,
+        "day": 18,
+        "phase": "afternoon"
+      },
+      "type": "tan_phong_family_advice",
+      "event": "Ma Long nói: 'Ngươi hãy đón họ về thành này. Ít nhất cũng gần nhau và an toàn hơn một chút.' Tần Phong gật đầu: 'Ta cũng có ý đó. Tiền tích góp những năm qua đủ để thuê một căn nhà cho họ trong thành. Chỉ sợ lúc này giấy phép nhập thành không dễ xin như trước.' Hắn nói: 'Ngày mai ta sẽ đến Chấp Pháp đường xin phép xuống núi. Nếu thuận lợi, ta muốn đón họ về trước khi đường sá bị phong tỏa.' Hắn cáo từ: 'Đệ cứ tu luyện đi. Ta còn phải thu xếp một số việc.' Ma Long không nhận nhiệm vụ hay cam kết tài chính.",
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -79635,6 +79648,17 @@
         "day": 3,
         "phase": "morning"
       }
+    },
+    {
+      "type": "tan_phong_family_relocation",
+      "character": "tan_phong",
+      "planned_application_date": {
+        "year": 49,
+        "month": 8,
+        "day": 19
+      },
+      "status": "intends to apply for permission; family location, admission and travel outcome unconfirmed",
+      "player_commitment": false
     }
   ],
   "age_tracking": {
@@ -79788,10 +79812,12 @@
           "phase": "afternoon"
         },
         "activity": "Tần Phong đến Dược đường trao đổi về gia đình",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "grade2_alchemy"
+        "displaced_activity": "grade2_alchemy",
+        "duration_provenance": "Ước lượng 6 phút cho cuộc trao đổi; khấu trừ vào luyện đan khi quyết toán.",
+        "settled": false
       }
     ]
   }
