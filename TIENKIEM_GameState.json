@@ -3,8 +3,8 @@
   "date": {
     "year": 49,
     "month": 6,
-    "day": 11,
-    "phase": "evening"
+    "day": 20,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8502,7 +8502,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Tần Phong đã cáo từ sau cuộc gặp tại Dược đường.",
+      "current_activity": "Tu luyện tại Dược đường; nhận thông tin công khai về vận chuyển phía Bắc.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -73884,6 +73884,53 @@
       "type": "tan_phong_farewell_dialogue",
       "event": "Ma Long nói: 'Hai người cứ gặp riêng đi. Chuyện tình cảm, vẫn là hai người tự nói với nhau.' Tần Phong im lặng một lát, đáp: 'Ta vốn định mời mọi người đến cho náo nhiệt, cũng sợ nàng thấy khó xử nếu chỉ có hai người.' Hắn cười nhẹ: 'Nhưng đệ nói phải. Có những lời không thể cứ để mãi trong lòng. Ta sẽ hỏi xem nàng có muốn gặp riêng ta không. Nếu nàng không muốn, ta cũng không ép.' Tần Phong cáo từ. Ma Long không nhận lời dự bữa tiễn; chưa xác định Uyển Nhi có đồng ý gặp riêng hay bữa tiễn tập thể có diễn ra.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 13,
+        "phase": "morning"
+      },
+      "type": "uyen_nhi_departure",
+      "event": "Lâm Uyển Nhi rời Hoa Sơn cùng đoàn thương nhân theo dự định. Ma Long không tham dự tiễn biệt; nội dung trao đổi riêng giữa nàng và Tần Phong không được công bố.",
+      "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 20,
+        "phase": "morning"
+      },
+      "type": "northern_supply_disruption",
+      "event": "Ma Long tiếp tục tu luyện theo lịch đã xác nhận sau khi Tần Phong cáo từ ngày 11/06, đến sáng 20/06. Sáng 20/06, chuông tập hợp vang lên ở Hoa Sơn. Thông cáo công khai của Chấp Pháp đường: một đoàn vận lương từ Vĩnh An tới phòng tuyến phía Bắc đã mất liên lạc; tông môn tạm đình chỉ các chuyến vận chuyển không thiết yếu trên tuyến đường liên quan và tuyển đệ tử nội môn tự nguyện tham gia đội hộ tống tiếp theo, nhiệm vụ không bắt buộc. Một đệ tử mang thông cáo tới Dược đường. Chưa có xác nhận nguyên nhân mất liên lạc, tình trạng Lệnh Hồ Xung hoặc liên hệ với đoàn thương nhân của Lâm Uyển Nhi. Ma Long chưa nhận nhiệm vụ.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 6,
+          "day": 12
+        },
+        "through": {
+          "year": 49,
+          "month": 6,
+          "day": 19
+        },
+        "completed_days": 8,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 5,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "information_status": "public sect announcement; cause and individual whereabouts unknown",
+      "mission": {
+        "voluntary": true,
+        "accepted": false
+      }
     }
   ],
   "reconstruction": {
@@ -74455,7 +74502,7 @@
       "type": "uyen_nhi_merchant_departure",
       "character": "lam_uyen_nhi",
       "reported_by": "tan_phong",
-      "status": "reported; departure planned",
+      "status": "departed Hoa Son with merchant caravan",
       "departure_date": {
         "year": 49,
         "month": 6,
@@ -74472,9 +74519,15 @@
         "place": "Vĩnh An",
         "host": "tan_phong",
         "ma_long_response": "declined; suggested private meeting",
-        "status": "group plan not confirmed; Tan Phong intends to ask Uyen Nhi for private meeting"
+        "status": "private arrangements not disclosed to Ma Long"
       },
-      "contract_details": "unknown"
+      "contract_details": "unknown",
+      "actual_departure": {
+        "year": 49,
+        "month": 6,
+        "day": 13,
+        "phase": "morning"
+      }
     }
   ],
   "age_tracking": {
