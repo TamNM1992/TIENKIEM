@@ -1,0 +1,16 @@
+{
+  "date": {
+    "year": 50,
+    "month": 7,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-07-35-lenh-ho-xung-benefits.json",
+    "sha": "05f52d3d63a943430eaef583125656119809b643"
+  },
+  "player_dialogue": "Ta có thể. Đừng nói là Trình sư tỉ, dù là cha mẹ ruột ta, nếu có tâm hại ta, ta cũng sẽ không do dự. Sư huynh, ta tôn trọng sự hào sảng của huynh, nhưng để làm chưởng môn thì không đơn giản là làm những việc mà huynh nghĩ.",
+  "npc_response": "Lệnh Hồ Xung nói không mong vị trí chưởng môn, có thể nhường cho Lâm Bình Chi nếu hắn đủ khả năng. Hắn hiểu áp lực của Nhạc Bất Quần trước Tung Sơn, Thanh Thành và triều đình, nhưng không chấp nhận mọi hành động. Hắn kể Nhạc Bất Quần tại Phúc Châu hỏi về Tịch Tà Kiếm Phổ trước thương thế của đệ tử (lời kể NPC, chưa xác minh độc lập). Hắn hỏi Ma Long liệu có hy sinh đệ tử trung thành vì sự tồn vong của Hoa Sơn nếu làm chưởng môn.",
+  "status": "awaiting_player",
+  "no_quantitative_change": true
+}
