@@ -88,7 +88,8 @@
         "tu_nguyen_dan": 118,
         "grade2_alchemy_access_token": 1,
         "ngoc_huyet_dan": 71,
-        "hoi_mach_dan": 60
+        "hoi_mach_dan": 60,
+        "lenh_ho_xung_sealed_letter": 1
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -71202,6 +71203,24 @@
         "condition": "Sau ba tháng không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại",
         "accepted": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "visit_dialogue",
+      "event": "Ma Long nói: 'Ta sẽ làm theo ý huynh, nhưng hãy nhớ cố gắng trở về nhé.' Lệnh Hồ Xung trao phong thư niêm kín cho Ma Long, cười nhẹ: 'Được. Ta còn chưa uống hết rượu ngon trên đời, cũng chưa muốn để Linh San thành góa phụ đâu.' Hắn ngừng một lát rồi nói: 'Lần này trở về, ta sẽ mời cả đám chúng ta một bữa.' Hắn nâng chén: 'Nào, kính đệ một chén.' Ma Long chưa uống rượu hay thực hiện hành động tiếp theo.",
+      "status": "awaiting_player",
+      "letter_transfer": {
+        "item": "lenh_ho_xung_sealed_letter",
+        "quantity": 1,
+        "accepted": true,
+        "condition": "Sau ba tháng kể từ chuyến xuất thành nếu vẫn không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại hắn.",
+        "sealed": true
+      }
     }
   ],
   "reconstruction": {
@@ -71704,6 +71723,26 @@
         "monthly_low_stones": 3,
         "monthly_cash_van": 600
       }
+    },
+    {
+      "type": "conditional_letter_delivery",
+      "item": "lenh_ho_xung_sealed_letter",
+      "owner": "ma_long",
+      "recipient": "nhac_linh_san",
+      "sender": "lenh_ho_xung",
+      "condition": "Ba tháng kể từ chuyến xuất thành mà vẫn không có tin Lệnh Hồ Xung; nếu hắn trở về thì trả lại hắn.",
+      "planned_departure": {
+        "year": 49,
+        "month": 5,
+        "day": 5
+      },
+      "review_date": {
+        "year": 49,
+        "month": 8,
+        "day": 5
+      },
+      "status": "pending",
+      "sealed": true
     }
   ],
   "age_tracking": {

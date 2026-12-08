@@ -98,6 +98,24 @@
         "condition": "Sau ba tháng không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại",
         "accepted": false
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "visit_dialogue",
+      "event": "Ma Long nói: 'Ta sẽ làm theo ý huynh, nhưng hãy nhớ cố gắng trở về nhé.' Lệnh Hồ Xung trao phong thư niêm kín cho Ma Long, cười nhẹ: 'Được. Ta còn chưa uống hết rượu ngon trên đời, cũng chưa muốn để Linh San thành góa phụ đâu.' Hắn ngừng một lát rồi nói: 'Lần này trở về, ta sẽ mời cả đám chúng ta một bữa.' Hắn nâng chén: 'Nào, kính đệ một chén.' Ma Long chưa uống rượu hay thực hiện hành động tiếp theo.",
+      "status": "awaiting_player",
+      "letter_transfer": {
+        "item": "lenh_ho_xung_sealed_letter",
+        "quantity": 1,
+        "accepted": true,
+        "condition": "Sau ba tháng kể từ chuyến xuất thành nếu vẫn không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại hắn.",
+        "sealed": true
+      }
     }
   ]
 }
