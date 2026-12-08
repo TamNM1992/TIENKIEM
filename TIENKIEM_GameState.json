@@ -8502,7 +8502,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Gặp Tần Phong tại Dược đường.",
+      "current_activity": "Tần Phong đã cáo từ sau cuộc gặp tại Dược đường.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -73867,11 +73867,23 @@
           "phase": "evening"
         },
         "activity": "Tần Phong gặp Ma Long về buổi tiễn Lâm Uyển Nhi",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "martial_study"
+        "displaced_activity": "martial_study",
+        "duration_provenance": "Ước lượng 6 phút cho cuộc gặp và lời từ biệt; trừ thời gian luyện võ khi quyết toán."
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 11,
+        "phase": "evening"
+      },
+      "type": "tan_phong_farewell_dialogue",
+      "event": "Ma Long nói: 'Hai người cứ gặp riêng đi. Chuyện tình cảm, vẫn là hai người tự nói với nhau.' Tần Phong im lặng một lát, đáp: 'Ta vốn định mời mọi người đến cho náo nhiệt, cũng sợ nàng thấy khó xử nếu chỉ có hai người.' Hắn cười nhẹ: 'Nhưng đệ nói phải. Có những lời không thể cứ để mãi trong lòng. Ta sẽ hỏi xem nàng có muốn gặp riêng ta không. Nếu nàng không muốn, ta cũng không ép.' Tần Phong cáo từ. Ma Long không nhận lời dự bữa tiễn; chưa xác định Uyển Nhi có đồng ý gặp riêng hay bữa tiễn tập thể có diễn ra.",
+      "status": "completed"
     }
   ],
   "reconstruction": {
@@ -74459,7 +74471,8 @@
         },
         "place": "Vĩnh An",
         "host": "tan_phong",
-        "ma_long_response": "pending"
+        "ma_long_response": "declined; suggested private meeting",
+        "status": "group plan not confirmed; Tan Phong intends to ask Uyen Nhi for private meeting"
       },
       "contract_details": "unknown"
     }
@@ -74569,10 +74582,11 @@
           "phase": "evening"
         },
         "activity": "Tần Phong gặp Ma Long về buổi tiễn Lâm Uyển Nhi",
-        "duration_hours": null,
-        "status": "in_progress; settle actual duration after scene",
+        "duration_hours": 0.1,
+        "status": "completed",
         "no_double_count": true,
-        "displaced_activity": "martial_study"
+        "displaced_activity": "martial_study",
+        "duration_provenance": "Ước lượng 6 phút cho cuộc gặp và lời từ biệt; trừ thời gian luyện võ khi quyết toán."
       }
     ]
   }
