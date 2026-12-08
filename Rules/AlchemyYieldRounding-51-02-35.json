@@ -1,0 +1,29 @@
+{
+  "effective": "51-02-35",
+  "status": "confirmed",
+  "player_confirmation": "phần thập phân là xác suất ra 1 viên",
+  "previous": {
+    "path": "Rules/AlchemyYield-51-02-35.json",
+    "sha": "52b48ad03f8aa30a097a079a7599749546958a00"
+  },
+  "formula": "on successful batch x=max_yield*mastery_percent/100; yield=floor(x)+Bernoulli(x-floor(x)); on failed batch yield=0",
+  "fractional_roll": "independent uniform draw conditional on success, skipped if fraction=0",
+  "minimum_yield": 0,
+  "examples": [
+    {
+      "raw_yield": 3.7,
+      "distribution": {
+        "3": 0.3,
+        "4": 0.7
+      }
+    },
+    {
+      "raw_yield": 0.4,
+      "distribution": {
+        "0": 0.6,
+        "1": 0.4
+      }
+    }
+  ],
+  "historical_ledger": "unchanged; no retrospective recalculation performed"
+}
