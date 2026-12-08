@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 10,
-    "phase": "early_afternoon"
+    "phase": "mid_afternoon"
   },
   "characters": {
     "ma_long": {
@@ -84540,6 +84540,81 @@
         "minimum_increment": 50
       },
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "mid_afternoon"
+      },
+      "type": "van_bao_auction_end_and_ly_hao_nhien_recall",
+      "event": "Ma Long lặng yên theo dõi, không tham gia trả giá. Tử Lôi Kiếm bán 2250 cho nam nhân nhã gian; tu sĩ Thanh Thành bỏ tranh giá. Huyền Nguyên Quyết bán 3800 cho lão giả hàng đầu. Các lô còn lại theo bảng kết quả; bản đồ phía bắc có ba nhóm tranh giá; hai khách bàn tán về cửa thành và tổn thất đội săn thi nhân, chưa xác minh. Vật phẩm cuối là hộp kim loại cũ dài khoảng nửa mét, cháy xém, theo lời thương hội được tìm trong phế tích thành thị tiền đại, chứa thiết bị lưu trữ dữ liệu cổ chưa khởi động, không bảo đảm dữ liệu. Nữ tu tầng hai mua 750. Sau gần hai giờ phiên đấu giá kết thúc. Lý Hạo Nhiên gặp Ma Long tại cầu thang, nói buổi tụ họp chiều nay hủy do Thanh Thành phái yêu cầu nhóm của hắn về sớm; nghe nói phía bắc có biến nhưng chưa biết cụ thể, hỏi Ma Long và Linh Tố dự định ở trấn bao lâu. Tin về tông môn và biến động phía bắc là lời NPC, chưa xác minh độc lập. Không giao dịch, tiêu hao hay tự hành động ngoài việc quan sát.",
+      "lots": [
+        {
+          "name": "Hàn Thiết Kiếm",
+          "grade": "Nhất giai thượng phẩm",
+          "opening_price": 80,
+          "sale_price": 135
+        },
+        {
+          "name": "Hộ Tâm Giáp",
+          "grade": "Nhị giai hạ phẩm",
+          "opening_price": 600,
+          "sale_price": 920
+        },
+        {
+          "name": "Tử Lôi Kiếm",
+          "grade": "Nhị giai trung phẩm",
+          "opening_price": 1200,
+          "sale_price": 2250
+        },
+        {
+          "name": "Thanh Vân Bộ",
+          "grade": "Võ kỹ nhị giai",
+          "opening_price": 800,
+          "sale_price": 1350
+        },
+        {
+          "name": "Huyền Nguyên Quyết",
+          "grade": "Công pháp Trúc Cơ",
+          "opening_price": 1500,
+          "sale_price": 3800
+        },
+        {
+          "name": "Tử Ngọc Linh Chi, 200 năm",
+          "grade": "Linh dược nhị giai",
+          "opening_price": 300,
+          "sale_price": 680
+        },
+        {
+          "name": "Trứng linh thú Thanh Vũ Ưng",
+          "grade": "Chưa nở",
+          "opening_price": 450,
+          "sale_price": 960
+        },
+        {
+          "name": "Huyền Thiết Tinh, 5 kg",
+          "grade": "Nguyên liệu luyện khí",
+          "opening_price": 350,
+          "sale_price": 570
+        },
+        {
+          "name": "Bản đồ khu vực hoang dã phía bắc",
+          "grade": "Bản mới khảo sát",
+          "opening_price": 200,
+          "sale_price": 1100
+        },
+        {
+          "name": "Hộp kim loại chứa thiết bị lưu trữ dữ liệu cổ",
+          "grade": "Chưa xác định; chưa khởi động",
+          "opening_price": 500,
+          "sale_price": 750
+        }
+      ],
+      "currency": "low_spirit_stone",
+      "status": "awaiting_player",
+      "auction_status": "closed"
     }
   ],
   "reconstruction": {
