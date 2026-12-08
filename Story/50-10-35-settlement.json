@@ -1,0 +1,481 @@
+{
+  "date": {
+    "year": 50,
+    "month": 10,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-09-35-settlement.json",
+    "sha": "063430ceddece782047fdc10c708ba78f0a460aa"
+  },
+  "status": "provisional_monthly_settlement_narrative_delta",
+  "assumptions": [
+    "Continue prior model and monthly priority, LCG seed 501035, one simulation, no rerolls. 100 Linh/hour, provisional individual growth 20%, alchemy probabilities unchanged.",
+    "Routine purchase 30 batches Hồi Linh Đan at 26 each before stock runs out; automatic topup only shortfall. Previous month receivable paid, current awaiting remittance; no new sales contract.",
+    "Monthly full-day projection to day 35; NPC progression not quantitatively reconciled."
+  ],
+  "events": [
+    {
+      "date": "50-10-01",
+      "event": "Ma Long resumes monthly quotas and Hoi Linh Dan research."
+    },
+    {
+      "date": "50-10-17",
+      "event": "Nhac Bat Quan returns from Songshan; five sects disagree on unified command proposed by Ta Lanh Thien; Hoa Son tightens defenses and restricts excursions. Lenh Ho Xung has not returned."
+    },
+    {
+      "date": "50-10-35",
+      "event": "Trinh Linh To emerges after nearly six months in seclusion; successfully transitioned cultivation method according to her report, quantitative stats not yet verified. She visits Ma Long, tells him she received family's letter requesting ancestral ceremony attendance, asks whether he plans to accompany her in month 11. No player commitment."
+    }
+  ],
+  "alchemy": {
+    "recipe_order": [
+      "tu_nguyen_dan",
+      "ngoc_huyet_dan",
+      "hoi_mach_dan",
+      "tay_tuy_dan",
+      "hoi_linh_dan"
+    ],
+    "counts": [
+      5,
+      9,
+      4,
+      9,
+      17
+    ],
+    "success": [
+      5,
+      9,
+      4,
+      6,
+      3
+    ],
+    "output": [
+      21,
+      20,
+      22,
+      11,
+      17
+    ],
+    "inventory": [
+      477,
+      543,
+      463,
+      0,
+      54
+    ],
+    "stock": [
+      48,
+      44,
+      49,
+      60,
+      20
+    ],
+    "carry": 2,
+    "delivery": [
+      10,
+      10,
+      10,
+      11
+    ],
+    "rolls": [
+      {
+        "day": 1,
+        "recipe": 0,
+        "probability": 0.99,
+        "roll": 0.41339829890057445,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 2,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.628765519708395,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 2,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.3055380363948643,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 3,
+        "recipe": 2,
+        "probability": 0.99,
+        "roll": 0.33924354310147464,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 4,
+        "recipe": 0,
+        "probability": 0.99,
+        "roll": 0.28776317019946873,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 5,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.6030387335922569,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 6,
+        "recipe": 2,
+        "probability": 0.99,
+        "roll": 0.8276760207954794,
+        "success": true,
+        "yield": 7
+      },
+      {
+        "day": 6,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.535435690311715,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 7,
+        "recipe": 0,
+        "probability": 0.99,
+        "roll": 0.19977308181114495,
+        "success": true,
+        "yield": 6
+      },
+      {
+        "day": 8,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.8266755116637796,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 9,
+        "recipe": 2,
+        "probability": 0.99,
+        "roll": 0.48814959288574755,
+        "success": true,
+        "yield": 5
+      },
+      {
+        "day": 10,
+        "recipe": 0,
+        "probability": 0.99,
+        "roll": 0.17493768106214702,
+        "success": true,
+        "yield": 4
+      },
+      {
+        "day": 10,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.08333161030896008,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 11,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.12380344583652914,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 12,
+        "recipe": 2,
+        "probability": 0.99,
+        "roll": 0.151087042177096,
+        "success": true,
+        "yield": 4
+      },
+      {
+        "day": 13,
+        "recipe": 0,
+        "probability": 0.99,
+        "roll": 0.7288207586389035,
+        "success": true,
+        "yield": 7
+      },
+      {
+        "day": 14,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.21940074604935944,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 14,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.19379578134976327,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 15,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.6492386891040951,
+        "success": true,
+        "yield": 3
+      },
+      {
+        "day": 16,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.8674359514843673,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 17,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.0047261707950383425,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 18,
+        "recipe": 1,
+        "probability": 0.99,
+        "roll": 0.24096961109898984,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 18,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.5883651080075651,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 19,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.6674742652103305,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 20,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.8373671981971711,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 21,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.8716471190564334,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 22,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.6569153827149421,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 22,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.31348156183958054,
+        "success": true,
+        "yield": 1
+      },
+      {
+        "day": 23,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.8473515552468598,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 24,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.08356525213457644,
+        "success": true,
+        "yield": 7
+      },
+      {
+        "day": 25,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.9008844725321978,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 26,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.9627096294425428,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 26,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.482015821384266,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 27,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.6205681131687015,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 28,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.37464010575786233,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 29,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.05810457863844931,
+        "success": true,
+        "yield": 8
+      },
+      {
+        "day": 30,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.8378969084005803,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 30,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.5875234487466514,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 31,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.7045929927844554,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 32,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.8873825185000896,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 33,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.6226743345614523,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 34,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.23280387418344617,
+        "success": true,
+        "yield": 2
+      },
+      {
+        "day": 34,
+        "recipe": 3,
+        "probability": 0.5625,
+        "roll": 0.8670691484585404,
+        "success": false,
+        "yield": 0
+      },
+      {
+        "day": 35,
+        "recipe": 4,
+        "probability": 0.3125,
+        "roll": 0.5104059248697013,
+        "success": false,
+        "yield": 0
+      }
+    ],
+    "quota_day": 18,
+    "research": {
+      "name": "Hồi Linh Đan",
+      "hours": 160,
+      "month_hours": 68,
+      "mastery": 5.2,
+      "acquired": 1,
+      "target_count": 10
+    }
+  },
+  "cultivation": {
+    "opening": 102814.40000000002,
+    "absorbed": 49000,
+    "alchemy_cost": 7720,
+    "attempts": [
+      {
+        "day": 2,
+        "from": "2.2",
+        "cost": 52042.2,
+        "probability": 0.07125000000000001,
+        "roll": 0.9831934655085206,
+        "success": false
+      }
+    ],
+    "closing": 92052.20000000003,
+    "max": 104084.4,
+    "realm": "2.2",
+    "body_hours": 41726.62,
+    "tay_mastery": 29.50999999999999,
+    "skills": {
+      "ngu_hanh_luan_chuyen_quyet": 56.05023125000002,
+      "huyen_bang_kiem_khi": 74.73330833333333,
+      "ngu_hanh_ho_the": 56.05023125000002,
+      "loi_anh_bo": 62.27759027777776
+    }
+  },
+  "finance": {
+    "fund": 0,
+    "automatic_topup": 780,
+    "purchase_total": 780,
+    "confirmed_previous_receipt": 1894.75,
+    "direct_estimate": 20453.583,
+    "month10_receivable": 2076.25
+  },
+  "main_game_state": "not overwritten; provisional calculations remain separate"
+}
