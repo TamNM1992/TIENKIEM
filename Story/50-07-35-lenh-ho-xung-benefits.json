@@ -1,0 +1,16 @@
+{
+  "date": {
+    "year": 50,
+    "month": 7,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-07-35-lenh-ho-xung-conversation.json",
+    "sha": "aee4dd026e41091600c3f76b920d092057ce3aec"
+  },
+  "player_dialogue": "Sư huynh, huynh quá cảm tính rồi. Đây là tu tiên giới, chỉ có lợi ích là vĩnh cửu.",
+  "npc_response": "Lệnh Hồ Xung đặt câu hỏi về ý nghĩa trường sinh nếu chỉ tranh đoạt lợi ích, nhắc lại ân tình được sư phụ và sư nương thu nhận từ thuở nhỏ, thừa nhận phải đề phòng người thân cận và hỏi Ma Long liệu có thể không lưu luyến nếu Trình Linh Tố vì lợi ích mà rời bỏ hắn.",
+  "status": "awaiting_player",
+  "no_quantitative_change": true
+}
