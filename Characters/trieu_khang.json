@@ -1,0 +1,49 @@
+{
+  "id": "trieu_khang",
+  "control": "npc",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "record": {
+    "name": "Triệu Khang",
+    "known": {
+      "age": 16,
+      "realm": "1.5",
+      "giap": 65,
+      "thu": 55
+    },
+    "combat_ready": false,
+    "stats": {
+      "hp": null,
+      "linh": null,
+      "suc": null,
+      "phat": null,
+      "cong_percent": null,
+      "thu": 55,
+      "khong": null,
+      "an": null,
+      "toc": null,
+      "chuan": null,
+      "vat": null,
+      "giap": 65,
+      "the": null,
+      "lien": null,
+      "tri": null
+    },
+    "luck_multiplier": 0.23
+  },
+  "personality_profile": {
+    "traits": null,
+    "motives": null,
+    "goals": null,
+    "values": null,
+    "speech_style": null,
+    "relationships": null,
+    "knowledge": null,
+    "behavior_constraints": null,
+    "status": "not separately established; consult canon record and story; do not invent retrospectively"
+  }
+}
