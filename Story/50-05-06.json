@@ -1,0 +1,42 @@
+{
+  "date": {
+    "year": 50,
+    "month": 5,
+    "day": 6,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/50-04-35-settlement.json",
+    "sha": "bd7d1242f633abc5a5f9415c349537d0a335b033"
+  },
+  "player_action": "continues cultivation",
+  "events": [
+    {
+      "date": "50-04-35",
+      "event": "Trinh Linh To sees Ma Long continues cultivation; prepares seclusion, dines with him then departs. No outing agreed."
+    },
+    {
+      "date": "50-05-03",
+      "event": "Trinh Linh To begins secluded conversion to Bich Hai Trieu Sinh; refugee settlement develops market and clinic; Lenh Ho Xung remains in confinement."
+    },
+    {
+      "date": "50-05-06",
+      "event": "To Tieu Nguyet reports grade2 material stock nearing depletion, merchant offers availability of 100 batches per type, requests 10000 low spirit stones to replenish procurement fund, reports Trinh family asks if supply can increase after finding another sales channel in Lac An."
+    }
+  ],
+  "finance": {
+    "procurement_fund_previous": 550,
+    "requested_topup": 10000,
+    "topup_authorized": false,
+    "new_purchase": false,
+    "additional_supply_agreed": false
+  },
+  "training": {
+    "schedule_unchanged": true,
+    "absorption_linh_per_hour": 100,
+    "private_output_share": 1,
+    "unsettled": true
+  },
+  "status": "awaiting_player",
+  "game_state": "narrative delta only; provisional settlement remains separate"
+}
