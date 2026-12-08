@@ -1,0 +1,139 @@
+{
+  "rules": {
+    "combat_requires_all_stats_verified": true,
+    "read_update_by_id": true,
+    "save_after_each_change": true,
+    "monthly_pay_day": 35,
+    "monthly_pay_automatic": true,
+    "mandatory_immediate_persistence": {
+      "scope": "all game state and rule changes",
+      "read_latest_before_change": true,
+      "python_calculation": true,
+      "atomic_write": true,
+      "verify_readback": true,
+      "stop_on_failure": true,
+      "no_exceptions": true
+    },
+    "progression_mode": "Continuous until meaningful external event; automatic minor and major breakthroughs at full linh; no automatic consumables",
+    "truc_co_daily_rest_hours": 1,
+    "individual_growth_not_global_constant": true,
+    "npc_independent_progression": true,
+    "alchemy_khong_hard_requirement": false,
+    "npc_shared_environment_absorption": 20,
+    "luck_multiplier_all_breakthroughs": true,
+    "direct_linh_to_speed": false
+  },
+  "mechanics": {
+    "lien": {
+      "base_per_second_range": [
+        0.5,
+        0.7
+      ],
+      "initial_points": 0,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "growth_rate": "same as Toc, full basic growth",
+      "body_bonus_applies_to": "points",
+      "conversion_formula": "F0*(1+A^2*log10(1+points/100))"
+    },
+    "foundation_pill": {
+      "grade": 2,
+      "quality": "hạ phẩm",
+      "sect_price_low_stones": 150,
+      "market_reference_low_stones": 200,
+      "success_bonus_percentage_points": 10,
+      "max_per_attempt": 1
+    },
+    "truc_co_dan": {
+      "grade": 2,
+      "quality": "hạ phẩm",
+      "market_price_low_stones": 200,
+      "sect_price_low_stones": 150,
+      "breakthrough_bonus_percentage_points": 10,
+      "max_per_attempt": 1
+    },
+    "speed_combo_formula_variables": {
+      "formula": "(previous_base_points+10*A+T)*(1+G)",
+      "A": "major realm index integer",
+      "T": "new realm code, TC2.1=21",
+      "G": "individual growth decimal, may be fractional",
+      "version": 4,
+      "confirmed": true
+    },
+    "alchemy_control": {
+      "formula": "min(1.25,sqrt(actual/required))",
+      "hard_requirement": false
+    },
+    "personal_breakthrough_multiplier": {
+      "default": 1,
+      "overrides": {
+        "luc_tuyet": 0.5,
+        "bach_linh": 0.5,
+        "to_tieu_nguyet": 0.5
+      },
+      "scope": "all minor and major breakthroughs",
+      "application": "multiply root-adjusted probability by personal multiplier before final cap",
+      "effective_from": {
+        "year": 48,
+        "month": 10,
+        "day": 1,
+        "phase": "morning"
+      },
+      "retroactive": true,
+      "retroactive_from": "45-03-33"
+    },
+    "luck": {
+      "range": [
+        0,
+        1
+      ],
+      "formula": "min(1, P0 * K_LC * K_CN * K_MM)",
+      "application": "all breakthroughs; multiply final uncapped probability",
+      "fixed_per_character": true,
+      "role_bands_percent": {
+        "protagonist": [
+          80,
+          100
+        ],
+        "major": [
+          50,
+          80
+        ],
+        "supporting": [
+          30,
+          60
+        ],
+        "minor": [
+          10,
+          30
+        ],
+        "background": [
+          0,
+          20
+        ]
+      },
+      "ma_long": 1,
+      "reserved_by_name": {
+        "Lệnh Hồ Xung": 0.99
+      },
+      "retroactive": false,
+      "seed": 481001
+    },
+    "movement_speed": {
+      "confirmed": true,
+      "base_speed": "muscle speed only; m/s",
+      "direct_linh_to_speed": false,
+      "burst": {
+        "cost": "X Linh per activation",
+        "bonus": "Y m/s",
+        "duration": "Z seconds"
+      },
+      "sustained": {
+        "cost": "a Linh per second",
+        "bonus": "b m/s",
+        "ends": "deactivation or insufficient Linh"
+      },
+      "skill_parameters": "defined per skill; mastery rules apply",
+      "stacking": "not yet defined"
+    }
+  }
+}
