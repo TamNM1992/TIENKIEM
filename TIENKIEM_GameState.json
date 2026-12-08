@@ -73805,6 +73805,17 @@
         "no_double_count": true,
         "displaced_activity": "grade2_alchemy"
       }
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 4,
+        "phase": "morning"
+      },
+      "type": "relationship_dialogue",
+      "event": "Ma Long nói: 'Đợi ta qua khảo hạch luyện đan nhị giai, ta sẽ cùng tỷ về.' Trình Linh Tố đáp: 'Được. Ta sẽ nói với phụ thân rằng người ấy hiện còn việc ở tông môn, chưa thể tới Trình gia.' Nàng nhìn Ma Long: 'Nhưng A Long, đệ không cần trở thành nhị giai luyện đan sư mới có tư cách gặp phụ thân ta. Ta chọn đệ, chứ không phải thân phận ấy.' Nàng nói thêm: 'Khi nào đệ chuẩn bị tốt, chúng ta cùng về.' Không xác định ngày khảo hạch hay ngày về Trình gia; Ma Long chưa có hành động tiếp theo.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
@@ -74354,7 +74365,7 @@
         "phase": "morning"
       },
       "betrothal_accepted": false,
-      "status": "returned_to_hoa_son; family requests meeting with unnamed partner per Linh To",
+      "status": "returned_to_hoa_son; mutual intention to visit after Ma Long passes grade 2 alchemy exam",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -74368,7 +74379,9 @@
         "month": 6,
         "day": 4,
         "phase": "morning"
-      }
+      },
+      "followup_condition": "Ma Long passes grade 2 alchemy exam; exact visit date not agreed",
+      "family_identity_disclosed": false
     }
   ],
   "age_tracking": {
