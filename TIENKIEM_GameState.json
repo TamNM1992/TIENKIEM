@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": {
     "year": 49,
-    "month": 5,
-    "day": 35,
-    "phase": "end"
+    "month": 6,
+    "day": 4,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8502,7 +8502,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Hoàn tất quyết toán tháng 5; thư Trình Linh Tố chưa hồi đáp.",
+      "current_activity": "Gặp Trình Linh Tố tại Dược đường sau khi nàng trở về.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -73761,6 +73761,50 @@
       "type": "monthly_settlement",
       "event": "Hoàn tất tu luyện tháng 5 năm 49; trừ 1,45 giờ ngoại lệ đã ghi nhận. Không có tình tiết mới được xác lập.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 6,
+        "day": 4,
+        "phase": "morning"
+      },
+      "type": "linh_to_return",
+      "event": "Ma Long tiếp tục lịch trình đã xác nhận từ 01/06 đến hết 03/06. Sáng 04/06, Trình Linh Tố trở lại Hoa Sơn, đến gặp riêng Ma Long tại Dược đường. Nàng nói: 'Ta về rồi, A Long.' Nàng đặt hành lý xuống, nói tiếp: 'Phụ thân cuối cùng cũng chịu để ta trở về. Nhưng ông ấy hỏi ta có phải đã có người trong lòng hay không.' Nàng nhìn Ma Long: 'Ta nói có, nhưng chưa nói người đó là ai. Ông ấy muốn gặp người ấy.' Ma Long chưa đáp. Thông tin về cuộc đối thoại gia đình là lời kể trực tiếp của Linh Tố.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 6,
+          "day": 1
+        },
+        "through": {
+          "year": 49,
+          "month": 6,
+          "day": 3
+        },
+        "completed_days": 3,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 5,
+          "day": 35
+        },
+        "schedule_override_unchanged": true
+      },
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 6,
+          "day": 4,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố trở về, gặp Ma Long",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
+      }
     }
   ],
   "reconstruction": {
@@ -74303,9 +74347,14 @@
         "day": 26,
         "phase": "morning"
       },
-      "return_date": null,
+      "return_date": {
+        "year": 49,
+        "month": 6,
+        "day": 4,
+        "phase": "morning"
+      },
       "betrothal_accepted": false,
-      "status": "at_family_home; refused betrothal per her letter",
+      "status": "returned_to_hoa_son; family requests meeting with unnamed partner per Linh To",
       "farewell_intent": "Trình Linh Tố dự định đến từ biệt Ma Long sáng 26/05 trước khi xuống núi",
       "communication_intent": "Trình Linh Tố sẽ báo tin cho Ma Long nếu phát sinh vấn đề",
       "actual_departure": {
@@ -74316,8 +74365,8 @@
       },
       "last_contact": {
         "year": 49,
-        "month": 5,
-        "day": 31,
+        "month": 6,
+        "day": 4,
         "phase": "morning"
       }
     }
@@ -74404,6 +74453,19 @@
         "displaced_activity": "grade2_alchemy",
         "duration_provenance": "Ước lượng 6 phút cho lời từ biệt ngắn sáng 26/05, quyết toán cuối tháng.",
         "settled": true
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 6,
+          "day": 4,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố trở về, gặp Ma Long",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
       }
     ]
   }
