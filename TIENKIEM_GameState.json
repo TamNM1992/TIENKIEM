@@ -4,7 +4,7 @@
     "year": 49,
     "month": 10,
     "day": 10,
-    "phase": "noon"
+    "phase": "early_afternoon"
   },
   "characters": {
     "ma_long": {
@@ -84459,6 +84459,86 @@
       },
       "type": "martial_gathering_lunch_and_north_gate_notice",
       "event": "Hội võ nghỉ trưa, bán kết vẫn dự kiến chiều. Vạn Bảo thương hội niêm yết danh mục đấu giá tại sảnh, mở phiên đầu giờ chiều; chưa xác định vật phẩm hay giá. Sai dịch công bố từ chiều kiểm tra lại giấy thông hành xe qua cửa bắc, người từ dược điền bên ngoài phải khai báo tại trạm kiểm soát. Một thương nhân phản đối vì lo hàng hỏng, sai dịch chỉ dẫn đến nha môn. Quản sự Trình gia báo đại công tử và Linh Tố chưa về, mời Ma Long dùng cơm tại khán đài hoặc tự do đi dạo. Ma Long chưa nhận lời, không tự hành động, không giao dịch hay tiêu hao; nguyên nhân lệnh quan phủ chưa xác minh.",
+      "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 10,
+        "phase": "early_afternoon"
+      },
+      "type": "van_bao_auction_entry_and_third_lot",
+      "event": "Ma Long rời quảng trường đi vào Vạn Bảo thương lâu xem đấu giá. Thương lâu 3 tầng: tầng 1 hàng thông thường, tầng 2 giao dịch tu sĩ, tầng 3 đại sảnh đấu giá. Nữ tiếp khách giới thiệu đại sảnh miễn phí, nhã gian thu phí, danh mục niêm yết. Sau khoảng nửa giờ phiên đấu giá bắt đầu; nam trung niên chủ trì. Hàn Thiết Kiếm bán 135, Hộ Tâm Giáp bán 920 hạ phẩm linh thạch cho khách khác. Tử Lôi Kiếm nhị giai trung phẩm thích hợp Lôi linh căn, khởi điểm 1200, bước giá tối thiểu 50; nam nhân nhã gian ra 1500, tu sĩ mặc phục sức Thanh Thành phái trả 1600. Đang chờ giá tiếp. Ma Long chỉ xem, chưa ra giá, không giao dịch/tiêu hao. Phẩm cấp, giá khởi điểm và diễn biến đấu giá là nội dung NPC/thế giới mới, không suy ra chỉ số trang bị hay giá chuẩn toàn thế giới.",
+      "lots": [
+        {
+          "name": "Hàn Thiết Kiếm",
+          "grade": "Nhất giai thượng phẩm",
+          "opening_price": 80,
+          "sale_price": 135
+        },
+        {
+          "name": "Hộ Tâm Giáp",
+          "grade": "Nhị giai hạ phẩm",
+          "opening_price": 600,
+          "sale_price": 920
+        },
+        {
+          "name": "Tử Lôi Kiếm",
+          "grade": "Nhị giai trung phẩm",
+          "opening_price": 1200,
+          "sale_price": null
+        },
+        {
+          "name": "Thanh Vân Bộ",
+          "grade": "Võ kỹ nhị giai",
+          "opening_price": 800,
+          "sale_price": null
+        },
+        {
+          "name": "Huyền Nguyên Quyết",
+          "grade": "Công pháp Trúc Cơ",
+          "opening_price": 1500,
+          "sale_price": null
+        },
+        {
+          "name": "Tử Ngọc Linh Chi, 200 năm",
+          "grade": "Linh dược nhị giai",
+          "opening_price": 300,
+          "sale_price": null
+        },
+        {
+          "name": "Trứng linh thú Thanh Vũ Ưng",
+          "grade": "Chưa nở",
+          "opening_price": 450,
+          "sale_price": null
+        },
+        {
+          "name": "Huyền Thiết Tinh, 5 kg",
+          "grade": "Nguyên liệu luyện khí",
+          "opening_price": 350,
+          "sale_price": null
+        },
+        {
+          "name": "Bản đồ khu vực hoang dã phía bắc",
+          "grade": "Bản mới khảo sát",
+          "opening_price": 200,
+          "sale_price": null
+        },
+        {
+          "name": "Vật phẩm cuối cùng",
+          "grade": "Bảo mật",
+          "opening_price": null,
+          "sale_price": null
+        }
+      ],
+      "currency": "low_spirit_stone",
+      "current_lot": {
+        "name": "Tử Lôi Kiếm",
+        "bid": 1600,
+        "bidder": "tu sĩ mặc phục sức Thanh Thành phái",
+        "minimum_increment": 50
+      },
       "status": "awaiting_player"
     }
   ],
