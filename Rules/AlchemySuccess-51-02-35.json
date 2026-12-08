@@ -1,0 +1,47 @@
+{
+  "effective": "51-02-35",
+  "status": "confirmed",
+  "player_confirmation": "chốt xác suất luyện đan",
+  "base_probability_by_mastery": [
+    {
+      "rank": "Sơ Nhập",
+      "mastery": "0–20%",
+      "p0": 0.25
+    },
+    {
+      "rank": "Tiểu Thành",
+      "mastery": "21–50%",
+      "p0": 0.45
+    },
+    {
+      "rank": "Đại Thành",
+      "mastery": "51–80%",
+      "p0": 0.65
+    },
+    {
+      "rank": "Viên Mãn",
+      "mastery": "81–99%",
+      "p0": 0.85
+    },
+    {
+      "rank": "Xuất Thần",
+      "mastery": "100%",
+      "p0": 0.95
+    }
+  ],
+  "control_multiplier": "min(1.25,sqrt(actual_khong/required_khong))",
+  "success_formula": "min(0.99,P0*K_Khong)",
+  "notes": [
+    "Retain existing 99% final cap used in prior simulation; no hard Khống requirement.",
+    "No extra luck factor introduced for alchemy by this update; existing breakthrough luck rules unaffected.",
+    "Existing fractional mastery thresholds preserved; no retroactive rerolls or inventory changes.",
+    "Yield per successful batch remains separate unresolved rule."
+  ],
+  "ma_long_examples": [
+    0.3125,
+    0.5625,
+    0.8125,
+    0.99,
+    0.99
+  ]
+}
