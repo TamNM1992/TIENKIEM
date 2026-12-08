@@ -1,0 +1,48 @@
+{
+  "id": "hoa_son",
+  "name": "Hoa Sơn",
+  "type": "tông môn",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "organization": {
+    "confirmed_units": [
+      "Dược đường"
+    ],
+    "leadership": null,
+    "branches": null
+  },
+  "location": {
+    "headquarters": null,
+    "confirmed_sites": [
+      "Hoa Sơn, Dược đường, khu đan phòng nhị giai số 7 (được cấp quyền sử dụng)"
+    ]
+  },
+  "scale": {
+    "personnel": null,
+    "population": null,
+    "assets": null,
+    "area": null
+  },
+  "territory": null,
+  "influence": null,
+  "status": null,
+  "military": null,
+  "economy": {
+    "confirmed_activities": [
+      "luyện đan",
+      "đào tạo đệ tử Dược đường"
+    ],
+    "controlled_industries": null,
+    "market_share": null
+  },
+  "diplomacy": null,
+  "internal_factions": null,
+  "strategy": null,
+  "intelligence": null,
+  "history": null,
+  "provenance": "Game State 48-11-35; unknown fields not established"
+}
