@@ -1,0 +1,268 @@
+PROMPT: VÕ KĨ
+
+## **1. Cơ chế tích trữ linh lực**
+
+Linh lực tồn tại trong ba loại kho chứa riêng biệt:
+
+| Kho chứa | Giới hạn tích trữ        |
+| -------- | ------------------------ |
+| Đan điền | Linh tối đa của nhân vật |
+| Thân thể | Súc của nhân vật         |
+| Binh khí | Súc riêng của binh khí   |
+
+- Linh lực đã quán vào thân thể hoặc binh khí có thể lưu trữ lâu dài, không bắt buộc phải sử dụng ngay.
+- Linh lực được chuyển từ đan điền sang kho chứa tương ứng.
+- Súc của nhân vật **không giới hạn Súc của binh khí**.
+- Phát quyết định tốc độ chuyển linh lực từ đan điền vào các kho chứa.
+
+Hai kho tích trữ độc lập, sử dụng chung năng lực Phát của nhân vật.
+
+## **2. Võ kỹ cận chiến**
+
+Khi võ kỹ cận chiến đánh trúng đối thủ:
+
+- **Đối thủ tử vong:** Chỉ tiêu hao lượng linh lực tối thiểu cần thiết để tiêu diệt đối thủ, sau khi tính đầy đủ công, võ kỹ, phòng ngự và các hiệu ứng liên quan.
+- **Đối thủ không tử vong:** Tiêu hao toàn bộ linh lực đang tích trữ trong kho được sử dụng để tấn công.
+
+Ví dụ binh khí có Súc 1.000, đã nạp đầy linh lực:
+
+Trước khi tấn công
+
+**1000/1.000**
+
+Tiêu diệt đối thủ thứ nhất
+
+**900/1.000**
+
+Tiêu diệt đối thủ thứ hai
+
+**800/1.000**
+
+Tiêu diệt đối thủ thứ ba
+
+**700/1.000**
+
+Bổ sung 300 Linh
+
+**1000/1.000**
+
+Mỗi đối thủ trong ví dụ cần đúng 100 Linh để tiêu diệt.
+
+Như vậy, một tu sĩ có binh khí Súc lớn hoàn toàn có thể liên tục tiêu diệt nhiều đối thủ yếu mà không lãng phí linh lực.
+
+## **3. Võ kỹ viễn chiến**
+
+Người thi triển chủ động quyết định tỷ lệ linh lực phóng ra khỏi kho chứa.
+
+**Linh phóng ra = Linh đang tích trữ × Tỷ lệ phóng.**
+
+Linh lực đã phóng ra sẽ bị tiêu hao hoàn toàn, bất kể đối thủ tử vong, sống sót hay né tránh thành công.
+
+### **Minh họa võ kỹ viễn chiến**
+
+Linh lực đang tích trữ
+
+Tỷ lệ linh lực phóng ra
+
+**30%**
+
+1%
+
+25%
+
+50%
+
+75%
+
+100%
+
+Linh phóng ra
+
+# **300**
+
+Linh còn lại
+
+# **700**
+
+Viễn chiến đòi hỏi khả năng phán đoán thực lực đối phương. Phóng quá ít không đủ sát thương, phóng quá nhiều sẽ lãng phí linh lực.
+
+## **4. Nạp linh lực đồng thời trong chiến đấu**
+
+Quá trình nạp linh lực và tấn công có thể diễn ra đồng thời.
+
+Linh lực trong kho tại một thời điểm được tính bằng:
+
+\\[ L\_{mới}=L\_{cũ}+L\_{nạp}-L\_{tiêu} \\]
+
+Trong đó:
+
+- Tổng tốc độ nạp vào thân thể và các binh khí không vượt quá Phát.
+- Lượng linh lực nạp không vượt quá lượng Linh còn trong đan điền.
+- Lượng tích trữ không vượt quá Súc của từng kho.
+- Linh đã chuyển khỏi đan điền không bị trừ lần thứ hai khi thi triển võ kỹ.
+
+## **5. Quy tắc quản lý trong thực chiến**
+
+hệ thống sẽ theo dõi riêng lượng Linh trong đan điền, thân thể và từng binh khí đã được nạp. NPC và yêu thú cũng áp dụng cơ chế tương tự, không dành riêng ưu thế này cho nhân vật chính.
+
+
+Thay bằng cơ chế kho tích trữ độc lập.
+
+cận chiến đánh hụt không mất linh khí, chỉ tốn thể lực 
+
+
+
+
+
+- thông số sinh ngẫu nhiên theo phẩm cấp/bản chất, rồi khóa cố định trong phiên.
+- Võ kỹ tầm xa phải có tốc độ bay, suy giảm và thuần thục.
+- võ kỹ thuần thể tiêu hao Thể, không tốn Linh, không áp công thức sát thương linh năng cho chúng.
+
+- Quy tắc Phẩm cấp Pháp bảo / Vũ khí:
+  + Phân cấp tương đồng cảnh giới (VD: Nguyên Anh Sơ Kỳ = 4.1).
+  + Nếu Cảnh giới người dùng < Phẩm cấp vũ khí: Hiệu quả kích hoạt = (Cảnh giới người dùng / Phẩm cấp vũ khí) ^ [1 + (Giai vũ khí - Giai người dùng)].
+  
+- Chỉ số chiến đấu & phụ trợ:
+  + Phát (số): Lượng Linh tối đa có thể giải phóng mỗi 1 giây .
+  + Vận (%): Khả năng phát huy thực lực thực tế (giảm khi bị thương, trúng độc hoặc tâm thần bất ổn).
+  + Công (%): Tỷ lệ chuyển đổi Linh lực thành Sát thương.
+  + Thủ (số): Giảm trực tiếp sát thương nhận vào.
+  + Kĩ (%): Hệ số kích phát chiêu thức (Sát thương = Linh dùng × Công% × Kĩ% × Vận%).
+
+• Cơ chế súc lực: Chỉ số Phát là tốc độ tối đa tôi có thể rút linh lực từ đan điền vào vũ khí hoặc kinh mạch trong mỗi 1 giây. 
+Tôi có thể chủ động vận khí tích tụ qua nhiều giây trước khi phóng xuất, tối đa = chỉ số súc.
+(ví dụ: tích 1 giây dồn tối đa 30 Linh, tích 2 giây dồn được 60 Linh, 
+không vượt quá lượng súc cũng như lượng có trong đan điền) để nhân bội uy lực sát thương thực tế của chiêu thức.
+• Ràng buộc chiến thuật: Trong suốt thời gian đứng yên hoặc di chuyển để súc lực
+, luồng linh khí dao động trên binh khí sẽ tăng cao  khi đạt trên 75% súc sẽ gây ra dao động linh khí không thể che giấu.
+ khi trúng chiêu gây khống chế sẽ ngắt súc lực.
+ 
+[MỞ RỘNG BỂ NHÂN VẬT, TRANG BỊ & VÕ HỌC: MANHUA & HIỆP KHÁCH GIANG HỒ]
+
+1. QUY TẮC CHUYỂN HÓA & ĐỒNG BỘ HÓA:
+- Các nhân vật, thần binh và tuyệt kỹ từ các bộ Manhua nổi tiếng (Phong Vân, Võ Thần, Tây Du, Đại Phụng Đả Canh Nhân, Vũ Canh Kỷ, Tuyết Trung Hãn Đao Hành, Họa Giang Hồ...) 
+và Hiệp Khách Giang Hồ được tu chân hóa hoàn toàn về cấp độ (từ Giai 1 Luyện Khí đến Giai 5 Hóa Thần).
+- Tuân thủ nghiêm ngặt quy tắc thế giới: Giữ nguyên bản chất ngộ tính (Trí), sở trường chiến đấu và tầm vóc/vị thế tương đối của nhân vật trong khu vực; đồng thời biến đổi ngẫu nhiên Linh Căn, Thể Chất và áp dụng tỷ lệ 95% nhân vật mang tâm tính thâm độc, âm hiểm, thực dụng.
+
+3. BỂ TRANG BỊ & THẦN BINH VƯỢT GIAI (BÁT ĐẠI KỲ BẢO & THẦN KHÍ):
+- Nhóm Bát Đại Kỳ Bảo (Hiệp Khách Giang Hồ - Phẩm cấp từ 3.8 đến 4.10, có linh tính tự chủ):
+  + Hỏa Long Đao (4.5 - Đao khí chí dương): Tăng +40% Công hệ Hỏa, phóng xuất Hỏa Long thiêu đốt linh lực địch, nhận chủ cực kỳ khắt khe.
+  + Phục Ma Hoa Linh Kiếm (4.4 - Hàn băng thần kiếm): Khắc chế 40% ma khí/quỷ khí, đòn đánh kèm hiệu ứng đóng băng làm giảm Tốc và Phát của đối thủ.
+  + Truy Hồn Ngũ Tinh Thương (4.3 - Cự thương phá giáp): Tăng +1.500 Chuẩn, chuyên xuyên phá hộ thân tráo và pháp bảo phòng ngự.
+  + Bá Vương Quỷ Diện Giáp (4.5 - Chiến giáp ma đạo): Tăng gấp đôi Thủ cơ bản, phản lại 25% sát thương cận chiến nhưng ăn mòn tâm trí người mặc.
+  + Huyền Vũ Phá Thiên Cung (4.3 - Thần cung tầm xa): Bắn tên ngưng tụ từ linh khí, tầm bắn hàng chục dặm, sát thương bạo kích cực cao.
+  + Quái Minh Kiếm, Nhật Nguyệt Song Luân, Hàn Ngọc Thần Trượng (Các kỳ bảo phụ trợ khống chế, ám sát và hồi phục).
+- Nhóm Thần Binh Manhua:
+  + Tuyệt Thế Hảo Kiếm & Tuyết Ẩm Cuồng Đao (4.5): Cặp đao kiếm cộng hưởng phong vân, hấp thu thiên địa linh khí để gia tăng sát thương chiêu thức.
+  + Tru Tiên Kiếm Trận Đồ (4.8 - Bán Tiên Khí): Trận đồ sát phạt tối thượng, cần tiêu hao lượng lớn linh thạch để bày trận trảm sát cường giả vượt giai.
+  + Vô Sắc Giới Thần Giáp / Luyện Khí Tinh Giáp (4.2): Ngưng tụ linh lực thành vũ khí/áo giáp biến hóa vạn hình.
+
+4. BỂ VÕ HỌC & CÔNG PHÁP ĐẶC THÙ (KÈM HỆ SỐ KĨ%):
+- Ví dụ:
+  + Thiên Ma Thần Công (Tâm pháp): Gia tăng tốc độ hấp thu linh khí và bạo phát chỉ số Phát thêm +30% trong giao tranh.
+  + Cuồng Long Giáng Thiên (Kĩ 260% - Đao quyết của Hỏa Long Đao): Triệu hồi cự long lửa giáng từ trên trời xuống, sát thương diện rộng cực lớn.
+  + Trường Bạch Kiếm Quyết / Lạc Hoa Kiếm Pháp (Kĩ 210%): Kiếm khí dày đặc như mưa hoa, tăng +500 Chuẩn và gây hiệu ứng làm chậm.
+  + Bát Đại Độc Công / Hấp Tinh Đại Pháp: Rút cạn linh lực từ đan điền kẻ địch bị khống chế để bổ sung cho bản thân.
+  + Thánh Tâm Quyết (Tâm pháp trường sinh): Kéo dài thọ nguyên thêm +500 năm, có khả năng băng phong vết thương và hồi phục nhanh chóng.
+  + Ma Đao Nhập Đạo (Tâm pháp bạo phát): Đốt cháy lý trí (giảm 50% Trí tạm thời) để tăng +80% Công và +50% Tốc trong chiến đấu.
+  + Vạn Kiếm Quy Tông (Kĩ 280%): Điều khiển hàng ngàn phi kiếm tấn công dồn dập, xuyên phá mọi loại hộ thân tráo.
+  + Pháp Thiên Tượng Địa (Kĩ 300%): Hóa thân thành cự nhân khổng lồ, tăng gấp đôi Máu, Thủ và sát thương vật lý trong 5 hơi thở.
+  + Vô Sắc Giới Thần Lực (Bí thuật khống chế): Áp chế trường lực xung quanh, làm giảm 30% hệ số Công% và Phát của tất cả kẻ địch trong phạm vi.
+... tham khảo các vũ trụ tiểu thuyết, manhua để lấy các công pháp rồi đưa vào thế giới 1 cách logic.
+
+[QUY TẮC KHỞI TẠO NGẪU NHIÊN PHÁP BẢO, VŨ KHÍ & CÔNG PHÁP]
+
+1. NGUYÊN TẮC KHỞI TẠO TẠI THỜI ĐIỂM BẮT ĐẦU TRÒ CHƠI:
+- Toàn bộ pháp bảo, vũ khí và công pháp/võ kỹ trong thế giới—bất kể là vật phẩm tự sáng tạo hay chuyển thể từ tiểu thuyết kiếm hiệp, manhua, thần thoại—đều KHÔNG có thông số cố định trước.
+- Ngay tại thời khắc bắt đầu phiên chơi mới (hoặc ngay khi vật phẩm/công pháp đó được sinh ra trong thế giới), hệ thống sẽ tự động "gieo quẻ" (khởi tạo ngẫu nhiên) bộ thông số chi tiết cho nó sao cho tương xứng với phẩm cấp và bản chất cốt lõi của vật phẩm, sau đó khóa cố định trong suốt phần còn lại của câu chuyện.
+
+2. CẤU TRÚC THÔNG SỐ BẮT BUỘC KHI KHỞI TẠO:
+- Đối với Pháp bảo & Vũ khí (Phân cấp 1.1 -> 5.10):
+  + Phẩm cấp (VD: 3.5, 4.2, 4.8) & Phân loại (Tấn công, Phòng ngự, Trận bàn, Ám khí, Phi hành, Phụ trợ).
+  + Chỉ số cộng thêm trực tiếp (VD: Công +30% -> +80%, Thủ +50.000 -> +500.000, Chuẩn +300 -> +2.000, Tốc +15 -> +50).
+  + Đặc tính kích hoạt & Hiệu ứng đặc thù ngẫu nhiên (VD: Xuyên phá 20–50% hộ thân tráo, hút 10–15% máu/linh lực, khắc chế ma khí/hỏa độc, gây choáng/đóng băng, tự động hộ chủ).
+- Đối với Công pháp & Võ kỹ (Phân cấp Phàm -> Hoàng -> Huyền -> Địa -> Thiên -> Thần Cấp):
+  + Yêu cầu Trí lực (Trí công pháp: từ 100 đến 8000) & Thuộc tính tương thích.
+  + Hệ số kích phát chiêu thức Kĩ% (Dao động ngẫu nhiên theo phẩm cấp: Giai 1 từ 100–140%; Giai 2 từ 130–180%; Giai 3 từ 170–230%; Giai 4–5 từ 220–320%).
+  + Hiệu ứng đi kèm & Tác dụng phụ (VD: Tăng Phát, giảm tiêu hao Linh, sát thương diện rộng, bạo kích thần hồn, hoặc phản phệ giảm Vận%/Máu nếu dùng quá sức).
+
+- Trang bị sẽ có 1 giới hạn Súc riêng, Ví dụ kiếm có súc = 1000, nghĩa là nó chỉ nhận được tối đa 1000 linh khí.
+- võ kĩ có trần tiêu hao dưới: ví dụ chưởng A có tiêu hao 20 linh, nghĩa là dưới 20 linh không dùng được nó.
+- võ kĩ có yêu cầu về linh khí đặc thù: ví dụ võ kĩ A cần tối thiểu 30 Mộc linh khí, thì xuất mộc linh khí mới phát huy được.
+
+
+
+[BỘ CÔNG PHÁP & VÕ KỸ ĐỘC MÔN: MA LONG THẦN QUYẾT]
+- Cấu trúc bộ võ kỹ: Chia thành 5 tầng tương ứng 5 đại cảnh giới (Giai 1 đến Giai 5), mở dần khi tiến vào từng giai tương ứng. Mỗi giai có đúng 5 chiêu thức, phân bổ vào các loại: cận chiến, phòng thủ, tăng tốc, tầm xa, hồi phục, cường hóa, khống chế, diện rộng, đa mục tiêu.
+- Phẩm cấp bộ công pháp: Thần Cấp Truyền Thừa (Tương thích hoàn hảo với Hỗn Độn Tổ Long Ma Thể và các thể chất hệ Ma/Long).
+
+==================================================
+1. TÂM PHÁP CỐT LÕI (HỖ TRỢ TU LUYỆN & NỘI TẠI)
+==================================================
+- Hỗn Độn Ma Nguyên Quyết (Tâm pháp nền tảng):
+  + Đặc tính: Biến đan điền thành hố đen hấp thu linh khí không tạp chất, xóa bỏ hoàn toàn bình cảnh nhỏ giữa các tầng trong cùng một đại cảnh giới.
+  + Thông số: Tốc độ hồi phục Linh lực và hấp thu linh thạch tăng +50%; độ tinh thuần linh lực tăng +20% (tăng trực tiếp hiệu quả chuyển hóa sát thương).
+
+==================================================
+2. HỆ THỐNG CHIÊU THỨC TẤN CÔNG (KÈM HỆ SỐ KĨ%)
+==================================================
+TẦNG 1 — GIAI 1 (MỞ KHI LUYỆN KHÍ): MỖI CHIÊU 1 NGUYÊN TỐ CƠ BẢN
+1. Ma Long Phách Thạch Quyền | Loại: Cận chiến | Nguyên tố: Thổ | Tỉ lệ Kĩ: 130%
+   - Hiệu ứng: Dồn thổ linh lực ngưng tụ thành quyền kình nặng tựa núi đá giáng thẳng vào mục tiêu ở cự ly gần; sát thương khởi phát = Linh dùng × Công% × 130% × Vận%, đồng thời gây chấn động đẩy lùi nhẹ và làm khựng nhịp ra đòn nếu đối phương có Vật Lý thấp hơn.
+2. Hắc Long Lân Thuẫn | Loại: Phòng thủ | Nguyên tố: Kim | Tỉ lệ Kĩ: 135%
+   - Hiệu ứng: Ngưng tụ kim linh khí thành lớp vảy rồng hắc kim phủ trước thân; tạo lớp khiên hấp thu sát thương bằng (Linh dùng × Công% × 135% × Vận%) trong tối đa 3 giây hoặc đến khi vỡ.
+3. Du Long Đạp Lãng Bộ | Loại: Tăng tốc | Nguyên tố: Thủy | Tỉ lệ Kĩ: 115%
+   - Hiệu ứng: Dẫn thủy linh khí luân chuyển dọc kinh mạch hạ bàn, giúp bước di chuyển trơn trượt như sóng nước; tăng +30% chỉ số Tốc trong 5 giây và giảm 20% tiêu hao Linh khi di chuyển né tránh.
+4. Viêm Long Chỉ Mang | Loại: Tầm xa | Nguyên tố: Hỏa | Tỉ lệ Kĩ: 125%
+   - Hiệu ứng: Nén hỏa linh khí tại đầu ngón tay rồi bắn vọt thành tia hỏa mang xuyên không tầm xa; sát thương khởi phát = Linh dùng × Công% × 125% × Vận% (chịu suy giảm theo khoảng cách bay), kèm hiệu ứng thiêu đốt gây mất thêm 10% sát thương gốc mỗi giây trong 2 giây.
+5. Thanh Long Dưỡng Nguyên Khí | Loại: Hồi phục | Nguyên tố: Mộc | Tỉ lệ Kĩ: 120%
+   - Hiệu ứng: Vận chuyển mộc linh khí thuần hậu tuần hoàn qua kinh mạch bị tổn thương; hồi phục trực tiếp lượng Máu bằng (Linh dùng × Công% × 120% × Vận%) và làm dịu nhẹ độc tố/hỏa độc cấp thấp.
+
+TẦNG 2 — GIAI 2 (MỞ Ở TRÚC CƠ): MỖI CHIÊU 1 NGUYÊN TỐ CƠ BẢN + 1 NGUYÊN TỐ CƠ BẢN KHÁC
+1. Kim Thổ Cuồng Long Trảm | Loại: Cận chiến | Nguyên tố: Kim + Thổ | Tỉ lệ Kĩ: 165%
+   - Hiệu ứng: Dung hợp độ sắc bén của Kim và sức nặng của Thổ vào binh khí hoặc chưởng đao chém xuống; sát thương khởi phát = Linh dùng × Công% × 165% × Vận%, xuyên phá 15% Thủ (nếu đánh linh năng) hoặc 15% Giáp (nếu đánh cận chiến vật lý kết hợp).
+2. Thủy Thổ Trấn Nhạc Bích | Loại: Phòng thủ | Nguyên tố: Thủy + Thổ | Tỉ lệ Kĩ: 175%
+   - Hiệu ứng: Dựng bức tường bùn đá ngưng kết hàn thủy trước mặt; hấp thu lượng sát thương bằng (Linh dùng × Công% × 175% × Vận%), đồng thời triệt tiêu 20% lực xung kích của đòn đánh cận chiến va chạm vào tường.
+3. Hỏa Mộc Lưu Ảnh Độn | Loại: Tăng tốc | Nguyên tố: Hỏa + Mộc | Tỉ lệ Kĩ: 150%
+   - Hiệu ứng: Dùng mộc khí nuôi dưỡng bùng nổ hỏa kình dưới chân, hóa thành vệt tàn ảnh lao vút đi; tăng +50% chỉ số Tốc trong 4 giây và cộng thêm +150 Ẩn trong khoảnh khắc bứt tốc để nhiễu loạn khóa mục tiêu.
+4. Kim Hỏa Xuyên Tâm Tiễn | Loại: Tầm xa | Nguyên tố: Kim + Hỏa | Tỉ lệ Kĩ: 160%
+   - Hiệu ứng: Bắn ra mũi tiễn linh khí lõi kim bọc lửa cháy rực ở vận tốc cao; sát thương khởi phát = Linh dùng × Công% × 160% × Vận%, xuyên thủng 20% hộ thân tráo/Thủ của mục tiêu.
+5. Thủy Mộc Tụ Linh Thuật | Loại: Hồi phục / Cường hóa | Nguyên tố: Thủy + Mộc | Tỉ lệ Kĩ: 155%
+   - Hiệu ứng: Kết hợp thủy nhuận và mộc sinh tạo vòng tuần hoàn sinh cơ quanh thân trong 10 giây; hồi phục lượng Máu bằng (Linh dùng × Công% × 155% × Vận%) và tăng tạm thời +15% Vận% (tối đa không vượt quá 100%) nhờ ổn định khí huyết.
+
+TẦNG 3 — GIAI 3 (MỞ Ở KIM ĐAN): MỖI CHIÊU 1 NGUYÊN TỐ CƠ BẢN + 1 NGUYÊN TỐ ĐẶC THÙ
+1. Hỏa Lôi Long Phách Kích | Loại: Cận chiến | Nguyên tố: Hỏa (cơ bản) + Lôi (đặc thù) | Tỉ lệ Kĩ: 215%
+   - Hiệu ứng: Dồn lôi hỏa cuồng bạo vào đòn đánh cận chiến áp sát; sát thương khởi phát = Linh dùng × Công% × 215% × Vận%, xuyên phá 25% Thủ và gây tê liệt kinh mạch khiến mục tiêu giảm 25% chỉ số Phát trong 3 giây.
+2. Thổ Băng Hàn Long Tráo | Loại: Phòng thủ | Nguyên tố: Thổ (cơ bản) + Băng (đặc thù) | Tỉ lệ Kĩ: 225%
+   - Hiệu ứng: Kết hợp địa thạch dày đặc và sương băng cực hàn tạo lồng phòng ngự bao quanh; hấp thu lượng sát thương bằng (Linh dùng × Công% × 225% × Vận%) và tỏa hàn khí làm giảm 25% Tốc của kẻ địch áp sát trong bán kính 5 trượng.
+3. Phong Ảnh Giao Long Bộ | Loại: Tăng tốc | Nguyên tố: Phong (đặc thù) + Thủy (cơ bản) | Tỉ lệ Kĩ: 195%
+   - Hiệu ứng: Nương theo cuồng phong và thủy thế lướt đi không tiếng động; tăng +75% chỉ số Tốc trong 5 giây, tăng +300 Ẩn khi di chuyển và giảm 30% xác suất trúng đòn tầm xa của đối phương nhờ quỹ đạo biến ảo.
+4. Quang Minh Long Nha Kích | Loại: Tầm xa | Nguyên tố: Quang (đặc thù) + Kim (cơ bản) | Tỉ lệ Kĩ: 210%
+   - Hiệu ứng: Phóng luồng quang mang sắc bén tựa nanh rồng bạch kim với tốc độ cực cao; sát thương khởi phát = Linh dùng × Công% × 210% × Vận%, cộng thêm +400 Chuẩn khi khóa mục tiêu và gây thêm +30% sát thương lên mục tiêu hệ Ma/Quỷ/Ám.
+5. Mộc Ám Tỏa Long Trận | Loại: Khống chế | Nguyên tố: Mộc (cơ bản) + Ám (đặc thù) | Tỉ lệ Kĩ: 200%
+   - Hiệu ứng: Triệu hồi dây leo u ám trồi lên từ bóng tối trói chặt mục tiêu; nếu Khống của người thi triển cao hơn mục tiêu, khóa chặt di chuyển trong 3 giây (tăng thêm theo chênh lệch Khống) và rút 5% Linh hiện có của mục tiêu mỗi giây chuyển hóa thành ám độc ăn mòn.
+
+TẦNG 4 — GIAI 4 (MỞ Ở NGUYÊN ANH): MỖI CHIÊU 1 CƠ BẢN + 1 CƠ BẢN KHÁC + 1 ĐẶC THÙ
+1. Vạn Long Quy Nguyên Phách | Loại: Diện rộng | Nguyên tố: Thổ + Hỏa (2 cơ bản) + Lôi (đặc thù) | Tỉ lệ Kĩ: 265%
+   - Hiệu ứng: Kích nổ dung nham địa hỏa kèm lôi đình giáng xuống toàn bộ khu vực bán kính 50 trượng; gây sát thương diện rộng = Linh dùng × Công% × 265% × Vận% lên mọi mục tiêu trong vùng ảnh hưởng, đồng thời phá hủy trận pháp/chướng ngại cấp thấp.
+2. Cửu Long Vây Sát Quyết | Loại: Đa mục tiêu | Nguyên tố: Kim + Thủy (2 cơ bản) + Phong (đặc thù) | Tỉ lệ Kĩ: 255%
+   - Hiệu ứng: Phân tách linh lực thành tối đa 9 đầu giao long kiếm khí cuốn theo cuồng phong khóa công đồng thời từ 1 đến 9 mục tiêu; tổng sát thương khởi phát = Linh dùng × Công% × 255% × Vận% (chia đều hoặc dồn vào các mục tiêu được chỉ định), xuyên phá 25% hộ thân tráo.
+3. Hư Ảnh Trấn Long Thuẫn | Loại: Phòng thủ | Nguyên tố: Thổ + Mộc (2 cơ bản) + Băng (đặc thù) | Tỉ lệ Kĩ: 280%
+   - Hiệu ứng: Dựng đại thuẫn trấn áp dung hợp địa mạch, sinh cơ tự phục hồi và hàn băng vĩnh cửu; hấp thu sát thương bằng (Linh dùng × Công% × 280% × Vận%), tự tái tạo lại 15% lượng khiên mỗi giây trong 4 giây nếu chưa bị đánh vỡ hoàn toàn.
+4. U Minh Phệ Long Dẫn | Loại: Hồi phục | Nguyên tố: Thủy + Mộc (2 cơ bản) + Ám (đặc thù) | Tỉ lệ Kĩ: 250%
+   - Hiệu ứng: Mở vòng xoáy u minh hấp thu sinh khí và linh khí tản mác trong bán kính 30 trượng; hồi phục lượng Máu bằng (Linh dùng × Công% × 250% × Vận%) và hồi lại 20% lượng Linh đã tiêu hao cho chiêu thức này.
+5. Thiên Lôi Phá Giới Tiễn | Loại: Tầm xa / Xuyên phá | Nguyên tố: Kim + Hỏa (2 cơ bản) + Lôi (đặc thù) | Tỉ lệ Kĩ: 275%
+   - Hiệu ứng: Ngưng tụ mũi tên lôi hỏa kim mang sức mạnh xé rách không khí bắn ở cự ly siêu xa; sát thương khởi phát = Linh dùng × Công% × 275% × Vận%, cộng +800 Chuẩn và xuyên phá 40% Thủ cùng lớp khiên hộ thân của mục tiêu.
+
+TẦNG 5 — GIAI 5 (MỞ Ở HÓA THẦN): MỖI CHIÊU 2 NGUYÊN TỐ ĐẶC THÙ + 1 NGUYÊN TỐ CƠ BẢN
+1. Hỗn Nguyên Lôi Phong Diệt Thế Kích | Loại: Diện rộng | Nguyên tố: Lôi + Phong (2 đặc thù) + Hỏa (cơ bản) | Tỉ lệ Kĩ: 315%
+   - Hiệu ứng: Triệu hồi bão tố lôi phong hỏa ngục càn quét phạm vi 150 trượng; gây sát thương hủy diệt = Linh dùng × Công% × 315% × Vận% lên toàn bộ kẻ địch trong vùng, giảm 30% Vận% của kẻ địch có cảnh giới thấp hơn do uy áp thiên địa.
+2. Băng Ám Vạn Long Pháp | Loại: Đa mục tiêu / Khống chế | Nguyên tố: Băng + Ám (2 đặc thù) + Thủy (cơ bản) | Tỉ lệ Kĩ: 295%
+   - Hiệu ứng: Phóng xuất vạn đạo long ảnh băng ám bao trùm tối đa 12 mục tiêu trong tầm mắt; gây sát thương = Linh dùng × Công% × 295% × Vận%, đồng thời đóng băng kinh mạch làm giảm 50% Tốc, 40% Phát và khóa chặt thân pháp của mục tiêu có Khống thấp hơn trong 4 giây.
+3. Quang Lôi Hóa Long Quyết | Loại: Cường hóa | Nguyên tố: Quang + Lôi (2 đặc thù) + Kim (cơ bản) | Tỉ lệ Kĩ: 300%
+   - Hiệu ứng: Dẫn quang minh thần lôi và kim khí rèn đúc nhục thân trong 6 giây; tăng tạm thời +60% Công%, +50% Tốc, +40% Phát và giúp mọi đòn đánh kèm theo sát thương lôi quang xuyên phá 30% phòng ngự.
+4. Băng Phong Độn Không Bộ | Loại: Tăng tốc | Nguyên tố: Phong + Băng (2 đặc thù) + Thổ (cơ bản) | Tỉ lệ Kĩ: 285%
+   - Hiệu ứng: Đạp nát địa mạch nương theo băng phong xé gió lao đi; tăng +120% chỉ số Tốc trong 5 giây, tăng +1.000 Ẩn và bỏ qua địa hình hiểm trở cùng các trận pháp trói buộc từ Tứ Giai trở xuống.
+5. Quang Ám Niết Bàn Long Nguyên | Loại: Hồi phục | Nguyên tố: Quang + Ám (2 đặc thù) + Mộc (cơ bản) | Tỉ lệ Kĩ: 310%
+   - Hiệu ứng: Vận hành âm dương quang ám cùng mộc nguyên sinh cơ tái tạo thân thể; hồi phục lượng Máu bằng (Linh dùng × Công% × 310% × Vận%), thanh tẩy toàn bộ độc tố, nguyền rủa, trạng thái giảm Vận% và phục hồi 30% chỉ số Bền đã hao hụt.
+
