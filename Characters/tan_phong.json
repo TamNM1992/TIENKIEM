@@ -1,0 +1,30 @@
+{
+  "id": "tan_phong",
+  "control": "npc",
+  "checkpoint": {
+    "year": 48,
+    "month": 11,
+    "day": 35,
+    "phase": "end"
+  },
+  "record": {
+    "name": "Tần Phong",
+    "ginseng_assignment": {
+      "plants": 3,
+      "daily_linh": 30,
+      "extra_monthly_stones": 2
+    },
+    "luck_multiplier": 0.31
+  },
+  "personality_profile": {
+    "traits": null,
+    "motives": null,
+    "goals": null,
+    "values": null,
+    "speech_style": null,
+    "relationships": null,
+    "knowledge": null,
+    "behavior_constraints": null,
+    "status": "not separately established; consult canon record and story; do not invent retrospectively"
+  }
+}
