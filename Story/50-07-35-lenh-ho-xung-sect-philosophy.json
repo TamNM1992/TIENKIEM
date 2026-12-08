@@ -1,0 +1,20 @@
+{
+  "date": {
+    "year": 50,
+    "month": 7,
+    "day": 35,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/50-07-35-lenh-ho-xung-sect-duty.json",
+    "sha": "5157685e554bf681771872163ed9afc92d0d9dac"
+  },
+  "player_dialogue": "Tông môn suy cho cùng chỉ là công cụ bồi dưỡng thế lực. Thế lực là công cụ để nâng cao thực lực bản thân, không hơn không kém. Khi lợi ích đủ lớn, hy sinh một tông môn cũng không có vấn đề gì.",
+  "npc_response": "Lệnh Hồ Xung bất đồng quan điểm, vẫn coi Ma Long là bằng hữu nhưng nói rõ sẽ chống lại hắn nếu hắn thực sự hy sinh tính mạng đệ tử Hoa Sơn để đổi lấy cơ duyên cá nhân. Hắn tiếp tục mời rượu; Ma Long chưa đáp ứng.",
+  "relationship": {
+    "qualitative": "friendship retained, explicit ethical boundary and increased caution",
+    "numeric_change": "not assigned"
+  },
+  "status": "awaiting_player",
+  "no_quantitative_change": true
+}
