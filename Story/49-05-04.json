@@ -82,6 +82,22 @@
       "type": "visit_dialogue",
       "event": "Ma Long nói: 'Hãy cố giữ an toàn.' Lệnh Hồ Xung nhìn Ma Long, khẽ gật đầu: 'Ta biết. Ta cũng chẳng muốn bỏ mạng ngoài thành. Linh San còn đang giận ta vì chuyện này.' Hắn nâng chén rượu của mình: 'A Long, nếu lần này đi lâu, thỉnh thoảng đệ ghé thăm muội ấy giúp ta. Ta sợ muội ấy nóng lòng, lại tự ý chạy ra ngoài tìm ta.' Ma Long chưa trả lời lời nhờ vả.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 4,
+        "phase": "evening"
+      },
+      "type": "visit_dialogue",
+      "event": "Ma Long nói: 'Huynh cứ yên tâm. Ta sẽ thi thoảng qua nội môn thăm tỷ ấy.' Lệnh Hồ Xung mỉm cười: 'Đa tạ đệ. Nhưng đệ cũng đừng để muội ấy biết ta nhờ đệ trông chừng, tính tình muội ấy thế nào đệ cũng biết rồi.' Hắn đặt chén xuống, lấy từ bên cạnh hành trang một phong thư đã niêm kín: 'Nếu sau ba tháng vẫn không có tin của ta, phiền đệ giao phong thư này cho Linh San. Còn nếu ta trở về, cứ trả lại ta.' Hắn đặt thư trên bàn, chưa giao vào tay Ma Long. Ma Long chưa quyết định nhận thư.",
+      "status": "awaiting_player",
+      "confirmed_player_commitment": "Thi thoảng qua nội môn thăm Nhạc Linh San",
+      "letter_offer": {
+        "condition": "Sau ba tháng không có tin Lệnh Hồ Xung thì giao Nhạc Linh San; nếu hắn trở về thì trả lại",
+        "accepted": false
+      }
     }
   ]
 }
