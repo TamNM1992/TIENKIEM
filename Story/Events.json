@@ -1686,5 +1686,15 @@
     },
     "type": "day_opening",
     "description": "Bắt đầu ngày mới tại Hoa Sơn; chưa thực hiện hành động hoặc mô phỏng thời gian trong ngày."
+  },
+  {
+    "date": {
+      "year": 48,
+      "month": 12,
+      "day": 1,
+      "phase": "morning"
+    },
+    "type": "schedule_update",
+    "description": "16h luyện đan nhị phẩm, 8h thổ nạp, 4h tu luyện bốn pháp môn nhị giai, 1h luyện thể, 1h nghỉ; chưa mô phỏng thời gian."
   }
 ]
