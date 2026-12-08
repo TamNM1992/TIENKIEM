@@ -1,0 +1,28 @@
+{
+  "date": {
+    "year": 51,
+    "month": 7,
+    "day": 35,
+    "phase": "end"
+  },
+  "event": {
+    "date": "51-07-35",
+    "event": "Ma Long authorizes Tô Tiểu Nguyệt and the existing procurement assistants to find suppliers and purchase routine alchemy ingredients independently without asking him each time. Existing procurement authority extends to Tẩy Tủy Đan replenishment; no specific purchase, price or quantity established yet."
+  },
+  "policy": {
+    "effective": {
+      "year": 51,
+      "month": 7,
+      "day": 35,
+      "phase": "end"
+    },
+    "authorized_by": "ma_long",
+    "custodian": "to_tieu_nguyet",
+    "scope": "routine alchemy material procurement, including Tẩy Tủy Đan",
+    "supplier_selection": "independent",
+    "requires_per_purchase_confirmation": false,
+    "automatic_funding": true,
+    "record_actual_prices_quantities_and_expenses": true,
+    "exceptions": "new binding agreements or major non-routine expenditures remain outside authorization"
+  }
+}
