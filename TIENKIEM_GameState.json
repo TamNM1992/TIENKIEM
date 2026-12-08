@@ -61865,6 +61865,17 @@
       "type": "social_outing",
       "event": "Ma Long đáp: Được, vậy tỷ dẫn đường. Trình Linh Tố dẫn Ma Long đến tửu lâu phía đông Vĩnh An, chọn bàn cạnh cửa sổ và gọi món. Tại bàn bên, hai thương nhân tranh luận về việc đoàn vận tải phương Bắc bị đình lại vì tuyến đường ngoài thành mất liên lạc với một trạm gác.",
       "status": "awaiting_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 1,
+        "day": 10,
+        "phase": "morning"
+      },
+      "type": "social_outing",
+      "event": "Linh Tố nâng chén chúc Ma Long sớm ngày Kim Đan. Ma Long đáp: Cái gì vậy, ta mới Trúc Cơ còn chưa lên nổi 2.2 đây, ít nhất cũng 100 năm nữa. Linh Tố bật cười, giải thích chỉ là lời chúc, rồi đổi sang chúc hai người bình an sống đến ngày ấy.",
+      "status": "awaiting_player"
     }
   ],
   "reconstruction": {
