@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": {
     "year": 49,
-    "month": 9,
-    "day": 35,
-    "phase": "end"
+    "month": 10,
+    "day": 1,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -8522,7 +8522,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hoa Sơn, Dược đường",
-      "current_activity": "Hoàn thành lịch tu luyện tháng 9.",
+      "current_activity": "Trình Linh Tố đến đan phòng trao đổi về khảo hạch luyện đan sư nhị giai.",
       "daily_schedule_override": {
         "grade2_alchemy": 16,
         "allocation": {
@@ -83709,6 +83709,30 @@
       "type": "monthly_settlement",
       "event": "Quyết toán tháng 9 năm 49; khấu trừ 0,1 giờ ngoại lệ; cả ba đan phương nhị giai đã đạt 100% thuần thục. Chưa khảo hạch.",
       "status": "completed"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 1,
+        "phase": "morning"
+      },
+      "type": "grade2_exam_readiness_dialogue",
+      "event": "Sáng 01/10, Trình Linh Tố đến đan phòng. Sau khi xem sổ luyện đan, nàng nói: 'A Long, cả ba đan phương đệ đã nắm vững. Ta thấy đệ có thể đăng ký khảo hạch luyện đan sư nhị giai rồi. Nếu đệ muốn, ta sẽ dẫn đệ đến gặp Mạc trưởng lão.' Đây là đề nghị của Trình Linh Tố, chưa đăng ký, chưa xác định lịch hoặc điều kiện khảo hạch.",
+      "status": "awaiting_player",
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 1,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố trao đổi về khảo hạch nhị giai",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
+      }
     }
   ],
   "reconstruction": {
@@ -84625,6 +84649,19 @@
         "displaced_activity": "grade2_alchemy",
         "duration_provenance": "Ước lượng 6 phút cho toàn bộ cuộc trao đổi và bàn giao linh thạch.",
         "settled": true
+      },
+      {
+        "date": {
+          "year": 49,
+          "month": 10,
+          "day": 1,
+          "phase": "morning"
+        },
+        "activity": "Trình Linh Tố trao đổi về khảo hạch nhị giai",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true,
+        "displaced_activity": "grade2_alchemy"
       }
     ]
   }
