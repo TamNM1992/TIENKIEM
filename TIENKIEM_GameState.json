@@ -84067,7 +84067,22 @@
       },
       "type": "trinh_family_audience_relationship_question",
       "event": "Ma Long đáp: 'Mười hai năm, thưa bá phụ.' Phụ thân Linh Tố ngạc nhiên, hỏi có phải quen từ khi nhập môn. Linh Tố giải thích khi ấy Ma Long còn nhỏ, tình cảm chỉ hình thành sau khi trưởng thành. Ông nói hiểu rằng nàng không nhất thời bốc đồng, nhưng việc chọn đạo lữ ảnh hưởng cả cuộc đời và không thể chỉ dựa vào tình cảm. Linh Tố khẳng định không muốn lấy người khác để đổi lấy quan hệ giữa hai gia tộc. Ông đáp chưa nói buộc nàng phải gả, muốn biết người nàng chọn có dự định gì. Ông hỏi Ma Long: 'Ngươi đến đây hôm nay, là muốn ta đồng ý cho hai đứa kết thành đạo lữ, hay chỉ muốn gặp mặt người nhà của Linh Tố?' Chưa có lời đáp, chưa chấp thuận hay bác bỏ hôn sự.",
-      "status": "awaiting_player"
+      "status": "resolved_by_player"
+    },
+    {
+      "date": {
+        "year": 49,
+        "month": 10,
+        "day": 9,
+        "phase": "morning"
+      },
+      "type": "trinh_family_audience_ma_long_intention",
+      "event": "Ma Long nói: 'Thưa bá phụ, ta thực lòng muốn ở bên sư tỉ. Chuyện tu luyện hay con đường sau này, ta đều muốn có tỉ ấy cùng đi.' Trình phụ hỏi Linh Tố có cùng ý nguyện không; nàng xác nhận tự mình lựa chọn Ma Long. Trình phụ nói không phản đối hai người qua lại, nhưng chưa quyết định hôn sự. Ông cho người hầu lui, nói việc nghị thân trước kia liên quan đến quan hệ làm ăn và an nguy của Trình gia; bên kia chưa hoàn toàn bỏ ý định, song Trình gia chưa định ngày cưới hay nhận sính lễ. Linh Tố khẳng định sẽ tự chịu trách nhiệm về quyết định của mình. Trình phụ hỏi Ma Long nếu về sau Linh Tố cần ở lại giúp gia đình một thời gian dài, trong khi con đường tu luyện của hai người đòi hỏi đi riêng, hắn sẽ nhìn nhận việc đó thế nào. Chưa có lời đáp.",
+      "status": "awaiting_player",
+      "canon_additions": [
+        "Phụ thân không phản đối hai người qua lại; chưa chấp thuận hôn sự.",
+        "Nghị thân trước kia chưa định ngày cưới, chưa nhận sính lễ; có liên quan đến quan hệ làm ăn và an nguy gia tộc theo lời Trình phụ. Gia tộc bên kia chưa xác định."
+      ]
     }
   ],
   "reconstruction": {
