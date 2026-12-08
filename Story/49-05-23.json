@@ -1,0 +1,54 @@
+{
+  "date": {
+    "year": 49,
+    "month": 5,
+    "day": 23,
+    "phase": "evening"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 49,
+        "month": 5,
+        "day": 23,
+        "phase": "evening"
+      },
+      "type": "relationship_family_pressure",
+      "event": "Ma Long tiếp tục lịch trình đã xác nhận sau cuộc gặp Nhạc Linh San, duy trì đến hết ngày 22/05. Tối ngày 23/05, Trình Linh Tố đến gặp Ma Long tại Dược đường, đợi đến khi không có người khác ở bên cạnh. Nàng nói: 'A Long, phụ thân vừa gửi thư gọi ta về Trình gia. Có một gia tộc muốn nghị thân với ta, phụ thân muốn ta về gặp người của họ.' Nàng đặt bức thư đã mở lên bàn: 'Ta chưa nhận lời. Ta định trở về nói rõ với phụ thân, nhưng trước khi đi, ta muốn nói chuyện này với đệ.' Quan hệ giữa hai người vẫn giữ kín với bên ngoài; Ma Long chưa đáp. Nội dung thư và dự định của nàng là thông tin nàng trực tiếp cung cấp, chưa có xác nhận độc lập về đối phương.",
+      "status": "awaiting_player",
+      "routine_progress": {
+        "from": {
+          "year": 49,
+          "month": 5,
+          "day": 12
+        },
+        "through": {
+          "year": 49,
+          "month": 5,
+          "day": 22
+        },
+        "completed_days": 11,
+        "settlement": "deferred_under_monthly_progress_policy",
+        "stats_settled_through": {
+          "year": 49,
+          "month": 4,
+          "day": 35
+        },
+        "schedule_override_unchanged": true,
+        "existing_exceptions_retained": true
+      },
+      "schedule_exception": {
+        "date": {
+          "year": 49,
+          "month": 5,
+          "day": 23,
+          "phase": "evening"
+        },
+        "activity": "Trình Linh Tố gặp Ma Long về thư gia đình",
+        "duration_hours": null,
+        "status": "in_progress; settle actual duration after scene",
+        "no_double_count": true
+      }
+    }
+  ]
+}
