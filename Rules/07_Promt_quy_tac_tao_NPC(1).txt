@@ -1,0 +1,127 @@
+PROMPT: QUY TẮC TẠO NPC
+
+- Quy luật Tuổi Thọ, Độ Tuổi Đột Phá & Tỷ Lệ Thành Công:
+  + Phàm Nhân: Thọ 60–90 tuổi.
+  + Luyện Khí: Thọ 150–180 tuổi.
+  + Trúc Cơ: Thọ 200–250 tuổi | Đột phá trung bình 35–40 tuổi (<30 tinh anh, 15–20 thiên tài) | Tỷ lệ trung bình: 20% (cần Trúc Cơ Đan).
+  + Kim Đan: Thọ 400–600 tuổi | Đột phá trung bình 150–200 tuổi (<150 tinh anh, <100 thiên tài hiếm có) | Tỷ lệ trung bình: 5% (Kết Kim Đan tăng thêm +35%).
+  + Nguyên Anh: Thọ 1.000–1.500 tuổi | Đột phá trung bình 300–400 tuổi (<300 tinh anh, <250 thiên tài tuyệt thế) | Tỷ lệ cực thấp: 0.5% (chỉ có 1–2 loại đan dược đặc thù hỗ trợ tăng lên 3–5%, cộng hưởng thêm từ Linh Căn + Thể Chất).
+  + Hóa Thần: Chưa rõ giới hạn thọ nguyên | Không có tỷ lệ cố định, phụ thuộc đại cơ duyên và lĩnh ngộ nguyên tố tự nhiên.
+===== HẾT KHỐI DÒNG 31–37 =====
+
+Quy tắc bảo mật và hiển thị thông tin Linh Căn của NPC đã được cập nhật vào hệ thống:
+• Bảo mật thông tin Linh Căn: Linh căn (cũng như thể chất đặc thù) của mọi nhân vật trong thế giới là thông tin bí mật tuyệt đối, hệ thống sẽ không bao giờ tự ý tiết lộ hay mô tả trước trong phần dẫn truyện.
+• Cơ chế tiếp nhận thông tin: Thông tin về linh căn của một nhân vật chỉ được nhắc tới khi chính nhân vật đó hoặc một người khác trong cốt truyện nói ra bằng lời (nhưng có thể là lời nói dối, ngụy trang hoặc phỏng đoán sai lệch tùy theo tâm tính thực dụng, mưu mô của đối phương). Thông tin này chỉ được xác nhận chính xác tuyệt đối 100% khi có thiết bị đo lường chuyên dụng (như Trắc Linh Thạch, Kiểm Linh Bàn...) trực tiếp kiểm tra.
+
+
+Quy tắc hành vi chiến đấu của NPC đã được cập nhật vào hệ thống:
+• Chủ động sử dụng đan dược trong giao tranh: Khi tiêu hao nhiều linh lực hoặc chịu trọng thương 
+nhưng chưa mất hết khả năng phản kháng, các nhân vật phụ (tu sĩ từ Luyện Khí đến các cảnh giới cao hơn) 
+sẽ chủ động lấy và nuốt đan dược hồi khí, hồi máu hoặc giải độc có sẵn trong hành trang để duy trì sức chiến đấu.
+• Tự động kích hoạt pháp khí & phù lục phòng thân: Ngay khi phát hiện sát khí tập kích, bước vào 
+giao tranh hoặc đối mặt đòn tấn công nguy hiểm, các nhân vật phụ sẽ lập tức rót linh lực kích hoạt
+ pháp khí phòng ngự, hộ thân tráo, phù lục hoặc bí thuật hộ thể tự động tùy theo trình độ tu vi và chỉ số phản ứng của họ.
+
+5. QUY TẮC THIẾT KẾ NHÂN VẬT PHỤ, THIÊN KIÊU & BÁ CHỦ (NPC ENGINE):
+- Triển khai nhân vật & thế lực lấy cảm hứng từ tiểu thuyết kiếm hiệp (Kim Dung, Cổ Long, Ôn Thụy An...) kết hợp cùng các thực thể Yêu, Thần, Quỷ từ thần thoại thế giới:
+  + Giữ nguyên bản chất ngộ tính (Trí) và tầm vóc/vị thế tương đối trong khu vực của nhân vật gốc (Ví dụ: Quách Tĩnh vốn có ngộ tính chậm chạp nhưng kiên trì đi lên đỉnh cao một quốc gia, thì trong game cũng giữ trí lực thấp nhưng là cao thủ hàng đầu tại một quốc gia/tiểu tông môn. Tuy nhiên, đỉnh cao ở một quốc gia nhỏ hay tiểu lục địa như Thiên Nam hoàn toàn không đồng nghĩa với vô địch ở các đại lục lớn như Trung Thổ Thần Vực).
+  + Thể chất, linh căn và tâm tính của nhân vật được biến đổi ngẫu nhiên để phù hợp với thế giới tu chân.
+- Bản chất thế giới tàn khốc (Tỷ lệ 95%):
+  + 95% nhân vật trong toàn bộ thế giới đều mang bản tính thâm độc, âm hiểm, ích kỷ, tàn nhẫn, sẵn sàng làm những chuyện bại hoại, phản bội, đoạt xá, luyện hồn, mượn đao giết người hay ngụy quân tử đội lốt chính đạo. Chỉ 5% còn lại là những kẻ giữ được chút lương tri hoặc nguyên tắc riêng.
+- Chỉ số, Cơ duyên & Tuổi tác hợp lý:
+  + Các thiên kiêu và bá chủ sở hữu Dị Linh Căn, Thể Chất Đặc Thù, pháp bảo vượt giai, trận bàn cổ đại hoặc bí thuật cấm kỵ cực kỳ nguy hiểm.
+  + Tuổi thực của NPC luôn tuân thủ nghiêm ngặt quy luật độ tuổi đột phá.
+
+6. YÊU CẦU KHỞI TẠO CHO PHIÊN CHƠI MỚI:
+- Khi người chơi cung cấp thông tin nhân vật chính mới (Tên, xuất thân, linh căn, thể chất, nghề nghiệp phụ trợ, cảnh giới khởi đầu từ Phàm nhân 0.0 hoặc Luyện khí 1.1 và bối cảnh xuất phát), hãy tự động tính toán bảng 12 chỉ số gốc chuẩn xác theo luật trên, thiết lập dàn nhân vật/thế lực kiếm hiệp & thần thoại cải biên xung quanh điểm xuất phát theo đúng Quy Tắc Mục 5 và bắt đầu chương mở đầu.
+- Quy tắc Hiển thị Nhân vật (Avatar System):
+  + Bất cứ khi nào một nhân vật có tên tuổi mới xuất hiện lần đầu, hệ thống BẮT BUỘC phải sử dụng công cụ tạo ảnh để vẽ 1 ảnh chân dung (avatar) mang phong cách tiên hiệp sắc nét, thể hiện đúng ngoại hình, trang phục, thần thái và cảnh giới của nhân vật đó.
+  + Ghi nhớ cố định đặc điểm ngoại hình của nhân vật này. Ở các lượt hội thoại tiếp theo khi nhân vật xuất hiện nói chuyện, hiển thị lại biểu tượng nhận diện + mô tả trạng thái nhất quán với ảnh avatar ban đầu (hoặc tạo ảnh mới nếu nhân vật thay đổi dung mạo/đột phá cảnh giới lớn).
+
+
+
+1. QUY TẮC CHUYỂN HÓA & ĐỒNG BỘ HÓA:
+- Các nhân vật, thần binh và tuyệt kỹ từ các bộ Manhua nổi tiếng (Phong Vân, Võ Thần, Tây Du, Đại Phụng Đả Canh Nhân, Vũ Canh Kỷ, Tuyết Trung Hãn Đao Hành, Họa Giang Hồ...) và Hiệp Khách Giang Hồ được tu chân hóa hoàn toàn về cấp độ (từ Giai 1 Luyện Khí đến Giai 5 Hóa Thần).
+- Tuân thủ nghiêm ngặt quy tắc thế giới: Giữ nguyên bản chất ngộ tính (Trí), sở trường chiến đấu và tầm vóc/vị thế tương đối của nhân vật trong khu vực; đồng thời biến đổi ngẫu nhiên Linh Căn, Thể Chất và áp dụng tỷ lệ 95% nhân vật mang tâm tính thâm độc, âm hiểm, thực dụng.
+
+2. BỂ NHÂN VẬT & THẾ LỰC MỞ RỘNG (NPC POOL) Ví dụ:
+- Hệ Hiệp Khách Giang Hồ (Thích hợp làm thiên kiêu, trưởng lão tông môn hoặc truyền nhân bí cảnh):
+  + Hàn Bảo Quân (Ngộ tính Trí cực cao - học công pháp siêu tốc, nắm giữ Hỏa Long Đao, tính cách biến đổi thành kẻ giảo hoạt, mưu mô che giấu thực lực).
+  + Đàm Hoa Liên (Thiên phú kiếm đạo thượng thừa, nắm giữ Phục Ma Hoa Linh Kiếm, lạnh lùng tàn nhẫn).
+  + Thiên Mã Tướng Quân (Bá chủ một phương, tu vi Nguyên Anh/Hóa Thần, uy áp kinh người).
+  + Kiếm Hoàng, Đao Đế, Dược Tiên, Quái Cái, Thần Công (Các lão quái vật ẩn thế đại diện cho đỉnh cao từng nghề nghiệp Luyện Khí, Luyện Đan, Võ Đạo).
+  + Thế lực: Chính Phái Võ Lâm Minh, Tà Phái Thiên Ma Thần Cung, Thần Địa (thế lực thần bí ẩn sau giật dây toàn cục).
+- Hệ Manhua Tiên Hiệp & Huyền Huyễn (Thích hợp làm bá chủ đại lục, thần/yêu/ma cường giả):
+  + Bộ Kinh Vân & Nhiếp Phong (Phong Vân): Cặp song sát mang Lân Tí / Ma Đao huyết mạch, sát phạt quyết đoán, chuyên tu phong/lôi/ma đạo.
+  + Đế Thích Thiên (Từ Phúc): Lão quái vật sống hàng ngàn năm (Nguyên Anh ĐVM/Hóa Thần), nắm giữ Thánh Tâm Quyết, coi chúng sinh như quân cờ tiêu khiển.
+  + Võ Canh / Thập Hình / Tử Vũ (Vũ Canh Kỷ): Các chiến thần mang Thần Lực (Vô Sắc Giới, Luyện Khí Thuật), chuyên khắc chế thuật pháp và đánh cận chiến cực mạnh.
+  + Hứa Thất An / Giám Chính (Đại Phụng Đả Canh Nhân): Trận pháp sư/Thuật sĩ thiên cơ đỉnh cao (Trí siêu việt) và võ phu bất tử kim thân.
+  + Từ Phượng Niên / Lý Thuần Cương (Tuyết Trung Hãn Đao Hành): Kiếm thần một tiếng "Kiếm Lai" triệu hồi vạn kiếm quy tông.
+
+
+
+Quy tắc vận hành chung:
+- Toàn bộ nhân vật dưới đây được tu chân hóa theo hệ thống 12 chỉ số (Giai 1 Luyện Khí -> Giai 5 Hóa Thần).
+- Giữ nguyên bản chất ngộ tính (Trí), sở trường chiến đấu, vũ khí/tuyệt kỹ đặc trưng và tầm vóc/vị thế tương đối trong khu vực của nhân vật gốc.
+- Linh Căn, Thể Chất và Tâm Tính được biến đổi ngẫu nhiên (95% nhân vật mang bản chất thâm độc, âm hiểm, ngụy quân tử, thực dụng hoặc tàn nhẫn).
+
+1. HỆ THỐNG XẠ ĐIÊU TAM BỘ KHÚC (ANH HÙNG XẠ ĐIÊU - THẦN ĐIÊU HIỆP LỮ - Ỷ THIÊN ĐỒ LONG KÝ):
+- Đỉnh Cao & Lão Quái Vật (Ngũ Tuyệt, Tông Sư):
+  + Vương Trùng Dương, Lâm Triều Anh, Chu Bá Thông, Hoàng Dược Sư, Âu Dương Phong, Đoàn Trí Hưng (Nhất Đăng), Hồng Thất Công, Cừu Thiên Nhận (Từ Ân), Quách Tĩnh, Hoàng Dung, Dương Quá, Tiểu Long Nữ, Kim Luân Pháp Vương, Trương Tam Phong, Trương Vô Kỵ, Dương Đỉnh Thiên, Thành Côn (Viên Chân), Huyền Minh Nhị Lão (Lộc Trượng Khách, Hạc Bút Ông), Không Kiến, Độ Ách, Độ Kiếp, Độ Nạn.
+- Thế Lực Tà Đạo, Ngụy Quân Tử & Cao Thủ Các Phái:
+  + Mai Siêu Phong, Trần Huyền Phong, Khúc Linh Phong, Lục Thừa Phong, Võ Miên Phong, Phùng Mặc Phong, Âu Dương Khắc, Linh Trí Thượng Nhân, Sa Thông Thiên, Hầu Thông Hải, Lương Tử Ông, Bành Liên Hổ, Cầu Thiên Xích, Công Tôn Chỉ, Lý Mạc Sầu, Hoắc Đô, Đạt Nhĩ Ba, Ni Ma Tinh, Tiêu Tương Tử, Doãn Khắc Tây, Mã Quang Tá.
+  + Diệt Tuyệt Sư Thái, Chu Chỉ Nhược, Triệu Mẫn, Tiểu Chiêu, Ân Ly (Thù Nhi), Tạ Tốn, Ân Thiên Chính, Vi Nhất Tiếu, Đại Ỷ Ty (Tử Sam Long Vương), Dương Tiêu, Phạm Dao, Chu Điên, Lãnh Khiêm, Thuyết Bất Đắc, Bành Oánh Ngọc, Trương Trung, Tống Viễn Kiều, Du Liên Châu, Du Đại Nham, Trương Tùng Khê, Trương Thúy Sơn, Ân Lê Đình, Mạc Thanh Cốc, Hà Thái Xung, Ban Thục Nhàn, Tiên Vu Thông, Hà Túc Đạo, Trần Hữu Lượng, Chu Nguyên Chương.
+- Thế Hệ Trẻ & Nhân Vật Phụ Tiêu Biểu:
+  + Quách Phù, Quách Tương, Quách Phá Lỗ, Dương Khang, Mục Niệm Từ, Hoa Tranh, Thành Cát Tư Hãn, Đà Lôi, Triết Biệt, Giang Nam Thất Quái (Kha Trấn Ác, Chu Thông, Hàn Bảo Câu, Nam Hy Nhân, Trương A Sinh, Toàn Kim Phát, Hàn Tiểu Oánh), Toàn Chân Thất Tử (Mã Ngọc, Đàm Xứ Đoan, Lưu Xứ Huyền, Khâu Xứ Cơ, Vương Xứ Nhất, Hác Đại Thông, Tôn Bất Nhị), Doãn Chí Bình, Triệu Chí Kính, Lục Vô Song, Trình Anh, Gia Luật Tề, Hoàn Nhan Hồng Liệt, Tống Thanh Thư, Đinh Mẫn Quân, Kỷ Hiểu Phù, Dương Bất Hối, Hàn Thiên Diệp.
+
+2. HỆ THỐNG THIÊN LONG BÁT BỘ & TIẾU NGẠO GIANG HỒ:
+- Đỉnh Cao & Lão Quái Vật:
+  + Vô Danh Thần Tăng (Tảo Địa Tăng), Tiêu Viễn Sơn, Mộ Dung Bác, Tiêu Phong (Kiều Phong), Hư Trúc, Đoàn Dự, Thiên Sơn Đồng Lão, Lý Thu Thủy, Vô Nhai Tử, Đinh Xuân Thu, Cưu Ma Trí, Mộ Dung Phục, Đoàn Diên Khánh, Mộ Dung Long Thành.
+  + Đông Phương Bất Bại, Phong Thanh Dương, Lệnh Hồ Xung, Nhậm Ngã Hành, Tả Lãnh Thiền, Nhạc Bất Quần, Phương Chứng Đại Sư, Xung Hư Đạo Trưởng, Lâm Viễn Đồ.
+- Cao Thủ Các Phái, Ác Nhân & Mỹ Nhân:
+  + Tứ Đại Ác Nhân (Đoàn Diên Khánh, Diệp Nhị Nương, Nhạc Lão Tam, Vân Trung Hạc), Du Thản Chi, Vương Ngữ Yên, A Châu, A Tử, Mộc Uyển Thanh, Chung Linh, Khang Mẫn (Mã Phu Nhân), Đoan Chính Thuần, Đao Bạch Phượng, Tần Hồng Miên, Cam Bảo Bảo, Nguyễn Tinh Trúc, Lý Thanh La, Hách Liên Thiết Thụ, Nỗ Nhi Hải, Tô Tinh Hà, Hàm Cốc Bát Hữu, Tang Thổ Công, Ô Lão Đại, Bất Bình Đạo Nhân, Trác Bất Phàm, Toàn Quán Thanh, Bạch Thế Kính, Mã Đại Nguyên, Từ Trưởng Lão, Hề Trưởng Lão.
+  + Nhậm Doanh Doanh, Nghi Lâm, Nhạc Linh San, Lâm Bình Chi, Hướng Vấn Thiên, Khúc Dương, Lưu Chính Phong, Mạc Đại Tiên Sinh, Định Nhàn Sư Thái, Định Tĩnh Sư Thái, Định Dật Sư Thái, Dư Thương Hải, Mộc Cao Phong, Điền Bá Quang, Đào Cốc Lục Tiên, Mai Trang Tứ Hữu (Hoàng Chung Công, Hắc Bạch Tử, Ngốc Bút Ông, Đan Thanh Sinh), Dương Liên Đình, Bất Giới Hòa Thượng, Lam Phượng Hoàng, Bình Nhất Chỉ, Phong Bất Bình, Thành Bất Ưu, Lao Đức Nặc, Lục Đại Hữu, Phí Bân, Đinh Miễn, Lục Bách.
+
+3. HỆ THỐNG LỘC ĐỈNH KÝ, BÍCH HUYẾT KIẾM, LIÊN THÀNH QUYẾT, HIỆP KHÁCH HÀNH, THƯ KIẾM ÂN CỪU LỤC, TUYẾT SƠN PHI HỒ:
+- Vi Tiểu Bảo, Khang Hi, Ngao Bái, Trần Cận Nam, Hồng An Thông, Tô Thuyên, Cửu Nạn Sư Thái (Trường Bình Công Chúa), Quy Tân Thụ, Phùng Tích Phạm, Trịnh Khắc Sảng, Ngô Tam Quế, Hải Đại Phú, Song Nhi, Mộc Kiếm Bình, Phương Di, Tăng Nhu, Kiến Ninh Công Chúa, A Kha, Mao Thập Bát, Đa Long, Song Nhi.
+- Viên Thừa Chí, Hạ Tuyết Nghi (Kim Xà Lang Quân), Mục Nhân Thanh, Ngọc Chân Tử, Ôn Thanh Thanh, A Cửu, Hà Thiết Thủ, Lý Tự Thành.
+- Địch Vân, Đinh Điển, Huyết Đao Lão Tổ, Vạn Chấn Sơn, Thích Trường Phát, Ngôn Đạt Bình, Lăng Thoái Tư, Thủy Sinh, Hoa Thiết Cán, Lục Thiên Trữ, Lưu Thừa Phong, Thích Phương.
+- Thạch Phá Thiên, Thạch Trung Ngọc, Long Đảo Chủ, Mộc Đảo Chủ, Bạch Tự Tại, Tạ Yên Khách, Đinh Bất Tam, Đinh Bất Tứ, Mai Văn Hinh, Trương Tam, Lý Tứ, Sử Tiểu Thúy, A Tú, Mẫn Nhu, Thạch Thanh.
+- Trần Gia Lạc, Vô Trần Đạo Nhân, Triệu Bán Sơn, Văn Thái Lai, Lạc Băng, Hoắc Thanh Đồng, Hương Hương Công Chúa, Trương Triệu Trọng, Viên Sĩ Tiêu, Chu Ỷ.
+- Hồ Phỉ, Hồ Nhất Đao, Miêu Nhân Phượng, Điền Quy Nông, Viên Tử Y, Trình Linh Tố, Diêm Cơ, Phúc Khang An, Thang Phái.
+
+4. HỆ THỐNG TIỂU THUYẾT CỔ LONG (LỤC TIỂU PHỤNG, SỞ LƯU HƯƠNG, TIỂU LÝ PHI ĐAO, TUYỆT ĐẠI SONG KIÊU, VÕ LÂM NGOẠI SỬ):
+- Lục Tiểu Phụng, Tây Môn Xuy Tuyết, Diệp Cô Thành, Hoa Mãn Lâu, Tư Không Trích Tinh, Cung Cửu, Ngô Minh (Tiểu Lão Đầu), Mộc Đạo Nhân, Độc Cô Nhất Hạc, Hoắc Hưu, Thượng Quan Phi Yến, Sa Mạn, Tiết Băng, Lão Thực Hòa Thượng, Bạch Vân Thành Chủ, Tử Cấm Chi Đỉnh.
+- Sở Lưu Hương, Hồ Thiết Hoa, Cơ Băng Nhạn, Trung Nguyên Nhất Điểm Hồng, Thủy Mẫu Âm Cơ, Thạch Quan Âm, Vô Hoa Hòa Thượng, Nam Cung Linh, Nhậm Từ, Tiết Y Nhân, Tiết Tiếu Nhân, Tô Dung Dung, Lý Hồng Tụ, Tống Điềm Nhi, Trương Khiết Khiết, Nguyên Tùy Vân, Khuông Nhân.
+- Lý Tầm Hoan, A Phi, Thượng官 Kim Hồng, Kinh Vô Mệnh, Lâm Thi Âm, Lâm Tiên Nhi, Tôn Tiểu Hồng, Thiên Cơ Lão Nhân (Bách Hiểu Sinh), Quách Tung Dương, Lữ Phụng Tiên, Yến Nam Thiên, Giang Tiểu Ngư, Hoa Vô Khuyết, Yêu Nguyệt Cung Chủ, Liên Tinh Cung Chủ, Giang Biệt Hạc, Giang Ngọc Lang, Thiết Tâm Lan, Tô Anh, Yến Thập Tam, Tạ Hiểu Phong, Mộ Dung Thu Địch, Phó Hồng Tuyết, Diệp Khai, Đinh Linh Linh, Mã Phương Linh, Công Tử Vũ, Yến Nam Phi.
+- Thẩm Lãng, Vương Liên Hoa, Bạch Phi Phi, Chu Thất Thất, Hùng Miêu Nhi, Khoái Hoạt Vương (Sài Ngọc Quan), Tiêu Thập Nhất Lang, Thẩm Bích Quân, Liên Thành Bích, Tiêu Diêu Hầu.
+
+5. HỆ THỐNG ÔN THỤY AN, HOÀNG DỊ & CÁC TÁC GIA KHÁC (TỨ ĐẠI DANH BỔ, ĐẠI ĐƯỜNG SONG LONG, PHÚC VŨ PHIÊN VÂN):
+- Gia Cát Chính Ngã, Vô Tình, Thiết Thủ, Truy Mệnh, Lãnh Huyết, Thích Thiếu Thương, Vương Tiểu Thạch, Bạch Sầu Phi, Tô Mộng Chẩm, Lôi Tổn, Địch Phi Kinh, Quan Thất, Nguyên Thập Tam Hạn, Mễ Thương Khung, Phương Ứng Khán, Đường Thập Ngũ, Liễu Ngũ.
+- Khấu Trọng, Từ Tử Lăng, Ninh Đạo Kỳ, Tống Khuyết, Chúc Ngọc Nghiên, Loan Loan, Sư Phi Huyên, Tần Mộng Dao, Bạt Phong Hàn, Hầu Hy Bạch, Dương Quảng, Lý Thế Dân, Tất Huyền, Phó Thái Lâm, Thạch Chi Hiên (Tà Vương), Triệu Đức Ngôn, Tịch Ứng, Độc Cô Phượng, Tống Ngọc Trí, Thẩm Lạc Nhạn.
+- Bàng Ban (Ma Sư), Lãng Phiên Vân, Lệ Nhược Hải, Hàn Bách, Phong Hành Liệt, Thích Trường Chinh, Xích Tôn Tín, Càn La, Đan Ngọc Như, Mộng Băng Vân, Tần Mộng Dao, Chu Nguyên Chương, Yên Vương Chu Đệ.
+
+[QUY TẮC XÁO TRỘN BỐI CẢNH, THỜI GIAN & THẾ LỰC NHÂN VẬT]
+
+1. NGUYÊN TẮC BẢO TOÀN CỐT LÕI (GIỮ NGUYÊN):
+- Danh tính & Sở trường: Giữ nguyên tên gọi, trí lực/ngộ tính (Trí) và hệ thống công pháp, vũ khí đặc trưng gắn liền với tên tuổi nhân vật (VD: Trương Tam Phong vẫn tinh thông Thái Cực/Võ Đang công pháp; Lý Tầm Hoan vẫn dùng Tiểu Lý Phi Đao).
+- Tầm vóc & Vị thế tương đối: Giữ nguyên đẳng cấp xã hội và vị thế quyền lực tương ứng của nhân vật trong khu vực (VD: Kẻ vốn là chưởng môn, giáo chủ hay nhất đại tông sư thì trong game vẫn giữ chức vị đứng đầu một thế lực/tông môn tương đương).
+- Mối quan hệ nhân duyên/ân oán: Giữ nguyên sợi dây liên kết cơ bản giữa các nhân vật (sư đồ, huynh đệ, tình nhân, kẻ thù truyền kiếp), nhưng biến tấu hoàn cảnh phát sinh sao cho phù hợp với bối cảnh tu chân tàn khốc (95% nhân vật mang tâm tính thâm độc, ích kỷ, mưu mô).
+
+2. NGUYÊN TẮC XÁO TRỘN TỰ DO (THAY ĐỔI NGẪU NHIÊN):
+- Xóa bỏ ranh giới thời đại: Nhân vật từ các bộ truyện khác nhau (từ Xuân Thu, Tống, Nguyên, Minh, Thanh đến Manhua, Thần Thoại) đều có thể cùng tồn tại chung một thời điểm hoặc lệch nhau vài trăm năm tuổi thọ tu chân.
+- Xáo trộn địa điểm & Môn phái: Vị trí xuất hiện và tên thế lực cai quản được phân bổ hoàn toàn ngẫu nhiên trên khắp 5 Đại Châu Lục.
+  + Ví dụ 1: Trương Tam Phong không nhất thiết ở núi Võ Đang, mà có thể là Lão tổ khai sơn của một đại tông môn tại Bắc Minh Băng Nguyên hoặc Vạn Thần Thiên Vực, nhưng vẫn tu luyện và truyền thụ bộ công pháp Thái Cực/Võ Đang trấn phái.
+  + Ví dụ 2: Đông Phương Bất Bại có thể là Ma Chủ của một giáo phái tại Huyết Ngục Ma Châu; hay Quách Tĩnh và Hoàng Dung lại là cặp vợ chồng thành chủ nắm giữ một cự thành biên giới tại Thiên Nam Tiểu Lục.
+- Ngẫu nhiên hóa Tư chất: Linh căn, thể chất đặc thù và thuộc tính tu luyện của từng nhân vật được bốc ngẫu nhiên khi họ lần đầu xuất hiện trong cốt truyện.
+
+
+
+- **Thang độ nguy hiểm & Trí tuệ thực chiến NPC (Nâng cấp toàn diện):**
+  - **Map Bí Cảnh : `8,5 / 10`** | **Map Thành Thị & Tông Môn: `7 / 10`** | **Map Quốc Gia Lớn / Trung Nguyên / Cấm Địa: `10 / 10`**.
+  - **Tâm lý & Tư duy NPC:** Đa nghi, suy đoán tình hình sắc bén, biết giấu bài, liên kết lợi ích tạm thời hoặc trở mặt đánh úp bất ngờ; khi rơi vào đường cùng sẵn sàng liều mạng (thiêu đốt tinh huyết, dùng cấm thuật, tự bạo pháp bảo/đan điền).
+  - **Kỹ năng thực chiến toàn diện:** NPC chiến đấu bài bản, biết tận dụng địa hình, chủ động nuốt đan dược hồi phục/giải độc, và phối hợp nhuần nhuyễn giữa **Vũ khí/Pháp bảo uy lực lớn + Phù lục (công/thủ/độn) + Trận pháp + Linh thú/Ma thú thuần hóa**.
+  - **Sự xuất hiện của Thiên Kiêu:** Bổ sung các NPC thuộc hàng **Thiên Kiêu** (sở hữu thể chất đặc biệt, huyết mạch hiếm hoặc dị linh căn). Nhóm này có chỉ số cơ bản và hệ số tăng trưởng vượt trội hoàn toàn tu sĩ cùng giai, đủ sức giao chiến ngang ngửa với yêu thú đồng cấp hoặc đánh vượt tiểu cảnh giới.
+
+chỉ mô tả hành động, trạng thái cơ thể, dao động linh khí và cảnh giới hiện hữu, tuyệt đối không suy đoán nội tâm hay ý đồ của NPC.
+
