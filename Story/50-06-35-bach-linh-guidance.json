@@ -1,0 +1,26 @@
+{
+  "date": {
+    "year": 50,
+    "month": 6,
+    "day": 35,
+    "phase": "late_afternoon"
+  },
+  "previous": {
+    "path": "Story/50-06-35-settlement.json",
+    "sha": "f110655ebbf514cb518136ee9477c3f94e1462d6"
+  },
+  "player_action": "chỉ giáo 1 chút",
+  "event": "Ma Long reviews Bach Linh's notes, observes her practice and corrects premature increase of fire power before medicinal liquid fully combines; she adjusts condensation and obtains four pills in her own practice batch, thanks her teacher and returns to practice.",
+  "npc_practice": {
+    "batches": 1,
+    "success": true,
+    "output": 4,
+    "recipe": "unspecified first-grade practice pill",
+    "ownership": "bach_linh",
+    "material_source": "not specified",
+    "mastery_change": "pending NPC reconciliation"
+  },
+  "time": "approximately one canh gio; monthly full-day projection already counted; avoid double-counting; future correction if needed",
+  "main_game_state": "not overwritten",
+  "status": "narrative_delta"
+}
