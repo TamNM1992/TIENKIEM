@@ -1,0 +1,31 @@
+{
+  "date": {
+    "year": 54,
+    "month": 4,
+    "day": 1,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/54-04-01-alchemy-defense-petition.json",
+    "commit": "af2f747e9a6a50e8f648e6cbcd33414cc11439fa"
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 4,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "Ma Long offers 30 Ngọc Huyết Đan and 30 Hồi Linh Đan monthly. Mạc trưởng lão agrees to submit the quota as proposed substitute duty, offers sect purchase at prevailing Dược đường purchase prices, exact prices and approval pending. No delivery or inventory deduction.",
+    "checkpoint": "Story/54-04-01-alchemy-supply-offer.json"
+  },
+  "offer": {
+    "ngoc_huyet_dan": 30,
+    "hoi_linh_dan": 30,
+    "period": "month"
+  },
+  "status": "elder endorses quota; enforcement approval and payment terms pending",
+  "assumptions": [
+    "NPC counterproposal simulated; no player acceptance of price or new contract assumed; no time advance or resource transaction."
+  ]
+}
