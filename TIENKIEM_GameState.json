@@ -18,7 +18,7 @@
           "max": 39756.99413051872
         },
         "linh": {
-          "current": 128574.48284866026,
+          "current": 130374.3776,
           "max": 160428.75519999999
         },
         "suc": 3940.86518784,
@@ -40,7 +40,7 @@
         "vat": 3975.620269989788,
         "giap": 2271.6699498890516,
         "the": {
-          "current": 28289.483519675225,
+          "current": 28397.747426268306,
           "max": 28397.747426268306
         },
         "lien": {
@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Ngoài hàng rào phía đông trạm cứu viện Vĩnh An",
-      "current_activity": "Defeated three pursuing thi nhân with Bát Hoang Trấn Nhạc Kiếm; awaiting decision on forest rescue report",
+      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
+      "current_activity": "Attack order already given; encounter reset before charge due to incorrect thi nhân stats; pending replay",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -72369,7 +72369,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 749.8947513397495,
+            "linh_current": 0,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -87283,7 +87283,9 @@
         "phase": "late afternoon"
       },
       "event": "Ma Long draws Huyền Kim Trọng Kiếm, charges while moving, and attacks the three pursuing thi nhân with Bát Hoang Trấn Nhạc Kiếm. All three are killed, Ma Long uninjured. Two escorts retrieve the man and child. The man reports a group of over twenty refugees and guards remaining in the forest; sounds of fighting are heard, an escort suggests missing guards may still be fighting. No pursuit decision taken.",
-      "checkpoint": "Story/54-02-17-relief-station-combat.json"
+      "checkpoint": "Story/54-02-17-relief-station-combat.json",
+      "superseded_by": "Story/54-02-17-relief-station-combat-reinitialization.json",
+      "status": "invalidated combat result; skill damage rule itself remains valid"
     },
     {
       "date": {
@@ -87295,7 +87297,19 @@
       "type": "skill_damage_rule_correction",
       "event": "Player confirmed Kĩ applies to Vật for võ kỹ and emitted Linh for pháp kỹ. Recalculated immediately preceding battle without advancing time: three enemies still killed; minimum 350 Linh per strike retained; extra Linh restored to weapon reservoir, dantian transfer and Thể unchanged.",
       "checkpoint": "Story/54-02-17-relief-station-combat.json",
-      "weapon_linh_delta": 318.57316170300686
+      "weapon_linh_delta": 318.57316170300686,
+      "superseded_by": "Story/54-02-17-relief-station-combat-reinitialization.json",
+      "status": "invalidated combat result; skill damage rule itself remains valid"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Player requested rule-based reinitialization of the three thi nhân. Previous combat outcome and its subsequent report are invalidated because the enemy stats were incorrectly generated. Return to pre-charge alarm with the already issued attack order pending resolution; no new time or outcome determined.",
+      "checkpoint": "Story/54-02-17-relief-station-combat-reinitialization.json"
     }
   ],
   "reconstruction": {
@@ -88068,6 +88082,31 @@
       "martial_with_linh": "separate linh component without Ki: max(0,Linh_used*Cong*Van-Thu_linh)",
       "priority": "over conflicting general skill formula",
       "source": "Rules/05_Promt_vo_ki(4).txt"
+    },
+    "thi_nhan": {
+      "source": "Rules/ThiNhan.json",
+      "status": "recovered",
+      "multipliers": {
+        "hp": 100,
+        "vat": 100,
+        "the": 100,
+        "lien": 10,
+        "giap": [
+          3,
+          10
+        ],
+        "thu": [
+          3,
+          10
+        ],
+        "chuan": 0.1,
+        "khong": 0.1,
+        "an": 0.1,
+        "toc": 1
+      },
+      "realm_growth": "maximum applicable band",
+      "normal_linh": 0,
+      "normal_tri": 0
     }
   },
   "pending_events": [
@@ -88728,10 +88767,73 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Three pursuers defeated; civilian and child retrieved; report of over twenty refugees and sounds of combat in forest",
-      "location": "Ngoài hàng rào phía đông trạm cứu viện Vĩnh An",
+      "status": "Three thi nhân alive; attack order pending replay from original alarm",
+      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-relief-station-combat.json"
+      "checkpoint": "Story/54-02-17-relief-station-combat-reinitialization.json",
+      "enemy_group": {
+        "count": 3,
+        "remaining": 3,
+        "origin": "former human cultivators",
+        "realm": "1.5",
+        "representative_stats": {
+          "hp": 136857.59999999998,
+          "vat": 13685.759999999997,
+          "giap": 444.78719999999987,
+          "the": 87091.19999999998,
+          "chuan": 18.662399999999998,
+          "thu": 404.352,
+          "khong": 9.3312,
+          "an": 9.3312,
+          "toc_m_s": 11.38663636512795,
+          "lien_per_second": 8.881576364799802,
+          "linh": 0,
+          "suc": 0,
+          "phat": 0,
+          "cong_percent": 0,
+          "tri": 0,
+          "van_percent": 100
+        },
+        "base_human": {
+          "hp": 550,
+          "vat": 55,
+          "giap": 27.5,
+          "the": 350,
+          "chuan": 75,
+          "thu": 30,
+          "khong": 45,
+          "an": 45
+        },
+        "human_at_realm": {
+          "hp": 1368.5759999999998,
+          "vat": 136.85759999999996,
+          "giap": 68.42879999999998,
+          "the": 870.9119999999998,
+          "chuan": 186.62399999999997,
+          "thu": 62.208,
+          "khong": 93.312,
+          "an": 93.312,
+          "toc_m_s": 11.38663636512795,
+          "lien_per_second": 0.8881576364799801
+        },
+        "species_multipliers": {
+          "hp": 100,
+          "vat": 100,
+          "giap": 6.5,
+          "the": 100,
+          "chuan": 0.1,
+          "thu": 6.5,
+          "khong": 0.1,
+          "an": 0.1,
+          "toc_m_s": 1,
+          "lien_per_second": 10
+        },
+        "realm_growth": 0.2,
+        "base_toc_B": 13,
+        "base_lien": 0.6,
+        "points": 202.17791999999997,
+        "provenance": "Preserve previously assigned realm, infer former cultivators as simulation decision; midpoint of explicit base ranges for representative group, maximum LK growth, no unrecorded body training. Apply 0.0 physical base growth five times, 1.1 spiritual base growth four times."
+      }
     }
   ],
   "age_tracking": {
