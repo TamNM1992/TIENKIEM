@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "no_exceptions": true,
+  "scope": "all confirmed data, formulas, rules, narrative and state changes; every settlement",
+  "workflow": "fetch latest, apply, commit immediately, verify readback; stop on failure; never wait for player reminder",
+  "reaffirmed_by_player": "54-03-08"
+}

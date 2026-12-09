@@ -1,0 +1,197 @@
+{
+  "date": {
+    "year": 54,
+    "month": 3,
+    "day": 8,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-02-17-forest-minimum-linh-barrage.json"
+  },
+  "status": "accepted settlement with audit limitations",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 3,
+        "day": 8,
+        "phase": "evening"
+      },
+      "event": "Ma Long withdrew after forest combat, used one Ngọc Huyết Đan and one Hồi Linh Đan, resumed cultivation. Authorized procurement and price pass-through on 54-02-23. February and partial March settlement recorded; no additional pills used. Trình Linh Tố reports unusual corpses on 54-03-08.",
+      "checkpoint": "Story/54-03-08-settlement.json"
+    }
+  ],
+  "combat": {
+    "hp_before": 39756.99413051872,
+    "hp_after_retreat": 19369.33,
+    "pills_used": {
+      "ngoc_huyet_dan": 1,
+      "hoi_linh_dan": 1
+    },
+    "hp_after_pills": 25369.33,
+    "linh_checkpoint": 105574.37759999999,
+    "additional_attacks": 45,
+    "linh_transferred_to_weapon": 297.46,
+    "forest_killed": 3,
+    "station_killed": 3,
+    "forest_remaining": 3
+  },
+  "cultivation": {
+    "realm": "2.3",
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 39756.99413051872
+      },
+      "linh": {
+        "current": 146286.9176,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3886.174106553088,
+        "muscle_m_s": 61.68520879077362,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.19,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3975.620269989788,
+      "giap": 2271.6699498890516,
+      "the": {
+        "current": 28397.747426268306,
+        "max": 28397.747426268306
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3886.174106553088,
+        "per_second": 5.1815575384249835,
+        "interval_seconds": 0.1929921635694054,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.19
+      },
+      "tri": 6500
+    },
+    "body_hours": 60158.27,
+    "body_bonus_percent": 19,
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 100,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 100,
+      "loi_anh_bo": 100,
+      "bat_hoang_tran_nhac_kiem": 21.45759375000016
+    },
+    "days": 41,
+    "absorbed": 57400,
+    "body_cost": 1640,
+    "alchemy_cost": 9000,
+    "breakthroughs": [],
+    "martial_hours": 164
+  },
+  "alchemy": {
+    "outputFeb": {
+      "tu_nguyen_dan": 20,
+      "ngoc_huyet_dan": 20,
+      "hoi_mach_dan": 20,
+      "tay_tuy_dan": 27,
+      "bich_doc_dan": 14
+    },
+    "outputMar": {
+      "tu_nguyen_dan": 20,
+      "ngoc_huyet_dan": 20,
+      "hoi_mach_dan": 20,
+      "tay_tuy_dan": 3,
+      "bich_doc_dan": 0
+    },
+    "deliveryFeb": {
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 15,
+      "hoi_mach_dan": 15,
+      "tay_tuy_dan": 15
+    },
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 13,
+      "hoi_mach_dan": 19,
+      "tay_tuy_dan": 1,
+      "hoi_linh_dan": 7,
+      "bich_doc_dan": 5
+    },
+    "carry": 6,
+    "mastery": {
+      "bich_doc_dan": 18.85
+    },
+    "roll_audit": "not available from prior conversation"
+  },
+  "finance": {
+    "opening": 60607.458,
+    "receipt": 2941.125,
+    "purchase": 780,
+    "wage": 3,
+    "rent": 20,
+    "assistant_wages": 4,
+    "closing": 62747.583
+  },
+  "inventory": {
+    "low_spirit_stone": 62747.583,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 96910,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 170,
+    "tu_nguyen_dan": 796,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 862,
+    "hoi_mach_dan": 784,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 5525,
+    "bat_hoang_tran_nhac_kiem_manual": 1,
+    "bich_doc_dan": 35,
+    "lam_clan_cracked_jade": 0
+  },
+  "assumptions": [
+    "Preserve player-accepted settlement figures from conversation; historical individual combat and alchemy rolls were not retained or independently verified; do not represent as verified random replay.",
+    "41 complete training days through 54-03-07; 54-02-17 excluded entirely; partial 54-03-08 not booked.",
+    "Ngoc Huyet +6000 HP over 20 minutes; Hoi Linh +10000 over 10 minutes; one pill each only. No additional passive HP recovery credited.",
+    "Body hours 60158.27; previous body bonus 19% retained pending formula reconciliation at 60000h; combat armor effectiveness remains unresolved.",
+    "Material purchases 30 Bich Doc batches at 26 stones prior to price rise per accepted settlement; per-recipe batch balances inferred from 6 ordinary grade2 batches each month, 29 Bich Doc batches total and 10 Tay Tuy batches. No new price increase amount invented.",
+    "Rest restores stamina; current stamina set to max after full daily rest, no outstanding movement cost carried after recovery. No fabricated historical rolls. No further narrative time advanced."
+  ],
+  "persistence": {
+    "required": true,
+    "no_exceptions": true,
+    "scope": "all confirmed data, formulas, rules, narrative and state changes; every settlement",
+    "workflow": "fetch latest, apply, commit immediately, verify readback; stop on failure; never wait for player reminder",
+    "reaffirmed_by_player": "54-03-08"
+  }
+}
