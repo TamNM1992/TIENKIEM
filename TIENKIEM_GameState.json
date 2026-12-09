@@ -72369,7 +72369,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 431.32158963674266,
+            "linh_current": 749.8947513397495,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -87273,6 +87273,18 @@
       },
       "event": "Ma Long draws Huyền Kim Trọng Kiếm, charges while moving, and attacks the three pursuing thi nhân with Bát Hoang Trấn Nhạc Kiếm. All three are killed, Ma Long uninjured. Two escorts retrieve the man and child. The man reports a group of over twenty refugees and guards remaining in the forest; sounds of fighting are heard, an escort suggests missing guards may still be fighting. No pursuit decision taken.",
       "checkpoint": "Story/54-02-17-relief-station-combat.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "type": "skill_damage_rule_correction",
+      "event": "Player confirmed Kĩ applies to Vật for võ kỹ and emitted Linh for pháp kỹ. Recalculated immediately preceding battle without advancing time: three enemies still killed; minimum 350 Linh per strike retained; extra Linh restored to weapon reservoir, dantian transfer and Thể unchanged.",
+      "checkpoint": "Story/54-02-17-relief-station-combat.json",
+      "weapon_linh_delta": 318.57316170300686
     }
   ],
   "reconstruction": {
@@ -88030,6 +88042,21 @@
     "thiet_cot_cong_training": {
       "efficiency_at_100": 2.4,
       "linh_per_hour": 8
+    },
+    "skill_damage_type": {
+      "status": "confirmed",
+      "effective": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "player_confirmation": "với võ kĩ thì áp dụng kĩ lên vật, pháp kĩ áp dụng kĩ lên linh lực phát ra.",
+      "martial": "max(0,Vat_effective*Ki*Van-Giap)",
+      "spell": "max(0,Linh_emitted*Cong*Ki*Van-Thu_linh)",
+      "martial_with_linh": "separate linh component without Ki: max(0,Linh_used*Cong*Van-Thu_linh)",
+      "priority": "over conflicting general skill formula",
+      "source": "Rules/05_Promt_vo_ki(4).txt"
     }
   },
   "pending_events": [
