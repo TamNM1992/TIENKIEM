@@ -1,0 +1,51 @@
+{
+  "date": {
+    "year": 52,
+    "month": 7,
+    "day": 16,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/52-06-35-settlement.json"
+  },
+  "opening_state_sha": "f2ff21728bf746ab137cc925ba23a82d06478640",
+  "events": [
+    {
+      "date": "52-07-08",
+      "event": "Rumors reach Hoa Sơn of disputes between rural mutual-protection associations and local gentry over road levies and access to guarded routes. No direct verified threat to Hoa Sơn.",
+      "checkpoint": "Story/52-07-16-trinh-family-road-dispute.json"
+    },
+    {
+      "date": {
+        "year": 52,
+        "month": 7,
+        "day": 16,
+        "phase": "morning"
+      },
+      "event": "Trình Linh Tố visits Ma Long in the morning. She has received a family letter reporting that Trình gia's commercial route has been interrupted by a dispute between two local protective forces. No confirmed casualties in her family; Trình gia has requested her return, and she intends to leave in two days. She tells Ma Long she does not know how long she will be away and that the situation may be dangerous, giving him the opportunity to respond. No travel or decision by Ma Long has been assumed.",
+      "status": "awaiting player response",
+      "checkpoint": "Story/52-07-16-trinh-family-road-dispute.json"
+    }
+  ],
+  "pending_schedule_segment": {
+    "type": "routine_training",
+    "from": {
+      "year": 52,
+      "month": 7,
+      "day": 1,
+      "phase": "morning"
+    },
+    "to": {
+      "year": 52,
+      "month": 7,
+      "day": 16,
+      "phase": "morning"
+    },
+    "full_days": 15,
+    "status": "elapsed; pending monthly settlement; resolve earlier if required",
+    "no_double_count": true,
+    "baseline": "Story/52-06-35-settlement.json"
+  },
+  "settlement_status": "month 7 ongoing; no numeric changes; month 6 verified",
+  "canon": "Trình Linh Tố is alive, Trúc Cơ 2.4; no verified casualty or attribution; family letter is in-world report, not established truth."
+}
