@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 54,
+    "month": 2,
+    "day": 17,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/54-02-17-outer-defense-mobilization.json"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "afternoon"
+      },
+      "event": "Ma Long obeys the summons and gathers at Chính Khí Phong. Linh Tố reports to Dược đường. Nhạc Bất Quần announces aid to Vĩnh An, defense and civilian evacuation, prohibiting unauthorized entry into lost-contact areas. Mạc trưởng lão proposes Ma Long escort the medical relief team, including Linh Tố, to a refugee reception station on the Hoa Sơn–Vĩnh An road; asks for Ma Long's response. No acceptance or combat yet.",
+      "checkpoint": "Story/54-02-17-defense-assembly.json"
+    }
+  ],
+  "player_action": "Attend assembly",
+  "pending_player_decision": "Respond to Mạc trưởng lão's proposed escort assignment",
+  "settlement_status": "February pending; no numerical changes",
+  "assumptions": [
+    "NPC and world developments simulated; assignment proposed, not accepted."
+  ]
+}
