@@ -1,0 +1,50 @@
+{
+  "date": {
+    "year": 52,
+    "month": 6,
+    "day": 4,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/52-05-35-settlement.json"
+  },
+  "opening_state_sha": "437abe5f363d82d2cb25f57fc2b1a879f8799532",
+  "events": [
+    {
+      "date": "52-06-02",
+      "event": "Ngoại viện bắt đầu nhận người dự khảo hạch, các ứng viên từ hai hội tương trợ thôn làng được ghi danh riêng, chưa xác định kết quả."
+    },
+    {
+      "date": {
+        "year": 52,
+        "month": 6,
+        "day": 4,
+        "phase": "morning"
+      },
+      "event": "Lệnh Hồ Xung gửi thư báo người từ Tung Sơn trước đó đã trở lại Hoa Sơn cùng danh sách đệ tử mất tích ở nhiều môn phái. Hắn nói người này muốn đối chiếu các vụ mất tích với người biết chuyện, sẽ trình bày tại ngoại viện vào buổi chiều. Lệnh Hồ Xung mời Ma Long đến nghe nếu muốn; không có mệnh lệnh tông môn. Chưa xác minh lời khai hoặc liên hệ với bất kỳ trường hợp mất tích cụ thể nào.",
+      "checkpoint": "Story/52-06-04-missing-disciple-records.json",
+      "status": "awaiting player decision; no attendance accepted"
+    }
+  ],
+  "pending_schedule_segment": {
+    "type": "routine_training",
+    "from": {
+      "year": 52,
+      "month": 6,
+      "day": 1,
+      "phase": "morning"
+    },
+    "to": {
+      "year": 52,
+      "month": 6,
+      "day": 4,
+      "phase": "morning"
+    },
+    "full_days": 3,
+    "status": "elapsed; pending monthly settlement; resolve earlier if required",
+    "no_double_count": true,
+    "baseline": "Story/52-05-35-settlement.json"
+  },
+  "settlement_status": "month 6 ongoing; no numeric change applied; month 5 remains locked",
+  "canon": "Chu Bình remains missing; no new information verifying his whereabouts"
+}
