@@ -1,0 +1,51 @@
+{
+  "date": {
+    "year": 54,
+    "month": 4,
+    "day": 1,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/54-04-01-alchemy-supply-offer.json",
+    "commit": "e852dd1b6046786f0938a731fba9bdc03fdafd77"
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 4,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "Ma Long agrees to proposed alchemy substitute duty, returns home and calculates production hours. Mạc trưởng lão will notify him upon Chấp Pháp Đường approval. No schedule change, delivery or price booked.",
+    "checkpoint": "Story/54-04-01-alchemy-supply-consent.json"
+  },
+  "consent": {
+    "date": {
+      "year": 54,
+      "month": 4,
+      "day": 1,
+      "phase": "morning"
+    },
+    "terms": "30 each monthly, prevailing sect purchase price, emergency summons remain binding"
+  },
+  "calculation": {
+    "sect_min_hours": 24,
+    "sect_expected_hours": 24.242424242424242,
+    "combined_grade2_min_hours": 48,
+    "combined_grade2_expected_hours": 48.484848484848484,
+    "monthly_grade2_hours": 140,
+    "research_expected_hours": 91.51515151515152,
+    "combined_targets": {
+      "tu_nguyen_dan": 20,
+      "ngoc_huyet_dan": 50,
+      "hoi_mach_dan": 20,
+      "hoi_linh_dan": 30
+    },
+    "probability_all_12_success": 0.8863848717161292
+  },
+  "assumptions": [
+    "Python verified expected hours at 99% independent success; private production, full 10 pills per successful batch, no sharing assumed for new supply; purchase of completed pills, not sect-provided ingredients.",
+    "Existing 20 new pills/month each retained; add new quota only upon approval. Tẩy Tủy schedule unchanged. Existing stock may cover temporary shortages; no stock deducted.",
+    "Routine return travel not quantified, same morning."
+  ]
+}
