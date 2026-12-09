@@ -18,7 +18,7 @@
           "max": 39756.99413051872
         },
         "linh": {
-          "current": 130374.3776,
+          "current": 128574.48284866026,
           "max": 160428.75519999999
         },
         "suc": 3940.86518784,
@@ -40,7 +40,7 @@
         "vat": 3975.620269989788,
         "giap": 2271.6699498890516,
         "the": {
-          "current": 28397.747426268306,
+          "current": 28289.483519675225,
           "max": 28397.747426268306
         },
         "lien": {
@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
-      "current_activity": "Accepted escort assignment and reached refugee reception station; alarm of approaching apparent thi nhân, awaiting player action",
+      "location": "Ngoài hàng rào phía đông trạm cứu viện Vĩnh An",
+      "current_activity": "Defeated three pursuing thi nhân with Bát Hoang Trấn Nhạc Kiếm; awaiting decision on forest rescue report",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -72369,7 +72369,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 0,
+            "linh_current": 431.32158963674266,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -87263,6 +87263,16 @@
       },
       "event": "Ma Long accepts the medical relief escort assignment. Mạc trưởng lão gives him a mobilization token, orders departure after half a canh giờ, supplies provisions and medicine, prioritizes safe retreat against overwhelming threats. Four medical practitioners including Linh Tố and eight escort disciples assemble, travel to the refugee reception station on the Hoa Sơn–Vĩnh An road. Medics receive wounded; local guards check arrivals. A military officer reports an eastern refugee group and dispatched rescuers have not arrived. An alarm sounds: a man carrying a child runs toward the barrier from about 80 m away, several apparent thi nhân behind among trees, realm unknown. Escorts draw swords; medics move wounded inside. Ma Long has not taken further action.",
       "checkpoint": "Story/54-02-17-relief-station.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long draws Huyền Kim Trọng Kiếm, charges while moving, and attacks the three pursuing thi nhân with Bát Hoang Trấn Nhạc Kiếm. All three are killed, Ma Long uninjured. Two escorts retrieve the man and child. The man reports a group of over twenty refugees and guards remaining in the forest; sounds of fighting are heard, an escort suggests missing guards may still be fighting. No pursuit decision taken.",
+      "checkpoint": "Story/54-02-17-relief-station-combat.json"
     }
   ],
   "reconstruction": {
@@ -88680,10 +88690,10 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Escort accepted; team reached refugee station; alarm, approaching civilian and apparent thi nhân",
-      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
+      "status": "Three pursuers defeated; civilian and child retrieved; report of over twenty refugees and sounds of combat in forest",
+      "location": "Ngoài hàng rào phía đông trạm cứu viện Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-relief-station.json"
+      "checkpoint": "Story/54-02-17-relief-station-combat.json"
     }
   ],
   "age_tracking": {
