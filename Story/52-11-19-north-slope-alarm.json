@@ -1,0 +1,49 @@
+{
+  "date": {
+    "year": 52,
+    "month": 11,
+    "day": 19,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/52-10-35-settlement.json"
+  },
+  "opening_state_sha": "475b9f0d896001313f5a55290dd39e9ba7cd663c",
+  "events": [
+    {
+      "date": "52-11-05",
+      "event": "Reports of livestock vanishing from isolated farms reach Hoa Sơn; no verified cause or connection to previous events.",
+      "checkpoint": "Story/52-11-19-north-slope-alarm.json"
+    },
+    {
+      "date": {
+        "year": 52,
+        "month": 11,
+        "day": 19,
+        "phase": "evening"
+      },
+      "event": "Alarm bells sound from the northern slope of Hoa Sơn. Outer disciples returning along the path report a wounded patrol member and others still unaccounted for. Sect guards close the north gate and order outer disciples to shelter; inner disciples not on patrol have not yet been summoned. The alarm is audible from Ma Long's residence. No action or investigation by Ma Long has been assumed.",
+      "checkpoint": "Story/52-11-19-north-slope-alarm.json"
+    }
+  ],
+  "pending_schedule_segment": {
+    "type": "routine_training",
+    "from": {
+      "year": 52,
+      "month": 11,
+      "day": 1,
+      "phase": "morning"
+    },
+    "to": {
+      "year": 52,
+      "month": 11,
+      "day": 19,
+      "phase": "evening"
+    },
+    "full_days": 18,
+    "status": "elapsed; pending monthly settlement; partial current day not yet allocated",
+    "no_double_count": true,
+    "baseline": "Story/52-10-35-settlement.json"
+  },
+  "settlement_status": "November ongoing; September and October verified"
+}
