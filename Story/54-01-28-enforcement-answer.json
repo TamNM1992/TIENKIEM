@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 28,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-01-28-enforcement-audience.json"
+  },
+  "opening_state_sha": "3364491e7863f5ab81430e48c3123728c2debdde",
+  "player_action": "không có ai",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long answers the elder: “Không có ai.” The elder records the answer, says several other disciples are mentioned in the recovered material and that inclusion alone is not evidence of wrongdoing. He asks Ma Long to notify Chấp Pháp đường if an unfamiliar person makes a private approach, does not demand a commitment, and tells him he may leave. No restrictions on Ma Long or further summons imposed. The inquiry remains unresolved; Ma Long is still at the hall.",
+      "checkpoint": "Story/54-01-28-enforcement-answer.json"
+    }
+  ],
+  "settlement_status": "January ongoing; no numerical changes applied",
+  "assumptions": [
+    "Elder's account is an attributed statement, not independently authenticated; no player departure or additional commitment assumed."
+  ]
+}
