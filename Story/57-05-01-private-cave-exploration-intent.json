@@ -1,0 +1,24 @@
+{
+  "date": {
+    "year": 57,
+    "month": 5,
+    "day": 1,
+    "phase": "morning"
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 5,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "In conversation at their cave, Ma Long expresses concern about the front line and says he does not seek children at present; he intends to explore alone for a safe private cultivation cave in a region with higher spiritual energy, then return to escort Trình Linh Tố there. She does not oppose the plan, offers help preparing medicine and locating existing maps, asks when he plans to depart. No departure, purchase, obligation cancellation or inventory change authorized.",
+    "checkpoint": "Story/57-05-01-private-cave-exploration-intent.json"
+  },
+  "previous": {
+    "commit": "2f2ad8491ffa78f731e193c26f437970fa9d3826"
+  },
+  "assumptions": [
+    "Conversation only; no elapsed training time quantified or new expenditure; existing sect supply obligations remain."
+  ]
+}
