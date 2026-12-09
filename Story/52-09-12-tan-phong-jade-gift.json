@@ -1,0 +1,58 @@
+{
+  "date": {
+    "year": 52,
+    "month": 9,
+    "day": 12,
+    "phase": "morning"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 52,
+        "month": 9,
+        "day": 12,
+        "phase": "morning"
+      },
+      "event": "Ma Long writes a jade-slip petition requesting assistance from Vĩnh An authorities with Tần Phong's family's relocation, entrusts it to Tần Phong with one container holding five pills each of Tụ Nguyên, Ngọc Huyết, Hồi Mạch and Hồi Linh (20 total), and resumes routine cultivation. Tần Phong accepts and leaves; recipient acceptance not assumed.",
+      "checkpoint": "Story/52-09-12-tan-phong-jade-gift.json"
+    }
+  ],
+  "gift": {
+    "tu_nguyen_dan": 5,
+    "ngoc_huyet_dan": 5,
+    "hoi_mach_dan": 5,
+    "hoi_linh_dan": 5
+  },
+  "opening_state_sha": "307100d35543cc36cbfda32b57987d505e0d8636",
+  "inventory_after": {
+    "low_spirit_stone": 29471.333,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 86110,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 25,
+    "tu_nguyen_dan": 686,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 753,
+    "hoi_mach_dan": 674,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 2016,
+    "bat_hoang_tran_nhac_kiem_manual": 1
+  },
+  "jade_slip": "unpriced, not separately tracked in prior inventory"
+}
