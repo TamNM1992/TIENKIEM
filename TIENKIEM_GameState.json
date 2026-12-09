@@ -18,7 +18,7 @@
           "max": 39756.99413051872
         },
         "linh": {
-          "current": 128829.51285533911,
+          "current": 124630.35977016503,
           "max": 160428.75519999999
         },
         "suc": 3940.86518784,
@@ -40,7 +40,7 @@
         "vat": 3975.620269989788,
         "giap": 2271.6699498890516,
         "the": {
-          "current": 28331.483519675225,
+          "current": 28087.7330625555,
           "max": 28397.747426268306
         },
         "lien": {
@@ -8866,7 +8866,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
-      "current_activity": "First heavy sword hit landed; first thi nhân retaliated and missed; two others approaching flanks; player decision pending.",
+      "current_activity": "Retreating and counterattacking with Bát Hoang Trấn Nhạc Kiếm; first thi nhân killed; two remain. Two escorts have reached the civilian and child, not yet inside.",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -72369,7 +72369,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 1194.8647446608975,
+            "linh_current": 1544.017829834977,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -87330,6 +87330,16 @@
       },
       "event": "Ma Long executes pending heavy-sword charge. First thi nhân wounded, counterattack misses; other two approach flanks. Two escorts move to assist civilian and child; safety not confirmed. All three enemies remain alive.",
       "checkpoint": "Story/54-02-17-relief-station-combat-replay.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long retreats while counterattacking with Bát Hoang Trấn Nhạc Kiếm, keeping the three enemies in front. Eleven additional hits kill the first thi nhân, two close-range counterattacks miss, two others still pursue. Escorts reach man and child, not yet inside. Ma Long unharmed.",
+      "checkpoint": "Story/54-02-17-relief-station-retreat-counterattack.json"
     }
   ],
   "reconstruction": {
@@ -88793,13 +88803,13 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Combat active; all three alive; first wounded; player decision pending",
+      "status": "First thi nhan killed; two pursuing; Ma Long retreating toward relief station; escorts reached civilian and child; new tactical situation",
       "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-relief-station-combat-replay.json",
+      "checkpoint": "Story/54-02-17-relief-station-retreat-counterattack.json",
       "enemy_group": {
         "count": 3,
-        "remaining": 3,
+        "remaining": 2,
         "origin": "former human cultivators",
         "realm": "1.5",
         "representative_stats": {
@@ -88981,7 +88991,7 @@
         "physique": "Phàm thể",
         "root_class": "ordinary representative; exact elements not generated or disclosed",
         "current_hp": [
-          81004.87199879532,
+          0,
           88578.05000000002,
           88578.05000000002
         ]
@@ -89035,7 +89045,239 @@
           "Ordinary human progression and transformation from latest corrected checkpoint preserved; no post-transformation advancement recorded.",
           "Only nearest enemy in immediate melee range; other two approach flanks; rescue not yet confirmed. Stop at changed tactical situation, no further player action."
         ]
-      }
+      },
+      "combat_exchanges": [
+        {
+          "elapsed_seconds": 4.4,
+          "cumulative_elapsed_seconds": 6.018756148830939,
+          "retreat_m": 47.500914239448825,
+          "linh_transferred": 4199.15308517408,
+          "linh_consumed": 3850,
+          "the_spent": 243.75045711972442,
+          "hits": [
+            {
+              "number": 2,
+              "t": 2.018756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1576.6059342221774,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 73431.69399759064
+            },
+            {
+              "number": 3,
+              "t": 2.418756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1608.3471237834574,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 65858.51599638596
+            },
+            {
+              "number": 4,
+              "t": 2.818756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1640.0883133447373,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 58285.33799518128
+            },
+            {
+              "number": 5,
+              "t": 3.2187561488309386,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1671.8295029060173,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 50712.1599939766
+            },
+            {
+              "number": 6,
+              "t": 3.618756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1703.5706924672972,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 43138.98199277192
+            },
+            {
+              "number": 7,
+              "t": 4.018756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1735.3118820285772,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 35565.80399156724
+            },
+            {
+              "number": 8,
+              "t": 4.418756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1767.0530715898572,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 27992.62599036256
+            },
+            {
+              "number": 9,
+              "t": 4.818756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1798.794261151137,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 20419.44798915788
+            },
+            {
+              "number": 10,
+              "t": 5.218756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1830.535450712417,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 12846.269987953201
+            },
+            {
+              "number": 11,
+              "t": 5.618756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1862.276640273697,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 7573.17800120468,
+              "hp_after": 5273.091986748521
+            },
+            {
+              "number": 12,
+              "t": 6.018756148830939,
+              "target": 1,
+              "hit": true,
+              "suc": 4800,
+              "linh_before": 1894.017829834977,
+              "linh_spent": 350,
+              "cong_percent": 153.3407125174857,
+              "ki_percent": 168.75,
+              "van_percent": 100,
+              "physical_damage": 7321.98500739348,
+              "spirit_damage": 251.19299381119993,
+              "total_damage": 7573.17800120468,
+              "hp_lost": 5273.091986748521,
+              "hp_after": 0
+            }
+          ],
+          "counters": [
+            {
+              "at_strike": 4,
+              "attacker": 1,
+              "roll": 0.5384535698685795,
+              "hit_probability": 0.12019639207363245,
+              "hit": false
+            },
+            {
+              "at_strike": 8,
+              "attacker": 1,
+              "roll": 0.6468383923638612,
+              "hit_probability": 0.12019639207363245,
+              "hit": false
+            }
+          ],
+          "before": {
+            "hp": 39756.99413051872,
+            "linh": 128829.51285533911,
+            "the": 28331.483519675225,
+            "weapon": 1194.8647446608975
+          },
+          "after": {
+            "hp": 39756.99413051872,
+            "linh": 124630.35977016503,
+            "the": 28087.7330625555,
+            "weapon": 1544.017829834977
+          },
+          "assumptions": [
+            "Simulation: 0.4 s per counterattack (within Liên limit), controlled retreat at pursuer speed, alternating spacing and heavy-sword reach; no new movement or range rule established. Two enemy attacks reach a contested range, other swipes remain out of range. Counter rolls derived from previous checkpoint commit hash, both miss; no reroll.",
+            "Previous sword efficiency and minimum Linh retained; no active armor, shield or new skill. No idle regeneration applied during this active combat interval.",
+            "NPC escorts independently reach man and child, rescue not yet complete. Other two thi nhân remain in pursuit. Stop at first enemy death and changed tactical situation."
+          ]
+        }
+      ]
     }
   ],
   "age_tracking": {
