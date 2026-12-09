@@ -1,0 +1,84 @@
+{
+  "date": {
+    "year": 53,
+    "month": 5,
+    "day": 16,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/53-04-35-settlement.json"
+  },
+  "opening_state_sha": "027eaa515f76d67b6d7c5c4f394ab440327d8e0a",
+  "player_action": "từ chối, tiếp tục tu luyện",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 5,
+        "day": 14,
+        "phase": "morning"
+      },
+      "event": "Ma Long và Trình Linh Tố rời Hoa Sơn về Trình gia dự hôn lễ đã định. Hai ngày đi đường theo tuyến cũ.",
+      "checkpoint": "Story/53-05-16-wedding-arrival.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 5,
+        "day": 16,
+        "phase": "morning"
+      },
+      "event": "Hai người đến Trình phủ vào sáng ngày thành hôn. Hôn lễ đã được chuẩn bị, khách mời đang đến. Chưa hành lễ; chưa ghi nhận quà cưới, chi phí hoặc cam kết mới.",
+      "checkpoint": "Story/53-05-16-wedding-arrival.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 53,
+        "month": 5,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 5,
+        "day": 14,
+        "phase": "morning"
+      },
+      "full_days": 13,
+      "status": "elapsed; pending monthly settlement",
+      "no_double_count": true,
+      "baseline": "Story/53-04-35-settlement.json"
+    },
+    {
+      "type": "travel_segment",
+      "from": {
+        "year": 53,
+        "month": 5,
+        "day": 14,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 5,
+        "day": 16,
+        "phase": "morning"
+      },
+      "elapsed_days": 2,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; exclude routine on 14–15; pending monthly settlement",
+      "no_double_count": true
+    }
+  ],
+  "settlement_status": "February–April settled and verified. May pending; numerical state remains end of April until settlement or adjudication requires update.",
+  "assumptions": [
+    "Routine travel departure morning 14/05, arrival morning 16/05 per prior two-day route. No new expense or gifts booked; no dialogue or consequential action by Ma Long invented."
+  ]
+}
