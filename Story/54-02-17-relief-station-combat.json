@@ -1,0 +1,103 @@
+{
+  "date": {
+    "year": 54,
+    "month": 2,
+    "day": 17,
+    "phase": "late afternoon"
+  },
+  "previous": {
+    "path": "Story/54-02-17-relief-station.json"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long draws Huyền Kim Trọng Kiếm, charges while moving, and attacks the three pursuing thi nhân with Bát Hoang Trấn Nhạc Kiếm. All three are killed, Ma Long uninjured. Two escorts retrieve the man and child. The man reports a group of over twenty refugees and guards remaining in the forest; sounds of fighting are heard, an escort suggests missing guards may still be fighting. No pursuit decision taken.",
+      "checkpoint": "Story/54-02-17-relief-station-combat.json"
+    }
+  ],
+  "combat": {
+    "enemy_group": {
+      "count": 3,
+      "realm": "1.5",
+      "representative_stats": {
+        "hp": 5000,
+        "giap": 450,
+        "thu": 240,
+        "chuan": 320,
+        "vat": 440,
+        "khong": 175,
+        "an": 140,
+        "suc": 0,
+        "phat": 0,
+        "linh": 0,
+        "toc_m_s": 8,
+        "lien_per_second": 0.75,
+        "the": 600,
+        "cong_percent": 0,
+        "tri": 50,
+        "van_percent": 100
+      },
+      "remaining": 0,
+      "provenance": "simulated encounter-specific baseline; no global species rule"
+    },
+    "weapon_efficiency": 0.8214285714285714,
+    "cong_percent": 153.3407125174857,
+    "ki_percent": 168.75,
+    "van_percent": 100,
+    "mastery_rank": "Sơ Nhập",
+    "weapon_suc": 4800,
+    "hits": [
+      {
+        "target": 1,
+        "hit": true,
+        "weapon_linh_before": 1431.5294608548,
+        "linh_spent": 456.19105390100225,
+        "weapon_linh_after": 975.3384069537976,
+        "physical_damage": 4059.548841418359,
+        "spirit_damage": 940.4511585816408,
+        "total_damage": 5000,
+        "killed": true
+      },
+      {
+        "target": 2,
+        "hit": true,
+        "weapon_linh_before": 1159.5210521962724,
+        "linh_spent": 456.19105390100225,
+        "weapon_linh_after": 703.3299982952701,
+        "physical_damage": 4059.548841418359,
+        "spirit_damage": 940.4511585816408,
+        "total_damage": 5000,
+        "killed": true
+      },
+      {
+        "target": 3,
+        "hit": true,
+        "weapon_linh_before": 887.5126435377449,
+        "linh_spent": 456.19105390100225,
+        "weapon_linh_after": 431.32158963674266,
+        "physical_damage": 4059.548841418359,
+        "spirit_damage": 940.4511585816408,
+        "total_damage": 5000,
+        "killed": true
+      }
+    ],
+    "elapsed_seconds": 1.8859843271388108,
+    "distance_m": 96.52781318616043,
+    "linh_transferred": 1799.8947513397497,
+    "linh_consumed": 1368.5731617030067,
+    "weapon_linh_remaining": 431.32158963674266,
+    "the_spent": 108.26390659308021,
+    "hp_lost": 0
+  },
+  "pending_player_decision": "Respond to report of surviving group and sounds of combat in forest",
+  "settlement_status": "February pending; use locked Jan baseline for combat, combat deltas must be retained when settling; no routine training credited twice",
+  "assumptions": [
+    "Equipment stat bonus efficiency applied as in prior provisional weapon test; independent Súc remains 4800. Kĩ multiplier applied to Linh damage, physical component uses Vật plus adjusted weapon bonus; no additional physical multiplier assumed. This is encounter-specific calculation, not a new rule.",
+    "The group stats and distances are encounter simulation. Mastery remains Sơ Nhập even including 16 elapsed days of practice. Combat-ready flag previously false; numerical base locked, provisional equipment interpretation retained. No hidden NPC stats disclosed in narrative."
+  ]
+}
