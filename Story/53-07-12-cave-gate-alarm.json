@@ -1,0 +1,50 @@
+{
+  "date": {
+    "year": 53,
+    "month": 7,
+    "day": 12,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/53-06-35-settlement.json"
+  },
+  "opening_state_sha": "b33e6515755f785bee1060168970bd1d7d2939fc",
+  "player_action": "tiến hành hôn lễ rồi quay lại tu luyện",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 7,
+        "day": 12,
+        "phase": "evening"
+      },
+      "event": "During evening cultivation at their shared cave, Ma Long and Trình Linh Tố hear a local alarm. An unfamiliar wounded person wearing outer disciple clothing and carrying a Hoa Sơn token reaches the outside gate, asking for shelter. Two people wearing Chấp Pháp đường clothing arrive along the path, state the person is under investigation, and warn the residents not to open the gate. Identities, authority and nature of injury unverified; no combat or entry yet; Ma Long has not responded.",
+      "checkpoint": "Story/53-07-12-cave-gate-alarm.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 53,
+        "month": 7,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 7,
+        "day": 12,
+        "phase": "evening"
+      },
+      "full_days": 11,
+      "status": "elapsed; pending monthly settlement; day 12 partial not allocated",
+      "no_double_count": true,
+      "baseline": "Story/53-06-35-settlement.json"
+    }
+  ],
+  "settlement_status": "May and June settled and verified; July pending.",
+  "assumptions": [
+    "New event with only observable details; identities and claims not authenticated. No actions by protagonist or injuries to protagonist assumed."
+  ]
+}
