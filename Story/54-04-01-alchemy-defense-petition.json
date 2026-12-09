@@ -1,0 +1,27 @@
+{
+  "date": {
+    "year": 54,
+    "month": 4,
+    "day": 1,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/54-04-01-defense-notice.json",
+    "commit": "8d2f6d0903a0cf7ba50dd12afb3c1db0ea777bc3"
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 4,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "Ma Long visits Mạc trưởng lão at Dược đường, requests to concentrate on alchemy and supply sect pills instead of defense rotation. Elder is willing to petition Chấp Pháp Đường for logistical duty substitution, subject to its approval; asks how many hours per day Ma Long can commit and whether he can supply healing and spirit recovery pills. No quota, compensation, schedule change or exemption agreed.",
+    "checkpoint": "Story/54-04-01-alchemy-defense-petition.json"
+  },
+  "player_request": "Xin Mạc trưởng lão tập trung luyện đan, cung cấp đan dược cho tông môn thay vì tham gia trấn thủ.",
+  "npc_response": "Willing to petition for substitution; asks daily hours and capacity for healing/spirit pills; sect approval pending.",
+  "assumptions": [
+    "Same morning; routine travel not separately quantified; no training hours or inventory booked, no agreement assumed."
+  ]
+}
