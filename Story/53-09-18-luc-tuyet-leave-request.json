@@ -1,0 +1,50 @@
+{
+  "date": {
+    "year": 53,
+    "month": 9,
+    "day": 18,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/53-08-35-settlement.json"
+  },
+  "opening_state_sha": "de84d58b3e52a83123020646516698a3ef2beb32",
+  "player_action": "trở về tiếp tục tu luyện",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 9,
+        "day": 18,
+        "phase": "afternoon"
+      },
+      "event": "Lục Tuyết tới gặp Ma Long tại đan phòng riêng. Nàng nói muốn thử tự mình xuống Vĩnh An hành nghề luyện đan, tích lũy kinh nghiệm và tài nguyên để chuẩn bị Trúc Cơ; đề nghị kết thúc công việc dược đồ sau khi hoàn thành chỉ tiêu tháng này và bàn giao công việc cho Bạch Linh, Tô Tiểu Nguyệt nếu hai người đồng ý. Nàng chưa ký thỏa thuận khác hoặc tự ý nghỉ việc. Ma Long chưa trả lời. Không xác lập thành công Trúc Cơ hoặc thay đổi chỉ số NPC.",
+      "checkpoint": "Story/53-09-18-luc-tuyet-leave-request.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 53,
+        "month": 9,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 9,
+        "day": 18,
+        "phase": "afternoon"
+      },
+      "full_days": 17,
+      "status": "elapsed; pending monthly settlement; day 18 partial not allocated",
+      "no_double_count": true,
+      "baseline": "Story/53-08-35-settlement.json"
+    }
+  ],
+  "settlement_status": "July and August settled; September pending",
+  "assumptions": [
+    "Lục Tuyết's intention is a new NPC decision consistent with long service and her saved Luyện Khí 1.10 realm; no numerical progression or new contract assumed."
+  ]
+}
