@@ -1,0 +1,35 @@
+{
+  "status": "recovered_existing_rules",
+  "source": "Pasted text.txt, section X; prior user confirmation 2026-12-04, maximum realm growth and normal human base",
+  "multipliers": {
+    "hp": 100,
+    "vat": 100,
+    "the": 100,
+    "lien": 10,
+    "giap": [
+      3,
+      10
+    ],
+    "thu": [
+      3,
+      10
+    ],
+    "chuan": 0.1,
+    "khong": 0.1,
+    "an": 0.1,
+    "toc": 1
+  },
+  "realm_growth": "maximum of applicable realm growth band; use human base at corresponding realm; apply species multipliers once",
+  "normal_thi_nhan": {
+    "linh": 0,
+    "tri": 0,
+    "active_linh": false,
+    "active_martial_arts": false,
+    "active_spiritual_sense": false
+  },
+  "origin": "distinguish mortal 0.0 and cultivator realm; do not assign arbitrary stats",
+  "notes": [
+    "Súc, Phát, Công effective in active Linh use are zero for ordinary thi nhân; not a new anatomical rule.",
+    "Representative group can use documented midpoint of allowed base ranges rather than individual random rolls; do not impose midpoint on all encounters."
+  ]
+}
