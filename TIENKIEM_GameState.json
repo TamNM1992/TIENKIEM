@@ -40,7 +40,7 @@
         "vat": 3975.620269989788,
         "giap": 2271.6699498890516,
         "the": {
-          "current": 27290.00429380004,
+          "current": 27170.00429380004,
           "max": 28397.747426268306
         },
         "lien": {
@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
-      "current_activity": "Combat complete outside relief station; three thi nhân dead; awaiting response to report of refugees in forest",
+      "location": "Bìa khoảng đất trống sát khe núi, trong rừng phía đông quan đạo Hoa Sơn–Vĩnh An, cách vị trí kết thúc trận trước khoảng 240 m theo đường di chuyển",
+      "current_activity": "Observed refugee group under attack; no attack or new technique activated; one guard pulled out of defensive line; Ma Long at forest edge approx 25 m from nearest thi nhân",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -87350,6 +87350,16 @@
       },
       "event": "Ma Long retreats with ordinary physical strikes while charging weapon; 33 ordinary strikes and 3 full 4800-Linh Bát Hoang strikes kill both remaining thi nhân. Ma Long unharmed. Escorts bring man and child inside. Man reports more than twenty refugees and guards remaining in forest; fighting heard in distance; officer prepares a search party without ordering Ma Long away from station.",
       "checkpoint": "Story/54-02-17-relief-station-charged-counterattack.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long runs toward fighting sounds and observes a forest clearing near a ravine, approximately 240 m from previous combat endpoint. More than twenty civilians shelter behind overturned cart, four guards fighting and one wounded on ground. Six thi nhân visible, including a large armored one that pulls a guard out of formation. Two dead guards observed en route. No attack initiated.",
+      "checkpoint": "Story/54-02-17-forest-refugee-observation.json"
     }
   ],
   "reconstruction": {
@@ -88813,10 +88823,10 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "All three thi nhân killed; civilian and child escorted inside station; report of remaining refugees and distant combat; no further pursuit authorized",
+      "status": "Ma Long observes new forest clearing encounter; three previous thi nhân dead; six visible new thi nhân threaten refugees; decision pending",
       "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-relief-station-charged-counterattack.json",
+      "checkpoint": "Story/54-02-17-forest-refugee-observation.json",
       "enemy_group": {
         "count": 3,
         "remaining": 0,
@@ -89904,7 +89914,29 @@
             "NPC escorts independently bring civilian and child inside; surviving man reports other refugees and guards in forest, not verified. No pursuit decision made."
           ]
         }
-      ]
+      ],
+      "forest_observation": {
+        "distance_from_previous_position_m": 240,
+        "travel_seconds": 12,
+        "the_spent": 120,
+        "the_before": 27290.00429380004,
+        "the_after": 27170.00429380004,
+        "weapon_linh": 381.74118956128,
+        "observed": {
+          "refugees": "More than twenty, sheltering behind overturned cart",
+          "guards": "Four initially fighting; one additional wounded on ground; one of four pulled out of defensive position",
+          "enemy_count": 6,
+          "enemy_description": "Five attacking cart defense; one larger armored individual resisted spear and pulled guard out of position; realm and stats not determined",
+          "distance_to_nearest_enemy_m": 25,
+          "terrain": "Forest clearing adjacent to ravine; overturned cart; tree cover at Ma Long's arrival point",
+          "dead_guards_on_route": 2
+        },
+        "assumptions": [
+          "Scene geography and NPC actions simulated for newly observed encounter; 240 m route in 12 s, mean 20 m/s below locked muscle speed due to woodland; no new movement rule.",
+          "No passive regeneration credited during urgent running; no unrequested weapon charging or attack.",
+          "Enemy realms and combat stats not generated from appearance; must initialize by current rules and lock before numerical combat. No existing named NPC moved here."
+        ]
+      }
     }
   ],
   "age_tracking": {
