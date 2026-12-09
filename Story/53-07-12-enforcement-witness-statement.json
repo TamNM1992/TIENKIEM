@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 53,
+    "month": 7,
+    "day": 12,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/53-07-12-enforcement-hall-inquiry.json"
+  },
+  "opening_state_sha": "641dcc5b3097240e3390977d98d8e3e4ae15db2e",
+  "player_action": "thuật lại sự việc chứng kiến",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 7,
+        "day": 12,
+        "phase": "evening"
+      },
+      "event": "A Long thuật lại trung thực sự việc chứng kiến: chuông cảnh giới, người bị thương cầu cứu trước động phủ, hai người mặc phục sức Chấp Pháp đường đuổi theo và tự nhận đang áp giải người bỏ trốn, người bị thương phủ nhận và nói bị nhốt ba ngày, vết hằn đen ở cổ tay, sau đó cả nhóm cùng tới Chấp Pháp đường. A Long phân biệt điều trực tiếp chứng kiến với lời khai chưa xác minh. Trưởng lão trực đêm kiểm tra ngọc giản do người áp giải trình ra; nhận thấy có ấn ký nhưng cần đối chiếu với người ban lệnh. Lão ra lệnh giữ ba người ở các phòng riêng, gọi y tu khám thương cho người bị thương, cấm tự ý đưa người đi trước khi xác minh. Lão thông báo A Long có thể trở về, nếu cần sẽ triệu đến làm chứng. A Long chưa rời Chấp Pháp đường.",
+      "checkpoint": "Story/53-07-12-enforcement-witness-statement.json"
+    }
+  ],
+  "settlement_status": "July ongoing; conversation duration not yet allocated; no numerical changes",
+  "assumptions": [
+    "Witness statement limited to observed events and explicitly attributed claims; seal authenticity, culpability and identities remain unresolved."
+  ]
+}
