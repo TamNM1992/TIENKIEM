@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 28,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-01-28-lam-jade-warning.json"
+  },
+  "opening_state_sha": "227a1e05513931fb7664d6273dfb9a50302a75e5",
+  "player_action": "không có, giờ vật đã trao về nguyên chủ, ngươi hãy tự cân nhắc.",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long replies: “Không có. Giờ vật đã trao về nguyên chủ, ngươi hãy tự cân nhắc.” Lâm Bình Chi rises, formally thanks him and acknowledges the favor. Nhạc Linh San reminds her husband to consider his family and consequences. Bình Chi nods and does not discuss the jade further. Linh San changes the subject and invites Ma Long to stay for a meal. No player acceptance, travel or additional disclosure assumed.",
+      "checkpoint": "Story/54-01-28-lam-jade-conclusion.json"
+    }
+  ],
+  "settlement_status": "January ongoing; no numerical changes applied",
+  "assumptions": [
+    "NPC dialogue simulated; no further player action assumed."
+  ]
+}
