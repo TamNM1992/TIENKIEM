@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 53,
+    "month": 7,
+    "day": 12,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/53-07-12-cave-gate-inquiry.json"
+  },
+  "opening_state_sha": "8537e2ed6b44074a48ec0ad293d749185d1bc559",
+  "player_action": "đưa ta cùng tới chấp pháp đường",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 7,
+        "day": 12,
+        "phase": "evening"
+      },
+      "event": "A Long yêu cầu cùng tới Chấp Pháp đường. Hai người áp giải đồng ý; Trình Linh Tố ở lại động phủ. Cả bốn tới Chấp Pháp đường; đệ tử trực ban nhận ra hai người áp giải nhưng không thấy ghi chép giam giữ người bị thương trong sổ đang kiểm tra. Hai người tự nhận phụng mật lệnh. Đệ tử trực ban sai người mời trưởng lão trực đêm. Trưởng lão tới, yêu cầu người áp giải xuất trình mật lệnh và hỏi A Long đã chứng kiến sự việc từ đâu. Chưa xác minh mật lệnh, danh tính người bị thương hoặc nội dung cáo buộc; chưa giao chiến, không tự thêm lời khai của A Long.",
+      "checkpoint": "Story/53-07-12-enforcement-hall-inquiry.json"
+    }
+  ],
+  "settlement_status": "July ongoing; local travel and dialogue durations not yet allocated; no numerical changes",
+  "assumptions": [
+    "NPC statements remain unverified claims; unnamed duty staff and elder not assigned invented numerical stats."
+  ]
+}
