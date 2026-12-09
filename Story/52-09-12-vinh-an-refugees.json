@@ -1,0 +1,49 @@
+{
+  "date": {
+    "year": 52,
+    "month": 9,
+    "day": 12,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/52-08-35-settlement.json"
+  },
+  "opening_state_sha": "edf5cc766805665708b64762e5a062b796b98302",
+  "events": [
+    {
+      "date": "52-09-06",
+      "event": "Vĩnh An closes two outer gates temporarily after a dispute between refugee groups and guards. Hoa Sơn has not issued a mobilization order.",
+      "checkpoint": "Story/52-09-12-vinh-an-refugees.json"
+    },
+    {
+      "date": {
+        "year": 52,
+        "month": 9,
+        "day": 12,
+        "phase": "morning"
+      },
+      "event": "Tần Phong comes to Ma Long's residence after receiving a letter from his relocated family in Vĩnh An. He reports that local authorities have ordered some residents to vacate houses near the outer walls for defensive works; his family has received a three-day notice. He asks Ma Long to lend his name as a reference in a petition to the city administration, not money or combat assistance. Ma Long has not agreed; the notice and purpose are reported by Tần Phong and unverified.",
+      "checkpoint": "Story/52-09-12-vinh-an-refugees.json"
+    }
+  ],
+  "pending_schedule_segment": {
+    "type": "routine_training",
+    "from": {
+      "year": 52,
+      "month": 9,
+      "day": 1,
+      "phase": "morning"
+    },
+    "to": {
+      "year": 52,
+      "month": 9,
+      "day": 12,
+      "phase": "morning"
+    },
+    "full_days": 11,
+    "status": "elapsed; pending monthly settlement; resolve earlier if required",
+    "no_double_count": true,
+    "baseline": "Story/52-08-35-settlement.json"
+  },
+  "settlement_status": "September ongoing; July and August verified; no duplicate training"
+}
