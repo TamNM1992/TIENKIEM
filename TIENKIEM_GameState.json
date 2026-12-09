@@ -3,8 +3,8 @@
   "date": {
     "year": 54,
     "month": 1,
-    "day": 11,
-    "phase": "evening"
+    "day": 28,
+    "phase": "afternoon"
   },
   "characters": {
     "ma_long": {
@@ -8856,7 +8856,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
-      "current_activity": "At shared cave; hearing spouse's family news; awaiting player response",
+      "current_activity": "Routine cultivation; receives enforcement summons; awaiting player response",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -72525,7 +72525,7 @@
       "luck_multiplier": 0.81,
       "birth_year": 12,
       "age_as_of_year": 54,
-      "location": "Trình gia",
+      "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
       "marriage": {
         "spouse": "ma_long",
         "date": {
@@ -87000,6 +87000,46 @@
       },
       "event": "Trình Linh Tố sends a jade message: father is conscious, can speak, but remains weak and cannot stand for long; cause of collapse remains undetermined. She will stay several days to observe him. Father asks whether Ma Long can visit when convenient. No player commitment or new expense.",
       "checkpoint": "Story/54-01-11-trinh-family-illness-report.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 16,
+        "phase": "evening"
+      },
+      "event": "Linh Tố sends news: father can walk again, cause of collapse undetermined; she chooses to remain temporarily at Trình gia.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 20,
+        "phase": "morning"
+      },
+      "event": "Hoa Sơn patrols tighten identity checks even for familiar disciples; two minor mountain paths are closed; main road remains open. Reason not publicly established.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 24,
+        "phase": "morning"
+      },
+      "event": "Linh Tố returns to shared cave after father stabilizes, leaving care to family; resumes Dược đường duties. No diagnosis established.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "event": "A Chấp Pháp đường disciple brings Ma Long a summons to appear at the hall that evening for supplementary witness inquiry regarding the incident outside his cave on 53-07-12. A recovered jade slip is said to bear Ma Long's name; authenticity and connection unverified. No player decision yet.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
     }
   ],
   "reconstruction": {
@@ -88295,7 +88335,7 @@
         "day": 12,
         "phase": "evening"
       },
-      "status": "witness returned home; statement acknowledged; investigation pending; no further summons",
+      "status": "supplementary summons issued; recovered jade slip reportedly bears Ma Long's name; authenticity unverified",
       "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
       "observed": "Elder inspects proffered jade slip bearing a seal, requires authentication; separates three persons, summons healer and forbids unauthorized transfer. No final finding. Ma Long permitted to leave.",
       "identity_verified": false,
@@ -88304,7 +88344,14 @@
       "inquiry_checkpoint": "Story/53-07-12-cave-gate-inquiry.json",
       "current_location": "Chấp Pháp đường, Hoa Sơn",
       "hall_checkpoint": "Story/53-07-12-enforcement-hall-inquiry.json",
-      "witness_checkpoint": "Story/53-07-12-enforcement-witness-statement.json"
+      "witness_checkpoint": "Story/53-07-12-enforcement-witness-statement.json",
+      "summons_date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "summons_checkpoint": "Story/54-01-28-enforcement-summons.json"
     },
     {
       "type": "luc_tuyet_leave_request",
@@ -88340,7 +88387,7 @@
         "day": 8,
         "phase": "evening"
       },
-      "status": "Linh Tố at Trình gia; father conscious but weak; diagnosis pending; father requests visit when convenient",
+      "status": "father stable according to Linh Tố; cause undetermined; Linh Tố returned to Hoa Sơn",
       "source": "letter from Trình gia via Trình Linh Tố",
       "reported": "father fainted and remains bedridden; cause and severity unverified",
       "linh_to_planned_departure": {
@@ -88353,10 +88400,11 @@
       "last_report": {
         "year": 54,
         "month": 1,
-        "day": 11,
-        "phase": "evening"
+        "day": 24,
+        "phase": "morning"
       },
-      "report_checkpoint": "Story/54-01-11-trinh-family-illness-report.json"
+      "report_checkpoint": "Story/54-01-11-trinh-family-illness-report.json",
+      "followup_checkpoint": "Story/54-01-28-enforcement-summons.json"
     }
   ],
   "age_tracking": {
@@ -89273,11 +89321,11 @@
         "to": {
           "year": 54,
           "month": 1,
-          "day": 11,
-          "phase": "evening"
+          "day": 28,
+          "phase": "afternoon"
         },
-        "full_days": 10,
-        "status": "elapsed; pending monthly settlement; day 11 partial not allocated",
+        "full_days": 27,
+        "status": "elapsed; pending monthly settlement; day 28 partial not allocated",
         "no_double_count": true,
         "baseline": "Story/53-12-35-settlement.json",
         "martial_milestone": {
