@@ -8857,7 +8857,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Nội môn Hoa Sơn — nơi gặp Nhạc Linh San và Lâm Bình Chi",
-      "current_activity": "Visiting Nhạc Linh San and Lâm Bình Chi; warning conveyed; awaiting response",
+      "current_activity": "Visiting Nhạc Linh San and Lâm Bình Chi; jade discussion concluded; meal invitation pending",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -87174,6 +87174,16 @@
       },
       "event": "Ma Long says: “Ta có được từ lần ra ngoài năm xưa, chỉ là luôn nghĩ ngươi không nên biết. Lời lẽ để lại, ngươi cũng hiểu về tính nguy hiểm rồi. Nhưng nay ngươi và Nhạc sư tỷ đã là phu thê nhiều năm. Ta tin ngươi sẽ biết chừng mực.” Lâm Bình Chi looks again at the silk, thanks Ma Long and says he wants to learn what happened to his parents, not promise to practice anything. Nhạc Linh San reads the warning and asks Bình Chi to tell her before making any decision to return to Phúc Châu; he agrees to tell her, but has not committed to a journey or given up his investigation. Bình Chi asks Ma Long whether he saw anything else when obtaining the jade. Ma Long has not answered. No source identity disclosed.",
       "checkpoint": "Story/54-01-28-lam-jade-warning.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long replies: “Không có. Giờ vật đã trao về nguyên chủ, ngươi hãy tự cân nhắc.” Lâm Bình Chi rises, formally thanks him and acknowledges the favor. Nhạc Linh San reminds her husband to consider his family and consequences. Bình Chi nods and does not discuss the jade further. Linh San changes the subject and invites Ma Long to stay for a meal. No player acceptance, travel or additional disclosure assumed.",
+      "checkpoint": "Story/54-01-28-lam-jade-conclusion.json"
     }
   ],
   "reconstruction": {
@@ -88551,7 +88561,7 @@
         "day": 28,
         "phase": "evening"
       },
-      "status": "Warning conveyed; Bình Chi wants to clarify parents' fate; asks about other observations; no travel decision",
+      "status": "Transfer and discussion complete; future decisions left to Lâm Bình Chi; no journey confirmed",
       "item": {
         "id": "lam_clan_cracked_jade",
         "name": "Miếng ngọc giản xanh sẫm rạn nứt khắc chữ Lâm",
@@ -88580,7 +88590,8 @@
         "provenance": "Recovered prior conversation; distinct from sealed letter returned 49-08-05"
       },
       "checkpoint": "Story/54-01-28-lam-jade-transfer.json",
-      "warning_checkpoint": "Story/54-01-28-lam-jade-warning.json"
+      "warning_checkpoint": "Story/54-01-28-lam-jade-warning.json",
+      "conclusion_checkpoint": "Story/54-01-28-lam-jade-conclusion.json"
     }
   ],
   "age_tracking": {
