@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 28,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-01-28-lam-jade-transfer.json"
+  },
+  "opening_state_sha": "8ee8b43d0102099effdcd5d68bae38a1f004d373",
+  "player_action": "ta có được từ lần ra ngoài năm xưa, chỉ là luôn nghĩ ngươi không nên biết, lời lẽ để lại, ngươi cũng hiểu về tính nguy hiểm rồi. nhưng nay ngươi và nhạc sư tỉ đã phu thê nhiều năm. ta tin ngươi sẽ biết chừng mực.",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long says: “Ta có được từ lần ra ngoài năm xưa, chỉ là luôn nghĩ ngươi không nên biết. Lời lẽ để lại, ngươi cũng hiểu về tính nguy hiểm rồi. Nhưng nay ngươi và Nhạc sư tỷ đã là phu thê nhiều năm. Ta tin ngươi sẽ biết chừng mực.” Lâm Bình Chi looks again at the silk, thanks Ma Long and says he wants to learn what happened to his parents, not promise to practice anything. Nhạc Linh San reads the warning and asks Bình Chi to tell her before making any decision to return to Phúc Châu; he agrees to tell her, but has not committed to a journey or given up his investigation. Bình Chi asks Ma Long whether he saw anything else when obtaining the jade. Ma Long has not answered. No source identity disclosed.",
+      "checkpoint": "Story/54-01-28-lam-jade-warning.json"
+    }
+  ],
+  "settlement_status": "January ongoing; no numerical changes applied",
+  "assumptions": [
+    "NPC intentions and dialogue simulated; no verified facts about parents, object or source beyond previously established records."
+  ]
+}
