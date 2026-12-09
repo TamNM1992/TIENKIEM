@@ -1,0 +1,49 @@
+{
+  "date": {
+    "year": 53,
+    "month": 2,
+    "day": 12,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/53-01-35-settlement.json"
+  },
+  "opening_state_sha": "418e60c824c2066fb2fab1bd0bce8524ce2a217a",
+  "events": [
+    {
+      "date": "53-02-06",
+      "event": "Trình gia gửi thư riêng cho Trình Linh Tố, đề nghị nàng cân nhắc việc chính thức định ngày hôn sự. Không có ngày được chốt hay cam kết từ Ma Long.",
+      "checkpoint": "Story/53-02-12-linh-to-marriage-discussion.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 12,
+        "phase": "evening"
+      },
+      "event": "Trình Linh Tố đến nơi ở của Ma Long. Nàng nói phụ thân hỏi hai người có dự định chính thức kết làm đạo lữ hay không sau nhiều năm qua lại; bản thân nàng muốn xác định chuyện này, không muốn tiếp tục trì hoãn vô hạn. Nàng hỏi Ma Long có ý định chính thức định hôn hay không. No decision by Ma Long assumed.",
+      "checkpoint": "Story/53-02-12-linh-to-marriage-discussion.json"
+    }
+  ],
+  "pending_schedule_segment": {
+    "type": "routine_training",
+    "from": {
+      "year": 53,
+      "month": 2,
+      "day": 1,
+      "phase": "morning"
+    },
+    "to": {
+      "year": 53,
+      "month": 2,
+      "day": 12,
+      "phase": "evening"
+    },
+    "full_days": 11,
+    "status": "elapsed; pending monthly settlement; partial current day not allocated",
+    "no_double_count": true,
+    "baseline": "Story/53-01-35-settlement.json"
+  },
+  "settlement_status": "February ongoing; December and January verified"
+}
