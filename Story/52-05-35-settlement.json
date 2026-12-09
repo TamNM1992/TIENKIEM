@@ -1,0 +1,593 @@
+{
+  "date": {
+    "year": 52,
+    "month": 5,
+    "day": 35,
+    "phase": "end"
+  },
+  "previous": {
+    "path": "Story/52-04-35-settlement.json",
+    "sha": "6cf602d4f44e28c3c7129e8281e601b8cef9b4cd"
+  },
+  "opening_source": {
+    "path": "TIENKIEM_GameState.json",
+    "sha": "9026e0e4317733c5f7a63bfa8d22af80f71a30f1"
+  },
+  "events": [
+    {
+      "date": "52-04-35",
+      "event": "Ma Long tells Linh Tố the new sword art is harder but suitable for his heavy sword. Linh Tố proposes occasional sparring; no acceptance or change to routine."
+    },
+    {
+      "date": "52-05-13",
+      "event": "Hoa Sơn announces a new outer disciple recruitment; two village mutual protection associations send candidates independently of local gentry."
+    },
+    {
+      "date": "52-05-35",
+      "event": "Monthly cultivation and settlement complete. Chu Bình visits Ma Long to ask about a young outer disciple candidate with unusual physical endurance but poor aptitude; no commitment."
+    }
+  ],
+  "seed": 520535,
+  "opening": {
+    "linh": 113701.16,
+    "stones": 25044.583,
+    "body": 49531.62,
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 1,
+      "ngoc_huyet_dan": 29,
+      "hoi_mach_dan": 5,
+      "tay_tuy_dan": 12,
+      "hoi_linh_dan": 9
+    },
+    "inventory": {
+      "low_spirit_stone": 25044.583,
+      "cuong_cot_tan": 0,
+      "cash_wen": null,
+      "disciple_uniform": 1,
+      "disciple_token": 1,
+      "cash_wen_confirmed_increment": 83710,
+      "tu_khi_dan": 0,
+      "alchemy_token": 1,
+      "bo_huyet_dan": 0,
+      "tu_linh_dan": 0,
+      "duong_mach_dan": 0,
+      "truc_co_dan": 0,
+      "giai_doc_dan": 0,
+      "sinh_huyet_dan": 12,
+      "ho_mach_dan": 0,
+      "thanh_doc_dan": 0,
+      "tay_tuy_dan": 17,
+      "tu_nguyen_dan": 661,
+      "grade2_alchemy_access_token": 1,
+      "ngoc_huyet_dan": 728,
+      "hoi_mach_dan": 649,
+      "lenh_ho_xung_sealed_letter": 0,
+      "grade2_alchemy_certificate": 1,
+      "huyen_kim_trong_kiem": 1,
+      "huyen_kim_trong_kiem_scabbard": 1,
+      "tu_linh_chien_giap": 1,
+      "hoi_linh_dan": 1251,
+      "bat_hoang_tran_nhac_kiem_manual": 1
+    }
+  },
+  "assumptions": [
+    "35 routine days; no sparring accepted or credited.",
+    "Existing procurement prices retained; new simulated local quote only if depleted stock needs purchase.",
+    "Legacy Tẩy Tủy ledger price retained despite conflicting 55 contract entry; no retroactive correction.",
+    "NPC and legacy grade-1 ledgers remain unreconciled."
+  ],
+  "alchemy": {
+    "records": [
+      {
+        "day": 1,
+        "recipe": "tu_nguyen_dan",
+        "p": 0.99,
+        "roll": 0.9706706278957427,
+        "fractional_roll": null,
+        "yield": 10
+      },
+      {
+        "day": 2,
+        "recipe": "ngoc_huyet_dan",
+        "p": 0.99,
+        "roll": 0.7629661338869482,
+        "fractional_roll": null,
+        "yield": 10
+      },
+      {
+        "day": 2,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.4400761453434825,
+        "fractional_roll": 0.9818958330433816,
+        "yield": 1
+      },
+      {
+        "day": 3,
+        "recipe": "hoi_mach_dan",
+        "p": 0.99,
+        "roll": 0.39756450755521655,
+        "fractional_roll": null,
+        "yield": 10
+      },
+      {
+        "day": 4,
+        "recipe": "tu_nguyen_dan",
+        "p": 0.99,
+        "roll": 0.2980063196737319,
+        "fractional_roll": null,
+        "yield": 10
+      },
+      {
+        "day": 5,
+        "recipe": "ngoc_huyet_dan",
+        "p": 0.99,
+        "roll": 0.20532289147377014,
+        "fractional_roll": null,
+        "yield": 10
+      },
+      {
+        "day": 6,
+        "recipe": "hoi_mach_dan",
+        "p": 0.99,
+        "roll": 0.3219983500894159,
+        "fractional_roll": null,
+        "yield": 10
+      },
+      {
+        "day": 6,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.5397505578584969,
+        "fractional_roll": 0.5333873874042183,
+        "yield": 2
+      },
+      {
+        "day": 7,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.8770869793370366,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 8,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.44034895370714366,
+        "fractional_roll": 0.07823735615238547,
+        "yield": 7
+      },
+      {
+        "day": 9,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.27131752227433026,
+        "fractional_roll": 0.03483165241777897,
+        "yield": 7
+      },
+      {
+        "day": 10,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.39230867638252676,
+        "fractional_roll": 0.8356235981918871,
+        "yield": 7
+      },
+      {
+        "day": 10,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.6058483237866312,
+        "fractional_roll": 0.9172189151868224,
+        "yield": 2
+      },
+      {
+        "day": 11,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.05086931842379272,
+        "fractional_roll": 0.4883173364214599,
+        "yield": 7
+      },
+      {
+        "day": 12,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.6504749034065753,
+        "fractional_roll": 0.9746608026325703,
+        "yield": 6
+      },
+      {
+        "day": 13,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.5085699518676847,
+        "fractional_roll": 0.6352005307562649,
+        "yield": 7
+      },
+      {
+        "day": 14,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.39952504471875727,
+        "fractional_roll": 0.661128462292254,
+        "yield": 7
+      },
+      {
+        "day": 14,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.08976498688571155,
+        "fractional_roll": 0.30086391186341643,
+        "yield": 2
+      },
+      {
+        "day": 15,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.7389624260831624,
+        "fractional_roll": 0.6683440487831831,
+        "yield": 7
+      },
+      {
+        "day": 16,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.6138688006903976,
+        "fractional_roll": 0.20153715694323182,
+        "yield": 7
+      },
+      {
+        "day": 17,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.8722289057914168,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 18,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.05548043083399534,
+        "fractional_roll": 0.800201928941533,
+        "yield": 7
+      },
+      {
+        "day": 18,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.3518393780104816,
+        "fractional_roll": 0.6767508697230369,
+        "yield": 2
+      },
+      {
+        "day": 19,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.9774937108159065,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 20,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.9550638196524233,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 21,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.8404749226756394,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 22,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.75673464150168,
+        "fractional_roll": 0.9652135567739606,
+        "yield": 7
+      },
+      {
+        "day": 22,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.3316571495961398,
+        "fractional_roll": 0.852999487426132,
+        "yield": 2
+      },
+      {
+        "day": 23,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.207875955151394,
+        "fractional_roll": 0.9603163469582796,
+        "yield": 7
+      },
+      {
+        "day": 24,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.8034887032117695,
+        "fractional_roll": 0.2697815434075892,
+        "yield": 7
+      },
+      {
+        "day": 25,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.35960849025286734,
+        "fractional_roll": 0.5583061268553138,
+        "yield": 7
+      },
+      {
+        "day": 26,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.7418718140106648,
+        "fractional_roll": 0.4172840747050941,
+        "yield": 7
+      },
+      {
+        "day": 26,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.010516469599679112,
+        "fractional_roll": 0.16262837871909142,
+        "yield": 2
+      },
+      {
+        "day": 27,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.23815536848269403,
+        "fractional_roll": 0.8007916291244328,
+        "yield": 7
+      },
+      {
+        "day": 28,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.922536319354549,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 29,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.0030416036024689674,
+        "fractional_roll": 0.06130437250249088,
+        "yield": 8
+      },
+      {
+        "day": 30,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.8967076814733446,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 30,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.5895723917055875,
+        "fractional_roll": 0.221371715888381,
+        "yield": 2
+      },
+      {
+        "day": 31,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.9914570802357048,
+        "fractional_roll": null,
+        "yield": 0
+      },
+      {
+        "day": 32,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.33254730934277177,
+        "fractional_roll": 0.5461517500225455,
+        "yield": 7
+      },
+      {
+        "day": 33,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.4777742503210902,
+        "fractional_roll": 0.4200836855452508,
+        "yield": 7
+      },
+      {
+        "day": 34,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.03275018138810992,
+        "fractional_roll": 0.7317430165130645,
+        "yield": 7
+      },
+      {
+        "day": 34,
+        "recipe": "tay_tuy_dan",
+        "p": 0.8125,
+        "roll": 0.7806293815374374,
+        "fractional_roll": 0.3573715758975595,
+        "yield": 2
+      },
+      {
+        "day": 35,
+        "recipe": "hoi_linh_dan",
+        "p": 0.8125,
+        "roll": 0.15843885811045766,
+        "fractional_roll": 0.6763642823789269,
+        "yield": 7
+      }
+    ],
+    "output": [
+      20,
+      20,
+      20,
+      17,
+      147
+    ],
+    "n": [
+      2,
+      2,
+      2,
+      9,
+      29
+    ],
+    "delivery": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 29,
+      "ngoc_huyet_dan": 27,
+      "hoi_mach_dan": 3,
+      "tay_tuy_dan": 3,
+      "hoi_linh_dan": 10
+    },
+    "carry": 2
+  },
+  "cultivation": {
+    "realm": "2.3",
+    "stats": {
+      "hp": {
+        "current": 39417.19076188181,
+        "max": 39417.19076188181
+      },
+      "linh": {
+        "current": 153581.16,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3788.203330757632,
+        "muscle_m_s": 61.32496559871005,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.16,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3941.6406095625252,
+      "giap": 2252.2539674113673,
+      "the": {
+        "current": 28155.031636300202,
+        "max": 28155.031636300202
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3788.203330757632,
+        "per_second": 5.151297110291644,
+        "interval_seconds": 0.19412586356203873,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.16
+      },
+      "tri": 6500
+    },
+    "body_hours": 50021.62,
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 77.56523125000004,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 77.56523125000004,
+      "loi_anh_bo": 86.18314583222218,
+      "bat_hoang_tran_nhac_kiem": 1.421875
+    },
+    "martial_daily_allocation": {
+      "ngu_hanh_luan_chuyen_quyet": 1,
+      "ngu_hanh_ho_the": 1,
+      "loi_anh_bo": 1,
+      "bat_hoang_tran_nhac_kiem": 1
+    },
+    "attempts": [],
+    "absorbed": 49000,
+    "body_cost": 1400,
+    "alchemy_cost": 7720,
+    "overflow": 0
+  },
+  "finance": {
+    "receipt": 2015.75,
+    "purchases": [
+      {
+        "day": 4,
+        "item": "tu_nguyen_dan",
+        "batches": 30,
+        "unit_price": 24,
+        "total": 720,
+        "supplier": "existing supplier",
+        "price_provenance": "simulated local bulk quote"
+      },
+      {
+        "day": 16,
+        "item": "hoi_linh_dan",
+        "batches": 30,
+        "unit_price": 26,
+        "total": 780,
+        "supplier": "existing supplier",
+        "price_provenance": "previous quote"
+      }
+    ],
+    "purchase": 1500,
+    "receivable": 2015.75,
+    "closing": 25537.333
+  },
+  "inventory": {
+    "low_spirit_stone": 25537.333,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 84310,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 24,
+    "tu_nguyen_dan": 671,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 738,
+    "hoi_mach_dan": 659,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 1398,
+    "bat_hoang_tran_nhac_kiem_manual": 1
+  }
+}
