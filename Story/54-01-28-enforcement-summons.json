@@ -1,0 +1,97 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 28,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/54-01-11-trinh-family-illness-report.json"
+  },
+  "opening_state_sha": "a9911646004d5a24533cabf3f95955b06246d6c4",
+  "player_action": "tiếp tục tu luyện",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 16,
+        "phase": "evening"
+      },
+      "event": "Linh Tố sends news: father can walk again, cause of collapse undetermined; she chooses to remain temporarily at Trình gia.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 20,
+        "phase": "morning"
+      },
+      "event": "Hoa Sơn patrols tighten identity checks even for familiar disciples; two minor mountain paths are closed; main road remains open. Reason not publicly established.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 24,
+        "phase": "morning"
+      },
+      "event": "Linh Tố returns to shared cave after father stabilizes, leaving care to family; resumes Dược đường duties. No diagnosis established.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "event": "A Chấp Pháp đường disciple brings Ma Long a summons to appear at the hall that evening for supplementary witness inquiry regarding the incident outside his cave on 53-07-12. A recovered jade slip is said to bear Ma Long's name; authenticity and connection unverified. No player decision yet.",
+      "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 54,
+        "month": 1,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "afternoon"
+      },
+      "full_days": 27,
+      "status": "elapsed; pending monthly settlement; day 28 partial not allocated",
+      "no_double_count": true,
+      "baseline": "Story/53-12-35-settlement.json",
+      "martial_milestone": {
+        "date": {
+          "year": 54,
+          "month": 1,
+          "day": 2,
+          "phase": "end"
+        },
+        "skills": [
+          "ngu_hanh_luan_chuyen_quyet",
+          "ngu_hanh_ho_the"
+        ],
+        "mastery": 100,
+        "remaining_daily_allocation": {
+          "bat_hoang_tran_nhac_kiem": 4
+        },
+        "application": "calculate from locked baseline in January settlement; do not double count"
+      }
+    }
+  ],
+  "settlement_status": "January ongoing; no numerical changes applied",
+  "assumptions": [
+    "Routine training remains in force; no new player expenditure or action beyond cultivation. NPC illness improvement and enforcement inquiry are simulated events; no diagnosis or seal authenticity established."
+  ]
+}
