@@ -72437,7 +72437,18 @@
           "base_stamina_per_strike": 20,
           "description": "Heavy sword technique emphasizing momentum and breaking defenses; eight independently usable forms.",
           "mastery_percent": 18.12634375000016,
-          "provenance": "New instance initialized under Rules/05_Promt_vo_ki(4).txt, numerical attributes locked; no extra penetration multiplier or cross-realm penalty invented."
+          "provenance": "New instance initialized under Rules/05_Promt_vo_ki(4).txt, numerical attributes locked; no extra penetration multiplier or cross-realm penalty invented.",
+          "min_linh_confirmation": {
+            "status": "confirmed_by_player",
+            "date": {
+              "year": 54,
+              "month": 2,
+              "day": 17,
+              "phase": "late afternoon"
+            },
+            "value": 350,
+            "scope": "retain minimum Linh parameter; no additional consumption rule confirmed"
+          }
         }
       },
       "marriage": {
