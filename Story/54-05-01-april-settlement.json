@@ -1,0 +1,301 @@
+{
+  "date": {
+    "year": 54,
+    "month": 5,
+    "day": 1,
+    "phase": "morning"
+  },
+  "previous": {
+    "commit": "9c9c7eb349fcfc6edae34fe0e347c766843b38eb"
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 5,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "April supply delivered to Dược đường and Trình gia; routine cultivation continues. Mạc trưởng lão sends notice that next month's quota remains unchanged.",
+    "checkpoint": "Story/54-05-01-april-settlement.json"
+  },
+  "cultivation": {
+    "days": 20,
+    "absorbed": 28000,
+    "body_cost": 800,
+    "alchemy_cost": 4400,
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 39756.99413051872
+      },
+      "linh": {
+        "current": 136712.54,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3886.174106553088,
+        "muscle_m_s": 61.68520879077362,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.19,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3975.620269989788,
+      "giap": 2271.6699498890516,
+      "the": {
+        "current": 28397.747426268306,
+        "max": 28397.747426268306
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3886.174106553088,
+        "per_second": 5.1815575384249835,
+        "interval_seconds": 0.1929921635694054,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.19
+      },
+      "tri": 6500
+    },
+    "body_hours": 61026.27,
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 100,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 100,
+      "loi_anh_bo": 100,
+      "bat_hoang_tran_nhac_kiem": 26.49509375000016
+    }
+  },
+  "alchemy": {
+    "seed": 540416,
+    "records": [
+      [
+        16,
+        0.2801388197546012,
+        0.772716415937429,
+        2
+      ],
+      [
+        17,
+        0.387096406063684,
+        0.9601356148529061,
+        2
+      ],
+      [
+        18,
+        0.32121409195241224,
+        0.6260078850479557,
+        2
+      ],
+      [
+        19,
+        0.1649757656735198,
+        0.30228714425921255,
+        3
+      ],
+      [
+        20,
+        0.04776765498798108,
+        0.44992978913298853,
+        2
+      ],
+      [
+        21,
+        0.61644756702322,
+        null,
+        0
+      ],
+      [
+        22,
+        0.1889979667223024,
+        0.9610069938692485,
+        2
+      ],
+      [
+        23,
+        0.31649212709045027,
+        0.18545647008092359,
+        3
+      ],
+      [
+        24,
+        0.43301626842137797,
+        0.08062143690458101,
+        3
+      ],
+      [
+        25,
+        0.06838857884716987,
+        0.49382076773277184,
+        2
+      ],
+      [
+        26,
+        0.4229892610207494,
+        0.5956274532431058,
+        2
+      ],
+      [
+        27,
+        0.8006964247269767,
+        null,
+        0
+      ],
+      [
+        28,
+        0.1060555540545488,
+        0.6812630793820467,
+        2
+      ],
+      [
+        29,
+        0.3103374483054673,
+        0.287646449613301,
+        3
+      ],
+      [
+        30,
+        0.7959405601168983,
+        null,
+        0
+      ],
+      [
+        31,
+        0.9291764016469776,
+        null,
+        0
+      ],
+      [
+        32,
+        0.34950591856732405,
+        0.5889751281919249,
+        2
+      ],
+      [
+        33,
+        0.29190996935236624,
+        0.002122471658253411,
+        3
+      ],
+      [
+        34,
+        0.06629894658750968,
+        0.07434718834295817,
+        3
+      ],
+      [
+        35,
+        0.35834821779926807,
+        0.8533096030799697,
+        2
+      ]
+    ],
+    "tay_records": [
+      [
+        18,
+        0.9401148332391545
+      ],
+      [
+        22,
+        0.9076339022768736
+      ],
+      [
+        26,
+        0.4519324368797343
+      ],
+      [
+        30,
+        0.2549197607865533
+      ],
+      [
+        34,
+        0.028624843232009756
+      ]
+    ],
+    "output": {
+      "bich_doc_dan": 38,
+      "tay_tuy_dan": 15
+    },
+    "delivery": {
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 15,
+      "hoi_mach_dan": 15,
+      "tay_tuy_dan": 15
+    },
+    "sect": {
+      "ngoc_huyet_dan": 30,
+      "hoi_linh_dan": 30
+    },
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 13,
+      "ngoc_huyet_dan": 8,
+      "hoi_mach_dan": 17,
+      "tay_tuy_dan": 15,
+      "hoi_linh_dan": 4,
+      "bich_doc_dan": 15
+    }
+  },
+  "finance": {
+    "sect_prices": {
+      "ngoc_huyet_dan": 50,
+      "hoi_linh_dan": 40
+    },
+    "sect_receipt": 2700,
+    "trinh_receipt": 2941.125,
+    "purchase": 840,
+    "wage": 3,
+    "rent": 20,
+    "assistant_wages": 4,
+    "closing": 68827.833
+  },
+  "inventory": {
+    "low_spirit_stone": 68827.833,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 98110,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 188,
+    "tu_nguyen_dan": 786,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 852,
+    "hoi_mach_dan": 774,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 5525,
+    "bat_hoang_tran_nhac_kiem_manual": 1,
+    "bich_doc_dan": 111,
+    "lam_clan_cracked_jade": 0
+  },
+  "assumptions": [
+    "Python rolls calculated for days 16–35; sect purchase prices 50 and 40 simulated local quotes under existing agreement, not global rules. Trình gia price remains unchanged pending acceptance. Prior body bonus and HP recovery unresolved, no new pills consumed. No NPC output invented. Month end checkpoint is administrative, not forced decision."
+  ]
+}
