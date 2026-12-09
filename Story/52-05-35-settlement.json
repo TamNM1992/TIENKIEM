@@ -24,7 +24,7 @@
     },
     {
       "date": "52-05-35",
-      "event": "Monthly cultivation and settlement complete. Chu Bình visits Ma Long to ask about a young outer disciple candidate with unusual physical endurance but poor aptitude; no commitment."
+      "event": "Monthly cultivation and settlement complete. Prior scene of Chu Bình visiting is void: Chu Bình remains missing; no substitute NPC or encounter. No numerical changes."
     }
   ],
   "seed": 520535,
@@ -589,5 +589,10 @@
     "tu_linh_chien_giap": 1,
     "hoi_linh_dan": 1398,
     "bat_hoang_tran_nhac_kiem_manual": 1
+  },
+  "canon_correction": {
+    "reason": "Player confirms Chu Bình has long been missing",
+    "invalidated": "Chu Bình visit and associated dialogue only",
+    "numeric_changes": false
   }
 }
