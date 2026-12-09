@@ -127,7 +127,11 @@ cận chiến đánh hụt không mất linh khí, chỉ tốn thể lực
   + Vận (%): Khả năng phát huy thực lực thực tế (giảm khi bị thương, trúng độc hoặc tâm thần bất ổn).
   + Công (%): Tỷ lệ chuyển đổi Linh lực thành Sát thương.
   + Thủ (số): Giảm trực tiếp sát thương nhận vào.
-  + Kĩ (%): Hệ số kích phát chiêu thức (Sát thương = Linh dùng × Công% × Kĩ% × Vận%).
+  + Kĩ (%): Hệ số kích phát chiêu thức, phân biệt theo loại kỹ năng.
+  + Võ kỹ: Kĩ nhân với Vật; sát thương vật lý = max(0, Vật hiệu dụng × Kĩ% × Vận% − Giáp).
+  + Pháp kỹ: Kĩ nhân với linh lực phát ra sau chuyển hóa Công; sát thương linh lực = max(0, Linh dùng × Công% × Kĩ% × Vận% − Thủ linh).
+  + Võ kỹ kèm linh lực: tính riêng thành phần linh lực theo Linh dùng × Công% × Vận%, không nhân Kĩ lần nữa. Giữ nguyên quy tắc tiêu hao tối thiểu và các kho tích trữ.
+  + Quy tắc phân biệt Võ kỹ/Pháp kỹ được người chơi chốt ngày 54-02-17, ưu tiên hơn mọi công thức Kĩ chung mâu thuẫn trong tài liệu.
 
 • Cơ chế súc lực: Chỉ số Phát là tốc độ tối đa tôi có thể rút linh lực từ đan điền vào vũ khí hoặc kinh mạch trong mỗi 1 giây. 
 Tôi có thể chủ động vận khí tích tụ qua nhiều giây trước khi phóng xuất, tối đa = chỉ số súc.
