@@ -1,0 +1,45 @@
+{
+  "date": {
+    "year": 52,
+    "month": 7,
+    "day": 16,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/52-07-16-trinh-family-road-dispute.json"
+  },
+  "opening_state_sha": "6f2e99048f079760c0fce03770a69cb40f727838",
+  "events": [
+    {
+      "date": {
+        "year": 52,
+        "month": 7,
+        "day": 16,
+        "phase": "morning"
+      },
+      "event": "Ma Long declines accompanying Trình Linh Tố to Trình gia and offers to raise regular monthly supply to 15 pills per existing contracted recipe. Linh Tố acknowledges and will convey the offer to her father; no confirmed new delivery arrangements, travel commitment, or changed prices. She intends to hand over Dược đường work before departure.",
+      "player_words": "tôi từ chối, chỉ nói sẽ tăng sản lượng đan dược lên cho trình gia lên 15 viên mỗi loại",
+      "checkpoint": "Story/52-07-16-trinh-supply-increase.json"
+    }
+  ],
+  "supply_offer": {
+    "date": {
+      "year": 52,
+      "month": 7,
+      "day": 16,
+      "phase": "morning"
+    },
+    "monthly_supply": {
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 15,
+      "hoi_mach_dan": 15,
+      "tay_tuy_dan": 15
+    },
+    "total": 60,
+    "effective_offer_month": "52-07",
+    "status": "player authorized; Linh Tố to relay; family confirmation and route logistics pending",
+    "prices_unchanged": true,
+    "interpretation": "All four existing regular contracted recipes; excludes Hồi Linh Đan (not contracted). Supply quota rather than changed daily training schedule; existing stock available. Do not book undelivered goods or receipts."
+  },
+  "settlement_status": "July ongoing; no shipment or financial entry made"
+}
