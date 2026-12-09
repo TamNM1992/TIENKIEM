@@ -3,8 +3,8 @@
   "date": {
     "year": 54,
     "month": 1,
-    "day": 28,
-    "phase": "evening"
+    "day": 35,
+    "phase": "end"
   },
   "characters": {
     "ma_long": {
@@ -18,7 +18,7 @@
           "max": 39756.99413051872
         },
         "linh": {
-          "current": 90494.37759999999,
+          "current": 130374.3776,
           "max": 160428.75519999999
         },
         "suc": 3940.86518784,
@@ -56,25 +56,25 @@
         "tri": 6500
       },
       "van_percent": 100,
-      "body_hours": 59176.27,
+      "body_hours": 59666.27,
       "body_bonus_percent": 19,
       "skills": {
         "thap_tam_kiem": 100,
         "thiet_cot_cong": 100,
         "dan_khi_quyet": null,
-        "ngu_hanh_luan_chuyen_quyet": 99.93579375000007,
+        "ngu_hanh_luan_chuyen_quyet": 100,
         "huyen_bang_kiem_khi": 100,
-        "ngu_hanh_ho_the": 99.93579375000007,
+        "ngu_hanh_ho_the": 100,
         "loi_anh_bo": 100,
-        "bat_hoang_tran_nhac_kiem": 15.403476562500067
+        "bat_hoang_tran_nhac_kiem": 18.12634375000016
       },
       "inventory": {
-        "low_spirit_stone": 58467.333,
+        "low_spirit_stone": 60607.458,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
         "disciple_token": 1,
-        "cash_wen_confirmed_increment": 95710,
+        "cash_wen_confirmed_increment": 96310,
         "tu_khi_dan": 0,
         "alchemy_token": 1,
         "bo_huyet_dan": 0,
@@ -85,11 +85,11 @@
         "sinh_huyet_dan": 12,
         "ho_mach_dan": 0,
         "thanh_doc_dan": 0,
-        "tay_tuy_dan": 143,
-        "tu_nguyen_dan": 766,
+        "tay_tuy_dan": 155,
+        "tu_nguyen_dan": 771,
         "grade2_alchemy_access_token": 1,
-        "ngoc_huyet_dan": 833,
-        "hoi_mach_dan": 754,
+        "ngoc_huyet_dan": 838,
+        "hoi_mach_dan": 759,
         "lenh_ho_xung_sealed_letter": 0,
         "grade2_alchemy_certificate": 1,
         "huyen_kim_trong_kiem": 1,
@@ -97,7 +97,7 @@
         "tu_linh_chien_giap": 1,
         "hoi_linh_dan": 5526,
         "bat_hoang_tran_nhac_kiem_manual": 1,
-        "bich_doc_dan": 11,
+        "bich_doc_dan": 21,
         "lam_clan_cracked_jade": 0
       },
       "medicine_knowledge": {
@@ -152,8 +152,8 @@
         "monthly_trinh_delivery_each_old_grade2": 15,
         "new_recipe_research": {
           "name": "Bích Độc Đan",
-          "hours": 348,
-          "mastery": 11.310000000000015,
+          "hours": 464,
+          "mastery": 15.080000000000037,
           "acquired": 2,
           "target_count": 10,
           "source": "Story/50-08-35-alchemy-expansion.json",
@@ -167,11 +167,9 @@
           "linh_per_hour": 8
         },
         "martial_daily_allocation": {
-          "ngu_hanh_luan_chuyen_quyet": 1.3333333333333333,
-          "ngu_hanh_ho_the": 1.3333333333333333,
-          "bat_hoang_tran_nhac_kiem": 1.3333333333333333
+          "bat_hoang_tran_nhac_kiem": 4
         },
-        "martial_allocation_effective": "53-10-01",
+        "martial_allocation_effective": "54-01-02",
         "completed_recipe_research": [
           {
             "name": "Hồi Linh Đan",
@@ -196,7 +194,7 @@
         }
       },
       "combat_ready": false,
-      "stat_provenance": "53-12-35 monthly settlement",
+      "stat_provenance": "54-01-35 monthly settlement",
       "status": "Đệ tử nội môn Dược đường Hoa Sơn",
       "slave_contract": false,
       "monthly_wage_wen": 600,
@@ -936,6 +934,17 @@
           "pill_wage_reconciliation": "6 pills due; legacy grade-1 output ledger unreconciled"
         },
         "53-12-35": {
+          "cash_wen": 600,
+          "low_spirit_stone": 3,
+          "room_rent_stones": 20,
+          "assistants_salary_stones": 4,
+          "assistant_payees": [
+            "bach_linh",
+            "to_tieu_nguyet"
+          ],
+          "pill_wage_reconciliation": "6 pills due; legacy grade-1 output ledger unreconciled"
+        },
+        "54-01-35": {
           "cash_wen": 600,
           "low_spirit_stone": 3,
           "room_rent_stones": 20,
@@ -8747,11 +8756,11 @@
           "linh_cost": 200,
           "batch_hours": 4,
           "max_yield": 10,
-          "attempts": 430,
-          "successes": 343,
-          "total_pills": 1845,
+          "attempts": 432,
+          "successes": 345,
+          "total_pills": 1865,
           "reward_remainder": 0.40000000000000036,
-          "hours": 748,
+          "hours": 756,
           "failures": 87
         },
         "tay_tuy_dan": {
@@ -8764,21 +8773,21 @@
           "linh_cost": 80,
           "batch_hours": 8,
           "max_yield": 3,
-          "hours": 2136,
-          "attempts": 267,
-          "successes": 222,
+          "hours": 2208,
+          "attempts": 276,
+          "successes": 231,
           "failures": 45,
-          "total_pills": 521
+          "total_pills": 548
         },
         "ngoc_huyet_dan": {
           "recipe": "Ngọc Huyết Đan",
           "difficulty": 2000,
           "mastery_percent": 100,
-          "hours": 3368,
-          "attempts": 782,
-          "successes": 321,
+          "hours": 3376,
+          "attempts": 784,
+          "successes": 323,
           "failures": 461,
-          "total_pills": 2047,
+          "total_pills": 2067,
           "required_khong": 200,
           "required_roots": [
             "Mộc",
@@ -8797,11 +8806,11 @@
           "recipe": "Hồi Mạch Đan",
           "difficulty": 2000,
           "mastery_percent": 100,
-          "hours": 3363,
-          "attempts": 776,
-          "successes": 318,
+          "hours": 3371,
+          "attempts": 778,
+          "successes": 320,
           "failures": 458,
-          "total_pills": 1962,
+          "total_pills": 1982,
           "required_khong": 200,
           "required_roots": [
             "Mộc",
@@ -8845,19 +8854,19 @@
           "batch_hours": 4,
           "max_yield": 10,
           "material_cost_low_stone": 26,
-          "mastery_percent": 11.310000000000015,
-          "hours": 348,
-          "attempts": 87,
-          "successes": 27,
-          "failures": 60,
-          "total_pills": 11,
+          "mastery_percent": 15.080000000000037,
+          "hours": 464,
+          "attempts": 116,
+          "successes": 35,
+          "failures": 81,
+          "total_pills": 21,
           "effect": "Hóa giải độc tố",
           "source": "NPC-generated ordinary grade-2 recipe; comparable Hồi Linh Đan parameters; effect not quantified"
         }
       },
       "age_body_multiplier": 1,
-      "location": "Nội môn Hoa Sơn — nơi gặp Nhạc Linh San và Lâm Bình Chi",
-      "current_activity": "Visiting Nhạc Linh San and Lâm Bình Chi; jade discussion concluded; meal invitation pending",
+      "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
+      "current_activity": "Routine cultivation",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -26237,12 +26246,12 @@
         "sinh_huyet_dan": 157,
         "ho_mach_dan": 37,
         "thanh_doc_dan": 10,
-        "tu_nguyen_dan": 21,
-        "ngoc_huyet_dan": 19,
-        "hoi_mach_dan": 25,
-        "tay_tuy_dan": 20,
+        "tu_nguyen_dan": 19,
+        "ngoc_huyet_dan": 17,
+        "hoi_mach_dan": 23,
+        "tay_tuy_dan": 11,
         "hoi_linh_dan": 7,
-        "bich_doc_dan": 3
+        "bich_doc_dan": 4
       },
       "private_alchemy": {
         "rent_monthly": 20,
@@ -26323,13 +26332,13 @@
           "exceptions": "new binding agreements or major non-routine expenditures remain outside authorization",
           "last_purchases": [
             {
-              "day": 9,
+              "day": 10,
               "item": "bich_doc_dan",
               "batches": 30,
               "unit_price": 26,
               "total": 780,
               "supplier": "existing supplier",
-              "price_provenance": "simulated local bulk quote benchmarked against comparable grade-2 Hồi Linh Đan, not global rule"
+              "price_provenance": "unchanged last-month quote"
             }
           ]
         }
@@ -72308,8 +72317,8 @@
         "latest_receivable": {
           "amount": 2941.125,
           "date": {
-            "year": 53,
-            "month": 12,
+            "year": 54,
+            "month": 1,
             "day": 35,
             "phase": "end"
           },
@@ -72409,10 +72418,10 @@
       },
       "physique_growth": "Hỗn Độn Tổ Long Ma Thể",
       "root": "Thập linh căn",
-      "tay_tuy_hours_carry": 6,
+      "tay_tuy_hours_carry": 4,
       "latest_locked_checkpoint": {
-        "path": "Story/53-12-35-settlement.json",
-        "sha": "aae505e6d7ecf77f6bf3a6fb648b31c48b0566aa"
+        "path": "Story/54-01-35-settlement.json",
+        "sha": "4ca36124a4f1675285f1f7e8cf4cb4eae6adecd3"
       },
       "martial_arts": {
         "bat_hoang_tran_nhac_kiem": {
@@ -72427,7 +72436,7 @@
           "min_linh": 350,
           "base_stamina_per_strike": 20,
           "description": "Heavy sword technique emphasizing momentum and breaking defenses; eight independently usable forms.",
-          "mastery_percent": 15.403476562500067,
+          "mastery_percent": 18.12634375000016,
           "provenance": "New instance initialized under Rules/05_Promt_vo_ki(4).txt, numerical attributes locked; no extra penetration multiplier or cross-realm penalty invented."
         }
       },
@@ -87184,6 +87193,26 @@
       },
       "event": "Ma Long replies: “Không có. Giờ vật đã trao về nguyên chủ, ngươi hãy tự cân nhắc.” Lâm Bình Chi rises, formally thanks him and acknowledges the favor. Nhạc Linh San reminds her husband to consider his family and consequences. Bình Chi nods and does not discuss the jade further. Linh San changes the subject and invites Ma Long to stay for a meal. No player acceptance, travel or additional disclosure assumed.",
       "checkpoint": "Story/54-01-28-lam-jade-conclusion.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long declines meal invitation, returns to shared cave and resumes regular cultivation.",
+      "checkpoint": "Story/54-01-35-settlement.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 35,
+        "phase": "end"
+      },
+      "event": "Trình gia receives all 60 contracted pills and pays in full. January routine training and finances settled.",
+      "checkpoint": "Story/54-01-35-settlement.json"
     }
   ],
   "reconstruction": {
@@ -88612,8 +88641,8 @@
     "calculate_when_required_for_event": true,
     "no_double_count": true,
     "last_settled": {
-      "year": 53,
-      "month": 12,
+      "year": 54,
+      "month": 1,
       "day": 35,
       "phase": "end"
     },
@@ -88896,6 +88925,20 @@
         "settled": true,
         "no_double_count": true,
         "duration_provenance": "estimated six minutes for exchange"
+      },
+      {
+        "date": {
+          "year": 54,
+          "month": 1,
+          "day": 28,
+          "phase": "evening"
+        },
+        "activity": "Enforcement interview, travel and visit to Nhạc Linh San and Lâm Bình Chi",
+        "duration_hours": 2,
+        "displaced_activity": "martial_study",
+        "settled": true,
+        "no_double_count": true,
+        "duration_provenance": "estimated two hours total for travel and conversation, following prior exception handling"
       }
     ],
     "partial_settlements": [
@@ -89508,11 +89551,11 @@
         "to": {
           "year": 54,
           "month": 1,
-          "day": 28,
-          "phase": "evening"
+          "day": 35,
+          "phase": "end"
         },
-        "full_days": 27,
-        "status": "elapsed; pending monthly settlement; day 28 partial not allocated",
+        "full_days": 35,
+        "status": "settled",
         "no_double_count": true,
         "baseline": "Story/53-12-35-settlement.json",
         "martial_milestone": {
@@ -89531,7 +89574,8 @@
             "bat_hoang_tran_nhac_kiem": 4
           },
           "application": "calculate from locked baseline in January settlement; do not double count"
-        }
+        },
+        "settlement": "Story/54-01-35-settlement.json"
       }
     ],
     "automatic_git_settlement": true,
