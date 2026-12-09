@@ -4,7 +4,7 @@
     "year": 54,
     "month": 2,
     "day": 17,
-    "phase": "afternoon"
+    "phase": "late afternoon"
   },
   "characters": {
     "ma_long": {
@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Chính Khí Phong, Hoa Sơn",
-      "current_activity": "Attended sect assembly at Chính Khí Phong; awaiting response to proposed medical relief escort assignment",
+      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
+      "current_activity": "Accepted escort assignment and reached refugee reception station; alarm of approaching apparent thi nhân, awaiting player action",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -87253,6 +87253,16 @@
       },
       "event": "Ma Long obeys the summons and gathers at Chính Khí Phong. Linh Tố reports to Dược đường. Nhạc Bất Quần announces aid to Vĩnh An, defense and civilian evacuation, prohibiting unauthorized entry into lost-contact areas. Mạc trưởng lão proposes Ma Long escort the medical relief team, including Linh Tố, to a refugee reception station on the Hoa Sơn–Vĩnh An road; asks for Ma Long's response. No acceptance or combat yet.",
       "checkpoint": "Story/54-02-17-defense-assembly.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long accepts the medical relief escort assignment. Mạc trưởng lão gives him a mobilization token, orders departure after half a canh giờ, supplies provisions and medicine, prioritizes safe retreat against overwhelming threats. Four medical practitioners including Linh Tố and eight escort disciples assemble, travel to the refugee reception station on the Hoa Sơn–Vĩnh An road. Medics receive wounded; local guards check arrivals. A military officer reports an eastern refugee group and dispatched rescuers have not arrived. An alarm sounds: a man carrying a child runs toward the barrier from about 80 m away, several apparent thi nhân behind among trees, realm unknown. Escorts draw swords; medics move wounded inside. Ma Long has not taken further action.",
+      "checkpoint": "Story/54-02-17-relief-station.json"
     }
   ],
   "reconstruction": {
@@ -88670,10 +88680,10 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Ma Long attended assembly; Mạc trưởng lão proposed medical relief escort; awaiting player response",
-      "location": "Hoa Sơn",
+      "status": "Escort accepted; team reached refugee station; alarm, approaching civilian and apparent thi nhân",
+      "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-defense-assembly.json"
+      "checkpoint": "Story/54-02-17-relief-station.json"
     }
   ],
   "age_tracking": {
