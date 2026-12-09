@@ -18,7 +18,7 @@
           "max": 39756.99413051872
         },
         "linh": {
-          "current": 106624.37759999999,
+          "current": 105574.37759999999,
           "max": 160428.75519999999
         },
         "suc": 3940.86518784,
@@ -40,7 +40,7 @@
         "vat": 3975.620269989788,
         "giap": 2271.6699498890516,
         "the": {
-          "current": 26836.935571749458,
+          "current": 26770.99675992958,
           "max": 28397.747426268306
         },
         "lien": {
@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Bìa rừng cạnh khoảng trống sát khe núi; lùi chéo dọc bìa rừng, khoảng 56 m theo đường di chuyển kể từ đòn đầu",
-      "current_activity": "Retreating and counterattacking; three thi nhân drawn away from cart; first severely wounded; two other thi nhân and armored one remain at cart; fallen guard dragged toward cart but line has opened, one enemy moving through gap",
+      "location": "Bìa rừng cạnh khoảng trống sát khe núi; tiếp tục lùi thêm khoảng 11.88 m theo đường di chuyển",
+      "current_activity": "Three consecutive minimum-Linh Bát Hoang hits kill first pursuer; two remaining pursuers close in; civilian line still breached",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -87380,6 +87380,16 @@
       },
       "event": "Ma Long retreats and draws three thi nhân away from cart; lands twelve physical strikes and one fully charged Bát Hoang on nearest, which survives severely wounded. Three counterattacks miss. At cart a soldier attempts to drag fallen guard toward cover, another distracts armored enemy; an ordinary thi nhân moves through opening toward civilians. All six enemies alive, Ma Long unhurt.",
       "checkpoint": "Story/54-02-17-forest-spacing-counterattack.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long switches to continuous minimum-Linh Bát Hoang attacks. Empty weapon and Phát constrain frequency to 2.7267/s. Three hits kill first pursuer, one counter misses; two remaining pursuers approach. At cart civilians scramble away from enemy through gap and guard attempts to intervene; no new casualty confirmed.",
+      "checkpoint": "Story/54-02-17-forest-minimum-linh-barrage.json"
     }
   ],
   "reconstruction": {
@@ -88843,10 +88853,10 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Forest fight active; all six thi nhân alive, three drawn toward Ma Long; one of remaining thi nhân moving into gap near civilians",
+      "status": "Forest battle active; five thi nhân alive; two pursuing Ma Long; civilian threat ongoing",
       "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-forest-spacing-counterattack.json",
+      "checkpoint": "Story/54-02-17-forest-minimum-linh-barrage.json",
       "enemy_group": {
         "count": 3,
         "remaining": 0,
@@ -90135,13 +90145,13 @@
               "van_percent": 100
             },
             "current_hp": [
-              15947.990143542256,
+              0,
               88578.05000000002,
               88578.05000000002,
               88578.05000000002,
               88578.05000000002
             ],
-            "remaining": 5,
+            "remaining": 4,
             "base_toc_B": 13,
             "base_lien": 0.6,
             "points": 153.18391000000005
@@ -90681,9 +90691,93 @@
               "Only nearest pursuer reaches striking range; other two are stretched behind, not assumed inactive. Three contested windows for nearest, all miss, locked Chuẩn probability formula; stop at new threat to civilians.",
               "NPCs independently react: one soldier attempts to drag fallen guard toward cover, another distracts armored thi nhân; one ordinary thi nhân moves through opening. No new NPC hits or casualties adjudicated, no hidden stats disclosed. Geometry simulated for current event, no new global rule."
             ]
+          },
+          {
+            "elapsed_seconds": 1.100221855762249,
+            "retreat_m": 11.877623639756777,
+            "linh_transferred": 1050,
+            "linh_consumed": 1050,
+            "the_spent": 65.9388118198784,
+            "attack_interval_seconds": 0.36674061858741636,
+            "attack_frequency_per_second": 2.7267227825805715,
+            "physical_lien_limit": 5.1815575384249835,
+            "hits": [
+              {
+                "n": 1,
+                "elapsed_seconds": 0.36674061858741636,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 350,
+                "linh_spent": 350,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 168.75,
+                "van_percent": 100,
+                "physical_damage": 7321.985007393481,
+                "spirit_damage": 251.19299381119987,
+                "total_damage": 7573.178001204681,
+                "hp_lost": 7573.178001204682,
+                "hp_after": 8374.812142337574
+              },
+              {
+                "n": 2,
+                "elapsed_seconds": 0.7334812371748327,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 350,
+                "linh_spent": 350,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 168.75,
+                "van_percent": 100,
+                "physical_damage": 7321.985007393481,
+                "spirit_damage": 251.19299381119987,
+                "total_damage": 7573.178001204681,
+                "hp_lost": 7573.178001204681,
+                "hp_after": 801.6341411328931
+              },
+              {
+                "n": 3,
+                "elapsed_seconds": 1.100221855762249,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 350,
+                "linh_spent": 350,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 168.75,
+                "van_percent": 100,
+                "physical_damage": 7321.985007393481,
+                "spirit_damage": 251.19299381119987,
+                "total_damage": 7573.178001204681,
+                "hp_lost": 801.6341411328931,
+                "hp_after": 0
+              }
+            ],
+            "counters": [
+              {
+                "attacker": 1,
+                "roll": 0.8041902042459697,
+                "hit_probability": 0.12019639207363247,
+                "hit": false
+              }
+            ],
+            "before": {
+              "hp": 39756.99413051872,
+              "linh": 106624.37759999999,
+              "the": 26836.935571749458,
+              "weapon": 0
+            },
+            "after": {
+              "hp": 39756.99413051872,
+              "linh": 105574.37759999999,
+              "the": 26770.99675992958,
+              "weapon": 0
+            },
+            "assumptions": [
+              "Minimum 350 per hit, weapon initially empty; transfer continuously at locked Phát, interval limited by max(Liên interval, 350/Phát). No alternate basic attacks or additional charge beyond needed amount.",
+              "Retain previous controlled retreat geometry; one contested counter window before death, seeded roll misses. Stop at first kill and new tactical situation. NPCs react independently; no new damage to NPC adjudicated during this short window."
+            ]
           }
         ],
-        "observed_state": "Three ordinary thi nhân pursue Ma Long in staggered formation, nearest severely wounded. At cart, one guard leaves line to drag fallen guard toward cover while another distracts armored thi nhân with spear. One of two ordinary thi nhân remaining at cart moves into resulting gap; no confirmed casualty after first strike."
+        "observed_state": "First pursuer dead; two others close in. At cart, nearby civilians scramble away from approaching thi nhân, cart partly obstructs their escape; guard shouts warning and attempts to interpose. Armored enemy and other ordinary enemy remain at defense line. No new injury confirmed."
       }
     }
   ],
