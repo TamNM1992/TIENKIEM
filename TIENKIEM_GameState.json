@@ -97,7 +97,8 @@
         "tu_linh_chien_giap": 1,
         "hoi_linh_dan": 5526,
         "bat_hoang_tran_nhac_kiem_manual": 1,
-        "bich_doc_dan": 11
+        "bich_doc_dan": 11,
+        "lam_clan_cracked_jade": 0
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -8856,7 +8857,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Nội môn Hoa Sơn — nơi gặp Nhạc Linh San và Lâm Bình Chi",
-      "current_activity": "Visiting Nhạc Linh San and Lâm Bình Chi; awaiting player response",
+      "current_activity": "Visiting Nhạc Linh San and Lâm Bình Chi; jade transferred; awaiting answer",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -81210,7 +81211,34 @@
         "historical_age": 20,
         "historical_realm": "1.6",
         "historical_age_date": "not verified",
-        "current_age_realm": "not verified"
+        "current_age_realm": "not verified",
+        "lam_clan_cracked_jade": {
+          "id": "lam_clan_cracked_jade",
+          "name": "Miếng ngọc giản xanh sẫm rạn nứt khắc chữ Lâm",
+          "quantity": 1,
+          "contents": "Phúc Châu, Hướng Dương hạng, Lâm thị tổ trạch. Phật đường hướng đông, vật cũ còn đó. Hậu nhân Lâm thị, tuyệt đối không được tu luyện.",
+          "condition": "Contains yellowed silk with brown fingerprint; no manual or map",
+          "source": "Lệnh Hồ Xung",
+          "opened_date": {
+            "year": 50,
+            "month": 3,
+            "day": 12
+          },
+          "retention_confirmed_date": {
+            "year": 50,
+            "month": 4,
+            "day": 8
+          },
+          "transferred_date": {
+            "year": 54,
+            "month": 1,
+            "day": 28,
+            "phase": "evening"
+          },
+          "previous_holder": "ma_long",
+          "holder": "lam_binh_chi",
+          "provenance": "Recovered prior conversation; distinct from sealed letter returned 49-08-05"
+        }
       },
       "birth_year": null,
       "age": null,
@@ -81242,6 +81270,9 @@
         "status": "married",
         "venue": "Chính Khí Đường",
         "provenance": "Prior conversation recovered; current player explicitly confirms couple; residence not previously established"
+      },
+      "inventory": {
+        "lam_clan_cracked_jade": 1
       }
     }
   },
@@ -87123,6 +87154,16 @@
       },
       "event": "After leaving Chấp Pháp đường, Ma Long visits Nhạc Linh San and her husband Lâm Bình Chi in Hoa Sơn inner sect. Bình Chi is practicing sword outside, greets Ma Long respectfully; Nhạc Linh San welcomes him, pours tea and asks why Linh Tố did not come with him. No player answer or expenditure assumed.",
       "checkpoint": "Story/54-01-28-linh-san-binh-chi-visit.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long takes the cracked dark-green jade marked Lâm, formerly entrusted by Lệnh Hồ Xung, and hands it to Lâm Bình Chi. Bình Chi accepts and reads the yellowed silk inside, visibly shaken. Nhạc Linh San notices and asks her husband what is wrong. Bình Chi asks Ma Long where he obtained the item. Ma Long has not answered; no additional disclosure assumed.",
+      "checkpoint": "Story/54-01-28-lam-jade-transfer.json"
     }
   ],
   "reconstruction": {
@@ -88491,6 +88532,44 @@
       },
       "report_checkpoint": "Story/54-01-11-trinh-family-illness-report.json",
       "followup_checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "type": "lam_clan_jade_transfer",
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "status": "Transferred to Lâm Bình Chi; he has read silk and asks provenance; awaiting player response",
+      "item": {
+        "id": "lam_clan_cracked_jade",
+        "name": "Miếng ngọc giản xanh sẫm rạn nứt khắc chữ Lâm",
+        "quantity": 1,
+        "contents": "Phúc Châu, Hướng Dương hạng, Lâm thị tổ trạch. Phật đường hướng đông, vật cũ còn đó. Hậu nhân Lâm thị, tuyệt đối không được tu luyện.",
+        "condition": "Contains yellowed silk with brown fingerprint; no manual or map",
+        "source": "Lệnh Hồ Xung",
+        "opened_date": {
+          "year": 50,
+          "month": 3,
+          "day": 12
+        },
+        "retention_confirmed_date": {
+          "year": 50,
+          "month": 4,
+          "day": 8
+        },
+        "transferred_date": {
+          "year": 54,
+          "month": 1,
+          "day": 28,
+          "phase": "evening"
+        },
+        "previous_holder": "ma_long",
+        "holder": "lam_binh_chi",
+        "provenance": "Recovered prior conversation; distinct from sealed letter returned 49-08-05"
+      },
+      "checkpoint": "Story/54-01-28-lam-jade-transfer.json"
     }
   ],
   "age_tracking": {
