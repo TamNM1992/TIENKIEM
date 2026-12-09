@@ -18,7 +18,7 @@
           "max": 39756.99413051872
         },
         "linh": {
-          "current": 111392.63641043872,
+          "current": 106624.37759999999,
           "max": 160428.75519999999
         },
         "suc": 3940.86518784,
@@ -40,7 +40,7 @@
         "vat": 3975.620269989788,
         "giap": 2271.6699498890516,
         "the": {
-          "current": 27125.00429380004,
+          "current": 26836.935571749458,
           "max": 28397.747426268306
         },
         "lien": {
@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Khoảng đất trống sát khe núi, bên sườn hàng thi nhân, trước xe ngựa",
-      "current_activity": "Jumped into clearing, struck nearest thi nhân once with 350 Linh Bát Hoang. Target alive and turning; two others react; armored thi nhân continues toward fallen guard.",
+      "location": "Bìa rừng cạnh khoảng trống sát khe núi; lùi chéo dọc bìa rừng, khoảng 56 m theo đường di chuyển kể từ đòn đầu",
+      "current_activity": "Retreating and counterattacking; three thi nhân drawn away from cart; first severely wounded; two other thi nhân and armored one remain at cart; fallen guard dragged toward cart but line has opened, one enemy moving through gap",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -72369,7 +72369,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 31.74118956128001,
+            "linh_current": 0,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -87370,6 +87370,16 @@
       },
       "event": "Ma Long jumps 25 m into clearing and strikes nearest thi nhân with Bát Hoang Trấn Nhạc Kiếm using 350 stored Linh. Target wounded but alive, turns toward Ma Long; two nearby enemies react, others press guard line; armored thi nhân advances toward fallen guard. No further player action.",
       "checkpoint": "Story/54-02-17-forest-first-strike.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long retreats and draws three thi nhân away from cart; lands twelve physical strikes and one fully charged Bát Hoang on nearest, which survives severely wounded. Three counterattacks miss. At cart a soldier attempts to drag fallen guard toward cover, another distracts armored enemy; an ordinary thi nhân moves through opening toward civilians. All six enemies alive, Ma Long unhurt.",
+      "checkpoint": "Story/54-02-17-forest-spacing-counterattack.json"
     }
   ],
   "reconstruction": {
@@ -88833,10 +88843,10 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Forest fight active; six thi nhân alive; nearest wounded by first strike; tactical decision pending",
+      "status": "Forest fight active; all six thi nhân alive, three drawn toward Ma Long; one of remaining thi nhân moving into gap near civilians",
       "location": "Trạm tiếp nhận dân chạy nạn trên quan đạo Hoa Sơn–Vĩnh An",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-forest-first-strike.json",
+      "checkpoint": "Story/54-02-17-forest-spacing-counterattack.json",
       "enemy_group": {
         "count": 3,
         "remaining": 0,
@@ -90125,7 +90135,7 @@
               "van_percent": 100
             },
             "current_hp": [
-              81004.87199879534,
+              15947.990143542256,
               88578.05000000002,
               88578.05000000002,
               88578.05000000002,
@@ -90427,9 +90437,253 @@
               "25 m jump modeled at mean 50 m/s in 0.5s, within locked muscle speed; jump cost twice running (1 Thể/m) plus 20 heavy swing. Existing weapon Linh sufficient for requested 350, no further charging inferred.",
               "Attack hits nearest initially distracted target; capped hit chance under existing Chuẩn difference. Stop at impact; no elapsed counterattack interval after impact. Nearest enemy turns, other two react, guards maintain position; armored enemy continues toward fallen guard. No player action beyond order."
             ]
+          },
+          {
+            "elapsed_seconds": 5.2,
+            "retreat_m": 56.13744410116679,
+            "linh_transferred": 4768.25881043872,
+            "linh_consumed": 4800,
+            "the_spent": 288.0687220505834,
+            "hits": [
+              {
+                "n": 1,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 413.48237912256,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 76783.20181987698
+              },
+              {
+                "n": 2,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 795.2235686838401,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 72561.53164095862
+              },
+              {
+                "n": 3,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 1176.96475824512,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 68339.86146204027
+              },
+              {
+                "n": 4,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 1558.7059478064,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 64118.19128312191
+              },
+              {
+                "n": 5,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 1940.44713736768,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 59896.52110420355
+              },
+              {
+                "n": 6,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 2322.18832692896,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 55674.850925285195
+              },
+              {
+                "n": 7,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 2703.92951649024,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 51453.18074636684
+              },
+              {
+                "n": 8,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 3085.67070605152,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 47231.51056744848
+              },
+              {
+                "n": 9,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 3467.4118956128,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 43009.84038853012
+              },
+              {
+                "n": 10,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 3849.15308517408,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 38788.170209611766
+              },
+              {
+                "n": 11,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 4230.89427473536,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 34566.50003069341
+              },
+              {
+                "n": 12,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 4612.635464296641,
+                "linh_spent": 0,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 100,
+                "van_percent": 100,
+                "physical_damage": 4221.670178918359,
+                "spirit_damage": 0,
+                "total_damage": 4221.670178918359,
+                "hp_lost": 4221.670178918357,
+                "hp_after": 30344.82985177505
+              },
+              {
+                "n": 13,
+                "target": 1,
+                "suc": 4800,
+                "linh_before": 4800,
+                "linh_spent": 4800,
+                "cong_percent": 153.3407125174857,
+                "ki_percent": 168.75,
+                "van_percent": 100,
+                "physical_damage": 7321.985007393481,
+                "spirit_damage": 7074.854700839314,
+                "total_damage": 14396.839708232796,
+                "hp_lost": 14396.839708232796,
+                "hp_after": 15947.990143542256
+              }
+            ],
+            "counters": [
+              {
+                "n": 4,
+                "attacker": 1,
+                "roll": 0.2467819086741656,
+                "hit_probability": 0.12019639207363247,
+                "hit": false
+              },
+              {
+                "n": 8,
+                "attacker": 1,
+                "roll": 0.8926038383506238,
+                "hit_probability": 0.12019639207363247,
+                "hit": false
+              },
+              {
+                "n": 12,
+                "attacker": 1,
+                "roll": 0.6400985450018197,
+                "hit_probability": 0.12019639207363247,
+                "hit": false
+              }
+            ],
+            "before": {
+              "hp": 39756.99413051872,
+              "linh": 111392.63641043872,
+              "the": 27125.00429380004,
+              "weapon": 31.74118956128001
+            },
+            "after": {
+              "hp": 39756.99413051872,
+              "linh": 106624.37759999999,
+              "the": 26836.935571749458,
+              "weapon": 0
+            },
+            "assumptions": [
+              "Continue previously established full charge Bát Hoang, ordinary physical hits while accumulating; 0.4s cycle, controlled retreat at enemy speed, use same numerical equipment efficiency; no active armor or regeneration.",
+              "Only nearest pursuer reaches striking range; other two are stretched behind, not assumed inactive. Three contested windows for nearest, all miss, locked Chuẩn probability formula; stop at new threat to civilians.",
+              "NPCs independently react: one soldier attempts to drag fallen guard toward cover, another distracts armored thi nhân; one ordinary thi nhân moves through opening. No new NPC hits or casualties adjudicated, no hidden stats disclosed. Geometry simulated for current event, no new global rule."
+            ]
           }
         ],
-        "observed_state": "Nearest enemy wounded, turns to Ma Long; two nearby thi nhân begin turning; other two still press line; armored one still advances toward fallen guard, who tries to crawl away. No verified additional injuries."
+        "observed_state": "Three ordinary thi nhân pursue Ma Long in staggered formation, nearest severely wounded. At cart, one guard leaves line to drag fallen guard toward cover while another distracts armored thi nhân with spear. One of two ordinary thi nhân remaining at cart moves into resulting gap; no confirmed casualty after first strike."
       }
     }
   ],
