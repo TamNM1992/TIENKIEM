@@ -1,0 +1,261 @@
+{
+  "date": {
+    "year": 54,
+    "month": 4,
+    "day": 16,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/54-04-01-alchemy-supply-consent.json",
+    "commit": "be26ec4d16b31c777ebb68c6b5022ba232780908"
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 4,
+      "day": 16,
+      "phase": "morning"
+    },
+    "event": "Ma Long follows new production plan for 15 days. Chấp Pháp Đường approves replacement of routine guard rotation with monthly supply of 30 Ngọc Huyết and 30 Hồi Linh; emergency summons remain binding. Dược đường requests first delivery before month end, prices to be quoted upon delivery.",
+    "checkpoint": "Story/54-04-16-alchemy-duty-approved.json"
+  },
+  "cultivation": {
+    "days": 15,
+    "absorption": 21000,
+    "body_cost": 600,
+    "alchemy_cost": 3320,
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 39756.99413051872
+      },
+      "linh": {
+        "current": 113912.54,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3886.174106553088,
+        "muscle_m_s": 61.68520879077362,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.19,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3975.620269989788,
+      "giap": 2271.6699498890516,
+      "the": {
+        "current": 28397.747426268306,
+        "max": 28397.747426268306
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3886.174106553088,
+        "per_second": 5.1815575384249835,
+        "interval_seconds": 0.1929921635694054,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.19
+      },
+      "tri": 6500
+    },
+    "body_hours": 60746.27,
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 100,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 100,
+      "loi_anh_bo": 100,
+      "bat_hoang_tran_nhac_kiem": 24.87009375000016
+    }
+  },
+  "alchemy": {
+    "seed": 540401,
+    "records": [
+      [
+        1,
+        "tu_nguyen_dan",
+        0.2169502832037946,
+        10
+      ],
+      [
+        2,
+        "tu_nguyen_dan",
+        0.3088002708935136,
+        10
+      ],
+      [
+        2,
+        "tay_tuy_dan",
+        0.6996931366834034,
+        3
+      ],
+      [
+        3,
+        "ngoc_huyet_dan",
+        0.6201297189089688,
+        10
+      ],
+      [
+        4,
+        "ngoc_huyet_dan",
+        0.3214737087583851,
+        10
+      ],
+      [
+        5,
+        "ngoc_huyet_dan",
+        0.5239233996528365,
+        10
+      ],
+      [
+        6,
+        "ngoc_huyet_dan",
+        0.16562734006558466,
+        10
+      ],
+      [
+        6,
+        "tay_tuy_dan",
+        0.44511290531364767,
+        3
+      ],
+      [
+        7,
+        "ngoc_huyet_dan",
+        0.08936656578528179,
+        10
+      ],
+      [
+        8,
+        "hoi_mach_dan",
+        0.40237553476226895,
+        10
+      ],
+      [
+        9,
+        "hoi_mach_dan",
+        0.5517287785611839,
+        10
+      ],
+      [
+        10,
+        "hoi_linh_dan",
+        0.47768481631940096,
+        10
+      ],
+      [
+        10,
+        "tay_tuy_dan",
+        0.355168737620311,
+        3
+      ],
+      [
+        11,
+        "hoi_linh_dan",
+        0.41039819761503216,
+        10
+      ],
+      [
+        12,
+        "hoi_linh_dan",
+        0.06823446018757073,
+        10
+      ],
+      [
+        13,
+        "bich_doc_dan",
+        0.1450362406656669,
+        2,
+        0.785198307662953
+      ],
+      [
+        14,
+        "bich_doc_dan",
+        0.842474170780718,
+        0,
+        null
+      ],
+      [
+        14,
+        "tay_tuy_dan",
+        0.49895818506249234,
+        3
+      ],
+      [
+        15,
+        "bich_doc_dan",
+        0.9485619910025228,
+        0,
+        null
+      ]
+    ],
+    "output": {
+      "tu_nguyen_dan": 20,
+      "tay_tuy_dan": 12,
+      "ngoc_huyet_dan": 50,
+      "hoi_mach_dan": 20,
+      "hoi_linh_dan": 30,
+      "bich_doc_dan": 2
+    },
+    "carry": 2,
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 13,
+      "ngoc_huyet_dan": 8,
+      "hoi_mach_dan": 17,
+      "tay_tuy_dan": 20,
+      "hoi_linh_dan": 4,
+      "bich_doc_dan": 5
+    },
+    "mastery": 22.75
+  },
+  "inventory": {
+    "low_spirit_stone": 64047.708,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 97510,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 188,
+    "tu_nguyen_dan": 801,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 897,
+    "hoi_mach_dan": 789,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 5555,
+    "bat_hoang_tran_nhac_kiem_manual": 1,
+    "bich_doc_dan": 73,
+    "lam_clan_cracked_jade": 0
+  },
+  "assumptions": [
+    "Python random.Random seed 540401; independent batch rolls and fractional yield; inherited body accrual 14h/day, body bonus unresolved retained; no HP recovery invented.",
+    "Approval date simulated NPC decision; no shipment or payment booked; new schedule production already authorized by player."
+  ]
+}
