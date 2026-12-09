@@ -1,0 +1,56 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 28,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-01-28-linh-san-binh-chi-visit.json"
+  },
+  "opening_state_sha": "1a2a787df905d44c86df7558647f1f82015a07e6",
+  "player_action": "tôi lấy miếng ngọc giản năm xưa lệnh hồ sung trao cho, đưa cho lâm bình chi",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long takes the cracked dark-green jade marked Lâm, formerly entrusted by Lệnh Hồ Xung, and hands it to Lâm Bình Chi. Bình Chi accepts and reads the yellowed silk inside, visibly shaken. Nhạc Linh San notices and asks her husband what is wrong. Bình Chi asks Ma Long where he obtained the item. Ma Long has not answered; no additional disclosure assumed.",
+      "checkpoint": "Story/54-01-28-lam-jade-transfer.json"
+    }
+  ],
+  "inventory_reconciliation": {
+    "id": "lam_clan_cracked_jade",
+    "name": "Miếng ngọc giản xanh sẫm rạn nứt khắc chữ Lâm",
+    "quantity": 1,
+    "contents": "Phúc Châu, Hướng Dương hạng, Lâm thị tổ trạch. Phật đường hướng đông, vật cũ còn đó. Hậu nhân Lâm thị, tuyệt đối không được tu luyện.",
+    "condition": "Contains yellowed silk with brown fingerprint; no manual or map",
+    "source": "Lệnh Hồ Xung",
+    "opened_date": {
+      "year": 50,
+      "month": 3,
+      "day": 12
+    },
+    "retention_confirmed_date": {
+      "year": 50,
+      "month": 4,
+      "day": 8
+    },
+    "transferred_date": {
+      "year": 54,
+      "month": 1,
+      "day": 28,
+      "phase": "evening"
+    },
+    "previous_holder": "ma_long",
+    "holder": "lam_binh_chi",
+    "provenance": "Recovered prior conversation; distinct from sealed letter returned 49-08-05"
+  },
+  "settlement_status": "January ongoing; no numerical changes applied",
+  "assumptions": [
+    "Item restored from prior conversation because absent from Git inventory. No second item created; current holder only Lâm Bình Chi. No assumption of secret manual or verified location of object."
+  ]
+}
