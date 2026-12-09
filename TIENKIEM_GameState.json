@@ -4,7 +4,7 @@
     "year": 54,
     "month": 1,
     "day": 28,
-    "phase": "afternoon"
+    "phase": "evening"
   },
   "characters": {
     "ma_long": {
@@ -8855,8 +8855,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
-      "current_activity": "Routine cultivation; receives enforcement summons; awaiting player response",
+      "location": "Chấp Pháp đường, Hoa Sơn",
+      "current_activity": "Supplementary witness interview; awaiting player answer",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -87040,6 +87040,16 @@
       },
       "event": "A Chấp Pháp đường disciple brings Ma Long a summons to appear at the hall that evening for supplementary witness inquiry regarding the incident outside his cave on 53-07-12. A recovered jade slip is said to bear Ma Long's name; authenticity and connection unverified. No player decision yet.",
       "checkpoint": "Story/54-01-28-enforcement-summons.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "Ma Long arrives at Chấp Pháp đường in response to summons. The night-duty elder from the previous witness interview shows a copied fragment of a recovered jade slip: “Ma Long — động phủ phía đông — chưa tiếp xúc.” He states the slip was seized during a search outside the sect, and that the injured disciple from the July incident survived but has not recognized the author. The elder asks whether anyone has recently sought Ma Long privately, specifically outside normal alchemy business. The fragment's origin, meaning and authenticity remain unverified; Ma Long has not answered.",
+      "checkpoint": "Story/54-01-28-enforcement-audience.json"
     }
   ],
   "reconstruction": {
@@ -88335,7 +88345,7 @@
         "day": 12,
         "phase": "evening"
       },
-      "status": "supplementary summons issued; recovered jade slip reportedly bears Ma Long's name; authenticity unverified",
+      "status": "supplementary witness interview ongoing; copied fragment shown; author and purpose unverified",
       "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
       "observed": "Elder inspects proffered jade slip bearing a seal, requires authentication; separates three persons, summons healer and forbids unauthorized transfer. No final finding. Ma Long permitted to leave.",
       "identity_verified": false,
@@ -88351,7 +88361,9 @@
         "day": 28,
         "phase": "afternoon"
       },
-      "summons_checkpoint": "Story/54-01-28-enforcement-summons.json"
+      "summons_checkpoint": "Story/54-01-28-enforcement-summons.json",
+      "audience_checkpoint": "Story/54-01-28-enforcement-audience.json",
+      "reported_fragment": "Ma Long — động phủ phía đông — chưa tiếp xúc"
     },
     {
       "type": "luc_tuyet_leave_request",
@@ -89322,7 +89334,7 @@
           "year": 54,
           "month": 1,
           "day": 28,
-          "phase": "afternoon"
+          "phase": "evening"
         },
         "full_days": 27,
         "status": "elapsed; pending monthly settlement; day 28 partial not allocated",
