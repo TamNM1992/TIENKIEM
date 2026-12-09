@@ -1,0 +1,509 @@
+{
+  "date": {
+    "year": 54,
+    "month": 2,
+    "day": 17,
+    "phase": "late afternoon"
+  },
+  "previous": {
+    "path": "Story/54-02-17-forest-refugee-observation.json"
+  },
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Ma Long jumps 25 m into clearing and strikes nearest thi nhân with Bát Hoang Trấn Nhạc Kiếm using 350 stored Linh. Target wounded but alive, turns toward Ma Long; two nearby enemies react, others press guard line; armored thi nhân advances toward fallen guard. No further player action.",
+      "checkpoint": "Story/54-02-17-forest-first-strike.json"
+    }
+  ],
+  "forest_combat": {
+    "groups": [
+      {
+        "count": 5,
+        "realm": "1.5",
+        "origin": "former human cultivators",
+        "physique": "Phàm thể",
+        "realm_growth": 0.1,
+        "base_human": {
+          "hp": 550,
+          "vat": 55,
+          "giap": 27.5,
+          "the": 350,
+          "chuan": 75,
+          "thu": 30,
+          "khong": 45,
+          "an": 45,
+          "linh": 375,
+          "suc": 97.5,
+          "phat": 25,
+          "cong_percent": 52.5,
+          "tri": 100
+        },
+        "human_progression": [
+          {
+            "realm": "1.1",
+            "stats": {
+              "hp": 605,
+              "vat": 60.50000000000001,
+              "giap": 30.250000000000004,
+              "the": 385.00000000000006,
+              "chuan": 82.5,
+              "thu": 30,
+              "khong": 45,
+              "an": 45,
+              "linh": 375,
+              "suc": 97.5,
+              "phat": 25,
+              "cong_percent": 52.5,
+              "tri": 100,
+              "toc_m_s": 8.386600407163973,
+              "lien_per_second": 0.6541548317587899
+            },
+            "speed_combo_points": 23.1
+          },
+          {
+            "realm": "1.2",
+            "stats": {
+              "hp": 665.5,
+              "vat": 66.55000000000001,
+              "giap": 33.275000000000006,
+              "the": 423.5000000000001,
+              "chuan": 90.75000000000001,
+              "thu": 33,
+              "khong": 49.50000000000001,
+              "an": 49.50000000000001,
+              "linh": 412.50000000000006,
+              "suc": 107.25000000000001,
+              "phat": 27.500000000000004,
+              "cong_percent": 53.025,
+              "tri": 100,
+              "toc_m_s": 9.038158637984811,
+              "lien_per_second": 0.7049763737628152
+            },
+            "speed_combo_points": 49.61000000000001
+          },
+          {
+            "realm": "1.3",
+            "stats": {
+              "hp": 732.0500000000001,
+              "vat": 73.20500000000001,
+              "giap": 36.602500000000006,
+              "the": 465.85000000000014,
+              "chuan": 99.82500000000002,
+              "thu": 36.300000000000004,
+              "khong": 54.45000000000001,
+              "an": 54.45000000000001,
+              "linh": 453.7500000000001,
+              "suc": 117.97500000000002,
+              "phat": 30.250000000000007,
+              "cong_percent": 53.55525,
+              "tri": 100,
+              "toc_m_s": 9.653547301092756,
+              "lien_per_second": 0.7529766894852349
+            },
+            "speed_combo_points": 79.87100000000002
+          },
+          {
+            "realm": "1.4",
+            "stats": {
+              "hp": 805.2550000000001,
+              "vat": 80.52550000000002,
+              "giap": 40.26275000000001,
+              "the": 512.4350000000002,
+              "chuan": 109.80750000000003,
+              "thu": 39.93000000000001,
+              "khong": 59.89500000000002,
+              "an": 59.89500000000002,
+              "linh": 499.12500000000017,
+              "suc": 129.77250000000004,
+              "phat": 33.27500000000001,
+              "cong_percent": 54.0908025,
+              "tri": 100,
+              "toc_m_s": 10.237978841175376,
+              "lien_per_second": 0.7985623496116793
+            },
+            "speed_combo_points": 114.25810000000004
+          },
+          {
+            "realm": "1.5",
+            "stats": {
+              "hp": 885.7805000000002,
+              "vat": 88.57805000000003,
+              "giap": 44.28902500000002,
+              "the": 563.6785000000002,
+              "chuan": 120.78825000000005,
+              "thu": 43.92300000000001,
+              "khong": 65.88450000000003,
+              "an": 65.88450000000003,
+              "linh": 549.0375000000003,
+              "suc": 142.74975000000006,
+              "phat": 36.60250000000002,
+              "cong_percent": 54.631710525,
+              "tri": 100,
+              "toc_m_s": 10.79566232714746,
+              "lien_per_second": 0.8420616615175018
+            },
+            "speed_combo_points": 153.18391000000005
+          }
+        ],
+        "human_at_realm": {
+          "hp": 885.7805000000002,
+          "vat": 88.57805000000003,
+          "giap": 44.28902500000002,
+          "the": 563.6785000000002,
+          "chuan": 120.78825000000005,
+          "thu": 43.92300000000001,
+          "khong": 65.88450000000003,
+          "an": 65.88450000000003,
+          "linh": 549.0375000000003,
+          "suc": 142.74975000000006,
+          "phat": 36.60250000000002,
+          "cong_percent": 54.631710525,
+          "tri": 100,
+          "toc_m_s": 10.79566232714746,
+          "lien_per_second": 0.8420616615175018
+        },
+        "species_multipliers": {
+          "hp": 100,
+          "vat": 100,
+          "giap": 6.5,
+          "the": 100,
+          "chuan": 0.1,
+          "thu": 6.5,
+          "khong": 0.1,
+          "an": 0.1,
+          "toc_m_s": 1,
+          "lien_per_second": 10
+        },
+        "representative_stats": {
+          "hp": 88578.05000000002,
+          "vat": 8857.805000000004,
+          "giap": 287.87866250000013,
+          "the": 56367.85000000002,
+          "chuan": 12.078825000000005,
+          "thu": 285.49950000000007,
+          "khong": 6.5884500000000035,
+          "an": 6.5884500000000035,
+          "linh": 0,
+          "suc": 0,
+          "phat": 0,
+          "cong_percent": 0,
+          "tri": 0,
+          "toc_m_s": 10.79566232714746,
+          "lien_per_second": 8.420616615175017,
+          "van_percent": 100
+        },
+        "current_hp": [
+          81004.87199879534,
+          88578.05000000002,
+          88578.05000000002,
+          88578.05000000002,
+          88578.05000000002
+        ],
+        "remaining": 5,
+        "base_toc_B": 13,
+        "base_lien": 0.6,
+        "points": 153.18391000000005
+      },
+      {
+        "count": 1,
+        "realm": "1.8",
+        "origin": "former human cultivators",
+        "physique": "Phàm thể",
+        "realm_growth": 0.1,
+        "base_human": {
+          "hp": 550,
+          "vat": 55,
+          "giap": 27.5,
+          "the": 350,
+          "chuan": 75,
+          "thu": 30,
+          "khong": 45,
+          "an": 45,
+          "linh": 375,
+          "suc": 97.5,
+          "phat": 25,
+          "cong_percent": 52.5,
+          "tri": 100
+        },
+        "human_progression": [
+          {
+            "realm": "1.1",
+            "stats": {
+              "hp": 605,
+              "vat": 60.50000000000001,
+              "giap": 30.250000000000004,
+              "the": 385.00000000000006,
+              "chuan": 82.5,
+              "thu": 30,
+              "khong": 45,
+              "an": 45,
+              "linh": 375,
+              "suc": 97.5,
+              "phat": 25,
+              "cong_percent": 52.5,
+              "tri": 100,
+              "toc_m_s": 8.386600407163973,
+              "lien_per_second": 0.6541548317587899
+            },
+            "speed_combo_points": 23.1
+          },
+          {
+            "realm": "1.2",
+            "stats": {
+              "hp": 665.5,
+              "vat": 66.55000000000001,
+              "giap": 33.275000000000006,
+              "the": 423.5000000000001,
+              "chuan": 90.75000000000001,
+              "thu": 33,
+              "khong": 49.50000000000001,
+              "an": 49.50000000000001,
+              "linh": 412.50000000000006,
+              "suc": 107.25000000000001,
+              "phat": 27.500000000000004,
+              "cong_percent": 53.025,
+              "tri": 100,
+              "toc_m_s": 9.038158637984811,
+              "lien_per_second": 0.7049763737628152
+            },
+            "speed_combo_points": 49.61000000000001
+          },
+          {
+            "realm": "1.3",
+            "stats": {
+              "hp": 732.0500000000001,
+              "vat": 73.20500000000001,
+              "giap": 36.602500000000006,
+              "the": 465.85000000000014,
+              "chuan": 99.82500000000002,
+              "thu": 36.300000000000004,
+              "khong": 54.45000000000001,
+              "an": 54.45000000000001,
+              "linh": 453.7500000000001,
+              "suc": 117.97500000000002,
+              "phat": 30.250000000000007,
+              "cong_percent": 53.55525,
+              "tri": 100,
+              "toc_m_s": 9.653547301092756,
+              "lien_per_second": 0.7529766894852349
+            },
+            "speed_combo_points": 79.87100000000002
+          },
+          {
+            "realm": "1.4",
+            "stats": {
+              "hp": 805.2550000000001,
+              "vat": 80.52550000000002,
+              "giap": 40.26275000000001,
+              "the": 512.4350000000002,
+              "chuan": 109.80750000000003,
+              "thu": 39.93000000000001,
+              "khong": 59.89500000000002,
+              "an": 59.89500000000002,
+              "linh": 499.12500000000017,
+              "suc": 129.77250000000004,
+              "phat": 33.27500000000001,
+              "cong_percent": 54.0908025,
+              "tri": 100,
+              "toc_m_s": 10.237978841175376,
+              "lien_per_second": 0.7985623496116793
+            },
+            "speed_combo_points": 114.25810000000004
+          },
+          {
+            "realm": "1.5",
+            "stats": {
+              "hp": 885.7805000000002,
+              "vat": 88.57805000000003,
+              "giap": 44.28902500000002,
+              "the": 563.6785000000002,
+              "chuan": 120.78825000000005,
+              "thu": 43.92300000000001,
+              "khong": 65.88450000000003,
+              "an": 65.88450000000003,
+              "linh": 549.0375000000003,
+              "suc": 142.74975000000006,
+              "phat": 36.60250000000002,
+              "cong_percent": 54.631710525,
+              "tri": 100,
+              "toc_m_s": 10.79566232714746,
+              "lien_per_second": 0.8420616615175018
+            },
+            "speed_combo_points": 153.18391000000005
+          },
+          {
+            "realm": "1.6",
+            "stats": {
+              "hp": 974.3585500000003,
+              "vat": 97.43585500000005,
+              "giap": 48.71792750000002,
+              "the": 620.0463500000003,
+              "chuan": 132.86707500000006,
+              "thu": 48.315300000000015,
+              "khong": 72.47295000000004,
+              "an": 72.47295000000004,
+              "linh": 603.9412500000003,
+              "suc": 157.02472500000007,
+              "phat": 40.262750000000025,
+              "cong_percent": 55.17802763025,
+              "tri": 100,
+              "toc_m_s": 11.330046271874316,
+              "lien_per_second": 0.8837436092061967
+            },
+            "speed_combo_points": 197.10230100000007
+          },
+          {
+            "realm": "1.7",
+            "stats": {
+              "hp": 1071.7944050000003,
+              "vat": 107.17944050000006,
+              "giap": 53.58972025000003,
+              "the": 682.0509850000004,
+              "chuan": 146.15378250000006,
+              "thu": 53.14683000000002,
+              "khong": 79.72024500000005,
+              "an": 79.72024500000005,
+              "linh": 664.3353750000003,
+              "suc": 172.7271975000001,
+              "phat": 44.28902500000003,
+              "cong_percent": 55.7298079065525,
+              "tri": 100,
+              "toc_m_s": 11.843991883329966,
+              "lien_per_second": 0.9238313668997373
+            },
+            "speed_combo_points": 246.5125311000001
+          },
+          {
+            "realm": "1.8",
+            "stats": {
+              "hp": 1178.9738455000004,
+              "vat": 117.89738455000007,
+              "giap": 58.948692275000035,
+              "the": 750.2560835000005,
+              "chuan": 160.76916075000008,
+              "thu": 58.46151300000003,
+              "khong": 87.69226950000007,
+              "an": 87.69226950000007,
+              "linh": 730.7689125000004,
+              "suc": 189.99991725000012,
+              "phat": 48.71792750000004,
+              "cong_percent": 56.28710598561803,
+              "tri": 100,
+              "toc_m_s": 12.339899431949583,
+              "lien_per_second": 0.9625121556920675
+            },
+            "speed_combo_points": 301.96378421000014
+          }
+        ],
+        "human_at_realm": {
+          "hp": 1178.9738455000004,
+          "vat": 117.89738455000007,
+          "giap": 58.948692275000035,
+          "the": 750.2560835000005,
+          "chuan": 160.76916075000008,
+          "thu": 58.46151300000003,
+          "khong": 87.69226950000007,
+          "an": 87.69226950000007,
+          "linh": 730.7689125000004,
+          "suc": 189.99991725000012,
+          "phat": 48.71792750000004,
+          "cong_percent": 56.28710598561803,
+          "tri": 100,
+          "toc_m_s": 12.339899431949583,
+          "lien_per_second": 0.9625121556920675
+        },
+        "species_multipliers": {
+          "hp": 100,
+          "vat": 100,
+          "giap": 6.5,
+          "the": 100,
+          "chuan": 0.1,
+          "thu": 6.5,
+          "khong": 0.1,
+          "an": 0.1,
+          "toc_m_s": 1,
+          "lien_per_second": 10
+        },
+        "representative_stats": {
+          "hp": 117897.38455000003,
+          "vat": 11789.738455000006,
+          "giap": 383.16649978750024,
+          "the": 75025.60835000005,
+          "chuan": 16.07691607500001,
+          "thu": 379.9998345000002,
+          "khong": 8.769226950000007,
+          "an": 8.769226950000007,
+          "linh": 0,
+          "suc": 0,
+          "phat": 0,
+          "cong_percent": 0,
+          "tri": 0,
+          "toc_m_s": 12.339899431949583,
+          "lien_per_second": 9.625121556920675,
+          "van_percent": 100
+        },
+        "current_hp": [
+          117897.38455000003
+        ],
+        "remaining": 1,
+        "base_toc_B": 13,
+        "base_lien": 0.6,
+        "points": 301.96378421000014,
+        "equipment": {
+          "description": "Old damaged armor seen by player; no functional bonus assigned (not a verified pháp khí)"
+        }
+      }
+    ],
+    "exchanges": [
+      {
+        "elapsed_seconds": 0.5,
+        "jump_m": 25,
+        "the_spent": 45,
+        "linh_consumed": 350,
+        "linh_transferred": 0,
+        "hits": [
+          {
+            "target": 1,
+            "hit": true,
+            "suc": 4800,
+            "linh_before": 381.74118956128,
+            "linh_spent": 350,
+            "cong_percent": 153.3407125174857,
+            "ki_percent": 168.75,
+            "van_percent": 100,
+            "physical_damage": 7321.985007393481,
+            "spirit_damage": 251.19299381119987,
+            "total_damage": 7573.178001204681,
+            "hp_after": 81004.87199879534,
+            "target_hp_max": 88578.05000000002
+          }
+        ],
+        "before": {
+          "hp": 39756.99413051872,
+          "linh": 111392.63641043872,
+          "the": 27170.00429380004,
+          "weapon": 381.74118956128
+        },
+        "after": {
+          "hp": 39756.99413051872,
+          "linh": 111392.63641043872,
+          "the": 27125.00429380004,
+          "weapon": 31.74118956128001
+        },
+        "assumptions": [
+          "Encounter generated using ordinary human base midpoints and Phàm thể 10% growth first; five representative LK1.5 and one LK1.8, then thi hóa once. No documented body training or effective armor bonus. These are encounter decisions, not global rules.",
+          "25 m jump modeled at mean 50 m/s in 0.5s, within locked muscle speed; jump cost twice running (1 Thể/m) plus 20 heavy swing. Existing weapon Linh sufficient for requested 350, no further charging inferred.",
+          "Attack hits nearest initially distracted target; capped hit chance under existing Chuẩn difference. Stop at impact; no elapsed counterattack interval after impact. Nearest enemy turns, other two react, guards maintain position; armored enemy continues toward fallen guard. No player action beyond order."
+        ]
+      }
+    ],
+    "observed_state": "Nearest enemy wounded, turns to Ma Long; two nearby thi nhân begin turning; other two still press line; armored one still advances toward fallen guard, who tries to crawl away. No verified additional injuries."
+  },
+  "pending_player_decision": "Jumped into clearing, struck nearest thi nhân once with 350 Linh Bát Hoang. Target alive and turning; two others react; armored thi nhân continues toward fallen guard.",
+  "settlement_status": "February pending; retain all combat and movement deltas"
+}
