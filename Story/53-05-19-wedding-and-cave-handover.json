@@ -1,0 +1,123 @@
+{
+  "date": {
+    "year": 53,
+    "month": 5,
+    "day": 19,
+    "phase": "end"
+  },
+  "previous": {
+    "path": "Story/53-05-16-wedding-arrival.json"
+  },
+  "opening_state_sha": "ddeaf0ab6cc755e46f08d8e1b5325ac12d3e3a15",
+  "player_action": "tiến hành hôn lễ rồi quay lại tu luyện",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 5,
+        "day": 16,
+        "phase": "evening"
+      },
+      "event": "Ma Long và Trình Linh Tố hoàn thành hôn lễ tại Trình gia, chính thức kết thành phu thê và đạo lữ. Yến tiệc kết thúc trong ngày; Trình gia phụ trách tổ chức theo thỏa thuận. Không có khoản chi phí cá nhân hay quà cưới định lượng được xác lập.",
+      "checkpoint": "Story/53-05-19-wedding-and-cave-handover.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 5,
+        "day": 17,
+        "phase": "morning"
+      },
+      "event": "Hai người khởi hành về Hoa Sơn theo tuyến cũ.",
+      "checkpoint": "Story/53-05-19-wedding-and-cave-handover.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 5,
+        "day": 19,
+        "phase": "morning"
+      },
+      "event": "Chấp Sự đường bàn giao động phủ chung đã phê duyệt. Hai người thu xếp chỗ ở trong ngày, giữ quyền sử dụng đan phòng và môi trường thổ nạp hiện hữu; lịch tu luyện phục hồi từ sáng 20/05.",
+      "checkpoint": "Story/53-05-19-wedding-and-cave-handover.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "wedding_segment",
+      "from": {
+        "year": 53,
+        "month": 5,
+        "day": 16,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 5,
+        "day": 17,
+        "phase": "morning"
+      },
+      "elapsed_days": 1,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; pending monthly settlement",
+      "no_double_count": true
+    },
+    {
+      "type": "travel_segment",
+      "from": {
+        "year": 53,
+        "month": 5,
+        "day": 17,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 5,
+        "day": 19,
+        "phase": "morning"
+      },
+      "elapsed_days": 2,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; pending monthly settlement",
+      "no_double_count": true
+    },
+    {
+      "type": "cave_handover_segment",
+      "from": {
+        "year": 53,
+        "month": 5,
+        "day": 19,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 5,
+        "day": 20,
+        "phase": "morning"
+      },
+      "elapsed_days": 1,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; pending monthly settlement",
+      "no_double_count": true
+    }
+  ],
+  "settlement_status": "May pending; no numerical changes before monthly settlement",
+  "assumptions": [
+    "Hôn lễ ngày 16, trở về ngày 17–18, nhận và thu xếp động phủ ngày 19; tính lịch cũ từ ngày 20. Không có chi phí mới hay quà cưới định lượng được xác lập."
+  ]
+}
