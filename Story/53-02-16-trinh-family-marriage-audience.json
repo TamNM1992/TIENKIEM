@@ -1,0 +1,84 @@
+{
+  "date": {
+    "year": 53,
+    "month": 2,
+    "day": 16,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/53-02-12-linh-to-marriage-discussion.json"
+  },
+  "opening_state_sha": "bddb6b4850d3a898ce4c8669d70cf25cd8d6f877",
+  "events": [
+    {
+      "date": "53-02-12",
+      "event": "Ma Long agrees to accompany Trình Linh Tố to Trình gia to formally discuss marriage; she arranges her work and sends notice to her father.",
+      "checkpoint": "Story/53-02-16-trinh-family-marriage-audience.json"
+    },
+    {
+      "date": "53-02-14",
+      "event": "Ma Long and Trình Linh Tố leave Hoa Sơn for Trình gia.",
+      "checkpoint": "Story/53-02-16-trinh-family-marriage-audience.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 16,
+        "phase": "morning"
+      },
+      "event": "Arrive at Trình gia after two days of travel per prior route. Trình Linh Tố states they wish to discuss marriage formally. Her father expresses approval in principle, separates business from marriage, makes no special bride-price demand, proposes a ceremony at Trình gia with relatives and Hoa Sơn acquaintances. He asks where the couple intends to live after marriage; Linh Tố wants to hear Ma Long's view. No wedding date, binding residence decision, payments, or ceremony accepted yet.",
+      "checkpoint": "Story/53-02-16-trinh-family-marriage-audience.json"
+    }
+  ],
+  "player_action": "tôi cùng linh tố trở về trình gia, chính thức bàn chuyện hôn sự",
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 53,
+        "month": 2,
+        "day": 13,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 2,
+        "day": 14,
+        "phase": "morning"
+      },
+      "full_days": 1,
+      "status": "elapsed; pending monthly settlement",
+      "no_double_count": true
+    },
+    {
+      "type": "travel_segment",
+      "from": {
+        "year": 53,
+        "month": 2,
+        "day": 14,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 2,
+        "day": 16,
+        "phase": "morning"
+      },
+      "elapsed_days": 2,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; exclude routine days 14–15 at month settlement",
+      "no_double_count": true
+    }
+  ],
+  "assumptions": [
+    "Departure 14/02 and two-day travel based on prior 49-10 journey; 13/02 routine training while Linh Tố arranges duties; partial day 12 and audience day 16 to be allocated when known.",
+    "No travel cost or ceremony expense recorded without established amount; no new player commitment beyond marriage discussion."
+  ],
+  "settlement_status": "February ongoing; no numerical changes applied"
+}
