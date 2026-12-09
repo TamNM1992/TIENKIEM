@@ -1,0 +1,69 @@
+{
+  "date": {
+    "year": 54,
+    "month": 2,
+    "day": 17,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/54-01-35-settlement.json"
+  },
+  "opening_state_sha": "1eb927d879ac2ac0d84210e7e6758319ce85111b",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 6,
+        "phase": "morning"
+      },
+      "event": "A family letter delivered to Linh Tố reports that her father is able to handle short meetings again, without establishing the cause of illness.",
+      "checkpoint": "Story/54-02-17-outer-defense-mobilization.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 12,
+        "phase": "morning"
+      },
+      "event": "Vĩnh An outer-road traffic is restricted after reports of thi nhân appearing near outlying settlements. Hoa Sơn posts a warning against nonessential trips; normal internal cultivation continues.",
+      "checkpoint": "Story/54-02-17-outer-defense-mobilization.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "afternoon"
+      },
+      "event": "Hoa Sơn sounds the sect-wide assembly bell. An official posted notice orders all available Trúc Cơ disciples to present themselves at Chính Khí Phong for allocation of defense and evacuation duties after a group of civilians fleeing thi nhân reached the outer route. The notice does not establish a specific assignment or battle for Ma Long. Linh Tố hears the bell at the shared cave and prepares her medical bag, intending to report to Dược đường. Ma Long has not chosen a response.",
+      "checkpoint": "Story/54-02-17-outer-defense-mobilization.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 54,
+        "month": 2,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "afternoon"
+      },
+      "full_days": 16,
+      "status": "elapsed; pending monthly settlement; day 17 partial not allocated",
+      "no_double_count": true,
+      "baseline": "Story/54-01-35-settlement.json"
+    }
+  ],
+  "settlement_status": "January verified, February pending",
+  "assumptions": [
+    "NPC/world developments simulated; no specific assignment or action for Ma Long. No numerical NPC progress assumed."
+  ]
+}
