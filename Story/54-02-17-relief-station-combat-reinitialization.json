@@ -1,0 +1,94 @@
+{
+  "date": {
+    "year": 54,
+    "month": 2,
+    "day": 17,
+    "phase": "late afternoon"
+  },
+  "previous": {
+    "path": "Story/54-02-17-relief-station.json"
+  },
+  "supersedes": "Story/54-02-17-relief-station-combat.json",
+  "rule_source": "Rules/ThiNhan.json",
+  "enemy_group": {
+    "count": 3,
+    "remaining": 3,
+    "origin": "former human cultivators",
+    "realm": "1.5",
+    "representative_stats": {
+      "hp": 136857.59999999998,
+      "vat": 13685.759999999997,
+      "giap": 444.78719999999987,
+      "the": 87091.19999999998,
+      "chuan": 18.662399999999998,
+      "thu": 404.352,
+      "khong": 9.3312,
+      "an": 9.3312,
+      "toc_m_s": 11.38663636512795,
+      "lien_per_second": 8.881576364799802,
+      "linh": 0,
+      "suc": 0,
+      "phat": 0,
+      "cong_percent": 0,
+      "tri": 0,
+      "van_percent": 100
+    },
+    "base_human": {
+      "hp": 550,
+      "vat": 55,
+      "giap": 27.5,
+      "the": 350,
+      "chuan": 75,
+      "thu": 30,
+      "khong": 45,
+      "an": 45
+    },
+    "human_at_realm": {
+      "hp": 1368.5759999999998,
+      "vat": 136.85759999999996,
+      "giap": 68.42879999999998,
+      "the": 870.9119999999998,
+      "chuan": 186.62399999999997,
+      "thu": 62.208,
+      "khong": 93.312,
+      "an": 93.312,
+      "toc_m_s": 11.38663636512795,
+      "lien_per_second": 0.8881576364799801
+    },
+    "species_multipliers": {
+      "hp": 100,
+      "vat": 100,
+      "giap": 6.5,
+      "the": 100,
+      "chuan": 0.1,
+      "thu": 6.5,
+      "khong": 0.1,
+      "an": 0.1,
+      "toc_m_s": 1,
+      "lien_per_second": 10
+    },
+    "realm_growth": 0.2,
+    "base_toc_B": 13,
+    "base_lien": 0.6,
+    "points": 202.17791999999997,
+    "provenance": "Preserve previously assigned realm, infer former cultivators as simulation decision; midpoint of explicit base ranges for representative group, maximum LK growth, no unrecorded body training. Apply 0.0 physical base growth five times, 1.1 spiritual base growth four times."
+  },
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Player requested rule-based reinitialization of the three thi nhân. Previous combat outcome and its subsequent report are invalidated because the enemy stats were incorrectly generated. Return to pre-charge alarm with the already issued attack order pending resolution; no new time or outcome determined.",
+      "checkpoint": "Story/54-02-17-relief-station-combat-reinitialization.json"
+    }
+  ],
+  "player_action_pending": "Draw Huyền Kim Trọng Kiếm, charge and fight using Bát Hoang Trấn Nhạc Kiếm",
+  "status": "awaiting combat replay; no new roll or combat result",
+  "assumptions": [
+    "Original 1.5 retained rather than invent a new realm; group modeled as former cultivators. Midpoints used for representative base and Giáp/Thủ multiplier, B=13, F0=.6; these are encounter-specific, not global constants.",
+    "Prior rescue and forest report are invalid until combat replay. No new player input required to execute already-issued action."
+  ]
+}
