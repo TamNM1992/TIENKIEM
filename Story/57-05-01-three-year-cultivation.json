@@ -1,0 +1,849 @@
+{
+  "date": {
+    "year": 57,
+    "month": 5,
+    "day": 1,
+    "phase": "morning"
+  },
+  "previous": {
+    "commit": "0ea71753955fbd66579ed819300d12ced9928b90",
+    "path": "Story/54-05-01-april-settlement.json"
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 5,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "Three-year cultivation interval completed at player request. Trúc Cơ 2.4 reached on 54-07-22; Bích Độc Đan mastered on 56-06-15, Hộ Tâm Đan acquired and research continued. Bát Hoang Trấn Nhạc Kiếm mastered 56-06-30; freed martial hours redirected to absorption. All monthly supplies fulfilled; no additional consumables used. No major new NPC event adjudicated in this bounded interval.",
+    "checkpoint": "Story/57-05-01-three-year-cultivation.json"
+  },
+  "opening": {
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 39756.99413051872
+      },
+      "linh": {
+        "current": 136712.54,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3886.174106553088,
+        "muscle_m_s": 61.68520879077362,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.19,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3975.620269989788,
+      "giap": 2271.6699498890516,
+      "the": {
+        "current": 28397.747426268306,
+        "max": 28397.747426268306
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3886.174106553088,
+        "per_second": 5.1815575384249835,
+        "interval_seconds": 0.1929921635694054,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.19
+      },
+      "tri": 6500
+    },
+    "inventory": {
+      "low_spirit_stone": 68827.833,
+      "cuong_cot_tan": 0,
+      "cash_wen": null,
+      "disciple_uniform": 1,
+      "disciple_token": 1,
+      "cash_wen_confirmed_increment": 98110,
+      "tu_khi_dan": 0,
+      "alchemy_token": 1,
+      "bo_huyet_dan": 0,
+      "tu_linh_dan": 0,
+      "duong_mach_dan": 0,
+      "truc_co_dan": 0,
+      "giai_doc_dan": 0,
+      "sinh_huyet_dan": 12,
+      "ho_mach_dan": 0,
+      "thanh_doc_dan": 0,
+      "tay_tuy_dan": 188,
+      "tu_nguyen_dan": 786,
+      "grade2_alchemy_access_token": 1,
+      "ngoc_huyet_dan": 852,
+      "hoi_mach_dan": 774,
+      "lenh_ho_xung_sealed_letter": 0,
+      "grade2_alchemy_certificate": 1,
+      "huyen_kim_trong_kiem": 1,
+      "huyen_kim_trong_kiem_scabbard": 1,
+      "tu_linh_chien_giap": 1,
+      "hoi_linh_dan": 5525,
+      "bat_hoang_tran_nhac_kiem_manual": 1,
+      "bich_doc_dan": 111,
+      "lam_clan_cracked_jade": 0
+    },
+    "body_hours": 61026.27,
+    "body_bonus_percent": 19
+  },
+  "seed": 570501,
+  "monthly": [
+    {
+      "year": 54,
+      "month": 5,
+      "linh": 96378.1624,
+      "realm": "2.3",
+      "stones": 73607.958,
+      "bich_doc_mastery": 28.34,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 6,
+      "linh": 136338.1624,
+      "realm": "2.3",
+      "stones": 76048.083,
+      "bich_doc_mastery": 31.33,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 7,
+      "linh": 96003.7848,
+      "realm": "2.4",
+      "stones": 81668.208,
+      "bich_doc_mastery": 34.32,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 8,
+      "linh": 135883.7848,
+      "realm": "2.4",
+      "stones": 86448.333,
+      "bich_doc_mastery": 37.31,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 9,
+      "linh": 175763.7848,
+      "realm": "2.4",
+      "stones": 91228.458,
+      "bich_doc_mastery": 40.04,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 10,
+      "linh": 215723.7848,
+      "realm": "2.4",
+      "stones": 95228.583,
+      "bich_doc_mastery": 43.03,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 11,
+      "linh": 146512.231264,
+      "realm": "2.4",
+      "stones": 100068.708,
+      "bich_doc_mastery": 46.02,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 54,
+      "month": 12,
+      "linh": 186392.231264,
+      "realm": "2.4",
+      "stones": 104068.833,
+      "bich_doc_mastery": 49.01,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 1,
+      "linh": 117180.677728,
+      "realm": "2.4",
+      "stones": 107288.958,
+      "bich_doc_mastery": 51.87,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 2,
+      "linh": 157140.677728,
+      "realm": "2.4",
+      "stones": 112069.083,
+      "bich_doc_mastery": 54.86,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 3,
+      "linh": 197020.677728,
+      "realm": "2.4",
+      "stones": 117689.208,
+      "bich_doc_mastery": 57.85,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 4,
+      "linh": 127809.124192,
+      "realm": "2.4",
+      "stones": 121689.333,
+      "bich_doc_mastery": 60.84,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 5,
+      "linh": 167689.124192,
+      "realm": "2.4",
+      "stones": 125689.458,
+      "bich_doc_mastery": 63.83,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 6,
+      "linh": 207649.124192,
+      "realm": "2.4",
+      "stones": 129689.583,
+      "bich_doc_mastery": 66.82,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 7,
+      "linh": 138437.570656,
+      "realm": "2.4",
+      "stones": 135309.708,
+      "bich_doc_mastery": 69.81,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 8,
+      "linh": 178317.570656,
+      "realm": "2.4",
+      "stones": 139309.833,
+      "bich_doc_mastery": 72.8,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 9,
+      "linh": 109106.01712,
+      "realm": "2.4",
+      "stones": 144089.958,
+      "bich_doc_mastery": 75.79,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 10,
+      "linh": 149066.01712,
+      "realm": "2.4",
+      "stones": 148870.083,
+      "bich_doc_mastery": 78.78,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 11,
+      "linh": 188946.01712,
+      "realm": "2.4",
+      "stones": 153710.208,
+      "bich_doc_mastery": 81.77,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 55,
+      "month": 12,
+      "linh": 119734.463584,
+      "realm": "2.4",
+      "stones": 157710.333,
+      "bich_doc_mastery": 84.76,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 56,
+      "month": 1,
+      "linh": 159614.463584,
+      "realm": "2.4",
+      "stones": 162490.458,
+      "bich_doc_mastery": 87.75,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 56,
+      "month": 2,
+      "linh": 199574.463584,
+      "realm": "2.4",
+      "stones": 165710.583,
+      "bich_doc_mastery": 90.74,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 56,
+      "month": 3,
+      "linh": 130362.910048,
+      "realm": "2.4",
+      "stones": 169710.708,
+      "bich_doc_mastery": 93.73,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 56,
+      "month": 4,
+      "linh": 170242.910048,
+      "realm": "2.4",
+      "stones": 174550.833,
+      "bich_doc_mastery": 96.72,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 56,
+      "month": 5,
+      "linh": 210122.910048,
+      "realm": "2.4",
+      "stones": 179330.958,
+      "bich_doc_mastery": 99.71,
+      "ho_tam_mastery": 0
+    },
+    {
+      "year": 56,
+      "month": 6,
+      "linh": 143121.04881968,
+      "realm": "2.4",
+      "stones": 182551.083,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 2.6
+    },
+    {
+      "year": 56,
+      "month": 7,
+      "linh": 197001.04881968,
+      "realm": "2.4",
+      "stones": 187331.208,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 5.59
+    },
+    {
+      "year": 56,
+      "month": 8,
+      "linh": 141789.49528368,
+      "realm": "2.4",
+      "stones": 192111.333,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 8.58
+    },
+    {
+      "year": 56,
+      "month": 9,
+      "linh": 195669.49528368,
+      "realm": "2.4",
+      "stones": 197731.458,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 11.57
+    },
+    {
+      "year": 56,
+      "month": 10,
+      "linh": 140537.94174768,
+      "realm": "2.4",
+      "stones": 201731.583,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 14.56
+    },
+    {
+      "year": 56,
+      "month": 11,
+      "linh": 194417.94174768,
+      "realm": "2.4",
+      "stones": 206511.708,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 17.55
+    },
+    {
+      "year": 56,
+      "month": 12,
+      "linh": 139206.38821168,
+      "realm": "2.4",
+      "stones": 209731.833,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 20.54
+    },
+    {
+      "year": 57,
+      "month": 1,
+      "linh": 193086.38821168,
+      "realm": "2.4",
+      "stones": 213731.958,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 23.53
+    },
+    {
+      "year": 57,
+      "month": 2,
+      "linh": 137954.83467568,
+      "realm": "2.4",
+      "stones": 219352.083,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 26.52
+    },
+    {
+      "year": 57,
+      "month": 3,
+      "linh": 191834.83467568,
+      "realm": "2.4",
+      "stones": 224132.208,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 29.51
+    },
+    {
+      "year": 57,
+      "month": 4,
+      "linh": 136623.28113968,
+      "realm": "2.4",
+      "stones": 228912.333,
+      "bich_doc_mastery": 100,
+      "ho_tam_mastery": 32.37
+    }
+  ],
+  "breakthroughs": [
+    {
+      "date": {
+        "year": 54,
+        "month": 5,
+        "day": 21
+      },
+      "day": 21,
+      "from": "2.3",
+      "to": "2.3",
+      "roll": 0.7610453904813619,
+      "p": 0.0675,
+      "probability": 0.0675,
+      "cost": 80214.3776,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 7,
+        "day": 22
+      },
+      "day": 22,
+      "from": "2.3",
+      "to": "2.4",
+      "roll": 0.026720368126844862,
+      "p": 0.0675,
+      "probability": 0.0675,
+      "cost": 80214.3776,
+      "success": true
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 11,
+        "day": 3
+      },
+      "day": 3,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.47112048716756527,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 55,
+        "month": 1,
+        "day": 28
+      },
+      "day": 28,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.6878940002940998,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 55,
+        "month": 4,
+        "day": 19
+      },
+      "day": 19,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.21572166092470957,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 55,
+        "month": 7,
+        "day": 10
+      },
+      "day": 10,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.5636857276818796,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 55,
+        "month": 9,
+        "day": 35
+      },
+      "day": 35,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.4781486826337151,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 55,
+        "month": 12,
+        "day": 26
+      },
+      "day": 26,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.4650613722084771,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 56,
+        "month": 3,
+        "day": 17
+      },
+      "day": 17,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.4910087978603811,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 56,
+        "month": 6,
+        "day": 8
+      },
+      "day": 8,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.5044000337885025,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 56,
+        "month": 8,
+        "day": 14
+      },
+      "day": 14,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.9432327103017516,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 56,
+        "month": 10,
+        "day": 15
+      },
+      "day": 15,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.7544465771313275,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 56,
+        "month": 12,
+        "day": 16
+      },
+      "day": 16,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.18007010405677804,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 2,
+        "day": 17
+      },
+      "day": 17,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.9642774243915476,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 4,
+        "day": 18
+      },
+      "day": 18,
+      "from": "2.4",
+      "to": "2.4",
+      "roll": 0.1894052378805413,
+      "p": 0.06375,
+      "probability": 0.06375,
+      "cost": 109091.55353600002,
+      "success": false
+    }
+  ],
+  "transitions": [
+    {
+      "date": "54-07-22",
+      "realm": "2.4"
+    },
+    {
+      "date": "56-06-15",
+      "recipe": "Bích Độc Đan",
+      "mastery": 100,
+      "next": "Hộ Tâm Đan"
+    },
+    {
+      "date": "56-06-30",
+      "martial": "Bát Hoang Trấn Nhạc Kiếm",
+      "mastery": 100,
+      "freed_hours": "absorption"
+    }
+  ],
+  "cultivation": {
+    "days": 1260,
+    "absorbed": 1906129.692308,
+    "alchemy_cost": 277200,
+    "body_cost": 50400,
+    "martial_hours": 3618.703077,
+    "body_hours": 77955.62153846158,
+    "body_bonus_percent": 25,
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 58466.16783899811
+      },
+      "linh": {
+        "current": 136623.28113968138,
+        "max": 218183.10707200004
+      },
+      "suc": 5517.2112629759995,
+      "phat": 1297.920044508352,
+      "cong_percent": 171.04182630809598,
+      "thu": 1621.7920615219198,
+      "khong": 1851.65812629504,
+      "an": 1851.65812629504,
+      "toc": {
+        "points": 5295.508042424321,
+        "muscle_m_s": 66.0677448074791,
+        "base_points": 4236.406433939456,
+        "body_multiplier": 1.25,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 3106.00717959168,
+      "vat": 5846.500397043806,
+      "giap": 3340.691102778017,
+      "the": {
+        "current": 41761.393273923975,
+        "max": 41761.393273923975
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 4236.406433939456,
+        "points": 5295.508042424321,
+        "per_second": 5.5496905638282445,
+        "interval_seconds": 0.18019022655385453,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.25
+      },
+      "tri": 6500
+    },
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 100,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 100,
+      "loi_anh_bo": 100,
+      "bat_hoang_tran_nhac_kiem": 100
+    }
+  },
+  "alchemy": {
+    "keys": [
+      "tu_nguyen_dan",
+      "ngoc_huyet_dan",
+      "hoi_mach_dan",
+      "hoi_linh_dan",
+      "tay_tuy_dan",
+      "bich_doc_dan",
+      "ho_tam_dan"
+    ],
+    "batches": [
+      72,
+      182,
+      73,
+      109,
+      315,
+      575,
+      249
+    ],
+    "success": [
+      72,
+      180,
+      72,
+      108,
+      313,
+      448,
+      109
+    ],
+    "output": [
+      720,
+      1800,
+      720,
+      1080,
+      939,
+      3017,
+      194
+    ],
+    "buys": [
+      60,
+      180,
+      60,
+      120,
+      300,
+      570,
+      270
+    ],
+    "stocks": [
+      1,
+      6,
+      4,
+      15,
+      0,
+      10,
+      21
+    ],
+    "delivery_total": {
+      "tu_nguyen_dan": 540,
+      "ngoc_huyet_dan": 1620,
+      "hoi_mach_dan": 540,
+      "hoi_linh_dan": 1080,
+      "tay_tuy_dan": 540
+    }
+  },
+  "finance": {
+    "opening": 68827.833,
+    "trinh_receipt": 105880.5,
+    "sect_receipt": 97200,
+    "wage": 108,
+    "rent": 720,
+    "assistant_wages": 144,
+    "materials": 42240,
+    "closing": 228912.333
+  },
+  "inventory": {
+    "low_spirit_stone": 228912.333,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 119710,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 587,
+    "tu_nguyen_dan": 966,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 1032,
+    "hoi_mach_dan": 954,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 5525,
+    "bat_hoang_tran_nhac_kiem_manual": 1,
+    "bich_doc_dan": 3128,
+    "lam_clan_cracked_jade": 0,
+    "ho_tam_dan": 194
+  },
+  "assumptions": [
+    "Python Random(570501), independent batch success and fractional yield plus breakthrough rolls, daily sequence grade2/tay/body/martial/absorption, 36 months x35 days. Full batch completed before switching research (last batch may contain surplus time under 4h).",
+    "Body bonus inferred from historical 3000h per 1 percentage point and applied at endpoint only; prior unresolved discrepancy not retrospectively changing previous checkpoints. HP current preserved, no natural healing assumed. Growth 2.3→2.4 uses explicit rates and 40% fallback.",
+    "Hộ Tâm Đan acquired free from Dược đường by ordinary recipe precedent; difficulty 2000, 4h/batch, 200 Linh, 10 max yield, 28 stones/batch simulated instance. No restricted recipe acquisition.",
+    "After all studied martial skills mastered, redirect remaining 4h to absorption; no new martial purchase. This schedule allocation is simulation assumption.",
+    "Prices held at last recorded sect/Trình sale quotes; ordinary grade2 materials at 26 stones/batch (prior Hồi Mạch precedent), Tẩy Tủy 26 and research 28. No further external price changes simulated. Legacy assistant output/wages in pills and NPC personal growth remain unreconciled. No invented consequential external events across time skip.",
+    "Monthly snapshots stored in one atomic commit for explicit bulk three-year request; no per-month separate Git commits."
+  ]
+}
