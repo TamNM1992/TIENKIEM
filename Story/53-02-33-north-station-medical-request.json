@@ -1,0 +1,140 @@
+{
+  "date": {
+    "year": 53,
+    "month": 2,
+    "day": 33,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/53-02-16-marriage-arrangement.json"
+  },
+  "opening_state_sha": "0026bac7f37f2e61266942c05e6daba4b94c9efb",
+  "player_action": "tiếp tục tu luyện",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 17,
+        "phase": "morning"
+      },
+      "event": "Ma Long và Trình Linh Tố rời Trình gia sau khi nghị hôn, trở về Hoa Sơn theo tuyến đường cũ.",
+      "checkpoint": "Story/53-02-33-north-station-medical-request.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 19,
+        "phase": "morning"
+      },
+      "event": "Hai người trở về Hoa Sơn sau hai ngày đi đường. Ma Long khôi phục lịch tu luyện, luyện đan thường ngày; Trình Linh Tố tự lo thủ tục xin động phủ chung.",
+      "checkpoint": "Story/53-02-33-north-station-medical-request.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 25,
+        "phase": "morning"
+      },
+      "event": "Chấp Sự đường tiếp nhận hồ sơ xin động phủ chung do Trình Linh Tố trình; chưa cấp động phủ, chưa có phí hoặc nghĩa vụ mới.",
+      "checkpoint": "Story/53-02-33-north-station-medical-request.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 30,
+        "phase": "morning"
+      },
+      "event": "Tông môn thông báo một trạm gác phía bắc đã phát hiện một người mang tín vật của đội tuần tra mất tích năm trước, trong tình trạng bất tỉnh; chưa xác minh danh tính hoặc quan hệ với vụ mất tích.",
+      "checkpoint": "Story/53-02-33-north-station-medical-request.json"
+    },
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 33,
+        "phase": "morning"
+      },
+      "event": "Dược đường gửi ngọc giản của Mạc trưởng lão tới nơi ở Ma Long: một người mang tín vật của đội tuần tra cũ được giữ tại trạm gác phía bắc, chưa thể vận chuyển an toàn theo báo cáo. Dược đường tổ chức nhóm y tu; Mạc trưởng lão hỏi Ma Long có tự nguyện tham gia với tư cách luyện đan sư nhị giai hay không. Không phải mệnh lệnh, chưa xuất phát, Ma Long chưa trả lời.",
+      "checkpoint": "Story/53-02-33-north-station-medical-request.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "visit_segment",
+      "from": {
+        "year": 53,
+        "month": 2,
+        "day": 16,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 2,
+        "day": 17,
+        "phase": "morning"
+      },
+      "elapsed_days": 1,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; exclude routine on day 16; visit and wedding arrangements; pending monthly settlement",
+      "no_double_count": true
+    },
+    {
+      "type": "travel_segment",
+      "from": {
+        "year": 53,
+        "month": 2,
+        "day": 17,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 2,
+        "day": 19,
+        "phase": "morning"
+      },
+      "elapsed_days": 2,
+      "training_hours": {
+        "absorption": 0,
+        "martial_study": 0,
+        "body": 0,
+        "alchemy": 0
+      },
+      "status": "elapsed; exclude routine days 17–18; pending monthly settlement",
+      "no_double_count": true
+    },
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 53,
+        "month": 2,
+        "day": 19,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 53,
+        "month": 2,
+        "day": 33,
+        "phase": "morning"
+      },
+      "full_days": 14,
+      "status": "elapsed; pending monthly settlement; day 33 not allocated",
+      "no_double_count": true,
+      "baseline": "Story/53-01-35-settlement.json"
+    }
+  ],
+  "settlement_status": "February ongoing; no month-end crossed; all numerical stats and inventory unchanged until settlement",
+  "assumptions": [
+    "Depart morning 17/02 after remaining day at Trình gia; two-day route as previously established; resume schedule morning 19/02.",
+    "14 full routine days 19–32; day 33 not allocated. No confirmed extra expense.",
+    "New observable world event connected to existing northern-slope investigation; no verified identity or causation; no player commitment assumed."
+  ]
+}
