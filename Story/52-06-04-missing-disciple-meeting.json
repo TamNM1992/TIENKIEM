@@ -1,0 +1,41 @@
+{
+  "date": {
+    "year": 52,
+    "month": 6,
+    "day": 4,
+    "phase": "afternoon"
+  },
+  "previous": {
+    "path": "Story/52-06-04-missing-disciple-records.json"
+  },
+  "opening_state_sha": "d2625892f27080fbc23173160184aad09e0c9b11",
+  "events": [
+    {
+      "date": {
+        "year": 52,
+        "month": 6,
+        "day": 4,
+        "phase": "afternoon"
+      },
+      "event": "Ma Long accepts invitation and attends the meeting at Hoa Sơn ngoại viện. Unnamed middle-aged Tung Sơn representative reports alleged cases of missing disciples whose name, origin, age and scars subsequently match residents registered in a single county town; relatives reportedly encountered denials of prior identity. Claims unverified, county name not yet stated. Representative seeks information from acquaintances of missing disciples. Lệnh Hồ Xung privately recalls Chu Bình's disappearance over a decade ago and suggests possible inquiry, explicitly not confirming connection. Ma Long has not disclosed information or agreed to investigate.",
+      "checkpoint": "Story/52-06-04-missing-disciple-meeting.json",
+      "status": "awaiting player response"
+    }
+  ],
+  "player_action": "tôi chọn đến nghe",
+  "canon": "Chu Bình remains missing; no verified relation to Tung Sơn claims",
+  "schedule_exception": {
+    "date": {
+      "year": 52,
+      "month": 6,
+      "day": 4,
+      "phase": "afternoon"
+    },
+    "activity": "Attendance at missing-disciple records meeting",
+    "duration_hours": null,
+    "settled": false,
+    "no_double_count": true,
+    "reason": "Meeting ongoing; exact elapsed duration not established; resolve when scene ends."
+  },
+  "settlement_status": "month 6 ongoing; no numeric changes"
+}
