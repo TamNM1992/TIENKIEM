@@ -1,0 +1,99 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 8,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/53-12-35-settlement.json"
+  },
+  "opening_state_sha": "cb818a719e7ca35e9dcf3b0dfbcd521cd944ac34",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 1,
+        "phase": "morning"
+      },
+      "event": "New year; ages updated only for characters with verified birth years.",
+      "checkpoint": "Story/54-01-08-trinh-family-illness.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 2,
+        "phase": "end"
+      },
+      "event": "Under automatic mastery reallocation, Ngũ Hành Luân Chuyển Quyết and Ngũ Hành Hộ Thể reach 100% through routine study; remaining martial study time shifts to Bát Hoang Trấn Nhạc Kiếm. This progress is elapsed and pending numerical settlement; locked stats remain at end of year 53.",
+      "checkpoint": "Story/54-01-08-trinh-family-illness.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 8,
+        "phase": "evening"
+      },
+      "event": "Trình Linh Tố receives an urgent letter from Trình gia: her father fainted during a family meeting and has not yet recovered sufficiently to leave bed; cause and severity unverified. She intends to depart for Trình gia the next morning to examine him and asks whether Ma Long will accompany her. No commitment or expenditure by Ma Long assumed.",
+      "checkpoint": "Story/54-01-08-trinh-family-illness.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 54,
+        "month": 1,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 54,
+        "month": 1,
+        "day": 8,
+        "phase": "evening"
+      },
+      "full_days": 7,
+      "status": "elapsed; pending monthly settlement; day 8 partial not allocated",
+      "no_double_count": true,
+      "baseline": "Story/53-12-35-settlement.json",
+      "martial_milestone": {
+        "date": {
+          "year": 54,
+          "month": 1,
+          "day": 2,
+          "phase": "end"
+        },
+        "skills": [
+          "ngu_hanh_luan_chuyen_quyet",
+          "ngu_hanh_ho_the"
+        ],
+        "mastery": 100,
+        "remaining_daily_allocation": {
+          "bat_hoang_tran_nhac_kiem": 4
+        },
+        "application": "calculate from locked baseline in January settlement; do not double count"
+      }
+    }
+  ],
+  "age_updated": [
+    "ma_long",
+    "trinh_linh_to",
+    "trieu_minh",
+    "hua_thanh",
+    "nhac_linh_san",
+    "tan_phong",
+    "lam_uyen_nhi",
+    "lenh_ho_xung",
+    "trinh_linh_to_father"
+  ],
+  "settlement_status": "October–December verified; January pending; numerical cultivation stats locked to year 53 closing",
+  "assumptions": [
+    "Age updated only if birth_year available.",
+    "Confirmed daily routine continues; two arts require 1.975576923 hours each at year-end and reach mastery during day 2 with 4 hours split evenly across three arts. Remaining time shifts automatically to sword; numerical update deferred without double counting.",
+    "Illness report is a new NPC/world event, not a verified diagnosis or a player decision."
+  ]
+}
