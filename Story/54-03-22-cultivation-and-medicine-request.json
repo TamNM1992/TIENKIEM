@@ -1,0 +1,304 @@
+{
+  "date": {
+    "year": 54,
+    "month": 3,
+    "day": 22,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/54-03-08-settlement.json",
+    "commit": "e318f77542ada2deb94902bda378d4970c6a73bd"
+  },
+  "opening": {
+    "linh": 146286.9176,
+    "stones": 62747.583,
+    "body": 60158.27,
+    "skill": 21.45759375000016
+  },
+  "cultivation": {
+    "days": 13,
+    "absorption_hours": 182,
+    "absorbed": 18200,
+    "body_hours_effective_added": 182,
+    "body_cost": 520,
+    "alchemy_cost": 2920,
+    "breakthroughs": [
+      {
+        "date": {
+          "year": 54,
+          "month": 3,
+          "day": 21
+        },
+        "day": 21,
+        "from": "2.3",
+        "to": "2.3",
+        "p": 0.0675,
+        "probability": 0.0675,
+        "roll": 0.18592736319695513,
+        "cost": 80214.3776,
+        "success": false
+      }
+    ],
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 39756.99413051872
+      },
+      "linh": {
+        "current": 80832.54,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3886.174106553088,
+        "muscle_m_s": 61.68520879077362,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.19,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3975.620269989788,
+      "giap": 2271.6699498890516,
+      "the": {
+        "current": 28397.747426268306,
+        "max": 28397.747426268306
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3886.174106553088,
+        "per_second": 5.1815575384249835,
+        "interval_seconds": 0.1929921635694054,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.19
+      },
+      "tri": 6500
+    },
+    "body_hours": 60340.27,
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 100,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 100,
+      "loi_anh_bo": 100,
+      "bat_hoang_tran_nhac_kiem": 22.51384375000016
+    }
+  },
+  "alchemy": {
+    "seed": 540321,
+    "records": [
+      {
+        "day": 9,
+        "roll": 0.5208205725714928,
+        "p": 0.3125,
+        "fractional": null,
+        "yield_pills": 0,
+        "tay_roll": 0.6791097003449388,
+        "tay_yield": 3
+      },
+      {
+        "day": 10,
+        "roll": 0.5589639286765453,
+        "p": 0.3125,
+        "fractional": null,
+        "yield_pills": 0,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 11,
+        "roll": 0.18408208432030182,
+        "p": 0.3125,
+        "fractional": 0.9408428150455604,
+        "yield_pills": 1,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 12,
+        "roll": 0.03717046450908712,
+        "p": 0.3125,
+        "fractional": 0.04963510179631925,
+        "yield_pills": 2,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 13,
+        "roll": 0.03178830409179534,
+        "p": 0.3125,
+        "fractional": 0.587448486309358,
+        "yield_pills": 2,
+        "tay_roll": 0.3619415817530479,
+        "tay_yield": 3
+      },
+      {
+        "day": 14,
+        "roll": 0.14722281030231033,
+        "p": 0.3125,
+        "fractional": 0.7441195675078154,
+        "yield_pills": 2,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 15,
+        "roll": 0.048343950864666585,
+        "p": 0.3125,
+        "fractional": 0.5342234301587738,
+        "yield_pills": 2,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 16,
+        "roll": 0.44497336564288636,
+        "p": 0.3125,
+        "fractional": null,
+        "yield_pills": 0,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 17,
+        "roll": 0.7198573371838923,
+        "p": 0.3125,
+        "fractional": null,
+        "yield_pills": 0,
+        "tay_roll": 0.07529432534970193,
+        "tay_yield": 3
+      },
+      {
+        "day": 18,
+        "roll": 0.8385259286056383,
+        "p": 0.5625,
+        "fractional": null,
+        "yield_pills": 0,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 19,
+        "roll": 0.41896188919233834,
+        "p": 0.5625,
+        "fractional": 0.6439789514061399,
+        "yield_pills": 2,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 20,
+        "roll": 0.3837970021622087,
+        "p": 0.5625,
+        "fractional": 0.7870459764789209,
+        "yield_pills": 2,
+        "tay_roll": null,
+        "tay_yield": null
+      },
+      {
+        "day": 21,
+        "roll": 0.21037837498139234,
+        "p": 0.5625,
+        "fractional": 0.40065615275412525,
+        "yield_pills": 2,
+        "tay_roll": 0.266708190332017,
+        "tay_yield": 3
+      }
+    ],
+    "output": {
+      "bich_doc_dan": 15,
+      "tay_tuy_dan": 12
+    },
+    "carry": 0,
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 13,
+      "hoi_mach_dan": 19,
+      "tay_tuy_dan": 27,
+      "hoi_linh_dan": 7,
+      "bich_doc_dan": 22
+    }
+  },
+  "finance": {
+    "purchases": [
+      {
+        "day": 12,
+        "item": "tay_tuy_dan",
+        "batches": 30,
+        "unit_price": 26,
+        "total": 780
+      },
+      {
+        "day": 14,
+        "item": "bich_doc_dan",
+        "batches": 30,
+        "unit_price": 28,
+        "total": 840
+      }
+    ],
+    "closing": 61127.583
+  },
+  "inventory": {
+    "low_spirit_stone": 61127.583,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 96910,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 182,
+    "tu_nguyen_dan": 796,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 862,
+    "hoi_mach_dan": 784,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 5525,
+    "bat_hoang_tran_nhac_kiem_manual": 1,
+    "bich_doc_dan": 50,
+    "lam_clan_cracked_jade": 0
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 3,
+      "day": 22,
+      "phase": "morning"
+    },
+    "event": "After 13 complete training days and one failed breakthrough, Dược đường messenger delivers request from Mạc trưởng lão to visit regarding unusual wounds and medicinal efficacy. No acceptance yet.",
+    "checkpoint": "Story/54-03-22-cultivation-and-medicine-request.json"
+  },
+  "assumptions": [
+    "Day 8 partial remains unbooked, as previous checkpoint did not quantify it; 9–21 inclusive only.",
+    "Use established monthly effective body hours 14/day (12 from Thiết Cốt Công and 2 from martial practice); previous 60000h bonus discrepancy remains flagged, no retrospective stat changes.",
+    "No passive HP recovery rule confirmed for this character; retain HP, no pills consumed.",
+    "Alchemy threshold above 20% treated as Tiểu Thành, prior aggregate success/failure discrepancy not repaired.",
+    "New supplier quotes +2 stones/batch simulated under delegated authority; existing contract price unchanged pending counterparty assent. No month-end receipts yet.",
+    "Narrative event independently generated; no player acceptance assumed."
+  ]
+}
