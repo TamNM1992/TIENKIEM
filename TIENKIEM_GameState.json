@@ -8865,8 +8865,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
-      "current_activity": "Routine cultivation interrupted by sect-wide mobilization notice; awaiting player decision",
+      "location": "Chính Khí Phong, Hoa Sơn",
+      "current_activity": "Attended sect assembly at Chính Khí Phong; awaiting response to proposed medical relief escort assignment",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -87243,6 +87243,16 @@
       },
       "event": "Hoa Sơn sounds the sect-wide assembly bell. An official posted notice orders all available Trúc Cơ disciples to present themselves at Chính Khí Phong for allocation of defense and evacuation duties after a group of civilians fleeing thi nhân reached the outer route. The notice does not establish a specific assignment or battle for Ma Long. Linh Tố hears the bell at the shared cave and prepares her medical bag, intending to report to Dược đường. Ma Long has not chosen a response.",
       "checkpoint": "Story/54-02-17-outer-defense-mobilization.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "afternoon"
+      },
+      "event": "Ma Long obeys the summons and gathers at Chính Khí Phong. Linh Tố reports to Dược đường. Nhạc Bất Quần announces aid to Vĩnh An, defense and civilian evacuation, prohibiting unauthorized entry into lost-contact areas. Mạc trưởng lão proposes Ma Long escort the medical relief team, including Linh Tố, to a refugee reception station on the Hoa Sơn–Vĩnh An road; asks for Ma Long's response. No acceptance or combat yet.",
+      "checkpoint": "Story/54-02-17-defense-assembly.json"
     }
   ],
   "reconstruction": {
@@ -88660,10 +88670,10 @@
         "day": 17,
         "phase": "afternoon"
       },
-      "status": "Assembly notice issued; Ma Long not assigned and has not responded",
+      "status": "Ma Long attended assembly; Mạc trưởng lão proposed medical relief escort; awaiting player response",
       "location": "Hoa Sơn",
       "reported": "Civilians fleeing thi nhân reached outer route; all available Trúc Cơ called to Chính Khí Phong for defense/evacuation allocation",
-      "checkpoint": "Story/54-02-17-outer-defense-mobilization.json"
+      "checkpoint": "Story/54-02-17-defense-assembly.json"
     }
   ],
   "age_tracking": {
