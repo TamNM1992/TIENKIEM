@@ -1,0 +1,307 @@
+{
+  "date": {
+    "year": 54,
+    "month": 4,
+    "day": 1,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/54-03-22-cultivation-and-medicine-request.json",
+    "commit": "933bb741548b23059151380549aa98d316ea4e40"
+  },
+  "opening": {
+    "linh": 80832.54,
+    "stones": 61127.583,
+    "body": 60340.27
+  },
+  "cultivation": {
+    "days": 14,
+    "absorbed": 19600,
+    "body_cost": 560,
+    "alchemy_cost": 3040,
+    "body_hours": 60536.27,
+    "skills": {
+      "thap_tam_kiem": 100,
+      "thiet_cot_cong": 100,
+      "dan_khi_quyet": null,
+      "ngu_hanh_luan_chuyen_quyet": 100,
+      "huyen_bang_kiem_khi": 100,
+      "ngu_hanh_ho_the": 100,
+      "loi_anh_bo": 100,
+      "bat_hoang_tran_nhac_kiem": 23.65134375000016
+    },
+    "stats": {
+      "hp": {
+        "current": 25369.33,
+        "max": 39756.99413051872
+      },
+      "linh": {
+        "current": 96832.54,
+        "max": 160428.75519999999
+      },
+      "suc": 3940.86518784,
+      "phat": 954.3529739032,
+      "cong_percent": 133.6264268032,
+      "thu": 1175.211638784,
+      "khong": 1469.5699415039999,
+      "an": 1469.5699415039999,
+      "toc": {
+        "points": 3886.174106553088,
+        "muscle_m_s": 61.68520879077362,
+        "base_points": 3265.6925265152004,
+        "body_multiplier": 1.19,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 2465.085063168,
+      "vat": 3975.620269989788,
+      "giap": 2271.6699498890516,
+      "the": {
+        "current": 28397.747426268306,
+        "max": 28397.747426268306
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 3265.6925265152004,
+        "points": 3886.174106553088,
+        "per_second": 5.1815575384249835,
+        "interval_seconds": 0.1929921635694054,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.19
+      },
+      "tri": 6500
+    },
+    "breakthroughs": []
+  },
+  "alchemy": {
+    "seed": 540335,
+    "records": [
+      {
+        "day": 22,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.5703730855214005,
+        "fractional_roll": null,
+        "yield_pills": 0,
+        "mastery_before": 20.54
+      },
+      {
+        "day": 23,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.7039985596275059,
+        "fractional_roll": null,
+        "yield_pills": 0,
+        "mastery_before": 20.669999999999998
+      },
+      {
+        "day": 24,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.2010486812290878,
+        "fractional_roll": 0.05583621079610679,
+        "yield_pills": 3,
+        "mastery_before": 20.8
+      },
+      {
+        "day": 25,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.7213174921135792,
+        "fractional_roll": null,
+        "yield_pills": 0,
+        "mastery_before": 20.93
+      },
+      {
+        "day": 26,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.44267368649669747,
+        "fractional_roll": 0.3772271675912765,
+        "yield_pills": 2,
+        "mastery_before": 21.06
+      },
+      {
+        "day": 27,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.1356816424214261,
+        "fractional_roll": 0.31261482534518736,
+        "yield_pills": 2,
+        "mastery_before": 21.189999999999998
+      },
+      {
+        "day": 28,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.1303556394458244,
+        "fractional_roll": 0.32605436733068427,
+        "yield_pills": 2,
+        "mastery_before": 21.32
+      },
+      {
+        "day": 29,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.7486438647854189,
+        "fractional_roll": null,
+        "yield_pills": 0,
+        "mastery_before": 21.45
+      },
+      {
+        "day": 30,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.43006037126646735,
+        "fractional_roll": 0.1507574215562989,
+        "yield_pills": 3,
+        "mastery_before": 21.58
+      },
+      {
+        "day": 31,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.08234198573753115,
+        "fractional_roll": 0.5388442057836477,
+        "yield_pills": 2,
+        "mastery_before": 21.71
+      },
+      {
+        "day": 32,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.31209532849336663,
+        "fractional_roll": 0.39461788483258,
+        "yield_pills": 2,
+        "mastery_before": 21.84
+      },
+      {
+        "day": 33,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.3998132206044962,
+        "fractional_roll": 0.14411799982234008,
+        "yield_pills": 3,
+        "mastery_before": 21.97
+      },
+      {
+        "day": 34,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.9635119954545693,
+        "fractional_roll": null,
+        "yield_pills": 0,
+        "mastery_before": 22.099999999999998
+      },
+      {
+        "day": 35,
+        "recipe": "bich_doc_dan",
+        "p": 0.5625,
+        "roll": 0.3892010928852919,
+        "fractional_roll": 0.9602430125179853,
+        "yield_pills": 2,
+        "mastery_before": 22.23
+      },
+      {
+        "day": 25,
+        "recipe": "tay_tuy_dan",
+        "p": 0.99,
+        "roll": 0.22237928332381218,
+        "yield_pills": 3
+      },
+      {
+        "day": 29,
+        "recipe": "tay_tuy_dan",
+        "p": 0.99,
+        "roll": 0.27559085834726793,
+        "yield_pills": 3
+      },
+      {
+        "day": 33,
+        "recipe": "tay_tuy_dan",
+        "p": 0.99,
+        "roll": 0.7004632372434849,
+        "yield_pills": 3
+      }
+    ],
+    "output": {
+      "bich_doc_dan": 21,
+      "tay_tuy_dan": 9
+    },
+    "delivery": {
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 15,
+      "hoi_mach_dan": 15,
+      "tay_tuy_dan": 15
+    },
+    "carry": 4,
+    "stock": {
+      "sinh_huyet_dan": 157,
+      "ho_mach_dan": 37,
+      "thanh_doc_dan": 10,
+      "tu_nguyen_dan": 15,
+      "ngoc_huyet_dan": 13,
+      "hoi_mach_dan": 19,
+      "tay_tuy_dan": 24,
+      "hoi_linh_dan": 7,
+      "bich_doc_dan": 8
+    }
+  },
+  "finance": {
+    "receipt": 2941.125,
+    "wage": 3,
+    "rent": 20,
+    "assistant_wages": 4,
+    "closing": 64047.708
+  },
+  "inventory": {
+    "low_spirit_stone": 64047.708,
+    "cuong_cot_tan": 0,
+    "cash_wen": null,
+    "disciple_uniform": 1,
+    "disciple_token": 1,
+    "cash_wen_confirmed_increment": 97510,
+    "tu_khi_dan": 0,
+    "alchemy_token": 1,
+    "bo_huyet_dan": 0,
+    "tu_linh_dan": 0,
+    "duong_mach_dan": 0,
+    "truc_co_dan": 0,
+    "giai_doc_dan": 0,
+    "sinh_huyet_dan": 12,
+    "ho_mach_dan": 0,
+    "thanh_doc_dan": 0,
+    "tay_tuy_dan": 176,
+    "tu_nguyen_dan": 781,
+    "grade2_alchemy_access_token": 1,
+    "ngoc_huyet_dan": 847,
+    "hoi_mach_dan": 769,
+    "lenh_ho_xung_sealed_letter": 0,
+    "grade2_alchemy_certificate": 1,
+    "huyen_kim_trong_kiem": 1,
+    "huyen_kim_trong_kiem_scabbard": 1,
+    "tu_linh_chien_giap": 1,
+    "hoi_linh_dan": 5525,
+    "bat_hoang_tran_nhac_kiem_manual": 1,
+    "bich_doc_dan": 71,
+    "lam_clan_cracked_jade": 0
+  },
+  "event": {
+    "date": {
+      "year": 54,
+      "month": 4,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "Ma Long declined Mạc trưởng lão's request and continued routine cultivation. March settlement closed. On 54-04-01, Hoa Sơn issues a notice requesting all available Trúc Cơ disciples register for an emergency defense rotation; a messenger delivers the notice to Ma Long's cave, awaiting response.",
+    "checkpoint": "Story/54-04-01-defense-notice.json"
+  },
+  "assumptions": [
+    "14 full days; brief refusal treated as negligible.",
+    "Python seeded rolls; no additional consumables; prior unresolved body bonus and passive HP recovery retained without retroactive changes.",
+    "Existing contract price used pending acceptance of increase; legacy pill wages and NPC production not reconciled.",
+    "New narrative event simulated independently; no acceptance assumed."
+  ]
+}
