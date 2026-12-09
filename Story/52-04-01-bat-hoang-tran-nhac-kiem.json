@@ -1,0 +1,41 @@
+{
+  "date": {
+    "year": 52,
+    "month": 4,
+    "day": 1,
+    "phase": "morning"
+  },
+  "event": {
+    "date": {
+      "year": 52,
+      "month": 4,
+      "day": 1,
+      "phase": "morning"
+    },
+    "event": "Ma Long visits Tàng Kinh Các and purchases Bát Hoang Trấn Nhạc Kiếm for 18000 low-grade spirit stones. Manual delivered; mastery 0%; no change to daily training allocation.",
+    "skill": {
+      "name": "Bát Hoang Trấn Nhạc Kiếm",
+      "grade": 3,
+      "quality": "hạ",
+      "type": "melee_heavy_sword",
+      "forms": 8,
+      "difficulty": 3200,
+      "attribute": "neutral",
+      "ki_percent": 225,
+      "min_linh": 350,
+      "base_stamina_per_strike": 20,
+      "description": "Heavy sword technique emphasizing momentum and breaking defenses; eight independently usable forms.",
+      "mastery_percent": 0,
+      "provenance": "New instance initialized under Rules/05_Promt_vo_ki(4).txt, numerical attributes locked; no extra penetration multiplier or cross-realm penalty invented."
+    },
+    "finance": {
+      "opening": 42731.833,
+      "expense": 18000,
+      "closing": 24731.833
+    }
+  },
+  "previous": {
+    "path": "Story/52-03-35-settlement.json",
+    "sha": "2f699bf81b65174c2a1c131133e17c0bd278ba4e"
+  }
+}
