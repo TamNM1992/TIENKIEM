@@ -1,0 +1,38 @@
+{
+  "date": {
+    "year": 53,
+    "month": 2,
+    "day": 16,
+    "phase": "morning"
+  },
+  "previous": {
+    "path": "Story/53-02-16-trinh-family-marriage-audience.json"
+  },
+  "opening_state_sha": "7247df523bdd7fd71d18b49c04fcc619f936bc35",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 2,
+        "day": 16,
+        "phase": "morning"
+      },
+      "event": "Ma Long và Trình Linh Tố thống nhất hôn lễ tại Trình gia sau ba tháng (16/05 năm 53), sau cưới sống cùng nhau tại động phủ riêng xin Hoa Sơn cấp. Giữ nguyên lịch tu luyện trước và sau cưới. Trình gia đồng ý chuẩn bị hôn lễ; không có sính lễ đặc biệt. Chưa rời Trình gia, chưa có phê duyệt động phủ, chưa phát sinh chi phí.",
+      "checkpoint": "Story/53-02-16-marriage-arrangement.json"
+    }
+  ],
+  "player_actions": [
+    "tôi chọn sau kết hôn sẽ ở lại hoa sơn tu luyện",
+    "chốt sau cưới sẽ sống cùng nhau tại động phủ riêng mà tông môn cấp. ngày cưới ấn định 3 tháng sau. sau cưới mọi lịch tu luyện vẫn bình thường"
+  ],
+  "wedding_date": {
+    "year": 53,
+    "month": 5,
+    "day": 16
+  },
+  "residence_status": "pending sect approval",
+  "settlement_status": "No numerical changes; February ongoing; remain at morning audience checkpoint",
+  "assumptions": [
+    "Ba tháng tính theo cùng ngày 16, tháng 5 năm 53. Không ghi nhận cảnh trở về Hoa Sơn, nửa tháng tu luyện, hay sự kiện ba thôn mất tích chưa được đối chiếu."
+  ]
+}
