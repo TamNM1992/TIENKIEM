@@ -1,0 +1,97 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 11,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-01-08-trinh-family-illness.json"
+  },
+  "opening_state_sha": "75585d8c5ca688835b26c0fd75e16c001381430c",
+  "player_action": "nàng cứ về trước xem tình hình rồi báo ta",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 8,
+        "phase": "evening"
+      },
+      "event": "Ma Long tells Trình Linh Tố: “Nàng cứ về trước xem tình hình rồi báo ta.” She agrees to examine her father and send news by jade slip; Ma Long does not undertake travel.",
+      "checkpoint": "Story/54-01-11-trinh-family-illness-report.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 9,
+        "phase": "morning"
+      },
+      "event": "Trình Linh Tố leaves Hoa Sơn alone for Trình gia.",
+      "checkpoint": "Story/54-01-11-trinh-family-illness-report.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 11,
+        "phase": "morning"
+      },
+      "event": "Trình Linh Tố reaches Trình gia after two days of travel on the established route.",
+      "checkpoint": "Story/54-01-11-trinh-family-illness-report.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 11,
+        "phase": "evening"
+      },
+      "event": "Trình Linh Tố sends a jade message: father is conscious, can speak, but remains weak and cannot stand for long; cause of collapse remains undetermined. She will stay several days to observe him. Father asks whether Ma Long can visit when convenient. No player commitment or new expense.",
+      "checkpoint": "Story/54-01-11-trinh-family-illness-report.json"
+    }
+  ],
+  "pending_schedule_segments": [
+    {
+      "type": "routine_training",
+      "from": {
+        "year": 54,
+        "month": 1,
+        "day": 1,
+        "phase": "morning"
+      },
+      "to": {
+        "year": 54,
+        "month": 1,
+        "day": 11,
+        "phase": "evening"
+      },
+      "full_days": 10,
+      "status": "elapsed; pending monthly settlement; day 11 partial not allocated",
+      "no_double_count": true,
+      "baseline": "Story/53-12-35-settlement.json",
+      "martial_milestone": {
+        "date": {
+          "year": 54,
+          "month": 1,
+          "day": 2,
+          "phase": "end"
+        },
+        "skills": [
+          "ngu_hanh_luan_chuyen_quyet",
+          "ngu_hanh_ho_the"
+        ],
+        "mastery": 100,
+        "remaining_daily_allocation": {
+          "bat_hoang_tran_nhac_kiem": 4
+        },
+        "application": "calculate from locked baseline in January settlement; do not double count"
+      }
+    }
+  ],
+  "settlement_status": "January pending; no numerical changes applied",
+  "assumptions": [
+    "Two-day travel follows established route. Ma Long's standing routine continues, not interrupted by Linh Tố's journey. New NPC report is not a definitive diagnosis."
+  ]
+}
