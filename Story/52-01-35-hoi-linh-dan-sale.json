@@ -1,0 +1,33 @@
+{
+  "date": {
+    "year": 52,
+    "month": 1,
+    "day": 35,
+    "phase": "end"
+  },
+  "event": {
+    "date": "52-01-35",
+    "event": "Ma Long authorizes sale of 100 Hồi Linh Đan to visiting external sect delegation. Tô Tiểu Nguyệt completes direct sale at negotiated local price of 45 low-grade spirit stones per pill; payment received in full.",
+    "transaction": {
+      "item": "hoi_linh_dan",
+      "quantity": 100,
+      "unit_price": 45,
+      "total": 4500,
+      "currency": "low_spirit_stone",
+      "status": "paid_and_delivered",
+      "price_provenance": "NPC simulated local bulk transaction, benchmarked against existing comparable grade-2 lower-grade pill producer prices; not a universal price rule.",
+      "opening": {
+        "pills": 914,
+        "stones": 36526.333
+      },
+      "closing": {
+        "pills": 814,
+        "stones": 41026.333
+      }
+    }
+  },
+  "previous": {
+    "path": "Story/52-01-35-settlement.json",
+    "sha": "3b33eed75a36f62803134acd124bbc69f7279105"
+  }
+}
