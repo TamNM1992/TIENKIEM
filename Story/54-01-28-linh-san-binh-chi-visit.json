@@ -1,0 +1,32 @@
+{
+  "date": {
+    "year": 54,
+    "month": 1,
+    "day": 28,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/54-01-28-enforcement-answer.json"
+  },
+  "opening_state_sha": "80a68945ab7f978505448eca0e771848b2d9fbb6",
+  "player_action": "tôi đến gặp vợ chồng nhạc linh san và lâm bình chi",
+  "events": [
+    {
+      "date": {
+        "year": 54,
+        "month": 1,
+        "day": 28,
+        "phase": "evening"
+      },
+      "event": "After leaving Chấp Pháp đường, Ma Long visits Nhạc Linh San and her husband Lâm Bình Chi in Hoa Sơn inner sect. Bình Chi is practicing sword outside, greets Ma Long respectfully; Nhạc Linh San welcomes him, pours tea and asks why Linh Tố did not come with him. No player answer or expenditure assumed.",
+      "checkpoint": "Story/54-01-28-linh-san-binh-chi-visit.json"
+    }
+  ],
+  "canon_reconciliation": {
+    "marriage_date": "50-12-18",
+    "venue": "Chính Khí Đường",
+    "source": "Recovered prior conversation and present player's explicit confirmation",
+    "note": "Older records referring to Lệnh Hồ Xung as spouse predate later marriage; no new assumptions about prior dissolution. Current location scene in inner sect; permanent residence not assigned. Lâm Bình Chi current age, birth year and realm unverified."
+  },
+  "settlement_status": "January ongoing; visit duration pending; no numerical changes applied"
+}
