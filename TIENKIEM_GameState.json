@@ -87310,6 +87310,16 @@
       },
       "event": "Player requested rule-based reinitialization of the three thi nhân. Previous combat outcome and its subsequent report are invalidated because the enemy stats were incorrectly generated. Return to pre-charge alarm with the already issued attack order pending resolution; no new time or outcome determined.",
       "checkpoint": "Story/54-02-17-relief-station-combat-reinitialization.json"
+    },
+    {
+      "date": {
+        "year": 54,
+        "month": 2,
+        "day": 17,
+        "phase": "late afternoon"
+      },
+      "event": "Player corrected initialization order: ordinary human progression first, thi hóa multipliers applied once at the end. Recomputed representative group from unchanged base values with ordinary Phàm thể growth 10%; no combat replay or time advance.",
+      "checkpoint": "Story/54-02-17-relief-station-combat-reinitialization.json"
     }
   ],
   "reconstruction": {
@@ -88085,7 +88095,7 @@
     },
     "thi_nhan": {
       "source": "Rules/ThiNhan.json",
-      "status": "recovered",
+      "status": "confirmed_by_player",
       "multipliers": {
         "hp": 100,
         "vat": 100,
@@ -88104,9 +88114,15 @@
         "an": 0.1,
         "toc": 1
       },
-      "realm_growth": "maximum applicable band",
+      "realm_growth": "Before transformation, initialize a complete normal human/cultivator at base realm, then advance each stat by its own applicable growth rules and physique through all attained realms. No maximum growth by virtue of future thi hóa. Apply species multipliers once to final pre-transformation stats.",
       "normal_linh": 0,
-      "normal_tri": 0
+      "normal_tri": 0,
+      "initialization_order": [
+        "Initialize human base stats and physique under normal NPC rules",
+        "Advance normally through each realm up to pre-transformation realm, including documented body training if any",
+        "Apply thi hóa multipliers once to completed human stats",
+        "Lock resulting enemy stats before combat"
+      ]
     }
   },
   "pending_events": [
@@ -88777,16 +88793,16 @@
         "origin": "former human cultivators",
         "realm": "1.5",
         "representative_stats": {
-          "hp": 136857.59999999998,
-          "vat": 13685.759999999997,
-          "giap": 444.78719999999987,
-          "the": 87091.19999999998,
-          "chuan": 18.662399999999998,
-          "thu": 404.352,
-          "khong": 9.3312,
-          "an": 9.3312,
-          "toc_m_s": 11.38663636512795,
-          "lien_per_second": 8.881576364799802,
+          "hp": 88578.05000000002,
+          "vat": 8857.805000000004,
+          "giap": 287.87866250000013,
+          "the": 56367.85000000002,
+          "chuan": 12.078825000000005,
+          "thu": 285.49950000000007,
+          "khong": 6.5884500000000035,
+          "an": 6.5884500000000035,
+          "toc_m_s": 10.79566232714746,
+          "lien_per_second": 8.420616615175017,
           "linh": 0,
           "suc": 0,
           "phat": 0,
@@ -88802,19 +88818,30 @@
           "chuan": 75,
           "thu": 30,
           "khong": 45,
-          "an": 45
+          "an": 45,
+          "linh": 375,
+          "suc": 97.5,
+          "phat": 25,
+          "cong_percent": 52.5,
+          "tri": 100
         },
         "human_at_realm": {
-          "hp": 1368.5759999999998,
-          "vat": 136.85759999999996,
-          "giap": 68.42879999999998,
-          "the": 870.9119999999998,
-          "chuan": 186.62399999999997,
-          "thu": 62.208,
-          "khong": 93.312,
-          "an": 93.312,
-          "toc_m_s": 11.38663636512795,
-          "lien_per_second": 0.8881576364799801
+          "hp": 885.7805000000002,
+          "vat": 88.57805000000003,
+          "giap": 44.28902500000002,
+          "the": 563.6785000000002,
+          "chuan": 120.78825000000005,
+          "tri": 100,
+          "linh": 549.0375000000003,
+          "suc": 142.74975000000006,
+          "phat": 36.60250000000002,
+          "cong_percent": 54.631710525,
+          "thu": 43.92300000000001,
+          "khong": 65.88450000000003,
+          "an": 65.88450000000003,
+          "toc_m_s": 10.79566232714746,
+          "lien_per_second": 0.8420616615175018,
+          "van_percent": 100
         },
         "species_multipliers": {
           "hp": 100,
@@ -88828,11 +88855,121 @@
           "toc_m_s": 1,
           "lien_per_second": 10
         },
-        "realm_growth": 0.2,
+        "realm_growth": 0.1,
         "base_toc_B": 13,
         "base_lien": 0.6,
-        "points": 202.17791999999997,
-        "provenance": "Preserve previously assigned realm, infer former cultivators as simulation decision; midpoint of explicit base ranges for representative group, maximum LK growth, no unrecorded body training. Apply 0.0 physical base growth five times, 1.1 spiritual base growth four times."
+        "points": 153.18391000000005,
+        "provenance": "Player-corrected order: representative ordinary human cultivator, Phàm thể lower end 10% in LK per Rules/03, existing midpoint bases and B/F0 retained; 0.0 physical stats grow five steps, 1.1 spiritual stats four; Công grows 1% per step per Rules/04; Linh max uses general 10% growth under Rules/04 for this representative (post-transform Linh zero). No undocumented body training. Species transformation applied once after progression.",
+        "previous_invalid_growth": 0.2,
+        "human_progression": [
+          {
+            "realm": "1.1",
+            "stats": {
+              "hp": 605,
+              "vat": 60.50000000000001,
+              "giap": 30.250000000000004,
+              "the": 385.00000000000006,
+              "chuan": 82.5,
+              "tri": 100,
+              "linh": 375,
+              "suc": 97.5,
+              "phat": 25,
+              "cong_percent": 52.5,
+              "thu": 30,
+              "khong": 45,
+              "an": 45,
+              "toc_m_s": 8.386600407163973,
+              "lien_per_second": 0.6541548317587899
+            },
+            "speed_combo_points": 23.1
+          },
+          {
+            "realm": "1.2",
+            "stats": {
+              "hp": 665.5,
+              "vat": 66.55000000000001,
+              "giap": 33.275000000000006,
+              "the": 423.5000000000001,
+              "chuan": 90.75000000000001,
+              "tri": 100,
+              "linh": 412.50000000000006,
+              "suc": 107.25000000000001,
+              "phat": 27.500000000000004,
+              "cong_percent": 53.025,
+              "thu": 33,
+              "khong": 49.50000000000001,
+              "an": 49.50000000000001,
+              "toc_m_s": 9.038158637984811,
+              "lien_per_second": 0.7049763737628152
+            },
+            "speed_combo_points": 49.61000000000001
+          },
+          {
+            "realm": "1.3",
+            "stats": {
+              "hp": 732.0500000000001,
+              "vat": 73.20500000000001,
+              "giap": 36.602500000000006,
+              "the": 465.85000000000014,
+              "chuan": 99.82500000000002,
+              "tri": 100,
+              "linh": 453.7500000000001,
+              "suc": 117.97500000000002,
+              "phat": 30.250000000000007,
+              "cong_percent": 53.55525,
+              "thu": 36.300000000000004,
+              "khong": 54.45000000000001,
+              "an": 54.45000000000001,
+              "toc_m_s": 9.653547301092756,
+              "lien_per_second": 0.7529766894852349
+            },
+            "speed_combo_points": 79.87100000000002
+          },
+          {
+            "realm": "1.4",
+            "stats": {
+              "hp": 805.2550000000001,
+              "vat": 80.52550000000002,
+              "giap": 40.26275000000001,
+              "the": 512.4350000000002,
+              "chuan": 109.80750000000003,
+              "tri": 100,
+              "linh": 499.12500000000017,
+              "suc": 129.77250000000004,
+              "phat": 33.27500000000001,
+              "cong_percent": 54.0908025,
+              "thu": 39.93000000000001,
+              "khong": 59.89500000000002,
+              "an": 59.89500000000002,
+              "toc_m_s": 10.237978841175376,
+              "lien_per_second": 0.7985623496116793
+            },
+            "speed_combo_points": 114.25810000000004
+          },
+          {
+            "realm": "1.5",
+            "stats": {
+              "hp": 885.7805000000002,
+              "vat": 88.57805000000003,
+              "giap": 44.28902500000002,
+              "the": 563.6785000000002,
+              "chuan": 120.78825000000005,
+              "tri": 100,
+              "linh": 549.0375000000003,
+              "suc": 142.74975000000006,
+              "phat": 36.60250000000002,
+              "cong_percent": 54.631710525,
+              "thu": 43.92300000000001,
+              "khong": 65.88450000000003,
+              "an": 65.88450000000003,
+              "toc_m_s": 10.79566232714746,
+              "lien_per_second": 0.8420616615175018
+            },
+            "speed_combo_points": 153.18391000000005
+          }
+        ],
+        "physique": "Phàm thể",
+        "root_class": "ordinary representative; exact elements not generated or disclosed"
       }
     }
   ],
