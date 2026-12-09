@@ -1,0 +1,29 @@
+{
+  "date": {
+    "year": 53,
+    "month": 7,
+    "day": 12,
+    "phase": "evening"
+  },
+  "previous": {
+    "path": "Story/53-07-12-cave-gate-alarm.json"
+  },
+  "opening_state_sha": "84babebd46110a17b32fdc48bb4dc481aa776b88",
+  "player_action": "tôi ra ngoài hỏi tình hình",
+  "events": [
+    {
+      "date": {
+        "year": 53,
+        "month": 7,
+        "day": 12,
+        "phase": "evening"
+      },
+      "event": "Ma Long bước ra ngoài động phủ và hỏi tình hình. Một người mặc phục sức Chấp Pháp đường đưa lệnh bài ra, tự nhận đang áp giải đệ tử ngoại môn bị tình nghi tự ý rời khu lưu giữ, yêu cầu giao người; đồng bọn cảnh giới. Người bị thương phủ nhận cáo buộc, nói mình bị nhốt dưới một căn phòng đá ba ngày và cầu Ma Long gọi trưởng lão tới xác minh; hắn để lộ vết hằn đen vòng quanh cổ tay. Trình Linh Tố đứng tại cửa động phủ quan sát. Lời khai, lệnh bài, thương tích và thẩm quyền chưa được xác minh; chưa giao chiến, chưa bắt giữ hay chuyển giao người, chưa có quyết định khác của Ma Long.",
+      "checkpoint": "Story/53-07-12-cave-gate-inquiry.json"
+    }
+  ],
+  "settlement_status": "July ongoing; conversation duration not yet allocated; no combat or numerical change",
+  "assumptions": [
+    "Three unnamed persons remain provisional identities; statements are claims, not authenticated facts."
+  ]
+}
