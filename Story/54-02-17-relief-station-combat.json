@@ -56,48 +56,60 @@
         "target": 1,
         "hit": true,
         "weapon_linh_before": 1431.5294608548,
-        "linh_spent": 456.19105390100225,
-        "weapon_linh_after": 975.3384069537976,
-        "physical_damage": 4059.548841418359,
-        "spirit_damage": 940.4511585816408,
-        "total_damage": 5000,
-        "killed": true
+        "linh_spent": 350,
+        "weapon_linh_after": 1081.5294608548,
+        "physical_damage": 7159.863669893481,
+        "spirit_damage": 296.69249381119994,
+        "total_damage": 7456.55616370468,
+        "killed": true,
+        "hp_lost": 5000
       },
       {
         "target": 2,
         "hit": true,
-        "weapon_linh_before": 1159.5210521962724,
-        "linh_spent": 456.19105390100225,
-        "weapon_linh_after": 703.3299982952701,
-        "physical_damage": 4059.548841418359,
-        "spirit_damage": 940.4511585816408,
-        "total_damage": 5000,
-        "killed": true
+        "weapon_linh_before": 1265.7121060972747,
+        "linh_spent": 350,
+        "weapon_linh_after": 915.7121060972747,
+        "physical_damage": 7159.863669893481,
+        "spirit_damage": 296.69249381119994,
+        "total_damage": 7456.55616370468,
+        "killed": true,
+        "hp_lost": 5000
       },
       {
         "target": 3,
         "hit": true,
-        "weapon_linh_before": 887.5126435377449,
-        "linh_spent": 456.19105390100225,
-        "weapon_linh_after": 431.32158963674266,
-        "physical_damage": 4059.548841418359,
-        "spirit_damage": 940.4511585816408,
-        "total_damage": 5000,
-        "killed": true
+        "weapon_linh_before": 1099.8947513397495,
+        "linh_spent": 350,
+        "weapon_linh_after": 749.8947513397495,
+        "physical_damage": 7159.863669893481,
+        "spirit_damage": 296.69249381119994,
+        "total_damage": 7456.55616370468,
+        "killed": true,
+        "hp_lost": 5000
       }
     ],
     "elapsed_seconds": 1.8859843271388108,
     "distance_m": 96.52781318616043,
     "linh_transferred": 1799.8947513397497,
-    "linh_consumed": 1368.5731617030067,
-    "weapon_linh_remaining": 431.32158963674266,
+    "linh_consumed": 1050,
+    "weapon_linh_remaining": 749.8947513397495,
     "the_spent": 108.26390659308021,
-    "hp_lost": 0
+    "hp_lost": 0,
+    "correction": {
+      "reason": "Player confirmed Kĩ applies to Vật for võ kỹ and to emitted Linh for pháp kỹ",
+      "previous_linh_consumed": 1368.5731617030067,
+      "previous_weapon_linh_remaining": 431.32158963674266,
+      "weapon_linh_delta": 318.57316170300686,
+      "minimum_linh_per_strike": 350,
+      "physical_damage_before_armor": 7609.863669893481,
+      "spirit_damage_before_defense": 536.6924938111999
+    }
   },
   "pending_player_decision": "Respond to report of surviving group and sounds of combat in forest",
   "settlement_status": "February pending; use locked Jan baseline for combat, combat deltas must be retained when settling; no routine training credited twice",
   "assumptions": [
-    "Equipment stat bonus efficiency applied as in prior provisional weapon test; independent Súc remains 4800. Kĩ multiplier applied to Linh damage, physical component uses Vật plus adjusted weapon bonus; no additional physical multiplier assumed. This is encounter-specific calculation, not a new rule.",
+    "Equipment bonus efficiency remains as prior provisional test; Súc remains independent. Kĩ applied to Vật only for this võ kỹ; Linh component uses Công and Vận without Kĩ. Existing min_linh=350 treated as minimum consumed per successful use, even if physical damage alone suffices. No new universal mixed-skill consumption rule.",
     "The group stats and distances are encounter simulation. Mastery remains Sơ Nhập even including 16 elapsed days of practice. Combat-ready flag previously false; numerical base locked, provisional equipment interpretation retained. No hidden NPC stats disclosed in narrative."
   ]
 }
