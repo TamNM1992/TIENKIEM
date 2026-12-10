@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 57061.063308897465,
+          "current": 57061.444581112184,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 189320.74113968137,
+          "current": 188022.821095173,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "At east river crossing, spirit sense scan completed",
+      "current_activity": "River creature alerted and wounded; first spell hit resolved",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-spirit-scan.json",
+        "path": "Story/57-06-02-river-creature-opening-attack.json",
         "date": {
           "year": 57,
           "month": 6,
