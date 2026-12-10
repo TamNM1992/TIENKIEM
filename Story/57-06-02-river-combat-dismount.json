@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
+  "previous": "Story/57-06-02-river-creature-opening-attack.json",
+  "type": "river_combat_dismount",
+  "elapsed_seconds": 0.5,
+  "player_action": "Dismount and ready Huyền Kim Trọng Kiếm for combat; no strike, shield or Linh transfer ordered.",
+  "assumptions": [
+    "0.5 s dismount/readiness; ordinary controlled dismount rather than combat jump of specified distance, no new The charge assigned.",
+    "Creature accelerates toward shoreline simultaneously, mean closing speed 45 m/s below locked swim maximum 64.8657 m/s; 22.5 m closed, 11.5 m remaining. No contact yet. No new ability assigned.",
+    "Natural HP recovery 2% max/hour retained, no additional The recovery in combat.",
+    "Drawing sword is interpretation of preparation for combat; no automatic equipment activation or charge."
+  ],
+  "internal_encounter": {
+    "id": "east_river_hac_van_mang_01",
+    "species": "Hắc Văn Thủy Mãng",
+    "realm": "2.4",
+    "base_at_1_1": {
+      "hp": 1350,
+      "linh": 310,
+      "suc": 105,
+      "phat": 26,
+      "cong_percent": 52,
+      "thu": 38,
+      "khong": 43,
+      "an": 47,
+      "chuan": 72,
+      "vat": 140,
+      "giap": 65,
+      "the": 460,
+      "tri": 90
+    },
+    "growth": {
+      "lk": 0.17,
+      "tc": 0.29,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 38100.05770367816,
+      "linh": 1090311.9298560002,
+      "suc": 2963.3378213971905,
+      "phat": 733.7788891078758,
+      "cong_percent": 80.44478122023628,
+      "thu": 1072.446068696126,
+      "khong": 1213.5573935245638,
+      "an": 1326.4464533873138,
+      "chuan": 2032.0030775295022,
+      "vat": 3951.117095196254,
+      "giap": 1834.4472227696895,
+      "the": 12982.241884216264,
+      "tri": 90,
+      "toc_points": 4865.577461975452,
+      "lien_points": 4865.577461975452,
+      "lien_per_s": 2.3351637134197714,
+      "swim_m_s": 64.86565870610477,
+      "hp_max": 38100.05770367816,
+      "linh_max": 1090311.9298560002,
+      "the_max": 12982.241884216264,
+      "van": 100
+    },
+    "habitat": "deep channel near ferry",
+    "length_m": 23,
+    "spiritual_anomaly": "foreign yin-energy residue concentrated on iron collar embedded around anterior trunk; source not yet established",
+    "distance_m": 11.5,
+    "behavior": "charging toward Ma Long, head breaks surface; no attack contact yet",
+    "current_hp": 34712.27694175007,
+    "aware_of_player": true
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 57061.60698713396,
+      "linh": 188022.821095173,
+      "the": 41681.393273923975,
+      "body_reservoir": 0,
+      "mounted": false,
+      "weapon_drawn": "huyen_kim_trong_kiem"
+    }
+  },
+  "status": "combat ongoing, creature 11.5 m away, Ma Long on shore with sword ready"
+}
