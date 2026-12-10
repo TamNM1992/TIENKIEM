@@ -14,7 +14,7 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 55731.50759376022,
+          "current": 54624.64817022899,
           "max": 58466.16783899811
         },
         "linh": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bạch Thạch Trấn, đông thành",
-      "current_activity": "Combat; wounded Huyết Lang interposed, Điền Bá Quang retreating into alley",
+      "current_activity": "Mounted at east Bạch Thạch Trấn intersection after Huyết Lang Bang withdrew",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-bach-thach-tran-combat-03.json",
+        "path": "Story/57-06-02-bach-thach-tran-combat-04.json",
         "date": {
           "year": 57,
           "month": 6,
@@ -73164,11 +73164,12 @@
         "rider_stamina_cost": 0,
         "rider_linh_cost": 0,
         "acquisition_cost": null,
-        "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone"
+        "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone",
+        "mounted": true
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-bach-thach-tran-combat-03.json",
-        "phase": "ongoing",
+        "checkpoint": "Story/57-06-02-bach-thach-tran-combat-04.json",
+        "phase": "immediate_melee_ended",
         "equipment_active": [
           "huyen_kim_trong_kiem",
           "tu_linh_chien_giap"
@@ -73185,9 +73186,10 @@
         "lao_ngu_status": "dead",
         "remaining_group_count": 7,
         "approaching": [],
-        "elapsed_seconds_since_previous": 0.26966221954957087,
-        "dien_ba_quang_status": "wounded, fleeing into alley",
-        "huyet_lang_nhi_giai_status": "wounded, blocking, preparing counterattack"
+        "elapsed_seconds_since_previous": 2,
+        "dien_ba_quang_status": "withdrawing",
+        "huyet_lang_nhi_giai_status": "wounded, disengaged",
+        "mounted": true
       }
     },
     "chu_binh": {
