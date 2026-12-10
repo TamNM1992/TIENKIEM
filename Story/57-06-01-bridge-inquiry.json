@@ -1,0 +1,33 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "afternoon",
+    "elapsed_hours_from_departure": 4.05
+  },
+  "previous": {
+    "commit": "2bd1e8871b512f32253633912c54a7e11362d920"
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "afternoon",
+      "elapsed_hours_from_departure": 4.05
+    },
+    "event": "Ma Long presents himself as an ordinary traveler, declares all belongings stored in his storage ring, approaches the soldiers and asks whether he can pass. A soldier says passage is temporarily forbidden to everyone pending the patrol's inspection, and that the bridge should reopen if the corpse is not infected; no guarantee of time. The soldier asks where he is headed. No passage, combat, or identity disclosure yet.",
+    "checkpoint": "Story/57-06-01-bridge-inquiry.json"
+  },
+  "appearance": {
+    "guise": "ordinary traveler in plain clothes",
+    "cultivation_disclosed": false,
+    "visible_equipment": [],
+    "belongings_storage": "storage ring as declared by player",
+    "storage_ring_ledger_status": "player declared; acquisition and capacity not previously recorded, not priced or charged"
+  },
+  "assumptions": [
+    "Conversation and approach estimated 3 minutes; storage ring acknowledged as player-declared existing possession, with no invented purchase or capacity; no magical concealment roll or NPC detection assumed."
+  ]
+}
