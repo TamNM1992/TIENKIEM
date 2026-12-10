@@ -1,0 +1,32 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 22,
+    "phase": "morning"
+  },
+  "relative_anchor": "Following overnight rest in O Son inn and departure at dawn",
+  "location": "Phía đông Ô Sơn Thành — chân núi Hắc Phong Cốc",
+  "travel": {
+    "distance_li": 300,
+    "li_to_km_assumption": 0.5,
+    "distance_km": 150,
+    "mount_cruise_km_h": 42.93398985691139,
+    "elapsed_seconds": 12577.44742102212,
+    "road_factor": 1,
+    "rider_linh_spent": 0,
+    "rider_stamina_spent": 0
+  },
+  "scene": "Lý Mạc Sầu leads companions to the old spirit vein; a marker claims Hắc Phong Cốc and three dead sword-cloud emblem cultivators hang near it. U di senses a guarded entrance. Party stops outside; no combat or entry.",
+  "ma_long": {
+    "low_spirit_stone": 45745.958,
+    "medium_spirit_stone": 1,
+    "hoi_linh_dan_grade2": 3914,
+    "manual_mastery_percent": 0.0125,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false
+  },
+  "notes": [
+    "Exact overnight duration unknown; next morning explicit. Travel distance conversion and road factor assumed for this segment. Spirit vein environmental grade and faction capabilities not yet assessed, no resource or cultivation changes inferred."
+  ]
+}
