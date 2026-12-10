@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56893.527409980394,
+          "current": 56894.48688906888,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 176428.9337167445,
+          "current": 176431.93688718707,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41224.393273923975,
+          "current": 41204.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -73168,17 +73168,17 @@
         "mounted": false
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-temple-creature-barrage.json",
-        "phase": "creature dead; temple scene unresolved",
+        "checkpoint": "Story/57-06-02-temple-heart-strike.json",
+        "phase": "ritual heart destroyed; underground space unresolved",
         "mounted": false
       },
       "active_pills": {
         "ngoc_huyet_dan": {
-          "remaining_seconds": 1197.3820266827024,
+          "remaining_seconds": 1197.2018364561486,
           "hp_per_s": 5
         },
         "hoi_linh_dan": {
-          "remaining_seconds": 597.3820266827026,
+          "remaining_seconds": 597.2018364561488,
           "linh_per_s": 16.666666666666668
         }
       }
