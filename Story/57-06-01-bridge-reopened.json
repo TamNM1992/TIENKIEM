@@ -1,0 +1,25 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "afternoon",
+    "elapsed_hours_from_departure": 4.55
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "afternoon",
+      "elapsed_hours_from_departure": 4.55
+    },
+    "event": "Ma Long returned to sit and wait alongside the merchant convoy. After approximately half an hour, soldiers wrapped and removed the unidentified corpse, completed their roadside inspection and reopened the bridge, ordering travelers to cross in sequence without stopping. A merchant convoy begins preparing to move. Ma Long has not yet crossed or joined the convoy formally.",
+    "checkpoint": "Story/57-06-01-bridge-reopened.json"
+  },
+  "location": "Quan đạo phía đông Hoa Sơn, trước một cầu đá chưa xác định tên",
+  "elapsed_hours": 0.5,
+  "assumptions": [
+    "Waiting duration estimated half an hour. No purchases, combat, cultivation, or movement across the bridge adjudicated."
+  ]
+}
