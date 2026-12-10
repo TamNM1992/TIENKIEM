@@ -1,0 +1,25 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "evening"
+  },
+  "relative_anchor": "After auction settlement and brief manual inspection",
+  "elapsed_seconds": 900,
+  "location": "Ô Sơn Thành — khách điếm, phòng",
+  "scene": "Ma Long and companions return to inn. A suspicious cultivator follows to the street entrance then stops; no confrontation. Lý Mạc Sầu asks to see the manual; no transfer or disclosure yet.",
+  "ma_long": {
+    "low_spirit_stone": 45745.958,
+    "medium_spirit_stone": 1,
+    "hoi_linh_dan_grade2": 3914,
+    "cuu_diep_tinh_linh_lien": 1,
+    "van_tuong_quy_nguyen_quyet_manual": 1,
+    "manual_mastery_percent": 0,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false
+  },
+  "notes": [
+    "Approximate travel time set to one quarter-hour; no new room fee established; no cultivation or additional consumable use ordered."
+  ]
+}
