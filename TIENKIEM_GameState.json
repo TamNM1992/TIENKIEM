@@ -5,7 +5,7 @@
     "month": 6,
     "day": 1,
     "phase": "afternoon",
-    "elapsed_hours_from_departure": 4.05
+    "elapsed_hours_from_departure": 4.55
   },
   "characters": {
     "ma_long": {
@@ -9512,7 +9512,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Quan đạo phía đông Hoa Sơn, trước một cầu đá chưa xác định tên",
-      "current_activity": "Speaking with soldier at near bank of closed bridge",
+      "current_activity": "Waiting alongside merchant convoy at reopened bridge",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -88218,6 +88218,17 @@
       },
       "event": "Ma Long presents himself as an ordinary traveler, declares all belongings stored in his storage ring, approaches the soldiers and asks whether he can pass. A soldier says passage is temporarily forbidden to everyone pending the patrol's inspection, and that the bridge should reopen if the corpse is not infected; no guarantee of time. The soldier asks where he is headed. No passage, combat, or identity disclosure yet.",
       "checkpoint": "Story/57-06-01-bridge-inquiry.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "afternoon",
+        "elapsed_hours_from_departure": 4.55
+      },
+      "event": "Ma Long returned to sit and wait alongside the merchant convoy. After approximately half an hour, soldiers wrapped and removed the unidentified corpse, completed their roadside inspection and reopened the bridge, ordering travelers to cross in sequence without stopping. A merchant convoy begins preparing to move. Ma Long has not yet crossed or joined the convoy formally.",
+      "checkpoint": "Story/57-06-01-bridge-reopened.json"
     }
   ],
   "reconstruction": {
@@ -92001,7 +92012,7 @@
         "phase": "afternoon",
         "elapsed_hours_from_departure": 4
       },
-      "status": "unresolved; patrol checking unidentified body; Ma Long at near bank",
+      "status": "Passage reopened; corpse removed by patrol; identity and inspection findings not disclosed.",
       "checkpoint": "Story/57-06-01-eastbound-departure.json"
     }
   ],
