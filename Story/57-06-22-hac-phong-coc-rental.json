@@ -1,0 +1,52 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 22,
+    "phase": "morning"
+  },
+  "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
+  "rental": {
+    "term_months": 12,
+    "monthly_low_stones_per_cave": 1500,
+    "annual_low_stones_per_cave": 18000,
+    "caves": [
+      {
+        "id": 1,
+        "occupant": "U di",
+        "phat_environment": 4.2
+      },
+      {
+        "id": 2,
+        "occupant": "Lý Mạc Sầu",
+        "phat_environment": 3.6
+      },
+      {
+        "id": 3,
+        "occupants": [
+          "Bích Dao",
+          "Ma Long"
+        ],
+        "payer": "Bích Dao",
+        "paid_low_stones": 18000,
+        "phat_environment": 5.1
+      }
+    ],
+    "ma_long_cost": 0,
+    "ma_long_future_payment_obligation": "none agreed; Bích Dao informally asks to remember her when able to refine grade 3 pills",
+    "other_npc_balances": "not initialized; no invented closing balances"
+  },
+  "ma_long": {
+    "low_spirit_stone": 45745.958,
+    "medium_spirit_stone": 1,
+    "hoi_linh_dan_grade2": 3914,
+    "manual_mastery_percent": 0.0125,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false
+  },
+  "scene": "Ma Long accepts Bích Dao's offer to share cave 3. Party agrees to rent three caves for one year, with Bích Dao paying for cave 3. No cultivation started.",
+  "elapsed_seconds": null,
+  "notes": [
+    "NPC cave assignments selected independently in narrative; shared absorption allocation not determined; exact time of negotiation unknown."
+  ]
+}
