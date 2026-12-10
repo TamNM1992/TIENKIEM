@@ -5,7 +5,9 @@
     "month": 6,
     "day": 1,
     "phase": "night",
-    "elapsed_hours_from_departure": 11.989199737881547
+    "elapsed_hours_from_departure": null,
+    "elapsed_hours_before_final_travel": 11.8,
+    "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
   },
   "characters": {
     "ma_long": {
@@ -41,7 +43,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 19261.393273923975,
+          "current": 41761.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9512,7 +9514,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Ngoài cổng tây Bạch Thạch Trấn",
-      "current_activity": "At closed western gate after running east",
+      "current_activity": "Mounted eastbound travel; at closed western gate of Bạch Thạch Trấn",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73148,6 +73150,15 @@
         "visible_equipment": [],
         "belongings_storage": "storage ring as declared by player",
         "storage_ring_ledger_status": "player declared; acquisition and capacity not previously recorded, not priced or charged"
+      },
+      "mount": {
+        "species": "Linh mã",
+        "grade": 1,
+        "status": "available and used for travel per player declaration",
+        "speed_m_s": null,
+        "stamina": null,
+        "rider_stamina_cost": 0,
+        "acquisition_cost": null
       }
     },
     "chu_binh": {
@@ -88273,6 +88284,19 @@
       },
       "event": "Ma Long tells the guard he can run very fast, leaves the stranded caravan and runs east towards Bạch Thạch Trấn, passing an overturned cart without stopping. He reaches the closed western gate at night. Guards call down to the traveler; no entry or combat adjudicated.",
       "checkpoint": "Story/57-06-01-baithach-arrival.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "night",
+        "elapsed_hours_from_departure": null,
+        "elapsed_hours_before_final_travel": 11.8,
+        "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
+      },
+      "event": "Player corrects travel assumption: Ma Long rides a grade-1 spirit horse and expends no personal stamina on mounted travel. Restore 22500 stamina previously deducted for running. Retain Bạch Thạch Trấn western gate scene at night; exact arrival time and route distance remain unverified, prior 11m21s estimate superseded. No horse purchase or stats invented.",
+      "checkpoint": "Story/57-06-01-mount-travel-correction.json"
     }
   ],
   "reconstruction": {
@@ -92090,9 +92114,11 @@
         "month": 6,
         "day": 1,
         "phase": "night",
-        "elapsed_hours_from_departure": 11.989199737881547
+        "elapsed_hours_from_departure": null,
+        "elapsed_hours_before_final_travel": 11.8,
+        "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
       },
-      "status": "closed western gate; guards address traveler",
+      "status": "closed western gate; guards address mounted traveler; arrival duration unverified",
       "checkpoint": "Story/57-06-01-baithach-arrival.json"
     }
   ],
