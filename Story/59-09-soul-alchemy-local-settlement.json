@@ -1,0 +1,345 @@
+{
+  "month": "59-09",
+  "from": {
+    "year": 59,
+    "month": 9,
+    "day": 1,
+    "hours_into_cultivation_day": 0
+  },
+  "soul_hours": 840,
+  "alchemy_hours": 175,
+  "rest_hours": 35,
+  "linh_spent": 515200,
+  "stones_spent": 840,
+  "batches_purchased": 35,
+  "attempts_completed": 35,
+  "successes": 23,
+  "pills": 104,
+  "rolls": [
+    {
+      "attempt": 312,
+      "mastery": 42.114583333333336,
+      "p": 0.5625,
+      "roll": 0.2923396546393633,
+      "success": true,
+      "yield_roll": 0.8997065590228885,
+      "yield": 4
+    },
+    {
+      "attempt": 313,
+      "mastery": 42.25,
+      "p": 0.5625,
+      "roll": 0.2962255463935435,
+      "success": true,
+      "yield_roll": 0.06367868580855429,
+      "yield": 5
+    },
+    {
+      "attempt": 314,
+      "mastery": 42.385416666666664,
+      "p": 0.5625,
+      "roll": 0.0005634566769003868,
+      "success": true,
+      "yield_roll": 0.12379309046082199,
+      "yield": 5
+    },
+    {
+      "attempt": 315,
+      "mastery": 42.520833333333336,
+      "p": 0.5625,
+      "roll": 0.9299672725610435,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 316,
+      "mastery": 42.65625,
+      "p": 0.5625,
+      "roll": 0.010427643777802587,
+      "success": true,
+      "yield_roll": 0.30982721969485283,
+      "yield": 4
+    },
+    {
+      "attempt": 317,
+      "mastery": 42.791666666666664,
+      "p": 0.5625,
+      "roll": 0.38893054774962366,
+      "success": true,
+      "yield_roll": 0.8560609151609242,
+      "yield": 4
+    },
+    {
+      "attempt": 318,
+      "mastery": 42.927083333333336,
+      "p": 0.5625,
+      "roll": 0.030876210192218423,
+      "success": true,
+      "yield_roll": 0.45983817521482706,
+      "yield": 4
+    },
+    {
+      "attempt": 319,
+      "mastery": 43.0625,
+      "p": 0.5625,
+      "roll": 0.37466743285767734,
+      "success": true,
+      "yield_roll": 0.5447453982196748,
+      "yield": 4
+    },
+    {
+      "attempt": 320,
+      "mastery": 43.197916666666664,
+      "p": 0.5625,
+      "roll": 0.5700395770836622,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 321,
+      "mastery": 43.333333333333336,
+      "p": 0.5625,
+      "roll": 0.36311315558850765,
+      "success": true,
+      "yield_roll": 0.16137393354438245,
+      "yield": 5
+    },
+    {
+      "attempt": 322,
+      "mastery": 43.46875,
+      "p": 0.5625,
+      "roll": 0.18280093604698777,
+      "success": true,
+      "yield_roll": 0.9641415851656348,
+      "yield": 4
+    },
+    {
+      "attempt": 323,
+      "mastery": 43.604166666666664,
+      "p": 0.5625,
+      "roll": 0.008115801028907299,
+      "success": true,
+      "yield_roll": 0.18977561476640403,
+      "yield": 5
+    },
+    {
+      "attempt": 324,
+      "mastery": 43.739583333333336,
+      "p": 0.5625,
+      "roll": 0.49123702151700854,
+      "success": true,
+      "yield_roll": 0.5393085714895278,
+      "yield": 4
+    },
+    {
+      "attempt": 325,
+      "mastery": 43.875,
+      "p": 0.5625,
+      "roll": 0.8360265791416168,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 326,
+      "mastery": 44.010416666666664,
+      "p": 0.5625,
+      "roll": 0.37771367258392274,
+      "success": true,
+      "yield_roll": 0.08692572684958577,
+      "yield": 5
+    },
+    {
+      "attempt": 327,
+      "mastery": 44.145833333333336,
+      "p": 0.5625,
+      "roll": 0.2815522796008736,
+      "success": true,
+      "yield_roll": 0.044270616956055164,
+      "yield": 5
+    },
+    {
+      "attempt": 328,
+      "mastery": 44.28125,
+      "p": 0.5625,
+      "roll": 0.7847567505668849,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 329,
+      "mastery": 44.416666666666664,
+      "p": 0.5625,
+      "roll": 0.4663053168915212,
+      "success": true,
+      "yield_roll": 0.0936668321955949,
+      "yield": 5
+    },
+    {
+      "attempt": 330,
+      "mastery": 44.552083333333336,
+      "p": 0.5625,
+      "roll": 0.0199283454567194,
+      "success": true,
+      "yield_roll": 0.46528931870125234,
+      "yield": 4
+    },
+    {
+      "attempt": 331,
+      "mastery": 44.6875,
+      "p": 0.5625,
+      "roll": 0.9392791748978198,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 332,
+      "mastery": 44.822916666666664,
+      "p": 0.5625,
+      "roll": 0.9046647662762552,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 333,
+      "mastery": 44.958333333333336,
+      "p": 0.5625,
+      "roll": 0.3561539566144347,
+      "success": true,
+      "yield_roll": 0.4007016147952527,
+      "yield": 5
+    },
+    {
+      "attempt": 334,
+      "mastery": 45.09375,
+      "p": 0.5625,
+      "roll": 0.0914350408129394,
+      "success": true,
+      "yield_roll": 0.14737713080830872,
+      "yield": 5
+    },
+    {
+      "attempt": 335,
+      "mastery": 45.229166666666664,
+      "p": 0.5625,
+      "roll": 0.15472667291760445,
+      "success": true,
+      "yield_roll": 0.6513061483856291,
+      "yield": 4
+    },
+    {
+      "attempt": 336,
+      "mastery": 45.364583333333336,
+      "p": 0.5625,
+      "roll": 0.6027095620520413,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 337,
+      "mastery": 45.5,
+      "p": 0.5625,
+      "roll": 0.36984264687635005,
+      "success": true,
+      "yield_roll": 0.56785982940346,
+      "yield": 4
+    },
+    {
+      "attempt": 338,
+      "mastery": 45.635416666666664,
+      "p": 0.5625,
+      "roll": 0.11860576714389026,
+      "success": true,
+      "yield_roll": 0.5006231567822397,
+      "yield": 5
+    },
+    {
+      "attempt": 339,
+      "mastery": 45.770833333333336,
+      "p": 0.5625,
+      "roll": 0.9961109303403646,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 340,
+      "mastery": 45.90625,
+      "p": 0.5625,
+      "roll": 0.782392768189311,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 341,
+      "mastery": 46.041666666666664,
+      "p": 0.5625,
+      "roll": 0.5585382857825607,
+      "success": true,
+      "yield_roll": 0.17621018970385194,
+      "yield": 5
+    },
+    {
+      "attempt": 342,
+      "mastery": 46.177083333333336,
+      "p": 0.5625,
+      "roll": 0.5020847769919783,
+      "success": true,
+      "yield_roll": 0.8994905455037951,
+      "yield": 4
+    },
+    {
+      "attempt": 343,
+      "mastery": 46.3125,
+      "p": 0.5625,
+      "roll": 0.7363226774614304,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 344,
+      "mastery": 46.447916666666664,
+      "p": 0.5625,
+      "roll": 0.7407694603316486,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    },
+    {
+      "attempt": 345,
+      "mastery": 46.583333333333336,
+      "p": 0.5625,
+      "roll": 0.5220265102107078,
+      "success": true,
+      "yield_roll": 0.4129764512181282,
+      "yield": 5
+    },
+    {
+      "attempt": 346,
+      "mastery": 46.71875,
+      "p": 0.5625,
+      "roll": 0.8635318276938051,
+      "success": false,
+      "yield_roll": null,
+      "yield": 0
+    }
+  ],
+  "to": {
+    "year": 59,
+    "month": 10,
+    "day": 1,
+    "hours_into_cultivation_day": 0
+  },
+  "status": "local player ledger settled; remote payroll/NPC ledger pending",
+  "source_commit": "6f7003999aa0c733305ec65aed1adb13c69a1148",
+  "end_is_month_boundary": true,
+  "note": "Alchemy cost charged at batch start, yield at completion; possible carry across months."
+}

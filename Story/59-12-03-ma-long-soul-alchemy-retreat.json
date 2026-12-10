@@ -1,0 +1,65 @@
+{
+  "date": {
+    "year": 59,
+    "month": 12,
+    "day": 3,
+    "hours_into_cultivation_day": 24.929919905262068,
+    "phase": "retreat_end"
+  },
+  "opening": {
+    "year": 58,
+    "month": 12,
+    "day": 4,
+    "hours_into_cultivation_day": 19.39145836676471,
+    "phase": "late_day"
+  },
+  "source_commit": "6f7003999aa0c733305ec65aed1adb13c69a1148",
+  "schedule": {
+    "soul": 24,
+    "alchemy": 5,
+    "rest": 1,
+    "after_mastery": "remaining work hours allocated to other activity; stop immediately after both complete"
+  },
+  "supply": {
+    "location": "Hắc Phong Cốc",
+    "price_per_batch_low_stones": 24,
+    "ingredients_unit_prices": {
+      "Huyền Nguyên Thảo": 4,
+      "Tụ Linh Chi": 6,
+      "Ngưng Khí Quả": 3
+    },
+    "delivery_included": true,
+    "source": "new local market instance initialized under player request; no general pricing rule",
+    "purchase_policy": "buy each attempted batch; no automatic sale or debt"
+  },
+  "elapsed_hours": 12575.538461538497,
+  "elapsed_days": 419.18461538461656,
+  "soul_hours": 8461.538461538461,
+  "alchemy_hours": 3695,
+  "attempts": 739,
+  "successes": 509,
+  "failures": 230,
+  "pills": 3040,
+  "linh_before": 27855818.77561584,
+  "linh_after": 22542415.698692765,
+  "low_stones_after": 28009.958,
+  "low_stones_spent": 17736,
+  "effective_khong": 253171.3021816014,
+  "effective_an": 253171.3021816014,
+  "monthly_checkpoints": [
+    "Story/58-12-soul-alchemy-local-settlement.json",
+    "Story/59-01-soul-alchemy-local-settlement.json",
+    "Story/59-02-soul-alchemy-local-settlement.json",
+    "Story/59-03-soul-alchemy-local-settlement.json",
+    "Story/59-04-soul-alchemy-local-settlement.json",
+    "Story/59-05-soul-alchemy-local-settlement.json",
+    "Story/59-06-soul-alchemy-local-settlement.json",
+    "Story/59-07-soul-alchemy-local-settlement.json",
+    "Story/59-08-soul-alchemy-local-settlement.json",
+    "Story/59-09-soul-alchemy-local-settlement.json",
+    "Story/59-10-soul-alchemy-local-settlement.json",
+    "Story/59-11-soul-alchemy-local-settlement.json",
+    "Story/59-12-soul-alchemy-local-settlement.json"
+  ],
+  "limitations": "No automatic absorption, pill consumption, sales, breakthroughs or cultivation rank upgrade. NPC and remote payroll not reconciled; renewed rental exact duration unknown; player remains in cave as narrated, no invented rent charge. Monthly local checkpoints written atomically in this commit, not sequential commits."
+}

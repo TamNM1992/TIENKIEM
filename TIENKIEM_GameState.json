@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "date": {
-    "year": 58,
+    "year": 59,
     "month": 12,
-    "day": 4,
-    "hours_into_cultivation_day": 19.39145836676471,
-    "phase": "late_day"
+    "day": 3,
+    "hours_into_cultivation_day": 24.929919905262068,
+    "phase": "retreat_end"
   },
   "characters": {
     "ma_long": {
       "name": "Ma Long",
       "alias": "A Long",
-      "age": 31,
+      "age": 32,
       "realm": "3.1",
       "stats": {
         "hp": {
@@ -20,7 +20,7 @@
         },
         "linh": {
           "max": 27855818.77561584,
-          "current": 27855818.77561584
+          "current": 22542415.698692765
         },
         "suc": 207710.20412091617,
         "phat": 165707.721511345,
@@ -70,10 +70,10 @@
         "bat_hoang_tran_nhac_kiem": 100,
         "vo_tuong_liem_tuc_quyet": 2.3941684365885574,
         "van_tuong_quy_nguyen_quyet": 100,
-        "huyen_am_duong_hon_quyet": 0
+        "huyen_am_duong_hon_quyet": 100
       },
       "inventory": {
-        "low_spirit_stone": 45745.958,
+        "low_spirit_stone": 28009.958,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -113,7 +113,7 @@
         "cuu_diep_tinh_linh_lien": 0,
         "van_tuong_quy_nguyen_quyet_manual": 1,
         "huyen_am_duong_hon_quyet_manual": 1,
-        "huyen_nguyen_dan": 0
+        "huyen_nguyen_dan": 3040
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -10492,8 +10492,8 @@
           "linh_cost": 320,
           "batch_hours": 5,
           "max_yield": 10,
-          "mastery_percent": 0,
-          "hours": 0,
+          "mastery_percent": 100,
+          "hours": 3695,
           "effect": {
             "linh_total": 26000,
             "meditation_minutes": 100,
@@ -10512,47 +10512,45 @@
             "Ngưng Khí Quả": 2
           },
           "material_policy": "One set per attempted batch, success or failure. Newly initialized ingredients; no stock granted. Do not assume market price or availability.",
-          "provenance": "Existing auction recipe parameters preserved. Root requirements and ingredient composition newly initialized."
+          "provenance": "Existing auction recipe parameters preserved. Root requirements and ingredient composition newly initialized.",
+          "local_supply": {
+            "location": "Hắc Phong Cốc",
+            "price_per_batch_low_stones": 24,
+            "ingredients_unit_prices": {
+              "Huyền Nguyên Thảo": 4,
+              "Tụ Linh Chi": 6,
+              "Ngưng Khí Quả": 3
+            },
+            "delivery_included": true,
+            "source": "new local market instance initialized under player request; no general pricing rule",
+            "purchase_policy": "buy each attempted batch; no automatic sale or debt"
+          },
+          "attempts": 739,
+          "successes": 509,
+          "failures": 230,
+          "total_pills": 3040,
+          "latest_checkpoint": "Story/59-12-03-ma-long-soul-alchemy-retreat.json"
         }
       },
       "age_body_multiplier": 1,
       "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
-      "current_activity": "Exited retreat after filling Linh; no further breakthrough authorized",
+      "current_activity": "Completed soul manual and Huyền Nguyên Đan mastery",
       "daily_schedule_override": {
-        "effective": "50-09-01",
-        "daily_hours": {
-          "grade2_alchemy": 4,
-          "tay_tuy_alchemy": 2,
-          "absorption": 14,
-          "body": 5,
-          "martial": 4,
-          "rest": 1
-        },
-        "absorption_linh_hour": 100,
-        "monthly_new_production_min_each": 20,
-        "monthly_trinh_delivery_each_old_grade2": 10,
-        "new_recipe_research": {
-          "name": "Hồi Linh Đan",
-          "hours": 512,
-          "month_hours": 104,
-          "mastery": 16.64,
-          "acquired": 1,
-          "target_count": 10
-        },
-        "body_method": {
-          "name": "Thiết Cốt Công",
-          "hours": 5,
-          "efficiency": 2.4,
-          "linh_per_hour": 8
-        }
+        "soul": 24,
+        "alchemy": 5,
+        "rest": 1,
+        "absorption": 0,
+        "redistribution_after_mastery": true,
+        "status": "completed",
+        "checkpoint": "Story/59-12-03-ma-long-soul-alchemy-retreat.json"
       },
       "stats_locked": true,
       "stat_lock_date": {
-        "year": 58,
+        "year": 59,
         "month": 12,
-        "day": 4,
-        "hours_into_cultivation_day": 19.39145836676471,
-        "phase": "late_day"
+        "day": 3,
+        "hours_into_cultivation_day": 24.929919905262068,
+        "phase": "retreat_end"
       },
       "alchemy_plan": [
         "tu_nguyen_dan",
@@ -53941,7 +53939,7 @@
         }
       },
       "birth_year": 27,
-      "age_as_of_year": 58,
+      "age_as_of_year": 59,
       "social_gifts": [
         {
           "name": "Mặt nạ quỷ đen",
@@ -74090,13 +74088,13 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/58-12-04-ma-long-full-linh-exit.json",
+        "path": "Story/59-12-03-ma-long-soul-alchemy-retreat.json",
         "date": {
-          "year": 58,
+          "year": 59,
           "month": 12,
-          "day": 4,
-          "hours_into_cultivation_day": 19.39145836676471,
-          "phase": "late_day"
+          "day": 3,
+          "hours_into_cultivation_day": 24.929919905262068,
+          "phase": "retreat_end"
         }
       },
       "martial_arts": {
@@ -74341,10 +74339,16 @@
         "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
       },
       "huyen_am_duong_hon_quyet_study": {
-        "hours": 0,
-        "mastery_percent": 0,
+        "hours": 8461.538461538461,
+        "mastery_percent": 100,
         "active": false,
-        "checkpoint": "Story/58-12-04-ma-long-manual-recipe-sync.json"
+        "checkpoint": "Story/59-12-03-ma-long-soul-alchemy-retreat.json"
+      },
+      "soul_training_effective_modifiers": {
+        "khong_multiplier": 1.15,
+        "an_multiplier": 1.15,
+        "derived_only": true,
+        "source": "MaLong_SkillDefinitions.json"
       }
     },
     "chu_binh": {
@@ -89769,6 +89773,18 @@
         "phase": "late_day"
       },
       "checkpoint": "Story/58-12-04-ma-long-manual-recipe-sync.json"
+    },
+    {
+      "type": "soul_alchemy_retreat_completed",
+      "date": {
+        "year": 59,
+        "month": 12,
+        "day": 3,
+        "hours_into_cultivation_day": 24.929919905262068,
+        "phase": "retreat_end"
+      },
+      "checkpoint": "Story/59-12-03-ma-long-soul-alchemy-retreat.json",
+      "elapsed_hours": 12575.538461538497
     }
   ],
   "reconstruction": {
@@ -95033,6 +95049,26 @@
       ],
       "checkpoint": "Story/58-12-04-ma-long-full-linh-exit.json",
       "status": "pending verification; not credited"
+    },
+    {
+      "type": "remote_monthly_reconciliation",
+      "months": [
+        "58-12",
+        "59-01",
+        "59-02",
+        "59-03",
+        "59-04",
+        "59-05",
+        "59-06",
+        "59-07",
+        "59-08",
+        "59-09",
+        "59-10",
+        "59-11",
+        "59-12"
+      ],
+      "checkpoint": "Story/59-12-03-ma-long-soul-alchemy-retreat.json",
+      "status": "local player training and purchases settled; remote sect payroll, NPC cultivation and renewed rental term unresolved; no unsupported credits"
     }
   ],
   "age_tracking": {
