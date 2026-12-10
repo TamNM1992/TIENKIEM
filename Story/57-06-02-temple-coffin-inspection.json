@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Hà Thần Miếu",
+  "previous": "Story/57-06-02-temple-creature-barrage.json",
+  "type": "coffin_visual_inspection",
+  "player_action": "Look inside the open coffin.",
+  "observation": {
+    "interior": "No corpse; a dark red fleshy mass resembling a heart attached to the inner base of the coffin, with several narrow tubes descending through the floor. It continues pulsating after the creature's death. A black metal token bearing Huyết Hà characters lies beside the mass.",
+    "sound": "heartbeat from inside coffin",
+    "other": "A faint muffled human voice from below the floor, source not verified."
+  },
+  "assumptions": [
+    "New visible narrative details; no hidden origin, capabilities or stats disclosed. No touching, loot, attack or additional movement inferred. Visual inspection only, negligible elapsed time for current checkpoint; active recovery unchanged."
+  ],
+  "status": "Coffin inspected visually, anomaly remains active."
+}
