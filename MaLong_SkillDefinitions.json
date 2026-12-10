@@ -188,7 +188,7 @@
       "type": "concealment",
       "price": 50000,
       "difficulty": 4500,
-      "mastery_percent": 2.3941684365885574,
+      "mastery_percent": 60.02750176992189,
       "required_roots": [],
       "base_an_bonus_percent": 140,
       "base_linh_per_s": 20,
@@ -196,7 +196,7 @@
       "mastered_linh_per_s": 16,
       "active": false,
       "effect": "Conceal spiritual signature and realm; subject to existing detection rules; no automatic success.",
-      "hours": 165.75012253305397,
+      "hours": 4155.750122533054,
       "scaling": "M=mastery/100; active An bonus percent=140*(1+0.2*M); cost Linh/s=20*(1-0.2*M); only while activated, no permanent stat increase",
       "provenance": "Story/57-06-lac-ha-auction-inspection.json and current GameState; linear intermediate interpolation initialized, endpoints preserved"
     },

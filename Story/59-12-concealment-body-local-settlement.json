@@ -1,0 +1,26 @@
+{
+  "month": "59-12",
+  "from": {
+    "year": 59,
+    "month": 12,
+    "day": 3,
+    "hours_into_cultivation_day": 24.929919905262068
+  },
+  "study_hours": 613.0700800947379,
+  "body_actual_hours": 320,
+  "rest_hours": 32,
+  "body_effective_hours": 768,
+  "linh_spent": 2560,
+  "to": {
+    "year": 60,
+    "month": 1,
+    "day": 1,
+    "hours_into_cultivation_day": 0
+  },
+  "closing_mastery": 11.249625149068105,
+  "closing_effective_body_hours": 79168.62153846158,
+  "closing_body_bonus_percent": 25,
+  "closing_linh": 22539855.698692765,
+  "status": "local training settled; remote records unresolved",
+  "source_commit": "878d6ce51c3dc4e1eefce259499d5457c82e948d"
+}

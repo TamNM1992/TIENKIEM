@@ -1,0 +1,134 @@
+{
+  "date": {
+    "year": 60,
+    "month": 6,
+    "day": 3,
+    "hours_into_cultivation_day": 24.929919905262068,
+    "phase": "retreat_end"
+  },
+  "opening": {
+    "year": 59,
+    "month": 12,
+    "day": 3,
+    "hours_into_cultivation_day": 24.929919905262068,
+    "phase": "retreat_end"
+  },
+  "source_commit": "878d6ce51c3dc4e1eefce259499d5457c82e948d",
+  "elapsed_days": 210,
+  "schedule": {
+    "study": 19,
+    "body": 10,
+    "rest": 1
+  },
+  "study_hours": 3990,
+  "mastery_before": 2.3941684365885574,
+  "mastery_after": 60.02750176992189,
+  "body_actual_hours": 2100,
+  "body_effective_hours": 5040,
+  "body_hours_before": 78400.62153846158,
+  "body_hours_after": 83440.62153846158,
+  "body_bonus_before": 25,
+  "body_bonus_after": 26,
+  "body_ratio": 1.008,
+  "linh_spent": 16800,
+  "stats_before": {
+    "hp": {
+      "max": 7826127.920682363,
+      "current": 7826127.920682363
+    },
+    "linh": {
+      "max": 27855818.77561584,
+      "current": 22542415.698692765
+    },
+    "suc": 207710.20412091617,
+    "phat": 165707.721511345,
+    "cong_percent": 193.2824300956208,
+    "thu": 210199.15173910127,
+    "khong": 220148.95841878385,
+    "an": 220148.95841878385,
+    "toc": {
+      "points": 627958.8980901197,
+      "muscle_m_s": 293.18336130105746,
+      "base_points": 502367.1184720958,
+      "body_multiplier": 1.25,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+      "B": 12
+    },
+    "chuan": 369282.12379925034,
+    "vat": 223869.69189747804,
+    "giap": 127919.17166086147,
+    "the": {
+      "max": 1599095.1185419548,
+      "current": 1599095.1185419548
+    },
+    "lien": {
+      "base_per_second": 0.7,
+      "base_points": 206678.05752845394,
+      "points": 258347.5719105674,
+      "per_second": 22.19794647512519,
+      "interval_seconds": 0.045049212147645755,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+      "body_multiplier": 1.25
+    },
+    "tri": 6500
+  },
+  "stats_after": {
+    "hp": {
+      "max": 7888736.944047823,
+      "current": 7888736.944047823
+    },
+    "linh": {
+      "max": 27855818.77561584,
+      "current": 22525615.698692765
+    },
+    "suc": 207710.20412091617,
+    "phat": 165707.721511345,
+    "cong_percent": 193.2824300956208,
+    "thu": 210199.15173910127,
+    "khong": 220148.95841878385,
+    "an": 220148.95841878385,
+    "toc": {
+      "points": 632982.5692748408,
+      "muscle_m_s": 293.44286004931166,
+      "base_points": 502367.1184720958,
+      "body_multiplier": 1.26,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+      "B": 12
+    },
+    "chuan": 369282.12379925034,
+    "vat": 225660.64943265787,
+    "giap": 128942.52503414836,
+    "the": {
+      "max": 1611887.8794902905,
+      "current": 1611887.8794902905
+    },
+    "lien": {
+      "base_per_second": 0.7,
+      "base_points": 206678.05752845394,
+      "points": 260414.35248585197,
+      "per_second": 22.219739425418002,
+      "interval_seconds": 0.04500502822531133,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+      "body_multiplier": 1.26
+    },
+    "tri": 6500
+  },
+  "monthly_checkpoints": [
+    "Story/59-12-concealment-body-local-settlement.json",
+    "Story/60-01-concealment-body-local-settlement.json",
+    "Story/60-02-concealment-body-local-settlement.json",
+    "Story/60-03-concealment-body-local-settlement.json",
+    "Story/60-04-concealment-body-local-settlement.json",
+    "Story/60-05-concealment-body-local-settlement.json",
+    "Story/60-06-concealment-body-local-settlement.json"
+  ],
+  "assumptions": [
+    "Preserve historical locked 25% and apply only new 3000-effective-hour boundary crossings; old discrepancy not retroactively corrected. Apply ratio of new to old body multiplier to physical stats. Existing point formulas retained.",
+    "Concealment study only, no continuous activation or separate study cost, per earlier checkpoint. No absorption or consumables.",
+    "Player declared remaining rental half year; expires at endpoint. No automatic new rent. NPC cultivation and remote payroll unresolved."
+  ]
+}
