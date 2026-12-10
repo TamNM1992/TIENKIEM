@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "previous": "Story/57-06-02-temple-pill-and-strike.json",
+  "location": "Hà Thần Miếu",
+  "elapsed_seconds": 0.26966221954957087,
+  "player_action": "Rush 16m toward exposed umbilical cord and strike it with Bát Hoang Trấn Nhạc Kiếm",
+  "assumptions": [
+    "New ritual creature instance: ordinary-human-derived mutated body, assigned 2.4 based on local encounter; base hp and vat increased for morphology, comparable recent river creature ranges, growth LK 18%, TC 26%, major 3.2; chosen instance parameters, not global rules. Cord treated as separate tissue with 18% body max HP and 65% body Giap/Thu, no shield; not assumed to inflict body HP loss. Cord has creature's avoidance via attempted retraction; player Chuẩn exceeds creature's, creature sweep misses; no ordered dodge/guard. Estimated path 16m, overlaps sword charge. No elapsed time assigned to intervening system identification query. No new general formula for cord effect; severing interrupts visible connection only."
+  ],
+  "internal_encounter": {
+    "id": "huyet_ha_thanh_anh",
+    "realm": "2.4",
+    "base": {
+      "hp": 1250,
+      "vat": 145,
+      "giap": 64,
+      "the": 480,
+      "chuan": 70,
+      "linh": 330,
+      "suc": 105,
+      "phat": 24,
+      "cong_percent": 44,
+      "thu": 45,
+      "khong": 48,
+      "an": 50,
+      "tri": 110
+    },
+    "growth": {
+      "lk": 0.18,
+      "tc": 0.26,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 41878.556119061446,
+      "vat": 4857.912509811127,
+      "giap": 2144.182073295946,
+      "the": 16081.365549719594,
+      "chuan": 2345.199142667441,
+      "suc": 2981.185350848442,
+      "phat": 681.4137944796438,
+      "thu": 1277.650864649332,
+      "khong": 1362.8275889592876,
+      "an": 1419.6120718325913,
+      "linh": 1081547.2926720001,
+      "cong_percent": 155.81344573814985,
+      "tri": 110,
+      "toc_points": 2632.4932343572273,
+      "lien_points": 2632.4932343572273,
+      "toc_m_s": 51.89412600958767,
+      "lien_per_s": 3.373118190623199
+    },
+    "hp_current": 41878.556119061446,
+    "the_current": 16073.365549719594,
+    "cord": {
+      "hp_max": 7538.14010143106,
+      "giap": 1393.718347642365,
+      "thu": 830.4730620220658,
+      "hp_current": 0,
+      "severed": true
+    },
+    "connection_interrupted": true
+  },
+  "incoming": {
+    "hit": false,
+    "type": "ordinary arm sweep",
+    "the_spent": 8
+  },
+  "attack": {
+    "hit": true,
+    "suc": 4800,
+    "linh": 350,
+    "cong_percent": 191.61325487952456,
+    "ki_percent": 225,
+    "van": 100,
+    "physical_raw": 14408.19732191999,
+    "physical_blocked": 1393.718347642365,
+    "linh_raw": 670.646392078336,
+    "linh_blocked": 670.646392078336,
+    "net_damage": 13014.478974277625,
+    "cord_hp_loss": 7538.14010143106,
+    "the_spent": 20
+  },
+  "active_pills": {
+    "ngoc_huyet_dan": {
+      "remaining_seconds": 1198.4606755609007,
+      "hp_per_s": 5
+    },
+    "hoi_linh_dan": {
+      "remaining_seconds": 598.4606755609009,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56887.783807443004,
+      "linh": 177810.9562354412,
+      "the": 41305.893273923975
+    }
+  },
+  "status": "Cord cut; creature still alive; no follow-up strike ordered."
+}
