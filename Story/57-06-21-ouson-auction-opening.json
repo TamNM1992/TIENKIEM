@@ -1,0 +1,34 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "relative_anchor": "Four hours after private room rental, inclusive of intervening conversation",
+  "elapsed_seconds": 14400,
+  "scene": "Auction opening; Ma Long, Li Mo Chou, Bi Dao, U di, Thanh Nhi, Tieu Bach in private room 7. No purchases other than prior room fee.",
+  "ma_long_incremental": {
+    "concealment_linh": 286620.95898052497,
+    "hoi_linh_dan_grade2_recovery_estimate": 240000,
+    "new_pills_estimate": 24,
+    "net_linh_expense_estimate": 46620.95898052497,
+    "assumptions": [
+      "Single active pill continuously replenished while deficit exceeds threshold; earlier expedition deficit and active pill timing are not reconciled. Estimate only; do not overwrite historical stock or current Linh pending reconciliation.",
+      "No explicit ambient absorption or training ordered during wait."
+    ]
+  },
+  "tieu_bach": {
+    "realm": "3.4",
+    "stored_yin": 0,
+    "grade3_yin_pills_unused": 3
+  },
+  "auction": {
+    "currency": "low spirit stones",
+    "first_lot": "Bích Lân Độc Châu",
+    "grade": "3.2",
+    "opening_price": 8000,
+    "increment": 500
+  }
+}
