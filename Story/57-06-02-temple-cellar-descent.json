@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Địa lao dưới Hà Thần Miếu",
+  "previous": "Story/57-06-02-temple-rescue-order.json",
+  "player_action": "Jump down into the cellar.",
+  "elapsed_seconds": 0.8,
+  "assumptions": [
+    "New local geometry: vertical drop about 3m to flooded landing, approximately 0.8s; jump stamina 0.5/m x2 = 3 Thể. No fall damage for this controlled short drop into waist-deep water. No attack, shield, dodge, or further movement ordered. Villagers resume opening the nearest cell while creature advances; no prisoner fully freed within 0.8s. Creature revealed visually only; its combat stats must be initialized before combat adjudication."
+  ],
+  "observation": {
+    "water": "waist-deep; still rising",
+    "creature": "Four-legged hairless pale hound-like creature with green eyes, broken chain dragging from hind leg, advancing through water, approximately 7m from Ma Long",
+    "rescue": "One villager is trying keys at the nearest cell, other holds bars and urges prisoners back. No verified casualty or released prisoner yet.",
+    "layout": "Iron-barred cells on both sides, water enters via side opening farther down corridor"
+  },
+  "active_pills": {
+    "ngoc_huyet_dan": {
+      "remaining_seconds": 1193.2216462295949,
+      "hp_per_s": 5
+    },
+    "hoi_linh_dan": {
+      "remaining_seconds": 593.2216462295951,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56915.68065392286,
+      "linh": 176498.27339096298,
+      "the": 41193.393273923975
+    }
+  },
+  "status": "Ma Long at flooded landing, creature approaching, rescue ongoing."
+}
