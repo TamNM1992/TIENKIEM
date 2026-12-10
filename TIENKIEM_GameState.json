@@ -83117,41 +83117,41 @@
       "companion_of": "ma_long",
       "root": "Ám linh căn",
       "root_count": 1,
-      "realm": "3.1",
+      "realm": "3.3",
       "stats": {
         "hp": {
-          "max": 626729.324456867,
-          "current": 626729.324456867
+          "max": 1228389.4759354591,
+          "current": 1228389.4759354591
         },
         "linh": {
-          "max": 235023.49667132506,
-          "current": 5875.587416783128
+          "max": 460646.05347579706,
+          "current": 263774.7044307923
         },
-        "suc": 62672.93244568669,
-        "phat": 16712.781985516453,
-        "cong_percent": 135.7596766483757,
-        "thu": 36559.21059331724,
-        "khong": 31336.466222843344,
-        "an": 33425.563971032905,
-        "chuan": 33947.83840808029,
-        "vat": 54838.81588997586,
-        "giap": 29769.642911701187,
+        "suc": 122838.94759354589,
+        "phat": 32757.052691612244,
+        "cong_percent": 146.83766626288315,
+        "thu": 71656.05276290179,
+        "khong": 61419.473796772945,
+        "an": 65514.10538322449,
+        "chuan": 66537.76327983737,
+        "vat": 107484.07914435267,
+        "giap": 58348.50010693431,
         "the": {
-          "max": 287250.940376064,
-          "current": 287250.940376064
+          "max": 563011.8431370853,
+          "current": 563011.8431370853
         },
         "toc": {
-          "base_points": 57162.56179945985,
-          "points": 57162.56179945985,
+          "base_points": 112147.54112694129,
+          "points": 112147.54112694129,
           "B": 11,
-          "muscle_m_s": 234.73488146719308
+          "muscle_m_s": 258.650832053392
         },
         "lien": {
-          "base_points": 57162.56179945985,
-          "points": 57162.56179945985,
+          "base_points": 112147.54112694129,
+          "points": 112147.54112694129,
           "base_per_second": 0.6,
-          "per_second": 15.49250217683474,
-          "interval_seconds": 0.06454735255711348
+          "per_second": 17.07095491552387,
+          "interval_seconds": 0.0585790311642512
         },
         "tri": 160
       },
@@ -83169,16 +83169,16 @@
       "cultivation": {
         "active": true,
         "source": "stored yin energy",
-        "yin_current": 49948.76568603915,
-        "yin_consumed": 1031.2343139608492,
-        "dark_equivalent_remaining": 49948765.68603915,
-        "rate_dark_per_second": 16712.781985516453,
+        "yin_current": 21229.521122127622,
+        "yin_consumed": 29750.478877872378,
+        "dark_equivalent_remaining": 21229521.122127622,
+        "rate_dark_per_second": 32757.052691612244,
         "automatic_breakthrough": true,
         "major_breakthrough_ready": false
       },
       "stat_provenance": "Rules/YinEnergyAndTieuBach-57-06-21.json",
       "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
-      "latest_locked_checkpoint": "Story/57-06-21-tieu-bach-cave-breakthrough.json"
+      "latest_locked_checkpoint": "Story/57-06-21-ouson-road-cultivation.json"
     }
   },
   "events": [
@@ -89524,6 +89524,19 @@
       "checkpoint": "Story/57-06-21-tieu-bach-cave-breakthrough.json",
       "elapsed_seconds": 75.3125,
       "realm": "3.1"
+    },
+    {
+      "type": "ouson_road_cultivation",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 21,
+        "phase": "morning",
+        "hours_into_cultivation_day": 0
+      },
+      "checkpoint": "Story/57-06-21-ouson-road-cultivation.json",
+      "elapsed_seconds": 1200,
+      "realm": "3.3"
     }
   ],
   "reconstruction": {
