@@ -10500,8 +10500,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Phía đông Ô Sơn Thành — chân núi Hắc Phong Cốc",
-      "current_activity": "Stopped outside guarded spirit vein entrance with companions",
+      "location": "Hắc Phong Cốc — khu động phủ sườn đông",
+      "current_activity": "Inspecting caves, rental not accepted",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74159,7 +74159,7 @@
         "rider_linh_cost": 0,
         "acquisition_cost": null,
         "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone",
-        "mounted": true
+        "mounted": false
       },
       "active_combat": null,
       "active_pills": {},
@@ -89640,6 +89640,28 @@
       },
       "checkpoint": "Story/57-06-22-east-spirit-vein-arrival.json",
       "elapsed_seconds": 12577.44742102212
+    },
+    {
+      "type": "hac_phong_coc_negotiation",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 22,
+        "phase": "morning"
+      },
+      "checkpoint": "Story/57-06-22-hac-phong-coc-negotiation.json",
+      "elapsed_seconds": null
+    },
+    {
+      "type": "hac_phong_coc_cave_inspection",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 22,
+        "phase": "morning"
+      },
+      "checkpoint": "Story/57-06-22-hac-phong-coc-cave-inspection.json",
+      "elapsed_seconds": 900
     }
   ],
   "reconstruction": {
