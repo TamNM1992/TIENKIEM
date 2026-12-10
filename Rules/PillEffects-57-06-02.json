@@ -1,0 +1,67 @@
+{
+  "effective": "57-06-02",
+  "authority": "Player requested initialization of unquantified effects for owned pills.",
+  "inventory_snapshot": {
+    "sinh_huyet_dan": 12,
+    "ngoc_huyet_dan": 1037,
+    "hoi_linh_dan": 5524,
+    "tu_nguyen_dan": 971,
+    "hoi_mach_dan": 959,
+    "bich_doc_dan": 3128,
+    "ho_tam_dan": 232,
+    "tay_tuy_dan": 599
+  },
+  "existing_effects": {
+    "sinh_huyet_dan": {
+      "hp_total": 1200,
+      "duration_min": 30
+    },
+    "ngoc_huyet_dan": {
+      "hp_total": 6000,
+      "duration_min": 20
+    },
+    "hoi_linh_dan": {
+      "linh_total": 10000,
+      "duration_min": 10
+    }
+  },
+  "new_effects": {
+    "tu_nguyen_dan": {
+      "grade": "2 hạ phẩm",
+      "linh_total": 20000,
+      "meditation_minutes": 60,
+      "rule": "Independent pill energy; only advances while meditating; pauses in combat; capped at Linh max; does not raise max or breakthrough probability."
+    },
+    "hoi_mach_dan": {
+      "grade": "2 hạ phẩm",
+      "channel_injury_reduction_points": 30,
+      "duration_min": 30,
+      "rule": "Temporary meridian injury severity 0–100, 0 healthy; no generic HP recovery or resurrection."
+    },
+    "bich_doc_dan": {
+      "grade": "2 hạ phẩm",
+      "toxicity_reduction_points": 60,
+      "duration_min": 10,
+      "max_toxin_realm": "2.3",
+      "rule": "Toxicity burden 0–100 per toxin; applies to ordinary poisons up to stated level, not higher-level toxins or curses by default."
+    },
+    "ho_tam_dan": {
+      "grade": "2 hạ phẩm",
+      "heart_meridian_injury_multiplier": 0.5,
+      "duration_min": 10,
+      "rule": "Reduces newly inflicted heart-meridian injury severity, not general HP damage; no guaranteed survival from lethal hits."
+    },
+    "tay_tuy_dan": {
+      "grade": "1 thượng phẩm",
+      "training_effective_hours_bonus_percent": 25,
+      "duration_hours": 24,
+      "rule": "Adds 0.25 effective body-training hours per actual hour of body training during duration, separately from method bonus; no permanent stat gain directly and no breakthrough bonus."
+    }
+  },
+  "common_rules": [
+    "Preserve prior recovery_pills rules; fixed amounts, gradual recovery, different effects simultaneous, same effect queues/extends duration without raising rate or magnitude.",
+    "No pill automatically used by player; consumption requires explicit action.",
+    "No inventory deduction, redistribution, or story advancement on this inspection. Inventory snapshot is total owned; departure log records no inventory split. Assume accessible inventory for play until explicit storage allocation."
+  ],
+  "provenance": "GameState inventory and existing mechanics from main; new numbers are initialized by GM under explicit player request."
+}
