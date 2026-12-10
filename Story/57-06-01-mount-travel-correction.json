@@ -1,0 +1,42 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "night",
+    "elapsed_hours_from_departure": null,
+    "elapsed_hours_before_final_travel": 11.8,
+    "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "night",
+      "elapsed_hours_from_departure": null,
+      "elapsed_hours_before_final_travel": 11.8,
+      "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
+    },
+    "event": "Player corrects travel assumption: Ma Long rides a grade-1 spirit horse and expends no personal stamina on mounted travel. Restore 22500 stamina previously deducted for running. Retain Bạch Thạch Trấn western gate scene at night; exact arrival time and route distance remain unverified, prior 11m21s estimate superseded. No horse purchase or stats invented.",
+    "checkpoint": "Story/57-06-01-mount-travel-correction.json"
+  },
+  "supersedes": "Story/57-06-01-baithach-arrival.json",
+  "mount": {
+    "species": "Linh mã",
+    "grade": 1,
+    "status": "available and used for travel per player declaration",
+    "speed_m_s": null,
+    "stamina": null,
+    "rider_stamina_cost": 0,
+    "acquisition_cost": null
+  },
+  "stamina": {
+    "before": 19261.393273923975,
+    "refund": 22500,
+    "after": 41761.393273923975
+  },
+  "assumptions": [
+    "Apply mounted travel correction to journey without inventing purchase or horse speed; retain narrative night arrival as provisional, exact travel duration not locked. Rider stamina cost zero for mounted travel."
+  ]
+}
