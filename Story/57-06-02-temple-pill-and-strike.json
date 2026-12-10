@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Hà Thần Miếu",
+  "previous": "Story/57-06-02-river-temple-directions.json",
+  "type": "temple_pill_and_strike",
+  "player_action": "Consume one Ngọc Huyết Đan and one Hồi Linh Đan then advance and strike the wounded red-robed priest with Bát Hoang Trấn Nhạc Kiếm.",
+  "assumptions": [
+    "Preserve previously narrated temple entry, first strike and priest HP of 5181.15/18400; no independent NPC base stat verification available for that prior strike. Reuse its recorded combined defense 1860 as conservative bound; no separate physical/spiritual defense invented. Both previously launched sword beams miss; exact attackers' stats not established, no player dodge/guard ordered or charged. Pill use modeled as 1s and recovery starts on ingestion, overlapping the 1s consumption action for settlement. Follow-up sword charge time 350/Phat, 1m close overlaps charge. Previous first strike costs 350 Linh, 20 The and 6m movement; no retrospective HP/Linh credits for unrecorded travel. No additional player attack or use of items assumed."
+  ],
+  "elapsed_seconds": 1.2696622195495708,
+  "attack": {
+    "target": "red_robed_temple_priest",
+    "skill": "bat_hoang_tran_nhac_kiem",
+    "hit": true,
+    "suc": 4800,
+    "linh": 350,
+    "cong_percent": 191.61325487952456,
+    "ki_percent": 225,
+    "van": 100,
+    "physical_raw": 14408.19732191999,
+    "linh_raw": 670.646392078336,
+    "combined_defense": 1860,
+    "net_damage": 13218.843713998325,
+    "hp_loss": 5181.15,
+    "target_hp_after": 0,
+    "target_dead": true,
+    "the_spent": 20
+  },
+  "incoming": [
+    {
+      "type": "sword_energy",
+      "hit": false
+    },
+    {
+      "type": "sword_energy",
+      "hit": false
+    }
+  ],
+  "active_pills": {
+    "ngoc_huyet_dan": {
+      "remaining_seconds": 1198.7303377804503,
+      "hp_per_s": 5
+    },
+    "hoi_linh_dan": {
+      "remaining_seconds": 598.7303377804504,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "inventory_delta": {
+    "ngoc_huyet_dan": -1,
+    "hoi_linh_dan": -1
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56886.34790680865,
+      "linh": 178156.4618651154,
+      "the": 41333.893273923975,
+      "ngoc_huyet_dan": 1036,
+      "hoi_linh_dan": 5523,
+      "mounted": false,
+      "sword_linh": 0
+    }
+  },
+  "status": "Temple priest killed; two cultists retreat toward side exit, two still present; unidentified entity emerging from coffin, not yet attacked. Scene paused."
+}
