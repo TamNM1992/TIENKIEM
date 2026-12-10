@@ -1,0 +1,40 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 15,
+    "phase": "morning",
+    "hours_into_cultivation_day": 8.249877466946039
+  },
+  "opening": 507557.9893480303,
+  "linh_max": 1380557.7310266423,
+  "charge": {
+    "sword": 4800,
+    "armor": 7200,
+    "total": 12000,
+    "transfer_seconds": 1.4611670035083844
+  },
+  "pills": {
+    "initial": 4002,
+    "used": 88,
+    "remaining": 3914,
+    "initial_active_seconds": 283.72591095918324,
+    "final_active_seconds": 300.44111899426207
+  },
+  "absorption": {
+    "environment": 5278.3284791964925,
+    "pill": 879721.4131994154,
+    "seconds": 52783.28479196492,
+    "rest_hours": 1
+  },
+  "armor_initialization": {
+    "new": true,
+    "suc": 7200,
+    "reason": "Instance-specific capacity initialized for previously unquantified grade 2.10 armor; higher than grade 2.8 sword capacity. No reinforcement effect or automatic shield invented."
+  },
+  "assumptions": [
+    "Keep previously authorized continuous absorption at ordinary inn; fill dan tian, charge both equipment from it, and refill deficit, accounting for transfer concurrent with absorption.",
+    "Single active pill at a time, suspend absorption during 1h rest boundary consistently with prior 29h cultivation-day accounting; remaining pill effect carried rather than extra dose.",
+    "No Kim Đan attempt; no automatic armor reinforcement."
+  ]
+}
