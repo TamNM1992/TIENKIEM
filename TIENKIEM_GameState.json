@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 58466.16783899811,
+          "current": 55731.50759376022,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 190020.74113968137,
+          "current": 189670.74113968137,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41721.393273923975,
+          "current": 41701.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bạch Thạch Trấn, đông thành",
-      "current_activity": "Combat with Huyết Lang Bang; Điền Bá Quang and second-tier wolf approaching",
+      "current_activity": "Combat; wounded Điền Bá Quang withdrawing, wolf intercepting",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-bach-thach-tran-combat-01.json",
+        "path": "Story/57-06-02-bach-thach-tran-combat-02.json",
         "date": {
           "year": 57,
           "month": 6,
@@ -73167,7 +73167,7 @@
         "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone"
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-bach-thach-tran-combat-01.json",
+        "checkpoint": "Story/57-06-02-bach-thach-tran-combat-02.json",
         "phase": "ongoing",
         "equipment_active": [
           "huyen_kim_trong_kiem",
@@ -73184,10 +73184,10 @@
         },
         "lao_ngu_status": "dead",
         "remaining_group_count": 7,
-        "approaching": [
-          "dien_ba_quang",
-          "huyet_lang_nhi_giai"
-        ]
+        "approaching": [],
+        "elapsed_seconds_since_previous": 0.26966221954957087,
+        "dien_ba_quang_status": "wounded, withdrawing",
+        "huyet_lang_nhi_giai_status": "blocking"
       }
     },
     "chu_binh": {
