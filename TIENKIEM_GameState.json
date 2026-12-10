@@ -3,8 +3,8 @@
   "date": {
     "year": 57,
     "month": 6,
-    "day": 21,
-    "phase": "evening",
+    "day": 22,
+    "phase": "morning",
     "hours_into_cultivation_day": 0
   },
   "characters": {
@@ -10500,8 +10500,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Ô Sơn Thành — khách điếm, phòng",
-      "current_activity": "Researching Vạn Tượng Quy Nguyên Quyết at inn",
+      "location": "Phía đông Ô Sơn Thành — chân núi Hắc Phong Cốc",
+      "current_activity": "Stopped outside guarded spirit vein entrance with companions",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74159,7 +74159,7 @@
         "rider_linh_cost": 0,
         "acquisition_cost": null,
         "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone",
-        "mounted": false
+        "mounted": true
       },
       "active_combat": null,
       "active_pills": {},
@@ -89629,6 +89629,17 @@
       "mastery_after": 0.0125,
       "linh_spent": 0,
       "notes": "First hour of theoretical study; no activation, breakthrough, or consumables. Exact clock hour unestablished."
+    },
+    {
+      "type": "east_spirit_vein_arrival",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 22,
+        "phase": "morning"
+      },
+      "checkpoint": "Story/57-06-22-east-spirit-vein-arrival.json",
+      "elapsed_seconds": 12577.44742102212
     }
   ],
   "reconstruction": {
