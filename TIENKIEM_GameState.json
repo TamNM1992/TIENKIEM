@@ -14,7 +14,7 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 57060.73849685391,
+          "current": 57061.063308897465,
           "max": 58466.16783899811
         },
         "linh": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "Mounted at river crossing; quoted ferry fare, no payment",
+      "current_activity": "At east river crossing, spirit sense scan completed",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-eastward-river-crossing.json",
+        "path": "Story/57-06-02-river-spirit-scan.json",
         "date": {
           "year": 57,
           "month": 6,
