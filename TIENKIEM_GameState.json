@@ -14,7 +14,7 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 25369.33,
+          "current": 58466.16783899811,
           "max": 58466.16783899811
         },
         "linh": {
@@ -55,7 +55,7 @@
         },
         "tri": 6500
       },
-      "van_percent": 75,
+      "van_percent": 100,
       "body_hours": 78375.62153846158,
       "body_bonus_percent": 25,
       "skills": {
@@ -73127,6 +73127,19 @@
         "status": "married",
         "residence": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
         "checkpoint": "Story/53-05-19-wedding-and-cave-handover.json"
+      },
+      "natural_hp_recovery_percent_per_hour": 2,
+      "hp_recovery_correction": {
+        "date": {
+          "year": 57,
+          "month": 6,
+          "day": 1,
+          "phase": "morning"
+        },
+        "source": "Rules/NaturalHPRecovery-57-06-01.json",
+        "previous_hp": 25369.33,
+        "hours_to_full": 28.304264724634347,
+        "corrected_hp": 58466.16783899811
       }
     },
     "chu_binh": {
@@ -88165,6 +88178,16 @@
       },
       "event": "Mạc trưởng lão and sect master approved indefinite solo travel; sect map and east trade route warning received. Ma Long chose 57-06-01 departure, maintained schedule and fulfilled May supplies to Trình gia and Dược đường. The sect monthly production obligation is suspended after May; Trình gia arrangement remains active pending further decision. At departure threshold, no travel distance or extra inventory transfer assumed.",
       "checkpoint": "Story/57-06-01-predeparture-settlement.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "morning"
+      },
+      "event": "Player confirms natural HP recovery 1–2% max HP per hour; Ma Long 2%. Predeparture HP restored to full from elapsed May cultivation; Vận 100%. No pills consumed or time advanced.",
+      "checkpoint": "Rules/NaturalHPRecovery-57-06-01.json"
     }
   ],
   "reconstruction": {
@@ -89228,6 +89251,19 @@
         "duration_min": 10
       },
       "rule": "fixed total, gradual; cap at max; different effects simultaneous; same type extends duration, not rate"
+    },
+    "natural_hp_recovery": {
+      "rate_percent_max_hp_per_hour": {
+        "min": 1,
+        "max": 2
+      },
+      "individual_rate_basis": "physique",
+      "ma_long": {
+        "physique": "Hỗn Độn Tổ Long Ma Thể",
+        "rate_percent_max_hp_per_hour": 2
+      },
+      "formula": "HP_new = min(HP_max, HP_current + HP_max * rate_percent_per_hour / 100 * elapsed_hours)",
+      "conditions": "No additional activity or combat restrictions specified by player; no additional restrictions introduced."
     }
   },
   "pending_events": [
