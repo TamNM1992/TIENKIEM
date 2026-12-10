@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "previous": "Story/57-06-02-temple-cord-strike.json",
+  "location": "Hà Thần Miếu",
+  "player_action": "Continuous Bát Hoang Trấn Nhạc Kiếm until target dead",
+  "elapsed_seconds": 1.0786488781982835,
+  "assumptions": [
+    "Retain initialized creature stats, cord severed, no additional weakness or buff. Player closes remaining 3m (1.5 Thể) concurrently with charge. Each strike takes 350/Phat because greater than Liên interval. Existing capped Chuẩn difference rule both hit. Creature starts charge from empty, chooses quick ordinary 0.5s red Linh discharge without invented skill or secondary effect; then ordinary sweep at its attack interval. Fixed effective Giap and Thu from Bạch Thạch combat; no activated shield/guard or additional attack. Creature Vận follows HP thresholds, no defense reduction. Enemy Linh starts full for this action because prior charge was only telegraphed; no earlier expenditure specified. No loot or pursuit of cultists."
+  ],
+  "timeline": [
+    {
+      "t": 0.26966221954957087,
+      "actor": "ma_long",
+      "skill": "bat_hoang_tran_nhac_kiem",
+      "hit": true,
+      "suc": 4800,
+      "linh": 350,
+      "cong_percent": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 2144.182073295946,
+      "linh_raw": 670.646392078336,
+      "linh_blocked": 670.646392078336,
+      "net": 12264.015248624044,
+      "hp_loss": 12264.015248624044,
+      "hp_after": 29614.540870437402,
+      "enemy_van_after": 90,
+      "the_spent": 20
+    },
+    {
+      "t": 0.5,
+      "actor": "huyet_ha_thanh_anh",
+      "action": "ordinary red spiritual discharge",
+      "hit": true,
+      "dodge": false,
+      "guard": false,
+      "shield": 0,
+      "suc": 2981.185350848442,
+      "linh": 340.7068972398219,
+      "cong": 155.81344573814985,
+      "van": 90,
+      "raw": 477.7804408112135,
+      "thu_blocked": 477.7804408112135,
+      "hp_loss": 0
+    },
+    {
+      "t": 0.5393244390991417,
+      "actor": "ma_long",
+      "skill": "bat_hoang_tran_nhac_kiem",
+      "hit": true,
+      "suc": 4800,
+      "linh": 350,
+      "cong_percent": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 2144.182073295946,
+      "linh_raw": 670.646392078336,
+      "linh_blocked": 670.646392078336,
+      "net": 12264.015248624044,
+      "hp_loss": 12264.015248624044,
+      "hp_after": 17350.525621813358,
+      "enemy_van_after": 75,
+      "the_spent": 20
+    },
+    {
+      "t": 0.7964615953214629,
+      "actor": "huyet_ha_thanh_anh",
+      "action": "arm sweep",
+      "hit": true,
+      "dodge": false,
+      "guard": false,
+      "shield": 0,
+      "van": 75,
+      "raw": 3643.4343823583454,
+      "giap_blocked": 3643.4343823583454,
+      "hp_loss": 0,
+      "the_spent": 8
+    },
+    {
+      "t": 0.8089866586487127,
+      "actor": "ma_long",
+      "skill": "bat_hoang_tran_nhac_kiem",
+      "hit": true,
+      "suc": 4800,
+      "linh": 350,
+      "cong_percent": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 2144.182073295946,
+      "linh_raw": 670.646392078336,
+      "linh_blocked": 670.646392078336,
+      "net": 12264.015248624044,
+      "hp_loss": 12264.015248624044,
+      "hp_after": 5086.510373189314,
+      "enemy_van_after": 50,
+      "the_spent": 20
+    },
+    {
+      "t": 1.0786488781982835,
+      "actor": "ma_long",
+      "skill": "bat_hoang_tran_nhac_kiem",
+      "hit": true,
+      "suc": 4800,
+      "linh": 350,
+      "cong_percent": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 2144.182073295946,
+      "linh_raw": 670.646392078336,
+      "linh_blocked": 670.646392078336,
+      "net": 12264.015248624044,
+      "hp_loss": 5086.510373189314,
+      "hp_after": 0,
+      "enemy_van_after": 0,
+      "the_spent": 20
+    }
+  ],
+  "internal_encounter": {
+    "id": "huyet_ha_thanh_anh",
+    "realm": "2.4",
+    "base": {
+      "hp": 1250,
+      "vat": 145,
+      "giap": 64,
+      "the": 480,
+      "chuan": 70,
+      "linh": 330,
+      "suc": 105,
+      "phat": 24,
+      "cong_percent": 44,
+      "thu": 45,
+      "khong": 48,
+      "an": 50,
+      "tri": 110
+    },
+    "growth": {
+      "lk": 0.18,
+      "tc": 0.26,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 41878.556119061446,
+      "vat": 4857.912509811127,
+      "giap": 2144.182073295946,
+      "the": 16081.365549719594,
+      "chuan": 2345.199142667441,
+      "suc": 2981.185350848442,
+      "phat": 681.4137944796438,
+      "thu": 1277.650864649332,
+      "khong": 1362.8275889592876,
+      "an": 1419.6120718325913,
+      "linh": 1081547.2926720001,
+      "cong_percent": 155.81344573814985,
+      "tri": 110,
+      "toc_points": 2632.4932343572273,
+      "lien_points": 2632.4932343572273,
+      "toc_m_s": 51.89412600958767,
+      "lien_per_s": 3.373118190623199
+    },
+    "hp_current": 0,
+    "the_current": 16065.365549719594,
+    "cord": {
+      "hp_max": 7538.14010143106,
+      "giap": 1393.718347642365,
+      "thu": 830.4730620220658,
+      "hp_current": 0,
+      "severed": true
+    },
+    "connection_interrupted": true,
+    "linh_current": 1081206.5857747602,
+    "dead": true
+  },
+  "active_pills": {
+    "ngoc_huyet_dan": {
+      "remaining_seconds": 1197.3820266827024,
+      "hp_per_s": 5
+    },
+    "hoi_linh_dan": {
+      "remaining_seconds": 597.3820266827026,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56893.527409980394,
+      "linh": 176428.9337167445,
+      "the": 41224.393273923975
+    }
+  },
+  "status": "Creature dead; surviving cultists flee, coffin remains; no automatic pursuit."
+}
