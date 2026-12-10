@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bạch Thạch Trấn, đông thành",
+  "previous": "Story/57-06-02-bach-thach-tran-combat-03.json",
+  "base_state_blob": "afb1ee0915fb42bd56402822a09a2db564c021dd",
+  "elapsed_seconds": 2,
+  "assumptions": [
+    "Ordinary mounting and staring allocated 2 seconds; no special movement cost or active defense not ordered by player.",
+    "Wolf executes its previously telegraphed attack as soon as its attack interval permits, then disengages following its retreating handler rather than fighting alone. Gaze has no magical or automatic intimidation effect.",
+    "No independent speed check; prior locked hit rules and active armor retained. No active-combat recovery applied."
+  ],
+  "timeline": [
+    {
+      "t": 0.06727150180633823,
+      "actor": "huyet_lang_nhi_giai",
+      "target": "ma_long",
+      "skill": "Liệt Nha Phác",
+      "hit": true,
+      "guard": false,
+      "shield": 0,
+      "van": 90,
+      "physical_raw": 4855.550526309255,
+      "physical_blocked": 3748.691102778017,
+      "linh_raw": 0,
+      "hp_loss": 1106.8594235312376,
+      "the_spent": 20
+    },
+    {
+      "t": 2,
+      "actor": "ma_long",
+      "action": "mounts Thanh Phong linh mã and glares at wolf"
+    },
+    {
+      "t": 2,
+      "actor": "huyet_lang_nhi_giai",
+      "action": "retreats toward handler's alley after attack; continues growling defensively"
+    }
+  ],
+  "settlement": {
+    "ma_long": {
+      "hp": 54624.64817022899,
+      "linh": 189320.74113968137,
+      "the": 41681.393273923975,
+      "van": 100,
+      "sword_linh": 0,
+      "mounted": true
+    },
+    "dien_ba_quang": {
+      "hp": 11624.518283632955,
+      "linh": 2039756.9727385603,
+      "the": 16358.26594827716,
+      "van": 75,
+      "action": "withdraws deeper into alley"
+    },
+    "huyet_lang_nhi_giai": {
+      "hp": 21287.540503198336,
+      "linh": 858993.4592,
+      "the": 18559.64186325385,
+      "van": 90,
+      "action": "disengages toward handler"
+    },
+    "group": {
+      "remaining": 7,
+      "action": "withdraws with leader or disperses"
+    }
+  },
+  "status": "immediate_melee_ended"
+}
