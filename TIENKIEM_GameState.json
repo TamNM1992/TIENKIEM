@@ -10500,8 +10500,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Ô Sơn Thành — thương lâu, nhã gian số 7",
-      "current_activity": "Inspecting Vạn Tượng Quy Nguyên Quyết after auction",
+      "location": "Ô Sơn Thành — khách điếm, phòng",
+      "current_activity": "Returned to inn; companions await further manual inspection",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -89595,6 +89595,17 @@
       },
       "checkpoint": "Story/57-06-21-ouson-auction-settlement.json",
       "elapsed_seconds": null
+    },
+    {
+      "type": "ouson_return_inn",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 21,
+        "phase": "evening"
+      },
+      "checkpoint": "Story/57-06-21-ouson-return-inn.json",
+      "elapsed_seconds": 900
     }
   ],
   "reconstruction": {
