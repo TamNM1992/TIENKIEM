@@ -1,0 +1,37 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 22,
+    "phase": "morning"
+  },
+  "location": "Hắc Phong Cốc — khu động phủ sườn đông",
+  "relative_anchor": "After negotiation and guided inspection of three available caves",
+  "elapsed_seconds": 900,
+  "environment": {
+    "unit": "Linh/s",
+    "fixed_by_location": true,
+    "entrance_road": 0.18,
+    "east_cave_1": 4.2,
+    "east_cave_2": 3.6,
+    "east_cave_3": 5.1,
+    "vein_core": null,
+    "initialization": "Independent location values initialized before rental decision; no scaling to player requirements."
+  },
+  "offer": {
+    "monthly_low_stones_per_cave": 2000,
+    "discount_negotiable": true,
+    "accepted": false
+  },
+  "scene": "Điền Bá Quang guides party to east slope caves; U di inspects cave 1; Lý Mạc Sầu challenges rent. No rental or payment yet.",
+  "ma_long": {
+    "expense": 0,
+    "low_spirit_stone": 45745.958,
+    "manual_mastery_percent": 0.0125,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false
+  },
+  "notes": [
+    "Travel within valley estimated 15 minutes; no new consumable, absorption or training inferred. Vein core unmeasured. Prior negotiation elapsed time remains unknown."
+  ]
+}
