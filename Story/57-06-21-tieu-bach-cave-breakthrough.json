@@ -1,0 +1,76 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "relative_anchor": "After entering cave following 584.1346 seconds of travel",
+  "summary": {
+    "realm": "3.1",
+    "attempts": 3,
+    "success": true,
+    "elapsed_seconds": 75.3125,
+    "yin_processed": 105.76057350209355,
+    "yin_remaining": 49948.76568603915,
+    "linh": {
+      "max": 235023.49667132506,
+      "current": 5875.587416783128
+    },
+    "phat": 16712.781985516453,
+    "spent_breakthrough": 158640.8602531444
+  },
+  "rule": {
+    "base_major_probability": 0.05,
+    "root_multiplier": 2,
+    "luck": 0.75,
+    "cost_fraction": 0.9,
+    "major_attempt_seconds": 10,
+    "TC_to_KD_growth": 3,
+    "KD_minor_growth": 0.4,
+    "seed": 57062118,
+    "notes": "Major attempt duration 10 seconds, ordinary growth rates within existing bounds initialized for this beast. Stop scene on first major success, resume automatic cultivation as time advances. 20 seconds to enter and settle. No pill used."
+  },
+  "stats": {
+    "hp": {
+      "max": 626729.324456867,
+      "current": 626729.324456867
+    },
+    "linh": {
+      "max": 235023.49667132506,
+      "current": 5875.587416783128
+    },
+    "suc": 62672.93244568669,
+    "phat": 16712.781985516453,
+    "cong_percent": 135.7596766483757,
+    "thu": 36559.21059331724,
+    "khong": 31336.466222843344,
+    "an": 33425.563971032905,
+    "chuan": 33947.83840808029,
+    "vat": 54838.81588997586,
+    "giap": 29769.642911701187,
+    "the": {
+      "max": 287250.940376064,
+      "current": 287250.940376064
+    },
+    "toc": {
+      "base_points": 57162.56179945985,
+      "points": 57162.56179945985,
+      "B": 11,
+      "muscle_m_s": 234.73488146719308
+    },
+    "lien": {
+      "base_points": 57162.56179945985,
+      "points": 57162.56179945985,
+      "base_per_second": 0.6,
+      "per_second": 15.49250217683474,
+      "interval_seconds": 0.06454735255711348
+    },
+    "tri": 160
+  },
+  "ma_long_incremental": {
+    "concealment_linh": 1499.037567584777,
+    "note": "Incremental only; prior expedition and pills not fully reconciled."
+  }
+}
