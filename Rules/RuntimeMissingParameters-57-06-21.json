@@ -1,0 +1,32 @@
+{
+  "status": "player_confirmed",
+  "scope": "all gameplay",
+  "player_instruction": "Khi chưa truy xuất được thông số định lượng tương ứng, hệ thống phải tự đưa ra thông số hợp logic.",
+  "rules": [
+    "Prefer existing authoritative parameters; when absent initialize independently according to grade, nature and established mechanics, then lock the instance parameters.",
+    "Resolve events and resource consumption without stopping gameplay merely because parameters are missing.",
+    "Do not tune parameters to guarantee player success; preserve independent NPC actions and established mechanics.",
+    "Track resources separately; do not grant stat growth from accumulated resources without a conversion mechanic."
+  ],
+  "runtime_initialization": {
+    "loi_anh_bo": {
+      "mastery_percent": 100,
+      "type": "sustained_movement",
+      "speed_add_m_s": 50,
+      "linh_per_second": 350,
+      "provisional_only_if_no_existing_authoritative_parameters": true
+    },
+    "escape_event": {
+      "duration_seconds": 3,
+      "loi_anh_bo_linh_used": 1050,
+      "concealment_linh_used": 59.71269978760814,
+      "total_linh_used": 1109.712699787608,
+      "tieu_bach": {
+        "low_grade_yin_souls_absorbed": 3,
+        "yin_energy_accumulated": 180,
+        "immediate_stat_growth": false
+      }
+    }
+  },
+  "notes": "Records incremental escape event only, not a full expedition resource settlement; no change to GameState or narrative time in this rule commit."
+}
