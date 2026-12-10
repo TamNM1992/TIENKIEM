@@ -50,10 +50,13 @@
     }
   },
   "reference_TC_to_KD": {
-    "source": "Rules/RealmGrowthSourceAudit.json: 200–400% basic, 60–100% other; older source contains conflicts",
-    "basic_ceiling": 4,
-    "other_ceiling": 1,
-    "policy": "Do not silently choose between distinct basic/other bands; verify applicability from current rules and player-confirmed branch before computation. User's universal formula overrides old direct physique rates, not unconfirmed band mapping."
+    "source": "Player explicit correction 2026-12-10",
+    "scope": "All growing stats, no basic/other split",
+    "band": [
+      2,
+      4
+    ],
+    "Gmax": 4
   },
   "validation": {
     "required": [

@@ -15,7 +15,7 @@
     [
       "TC to KD",
       "200–400%",
-      "60–100%"
+      "uniform across all growing stats; player confirmed 2026-12-10"
     ],
     [
       "KD minor",
@@ -46,8 +46,7 @@
   "ordinary_body_mixed_roots": {
     "TC_minor_basic": 0.2,
     "TC_minor_other": 0.1,
-    "TC_to_KD_basic": 2,
-    "TC_to_KD_other": 0.6
+    "TC_to_KD_basic": 2
   },
   "ma_long": {
     "body": "ordinary physical body in current branch, mixed roots; body training bonus tracked separately",
@@ -62,5 +61,13 @@
     "Main GameState is stale; no retroactive reroll or stat overwrite in this audit.",
     "Alchemy probability and yield audit separate."
   ],
-  "current_growth_application": "Rules/MaLongGrowthCanon.json"
+  "current_growth_application": "Rules/MaLongGrowthCanon.json",
+  "TC_to_KD_override": {
+    "band": [
+      2,
+      4
+    ],
+    "all_growing_stats": true,
+    "old_other_band_invalid": true
+  }
 }

@@ -1,0 +1,258 @@
+{
+  "date": {
+    "year": 58,
+    "month": 10,
+    "day": 24,
+    "hours_into_cultivation_day": 2.19,
+    "phase": "morning"
+  },
+  "source_commit": "b0b02107041047e96a85408140cbfe63b902ca30",
+  "source_snapshot": "TIENKIEM_GameState.json",
+  "rules": "Rules/MaLongGrowthCanon.json",
+  "realm_before": "2.10",
+  "realm_after": "3.1",
+  "band": [
+    2,
+    4
+  ],
+  "all_growing_stats": true,
+  "rows": [
+    {
+      "stat": "hp",
+      "Gmax": 4,
+      "bonus": 0.4,
+      "growth": 5.6,
+      "old": {
+        "max": 1185776.957679146,
+        "current": 1185776.957679146
+      },
+      "new": {
+        "max": 7826127.920682363,
+        "current": 7826127.920682363
+      }
+    },
+    {
+      "stat": "linh",
+      "Gmax": 4,
+      "bonus": 0.36,
+      "growth": 5.4399999999999995,
+      "old": {
+        "max": 4325437.698076994,
+        "current": 4325437.698076994
+      },
+      "new": {
+        "max": 27855818.77561584,
+        "current": 0
+      }
+    },
+    {
+      "stat": "suc",
+      "Gmax": 4,
+      "bonus": 0,
+      "growth": 4,
+      "old": 41542.040824183234,
+      "new": 207710.20412091617
+    },
+    {
+      "stat": "phat",
+      "Gmax": 4,
+      "bonus": 0.36,
+      "growth": 5.4399999999999995,
+      "old": 25731.012657041152,
+      "new": 165707.721511345
+    },
+    {
+      "stat": "cong_percent",
+      "Gmax": 4,
+      "bonus": 0.28,
+      "growth": 0.512,
+      "old": 127.83229503678625,
+      "new": 193.2824300956208
+    },
+    {
+      "stat": "thu",
+      "Gmax": 4,
+      "bonus": 0.38,
+      "growth": 5.52,
+      "old": 32239.13370231615,
+      "new": 210199.15173910127
+    },
+    {
+      "stat": "khong",
+      "Gmax": 4,
+      "bonus": 0.26,
+      "growth": 5.04,
+      "old": 36448.50304946752,
+      "new": 220148.95841878385
+    },
+    {
+      "stat": "an",
+      "Gmax": 4,
+      "bonus": 0.26,
+      "growth": 5.04,
+      "old": 36448.50304946752,
+      "new": 220148.95841878385
+    },
+    {
+      "stat": "toc",
+      "Gmax": 4,
+      "bonus": 0.28,
+      "growth": 5.12,
+      "old": {
+        "points": 102531.41308662087,
+        "muscle_m_s": 108.70934361849653,
+        "base_points": 82025.1304692967,
+        "body_multiplier": 1.25,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "new": {
+        "points": 627958.8980901197,
+        "muscle_m_s": 293.18336130105746,
+        "base_points": 502367.1184720958,
+        "body_multiplier": 1.25,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      }
+    },
+    {
+      "stat": "chuan",
+      "Gmax": 4,
+      "bonus": 0.26,
+      "growth": 5.04,
+      "old": 61139.42447007456,
+      "new": 369282.12379925034
+    },
+    {
+      "stat": "vat",
+      "Gmax": 4,
+      "bonus": 0,
+      "growth": 4,
+      "old": 44773.93837949561,
+      "new": 223869.69189747804
+    },
+    {
+      "stat": "giap",
+      "Gmax": 4,
+      "bonus": 0,
+      "growth": 4,
+      "old": 25583.834332172293,
+      "new": 127919.17166086147
+    },
+    {
+      "stat": "the",
+      "Gmax": 4,
+      "bonus": 0,
+      "growth": 4,
+      "old": {
+        "max": 319819.02370839095,
+        "current": 319819.02370839095
+      },
+      "new": {
+        "max": 1599095.1185419548,
+        "current": 1599095.1185419548
+      }
+    },
+    {
+      "stat": "lien",
+      "Gmax": 4,
+      "bonus": 0,
+      "growth": 4,
+      "old": {
+        "base_per_second": 0.7,
+        "base_points": 41274.61150569079,
+        "points": 51593.264382113484,
+        "per_second": 8.29761508332642,
+        "interval_seconds": 0.12051655686095182,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.25
+      },
+      "new": {
+        "base_per_second": 0.7,
+        "base_points": 206678.05752845394,
+        "points": 258347.5719105674,
+        "per_second": 22.19794647512519,
+        "interval_seconds": 0.045049212147645755,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.25
+      }
+    },
+    {
+      "stat": "tri",
+      "Gmax": 0,
+      "bonus": 0,
+      "growth": 0,
+      "old": 6500,
+      "new": 6500
+    }
+  ],
+  "stats": {
+    "hp": {
+      "max": 7826127.920682363,
+      "current": 7826127.920682363
+    },
+    "linh": {
+      "max": 27855818.77561584,
+      "current": 0
+    },
+    "suc": 207710.20412091617,
+    "phat": 165707.721511345,
+    "cong_percent": 193.2824300956208,
+    "thu": 210199.15173910127,
+    "khong": 220148.95841878385,
+    "an": 220148.95841878385,
+    "toc": {
+      "points": 627958.8980901197,
+      "muscle_m_s": 293.18336130105746,
+      "base_points": 502367.1184720958,
+      "body_multiplier": 1.25,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+      "B": 12
+    },
+    "chuan": 369282.12379925034,
+    "vat": 223869.69189747804,
+    "giap": 127919.17166086147,
+    "the": {
+      "max": 1599095.1185419548,
+      "current": 1599095.1185419548
+    },
+    "lien": {
+      "base_per_second": 0.7,
+      "base_points": 206678.05752845394,
+      "points": 258347.5719105674,
+      "per_second": 22.19794647512519,
+      "interval_seconds": 0.045049212147645755,
+      "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+      "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+      "body_multiplier": 1.25
+    },
+    "tri": 6500
+  },
+  "body_hours": 78400.62153846158,
+  "body_bonus_percent": 25,
+  "inventory": {
+    "hoi_linh_dan": 318,
+    "cuu_diep_tinh_linh_lien": 0,
+    "low_spirit_stone": 45745.958,
+    "medium_spirit_stone": 1
+  },
+  "breakthrough": {
+    "attempts": 42,
+    "failures": 41,
+    "successes": 1,
+    "linh_current": 0,
+    "elapsed_days": 283.073,
+    "hoi_linh_dan_spent": 3596,
+    "cuu_diep_tinh_linh_lien_spent": 1,
+    "duong_hon_dang_holder": "Bích Dao",
+    "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
+  },
+  "elapsed_since_saved_checkpoint_days": 527.073,
+  "date_calculation": "57-07-22 + 244 + 283.073 days, 35 days/month, 12 months/year, 30 hours/day; replaces previous approximate date and age; preserves elapsed duration. The initial 2h sword session is included in previously agreed timeline; no new time added.",
+  "limitations": "Monthly remote payroll, other NPC progression and exact renewed rental expiry remain unreconciled; no fabricated resources or NPC stat changes. Preserves accepted conversation settlement, does not recalculate past breakthrough costs. Character archive file remains historical; GameState is current."
+}

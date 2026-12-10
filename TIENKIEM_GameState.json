@@ -1,55 +1,55 @@
 {
   "schema_version": 1,
   "date": {
-    "year": 57,
-    "month": 7,
-    "day": 22,
-    "phase": "morning",
-    "hours_into_cultivation_day": 0
+    "year": 58,
+    "month": 10,
+    "day": 24,
+    "hours_into_cultivation_day": 2.19,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
       "name": "Ma Long",
       "alias": "A Long",
-      "age": 30,
-      "realm": "2.10",
+      "age": 31,
+      "realm": "3.1",
       "stats": {
         "hp": {
-          "max": 1185776.957679146,
-          "current": 1185776.957679146
+          "max": 7826127.920682363,
+          "current": 7826127.920682363
         },
         "linh": {
-          "max": 4325437.698076994,
-          "current": 4325437.698076994
+          "max": 27855818.77561584,
+          "current": 0
         },
-        "suc": 41542.040824183234,
-        "phat": 25731.012657041152,
-        "cong_percent": 127.83229503678625,
-        "thu": 32239.13370231615,
-        "khong": 36448.50304946752,
-        "an": 36448.50304946752,
+        "suc": 207710.20412091617,
+        "phat": 165707.721511345,
+        "cong_percent": 193.2824300956208,
+        "thu": 210199.15173910127,
+        "khong": 220148.95841878385,
+        "an": 220148.95841878385,
         "toc": {
-          "points": 102531.41308662087,
-          "muscle_m_s": 108.70934361849653,
-          "base_points": 82025.1304692967,
+          "points": 627958.8980901197,
+          "muscle_m_s": 293.18336130105746,
+          "base_points": 502367.1184720958,
           "body_multiplier": 1.25,
           "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
           "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
           "B": 12
         },
-        "chuan": 61139.42447007456,
-        "vat": 44773.93837949561,
-        "giap": 25583.834332172293,
+        "chuan": 369282.12379925034,
+        "vat": 223869.69189747804,
+        "giap": 127919.17166086147,
         "the": {
-          "max": 319819.02370839095,
-          "current": 319819.02370839095
+          "max": 1599095.1185419548,
+          "current": 1599095.1185419548
         },
         "lien": {
           "base_per_second": 0.7,
-          "base_points": 41274.61150569079,
-          "points": 51593.264382113484,
-          "per_second": 8.29761508332642,
-          "interval_seconds": 0.12051655686095182,
+          "base_points": 206678.05752845394,
+          "points": 258347.5719105674,
+          "per_second": 22.19794647512519,
+          "interval_seconds": 0.045049212147645755,
           "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
           "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
           "body_multiplier": 1.25
@@ -57,7 +57,7 @@
         "tri": 6500
       },
       "van_percent": 100,
-      "body_hours": 78375.62153846158,
+      "body_hours": 78400.62153846158,
       "body_bonus_percent": 25,
       "skills": {
         "thap_tam_kiem": 100,
@@ -98,7 +98,7 @@
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 3914,
+        "hoi_linh_dan": 318,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
@@ -109,7 +109,7 @@
         "tu_loi_tinh_thach": 1,
         "huyen_nguyen_dan_formula": 1,
         "vo_tuong_liem_tuc_quyet_manual": 1,
-        "cuu_diep_tinh_linh_lien": 1,
+        "cuu_diep_tinh_linh_lien": 0,
         "van_tuong_quy_nguyen_quyet_manual": 1
       },
       "medicine_knowledge": {
@@ -229,8 +229,8 @@
           "status": "suspended after May for approved solo exploration"
         }
       },
-      "combat_ready": true,
-      "stat_provenance": "Story/57-06-21-ma-long-growth-recalculated.json",
+      "combat_ready": false,
+      "stat_provenance": "Story/58-10-24-ma-long-kim-dan-growth.json",
       "status": "Đệ tử nội môn Dược đường Hoa Sơn",
       "slave_contract": false,
       "monthly_wage_wen": 600,
@@ -10501,7 +10501,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
-      "current_activity": "Exclusive manual study interrupted by Lý Mạc Sầu's monthly sword practice invitation",
+      "current_activity": "Kim Đan 3.1 breakthrough completed",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -10532,11 +10532,11 @@
       },
       "stats_locked": true,
       "stat_lock_date": {
-        "year": 57,
-        "month": 6,
-        "day": 21,
-        "phase": "morning",
-        "hours_into_cultivation_day": 0
+        "year": 58,
+        "month": 10,
+        "day": 24,
+        "hours_into_cultivation_day": 2.19,
+        "phase": "morning"
       },
       "alchemy_plan": [
         "tu_nguyen_dan",
@@ -53924,7 +53924,7 @@
         }
       },
       "birth_year": 27,
-      "age_as_of_year": 57,
+      "age_as_of_year": 58,
       "social_gifts": [
         {
           "name": "Mặt nạ quỷ đen",
@@ -74073,13 +74073,13 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-21-ma-long-growth-recalculated.json",
+        "path": "Story/58-10-24-ma-long-kim-dan-growth.json",
         "date": {
-          "year": 57,
-          "month": 6,
-          "day": 21,
-          "phase": "morning",
-          "hours_into_cultivation_day": 0
+          "year": 58,
+          "month": 10,
+          "day": 24,
+          "hours_into_cultivation_day": 2.19,
+          "phase": "morning"
         }
       },
       "martial_arts": {
@@ -74273,7 +74273,9 @@
         "major_auto": false,
         "scope": "Ma Long, TC2.10 to KD3.1",
         "until": "explicit player authorization",
-        "source": "Story/57-06-lac-ha-cultivation-rollback-tc10.json"
+        "source": "Story/57-06-lac-ha-cultivation-rollback-tc10.json",
+        "status": "authorized and completed",
+        "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
       },
       "concealment_training": {
         "checkpoint": "Story/57-06-21-lac-ha-concealment-training.json",
@@ -74289,18 +74291,18 @@
         "major_breakthrough_authorized": false
       },
       "van_tuong_quy_nguyen_quyet_study": {
-        "hours": 1016,
-        "mastery_percent": 12.7,
+        "hours": 8000,
+        "mastery_percent": 100,
         "manual_source": "Story/57-06-21-ouson-auction-settlement.json",
-        "active_cultivation": false,
+        "active_cultivation": true,
         "assistance": "U di, Lý Mạc Sầu and Bích Dao discuss theory; no quantified bonus",
-        "last_date": "57-07-22",
+        "last_date": "58-10-24",
         "retreat_schedule": {
           "study_hours_daily": 29,
           "rest_hours_daily": 1,
           "temporary": true
         },
-        "checkpoint": "Story/57-07-22-hac-phong-coc-first-study-month.json"
+        "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
       },
       "retreat_rental": {
         "checkpoint": "Story/57-06-22-hac-phong-coc-rental.json",
@@ -74310,8 +74312,18 @@
         "term_months": 12,
         "payer": "Bích Dao",
         "ma_long_cost": 0,
-        "elapsed_months": 1,
-        "remaining_months": 11
+        "status": "renewed by Bích Dao per confirmed narrative; exact term not established"
+      },
+      "kim_dan_breakthrough": {
+        "attempts": 42,
+        "failures": 41,
+        "successes": 1,
+        "linh_current": 0,
+        "elapsed_days": 283.073,
+        "hoi_linh_dan_spent": 3596,
+        "cuu_diep_tinh_linh_lien_spent": 1,
+        "duong_hon_dang_holder": "Bích Dao",
+        "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
       }
     },
     "chu_binh": {
@@ -89702,6 +89714,17 @@
       },
       "checkpoint": "Story/57-07-22-hac-phong-coc-first-study-month.json",
       "elapsed_seconds": 3780000
+    },
+    {
+      "type": "ma_long_kim_dan_growth",
+      "date": {
+        "year": 58,
+        "month": 10,
+        "day": 24,
+        "hours_into_cultivation_day": 2.19,
+        "phase": "morning"
+      },
+      "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
     }
   ],
   "reconstruction": {
@@ -89851,6 +89874,10 @@
       "pacing": "No chain of repetitive gate questions; routine passage and travel advance automatically when covered by player instruction; stop at consequential choices or combat adjudication. Vary social conflict, hostile ecology, economic pressure, investigations, horror, warfare, bargains, quiet interludes. Not every event targets Ma Long, not every encounter is combat.",
       "agency": "Only user controls Ma Long's significant action, speech and decisions; no inner monologue invented. NPCs act concurrently and independently. Keep combat calculations and hidden rolls consistent; no stat screen unless requested.",
       "persistence": "Update rules, GameState, relevant NPC/faction and Story checkpoints when actual events occur; verify readback. No retroactive change to existing narrative unless specifically ordered."
+    },
+    "ma_long_growth_canon": {
+      "source": "Rules/MaLongGrowthCanon.json",
+      "mandatory": true
     }
   },
   "breakthrough_log": [
@@ -91717,6 +91744,23 @@
       "success": true,
       "linh_after": 507557.9893480303,
       "max_after": 1380557.7310266423
+    },
+    {
+      "character": "ma_long",
+      "from": "2.10",
+      "to": "3.1",
+      "success": true,
+      "attempts": 42,
+      "failures": 41,
+      "date": {
+        "year": 58,
+        "month": 10,
+        "day": 24,
+        "hours_into_cultivation_day": 2.19,
+        "phase": "morning"
+      },
+      "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json",
+      "source": "confirmed conversation; no reroll"
     }
   ],
   "mechanics": {
@@ -91934,51 +91978,35 @@
       "note": "Physique-specific stat growth remains effective; no extra breakthrough chance or automatic success from physique. Existing recorded breakthroughs unchanged."
     },
     "ma_long_growth": {
-      "status": "player_confirmed",
-      "physique": "Hỗn Độn Tổ Long Ma Thể",
-      "base_growth_selection": "always upper bound of applicable realm growth band",
-      "formula": "G_effective = G_upper * (1 + physique_bonus); Công effective growth = G_effective * 0.1; ordinary scalar stat = previous * (1 + G_effective)",
-      "TC_minor_base": 0.4,
-      "TC_minor_physique_bonus": {
+      "source": "Rules/MaLongGrowthCanon.json",
+      "status": "authoritative",
+      "physique_bonus": {
         "hp": 0.4,
         "linh": 0.36,
+        "suc": 0,
         "phat": 0.36,
-        "thu": 0.38,
         "cong": 0.28,
+        "thu": 0.38,
         "khong": 0.26,
         "an": 0.26,
         "toc": 0.28,
-        "chuan": 0.26
+        "chuan": 0.26,
+        "vat": 0,
+        "giap": 0,
+        "the": 0,
+        "lien": 0,
+        "tri": 0
       },
-      "TC_to_KD_physique_bonus": {
-        "hp": 4,
-        "linh": 3.6,
-        "phat": 3.6,
-        "thu": 3.8,
-        "cong": 0.95,
-        "khong": 0.9,
-        "an": 0.9,
-        "toc": 0.95,
-        "chuan": 0.9
-      },
-      "TC_minor_effective": {
-        "hp": 0.56,
-        "linh": 0.544,
-        "suc": 0.4,
-        "phat": 0.544,
-        "cong_percent": 0.0512,
-        "thu": 0.552,
-        "khong": 0.504,
-        "an": 0.504,
-        "chuan": 0.504,
-        "vat": 0.4,
-        "giap": 0.4,
-        "the": 0.4
-      },
-      "toc_point_growth": 0.512,
-      "lien_point_growth": 0.4,
-      "notes": "Missing physique bonus is zero. Trí fixed. Tốc/Liên use existing point recurrence and conversion. No physique breakthrough probability change.",
-      "checkpoint": "Story/57-06-21-ma-long-growth-recalculated.json"
+      "TC_minor_base": 0.4,
+      "TC_to_KD_base": 4,
+      "formula": "Greal=Gmax*(1+physique_bonus[stat]); new=old*(1+Greal)",
+      "exceptions": {
+        "cong": "Greal=Gmax*(1+0.28)*0.1; multiplicative increase of existing Công, not percentage-point addition.",
+        "toc": "Apply Greal to stored points via existing confirmed point formula, never multiply speed directly.",
+        "lien": "Apply full Gmax to stored points via existing confirmed point formula; no physique growth bonus, never multiply attack frequency directly.",
+        "tri": "Fixed 6500",
+        "van": "State dependent, no realm growth"
+      }
     },
     "thiet_cot_cong_training": {
       "efficiency_at_100": 2.4,
