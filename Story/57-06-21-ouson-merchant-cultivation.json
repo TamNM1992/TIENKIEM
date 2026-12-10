@@ -1,0 +1,579 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "relative_anchor": "After O Son road settlement; checkpoint dialogue, city entry and merchant visit",
+  "summary": {
+    "realm": "3.4",
+    "elapsed_seconds": 600,
+    "cultivation_seconds": 600,
+    "attempts": 85,
+    "successes": 1,
+    "yin_used": 20435.35570850417,
+    "yin_left": 794.165413623452,
+    "linh": {
+      "max": 644904.4748661158,
+      "current": 384639.4546523084
+    },
+    "phat": 45859.87376825714
+  },
+  "seed": 57062120,
+  "attempts": [
+    {
+      "from": "3.3",
+      "elapsed": 6.010044642856881,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 13.04129464285688,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 20.072544642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 27.103794642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 34.135044642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 41.166294642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 48.197544642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 55.228794642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 62.260044642856876,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 69.29129464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 76.32254464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 83.35379464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 90.38504464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 97.41629464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 104.44754464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 111.47879464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 118.51004464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 125.54129464285687,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 132.57254464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 139.60379464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 146.63504464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 153.66629464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 160.69754464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 167.72879464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 174.76004464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 181.79129464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 188.82254464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 195.85379464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 202.88504464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 209.91629464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 216.94754464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 223.97879464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 231.01004464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 238.04129464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 245.07254464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 252.10379464285685,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 259.1350446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 266.1662946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 273.1975446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 280.2287946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 287.2600446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 294.2912946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 301.3225446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 308.3537946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 315.3850446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 322.4162946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 329.4475446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 336.4787946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 343.5100446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 350.5412946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 357.5725446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 364.6037946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 371.6350446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 378.6662946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 385.6975446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 392.7287946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 399.7600446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 406.7912946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 413.8225446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 420.8537946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 427.8850446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 434.9162946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 441.9475446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 448.9787946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 456.0100446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 463.0412946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 470.0725446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 477.1037946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 484.1350446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 491.1662946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 498.1975446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 505.2287946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 512.2600446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 519.2912946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 526.3225446428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 533.3537946428568,
+      "cost": 230323.02673789853,
+      "success": false
+    },
+    {
+      "from": "3.3",
+      "elapsed": 540.3850446428568,
+      "cost": 230323.02673789853,
+      "success": true
+    },
+    {
+      "from": "3.4",
+      "elapsed": 549.4252232142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 556.4564732142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 563.4877232142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 570.5189732142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 577.5502232142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 584.5814732142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 591.6127232142853,
+      "cost": 322452.2374330579,
+      "success": false
+    },
+    {
+      "from": "3.4",
+      "elapsed": 598.6439732142853,
+      "cost": 322452.2374330579,
+      "success": false
+    }
+  ],
+  "stats": {
+    "hp": {
+      "max": 1719745.2663096427,
+      "current": 1719745.2663096427
+    },
+    "linh": {
+      "max": 644904.4748661158,
+      "current": 384639.4546523084
+    },
+    "suc": 171974.52663096425,
+    "phat": 45859.87376825714,
+    "cong_percent": 152.71117291339849,
+    "thu": 100318.4738680625,
+    "khong": 85987.26331548212,
+    "an": 91719.74753651427,
+    "chuan": 93152.8685917723,
+    "vat": 150477.71080209373,
+    "giap": 81687.90014970803,
+    "the": {
+      "max": 788216.5803919194,
+      "current": 788216.5803919194
+    },
+    "toc": {
+      "base_points": 157054.1575777178,
+      "points": 157054.1575777178,
+      "B": 11,
+      "muscle_m_s": 270.6084806772598
+    },
+    "lien": {
+      "base_points": 157054.1575777178,
+      "points": 157054.1575777178,
+      "base_per_second": 0.6,
+      "per_second": 17.860159724699148,
+      "interval_seconds": 0.05599054070144072
+    },
+    "tri": 160
+  },
+  "ma_long_incremental": {
+    "concealment_linh": 11942.539957521874,
+    "note": "Incremental expense only, prior expedition balance unresolved."
+  },
+  "scene": "Bích Dao and U di purchase soul-related materials; Lý Mạc Sầu shops independently; merchant notes unusually scarce Phong Hồn Ngọc. No purchase by Ma Long."
+}
