@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56894.48688906888,
+          "current": 56895.44636815737,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 176431.93688718707,
+          "current": 176434.94005762963,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41204.393273923975,
+          "current": 41196.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -73168,17 +73168,17 @@
         "mounted": false
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-temple-heart-strike.json",
-        "phase": "ritual heart destroyed; underground space unresolved",
+        "checkpoint": "Story/57-06-02-temple-coffin-displacement.json",
+        "phase": "flooding underground cells exposed",
         "mounted": false
       },
       "active_pills": {
         "ngoc_huyet_dan": {
-          "remaining_seconds": 1197.2018364561486,
+          "remaining_seconds": 1197.0216462295948,
           "hp_per_s": 5
         },
         "hoi_linh_dan": {
-          "remaining_seconds": 597.2018364561488,
+          "remaining_seconds": 597.021646229595,
           "linh_per_s": 16.666666666666668
         }
       }
