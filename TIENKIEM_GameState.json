@@ -3,7 +3,7 @@
   "date": {
     "year": 57,
     "month": 6,
-    "day": 15,
+    "day": 21,
     "phase": "afternoon"
   },
   "characters": {
@@ -18,7 +18,7 @@
           "max": 440223.11552577827
         },
         "linh": {
-          "current": 1380557.7310266423,
+          "current": 214717.50580597715,
           "max": 1380557.7310266423
         },
         "suc": 41542.04082418324,
@@ -96,7 +96,7 @@
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 3915,
+        "hoi_linh_dan": 2920,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
@@ -2620,6 +2620,150 @@
           "cost": 507557.9893480303,
           "success": true,
           "linh_after": 507557.9893480303,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 15
+          },
+          "cultivation_seconds": 968583.8531155981,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.8366114079402822,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 15
+          },
+          "cultivation_seconds": 1042689.3376836287,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.775313362699384,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 16
+          },
+          "cultivation_seconds": 1116794.8222516591,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.8358003894265967,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 17
+          },
+          "cultivation_seconds": 1190900.3068196897,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.683366402986451,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 18
+          },
+          "cultivation_seconds": 1265005.7913877203,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.7642255255746854,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 18
+          },
+          "cultivation_seconds": 1339111.2759557506,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.705833339827052,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 19
+          },
+          "cultivation_seconds": 1413216.7605237812,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.2753840384960895,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 20
+          },
+          "cultivation_seconds": 1487322.2450918118,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.8879971393226495,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
+          "max_after": 1380557.7310266423
+        },
+        {
+          "date": {
+            "year": 57,
+            "month": 6,
+            "day": 20
+          },
+          "cultivation_seconds": 1561427.729659842,
+          "from": "2.10",
+          "to": "2.10",
+          "p": 0.037500000000000006,
+          "roll": 0.34589811976750984,
+          "cost": 1242501.957923978,
+          "success": false,
+          "linh_after": 138055.77310266416,
           "max_after": 1380557.7310266423
         }
       ],
@@ -10497,7 +10641,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Lạc Hà Thành — khách điếm",
-      "current_activity": "Thổ nạp kết hợp Hồi Linh Đan trước chuyến di tích Thiên Âm Tông",
+      "current_activity": "Completed 15-day cultivation before expedition",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74066,11 +74210,11 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-lac-ha-pre-expedition-cultivation.json",
+        "path": "Story/57-06-lac-ha-major-breakthrough-settlement.json",
         "date": {
           "year": 57,
           "month": 6,
-          "day": 15,
+          "day": 21,
           "phase": "afternoon"
         }
       },
@@ -74154,12 +74298,7 @@
         "mounted": false
       },
       "active_combat": null,
-      "active_pills": {
-        "hoi_linh_dan": {
-          "remaining_seconds": 416.1468844018575,
-          "linh_per_s": 16.666666666666668
-        }
-      },
+      "active_pills": {},
       "linh_settlement": {
         "scope": "Linh settlement only; remaining narrative and inventory synchronization pending",
         "location": "Lạc Hà Thành, khách điếm thông thường",
@@ -74247,16 +74386,23 @@
         }
       },
       "pre_expedition_cultivation": {
-        "checkpoint": "Story/57-06-lac-ha-pre-expedition-cultivation.json",
+        "checkpoint": "Story/57-06-lac-ha-major-breakthrough-settlement.json",
         "initial": {
           "realm": "2.4",
           "linh": 205053.30082812288,
           "max": 218183.10707200004,
           "pills": 5530
         },
-        "days_completed": 9.277623114134082,
-        "pills_used": 1615,
-        "closing_linh": 1380557.7310266423
+        "days_completed": 15,
+        "pills_used": 2610,
+        "absorbed_environment": 156600,
+        "absorbed_pills": 26100000,
+        "spent_breakthrough": 26246935.795022152,
+        "minor_attempts": 74,
+        "major_attempts": 9,
+        "successes": 6,
+        "training_hours": 435,
+        "closing_linh": 214717.50580597715
       }
     },
     "chu_binh": {
@@ -91422,6 +91568,150 @@
       "cost": 507557.9893480303,
       "success": true,
       "linh_after": 507557.9893480303,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 15
+      },
+      "cultivation_seconds": 968583.8531155981,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.8366114079402822,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 15
+      },
+      "cultivation_seconds": 1042689.3376836287,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.775313362699384,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 16
+      },
+      "cultivation_seconds": 1116794.8222516591,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.8358003894265967,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 17
+      },
+      "cultivation_seconds": 1190900.3068196897,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.683366402986451,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 18
+      },
+      "cultivation_seconds": 1265005.7913877203,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.7642255255746854,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 18
+      },
+      "cultivation_seconds": 1339111.2759557506,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.705833339827052,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 19
+      },
+      "cultivation_seconds": 1413216.7605237812,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.2753840384960895,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 20
+      },
+      "cultivation_seconds": 1487322.2450918118,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.8879971393226495,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
+      "max_after": 1380557.7310266423
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 20
+      },
+      "cultivation_seconds": 1561427.729659842,
+      "from": "2.10",
+      "to": "2.10",
+      "p": 0.037500000000000006,
+      "roll": 0.34589811976750984,
+      "cost": 1242501.957923978,
+      "success": false,
+      "linh_after": 138055.77310266416,
       "max_after": 1380557.7310266423
     }
   ],
