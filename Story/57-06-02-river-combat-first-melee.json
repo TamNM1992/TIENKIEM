@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
+  "previous": "Story/57-06-02-river-combat-dismount.json",
+  "type": "river_combat_first_melee",
+  "elapsed_seconds": 0.26966221954957087,
+  "player_action": "Transfer Linh into sword and use Bát Hoang Trấn Nhạc Kiếm upon creature approach.",
+  "assumptions": [
+    "Continue the previously modeled mean lunge speed of 45 m/s; contact at 11.5/45 seconds, before the empty sword reaches its locked 350 minimum. No player dodge, guard, shield or additional attack ordered.",
+    "Creature makes ordinary physical bite with no additional Linh component or special effect; 8 Thể assigned by analogy to natural heavy bite, instance assumption. No displacement or restraint from this bite adjudicated. Both attacks resolved as hits under existing Chuẩn comparison.",
+    "Player uses locked effective sword and armor bonuses from Bạch Thạch Trấn combat, no extra reinforcement; player sword attack at earliest legal instant, no additional Linh charge after impact. No additional recovery of Thể in combat."
+  ],
+  "timeline": [
+    {
+      "t": 0.25555555555555554,
+      "actor": "east_river_hac_van_mang_01",
+      "action": "bite",
+      "hit": true,
+      "guard": false,
+      "dodge": false,
+      "shield": 0,
+      "physical_raw": 3951.117095196254,
+      "physical_blocked": 3748.691102778017,
+      "hp_loss": 202.425992418237,
+      "the_spent": 8
+    },
+    {
+      "t": 0.26966221954957087,
+      "actor": "ma_long",
+      "skill": "bat_hoang_tran_nhac_kiem",
+      "hit": true,
+      "suc": 4800,
+      "linh": 350,
+      "cong": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 1834.4472227696895,
+      "linh_raw": 670.646392078336,
+      "linh_blocked": 670.646392078336,
+      "hp_loss": 12573.7500991503,
+      "the_spent": 20
+    }
+  ],
+  "internal_encounter": {
+    "id": "east_river_hac_van_mang_01",
+    "species": "Hắc Văn Thủy Mãng",
+    "realm": "2.4",
+    "base_at_1_1": {
+      "hp": 1350,
+      "linh": 310,
+      "suc": 105,
+      "phat": 26,
+      "cong_percent": 52,
+      "thu": 38,
+      "khong": 43,
+      "an": 47,
+      "chuan": 72,
+      "vat": 140,
+      "giap": 65,
+      "the": 460,
+      "tri": 90
+    },
+    "growth": {
+      "lk": 0.17,
+      "tc": 0.29,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 38100.05770367816,
+      "linh": 1090311.9298560002,
+      "suc": 2963.3378213971905,
+      "phat": 733.7788891078758,
+      "cong_percent": 80.44478122023628,
+      "thu": 1072.446068696126,
+      "khong": 1213.5573935245638,
+      "an": 1326.4464533873138,
+      "chuan": 2032.0030775295022,
+      "vat": 3951.117095196254,
+      "giap": 1834.4472227696895,
+      "the": 12982.241884216264,
+      "tri": 90,
+      "toc_points": 4865.577461975452,
+      "lien_points": 4865.577461975452,
+      "lien_per_s": 2.3351637134197714,
+      "swim_m_s": 64.86565870610477,
+      "hp_max": 38100.05770367816,
+      "linh_max": 1090311.9298560002,
+      "the_max": 12982.241884216264,
+      "van": 100
+    },
+    "habitat": "deep channel near ferry",
+    "length_m": 23,
+    "spiritual_anomaly": "foreign yin-energy residue concentrated on iron collar embedded around anterior trunk; source not yet established",
+    "distance_m": 1,
+    "behavior": "head wounded, in melee reach, recoils at impact; no further action adjudicated",
+    "current_hp": 22138.526842599767,
+    "aware_of_player": true,
+    "current_the": 12974.241884216264,
+    "current_van_percent": 90
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56859.26858425231,
+      "linh": 187672.821095173,
+      "the": 41661.393273923975,
+      "body_reservoir": 0,
+      "mounted": false,
+      "weapon_drawn": "huyen_kim_trong_kiem",
+      "sword_linh": 0
+    }
+  },
+  "status": "combat ongoing, first melee exchange resolved"
+}
