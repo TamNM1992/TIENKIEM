@@ -1,0 +1,50 @@
+{
+  "date": {
+    "year": 57,
+    "month": 7,
+    "day": 22,
+    "phase": "morning"
+  },
+  "from": {
+    "year": 57,
+    "month": 6,
+    "day": 22,
+    "phase": "morning"
+  },
+  "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
+  "elapsed_days": 35,
+  "elapsed_seconds": 3780000,
+  "schedule": {
+    "study_hours_daily": 29,
+    "rest_hours_daily": 1,
+    "alchemy_hours_daily": 0,
+    "body_hours_daily": 0,
+    "absorption_hours_daily": 0
+  },
+  "study": {
+    "id": "van_tuong_quy_nguyen_quyet",
+    "hours_before": 1,
+    "hours_added": 1015,
+    "hours_total": 1016,
+    "mastery_before": 0.0125,
+    "mastery_after": 12.7,
+    "remaining_hours": 6984,
+    "tri": 6500,
+    "difficulty": 5200
+  },
+  "ma_long": {
+    "low_spirit_stone": 45745.958,
+    "hoi_linh_dan_grade2": 3914,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false,
+    "resource_expense": 0
+  },
+  "monthly_remote_payroll": {
+    "date": "57-06-35",
+    "status": "pending remote reconciliation; regular nominal salary 600 wen and 3 stones, retained room rent and assistant salary legacy ledger require checking, not credited to carried inventory"
+  },
+  "scene": "First retreat month completed. Lý Mạc Sầu visits for previously mentioned monthly sword practice; player has not accepted. NPC cultivation progress not quantified without verified stats.",
+  "notes": [
+    "35-day month, 30-hour day, one hour daily rest; no study assistance multiplier. Study schedule is inferred from exclusive focus, not a permanent player-set schedule. NPC routine activity narrated, no unverified stat changes. Exact start clock unknown; one-month elapsed interval assumed."
+  ]
+}
