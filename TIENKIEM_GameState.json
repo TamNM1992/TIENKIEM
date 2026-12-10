@@ -5,7 +5,7 @@
     "month": 6,
     "day": 1,
     "phase": "evening",
-    "elapsed_hours_from_departure": 8.55
+    "elapsed_hours_from_departure": 8.8
   },
   "characters": {
     "ma_long": {
@@ -9511,8 +9511,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Ngoài cổng Thanh Hà Trấn, quan đạo phía đông Hoa Sơn",
-      "current_activity": "Eastbound solo exploration; approaching Thanh Hà Trấn before gate closure",
+      "location": "Cổng đông Thanh Hà Trấn",
+      "current_activity": "Passing through Thanh Hà Trấn eastbound; at eastern gate before night closure",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -88240,6 +88240,17 @@
       },
       "event": "Ma Long crosses the reopened bridge and continues east on the trade road. After approximately four more hours of ordinary travel he arrives outside Qinghe (Thanh Hà) Trấn, a small fortified settlement preparing to close its gate for the night. Guards are checking travelers; Ma Long has not entered or disclosed his identity.",
       "checkpoint": "Story/57-06-01-qinghe-approach.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "evening",
+        "elapsed_hours_from_departure": 8.8
+      },
+      "event": "Ma Long passed the routine infection screening at Thanh Hà Trấn and walked through the town toward its eastern gate without stopping or shopping. At the eastern gate, guards are preparing to close it; one warns that night travel beyond the town is dangerous but outgoing passage is still possible. Ma Long has not yet left the eastern gate.",
+      "checkpoint": "Story/57-06-01-qinghe-east-gate.json"
     }
   ],
   "reconstruction": {
@@ -92035,7 +92046,7 @@
         "phase": "evening",
         "elapsed_hours_from_departure": 8.55
       },
-      "status": "unresolved; gate still open, night closure approaching",
+      "status": "Routine screening passed; no infection detected; at eastern gate before closure",
       "checkpoint": "Story/57-06-01-qinghe-approach.json"
     }
   ],
