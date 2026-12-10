@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
+  "previous": "Story/57-06-02-river-spirit-scan.json",
+  "type": "river_creature_opening_attack",
+  "elapsed_seconds": 1.1738241308793456,
+  "player_action": "Remain mounted, charge one second and release Huyền Băng Kiếm Khí at detected creature.",
+  "assumptions": [
+    "No weapon drawn in this action; cast from body reservoir and use unmodified body Công, all newly charged Linh released.",
+    "34 m direct path; no extra underwater attenuation rule defined, apply only locked projectile decay. No additional skill effects.",
+    "Resolve first hit at arrival; no further elapsed counterattack interval. Creature turns toward source after hit; shore NPCs react to visible strike. No new combat action by player.",
+    "Natural HP recovery retained at 2% max/hour; no additional Thể cost for spell not specified in registry, no additional Thể recovery while attacking."
+  ],
+  "skill_source": "MaLong_SkillDefinitions.json",
+  "attack": {
+    "charge_seconds": 1,
+    "body_suc": 5517.2112629759995,
+    "linh_used": 1297.920044508352,
+    "cong_percent": 171.04182630809598,
+    "ki_percent": 204,
+    "van_percent": 100,
+    "distance_m": 34,
+    "projectile_speed_m_s": 195.6,
+    "decay_percent_per_s": 8.4,
+    "flight_seconds": 0.17382413087934562,
+    "hit": true,
+    "raw_damage": 4528.771742217713,
+    "damage_at_impact": 4460.226830624222,
+    "damage_blocked": 1072.446068696126,
+    "hp_loss": 3387.780761928096
+  },
+  "internal_encounter": {
+    "id": "east_river_hac_van_mang_01",
+    "species": "Hắc Văn Thủy Mãng",
+    "realm": "2.4",
+    "base_at_1_1": {
+      "hp": 1350,
+      "linh": 310,
+      "suc": 105,
+      "phat": 26,
+      "cong_percent": 52,
+      "thu": 38,
+      "khong": 43,
+      "an": 47,
+      "chuan": 72,
+      "vat": 140,
+      "giap": 65,
+      "the": 460,
+      "tri": 90
+    },
+    "growth": {
+      "lk": 0.17,
+      "tc": 0.29,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 38100.05770367816,
+      "linh": 1090311.9298560002,
+      "suc": 2963.3378213971905,
+      "phat": 733.7788891078758,
+      "cong_percent": 80.44478122023628,
+      "thu": 1072.446068696126,
+      "khong": 1213.5573935245638,
+      "an": 1326.4464533873138,
+      "chuan": 2032.0030775295022,
+      "vat": 3951.117095196254,
+      "giap": 1834.4472227696895,
+      "the": 12982.241884216264,
+      "tri": 90,
+      "toc_points": 4865.577461975452,
+      "lien_points": 4865.577461975452,
+      "lien_per_s": 2.3351637134197714,
+      "swim_m_s": 64.86565870610477,
+      "hp_max": 38100.05770367816,
+      "linh_max": 1090311.9298560002,
+      "the_max": 12982.241884216264,
+      "van": 100
+    },
+    "habitat": "deep channel near ferry",
+    "length_m": 23,
+    "spiritual_anomaly": "foreign yin-energy residue concentrated on iron collar embedded around anterior trunk; source not yet established",
+    "distance_m": 34,
+    "behavior": "wounded, oriented toward attacker; retaliation not yet resolved",
+    "current_hp": 34712.27694175007,
+    "aware_of_player": true
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 57061.444581112184,
+      "linh": 188022.821095173,
+      "the": 41681.393273923975,
+      "body_reservoir": 0,
+      "mounted": true
+    }
+  },
+  "status": "combat initiated; stopped at first impact and immediate reaction"
+}
