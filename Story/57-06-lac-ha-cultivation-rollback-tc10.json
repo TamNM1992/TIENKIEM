@@ -1,0 +1,95 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 14,
+    "phase": "evening",
+    "hours_into_cultivation_day": 22.58785391362245
+  },
+  "source": "Story/57-06-lac-ha-pre-expedition-cultivation.json",
+  "supersedes": [
+    "Story/57-06-lac-ha-pre-expedition-cultivation.json",
+    "Story/57-06-lac-ha-major-breakthrough-settlement.json"
+  ],
+  "instruction": "Rollback to the instant 2.9 to 2.10 succeeds, do not attempt Kim Đan",
+  "retained_minor_attempts": 74,
+  "retained_minor_successes": 6,
+  "reverted_major_attempts": 9,
+  "elapsed": {
+    "cultivation_seconds": 916516.2740890408,
+    "cultivation_hours": 254.58785391362244,
+    "completed_days": 8,
+    "rest_hours": 8,
+    "elapsed_hours": 262.58785391362244,
+    "day_hours": 22.58785391362245
+  },
+  "linh": {
+    "opening": 205053.30082812288,
+    "environment": 91651.62740890408,
+    "pills": 15275271.234817348,
+    "spent": 15064418.173706349,
+    "closing": 507557.9893480303,
+    "max": 1380557.7310266423
+  },
+  "inventory": {
+    "hoi_linh_dan_used": 1528,
+    "hoi_linh_dan_remaining": 4002,
+    "restored": 1082
+  },
+  "active_pills": {
+    "hoi_linh_dan": {
+      "remaining_seconds": 283.72591095918324,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "final": {
+    "realm": "2.10",
+    "stats": {
+      "hp": {
+        "current": 440223.11552577827,
+        "max": 440223.11552577827
+      },
+      "linh": {
+        "current": 507557.9893480303,
+        "max": 1380557.7310266423
+      },
+      "suc": 41542.04082418324,
+      "phat": 8212.613596657326,
+      "cong_percent": 752.249907447178,
+      "thu": 11201.332491442792,
+      "khong": 7409.4176607821255,
+      "an": 7409.4176607821255,
+      "toc": {
+        "points": 24198.73623277306,
+        "muscle_m_s": 87.85278955697328,
+        "base_points": 19358.988986218446,
+        "body_multiplier": 1.25,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 12428.700592279698,
+      "vat": 44021.43521355562,
+      "giap": 25153.85392324677,
+      "the": {
+        "current": 314443.91406616836,
+        "max": 314443.91406616836
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 19358.988986218446,
+        "points": 24198.73623277306,
+        "per_second": 7.379634322785754,
+        "interval_seconds": 0.1355080694056,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.25
+      },
+      "tri": 6500
+    }
+  },
+  "narrative": "Still in room; previous day 21 encounter with Lý Mạc Sầu revoked; expedition appointment day 21 unchanged. No additional pills or cultivation beyond the moment of breakthrough.",
+  "assumptions": [
+    "Preserve original rolls up through TC2.10; restore partial dose to active effect, not whole pill. Date uses original inferred auction day 6 and 29h cultivation +1h rest per day; evening phase approximate."
+  ]
+}
