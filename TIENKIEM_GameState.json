@@ -3,11 +3,8 @@
   "date": {
     "year": 57,
     "month": 6,
-    "day": 1,
-    "phase": "night",
-    "elapsed_hours_from_departure": null,
-    "elapsed_hours_before_final_travel": 11.8,
-    "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
+    "day": 2,
+    "phase": "morning"
   },
   "characters": {
     "ma_long": {
@@ -21,7 +18,7 @@
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 190303.28113968138,
+          "current": 190020.74113968137,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -43,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41761.393273923975,
+          "current": 41721.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -72,7 +69,7 @@
         "bat_hoang_tran_nhac_kiem": 100
       },
       "inventory": {
-        "low_spirit_stone": 232132.458,
+        "low_spirit_stone": 232127.958,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -98,7 +95,7 @@
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 5525,
+        "hoi_linh_dan": 5524,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
@@ -221,7 +218,7 @@
           "status": "suspended after May for approved solo exploration"
         }
       },
-      "combat_ready": false,
+      "combat_ready": true,
       "stat_provenance": "54-01-35 monthly settlement",
       "status": "Đệ tử nội môn Dược đường Hoa Sơn",
       "slave_contract": false,
@@ -9513,8 +9510,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Ngoài cổng tây Bạch Thạch Trấn",
-      "current_activity": "Mounted eastbound travel; at closed western gate of Bạch Thạch Trấn",
+      "location": "Bạch Thạch Trấn, đông thành",
+      "current_activity": "Combat with Huyết Lang Bang; Điền Bá Quang and second-tier wolf approaching",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -9545,10 +9542,10 @@
       },
       "stats_locked": true,
       "stat_lock_date": {
-        "year": 51,
-        "month": 3,
-        "day": 35,
-        "phase": "afternoon"
+        "year": 57,
+        "month": 6,
+        "day": 2,
+        "phase": "morning"
       },
       "alchemy_plan": [
         "tu_nguyen_dan",
@@ -73032,7 +73029,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 297.46,
+            "linh_current": 0,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -73083,11 +73080,11 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-01-predeparture-settlement.json",
+        "path": "Story/57-06-02-bach-thach-tran-combat-01.json",
         "date": {
           "year": 57,
           "month": 6,
-          "day": 1,
+          "day": 2,
           "phase": "morning"
         }
       },
@@ -73168,6 +73165,29 @@
         "rider_linh_cost": 0,
         "acquisition_cost": null,
         "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone"
+      },
+      "active_combat": {
+        "checkpoint": "Story/57-06-02-bach-thach-tran-combat-01.json",
+        "phase": "ongoing",
+        "equipment_active": [
+          "huyen_kim_trong_kiem",
+          "tu_linh_chien_giap"
+        ],
+        "effective": {
+          "vat": 6403.6432541866625,
+          "cong_percent": 191.61325487952456,
+          "giap": 3748.691102778017,
+          "thu": 2301.79206152192,
+          "sword_suc": 4800,
+          "ki": 225,
+          "van": 100
+        },
+        "lao_ngu_status": "dead",
+        "remaining_group_count": 7,
+        "approaching": [
+          "dien_ba_quang",
+          "huyet_lang_nhi_giai"
+        ]
       }
     },
     "chu_binh": {
