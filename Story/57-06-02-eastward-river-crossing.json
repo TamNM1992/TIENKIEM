@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "previous": "Story/57-06-02-bach-thach-tran-south-exit.json",
+  "type": "travel_event",
+  "from": "Ngoài cửa nam Bạch Thạch Trấn, quan đạo phía nam",
+  "to": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
+  "direction": "east",
+  "elapsed_hours": 2,
+  "distance_km": 85.86797971382278,
+  "hp_before": 54722.09178329399,
+  "hp_after": 57060.73849685391,
+  "linh_cost": 0,
+  "the_cost": 0,
+  "mounted": true,
+  "assumptions": [
+    "Travel duration of two hours and unnamed river crossing are newly simulated; no verified regional map available from code search. No absolute clock time assigned because prior departure phase lacks exact time.",
+    "Mounted travel uses locked cruise speed; natural HP recovery 2% max/hour; prior mount stamina policy retained; no additional The recovery applied absent explicit rest."
+  ],
+  "observations": [
+    "Collapsed stone bridge",
+    "Three large ferry boats with cultivators",
+    "A large spirit turtle towing freight raft",
+    "Six captives at stakes and yellow-robed Daoist demanding two lives per crossing; ritual purpose and truth unverified",
+    "Ferryman quotes eight low-grade spirit stones for rider and mount"
+  ],
+  "status": "awaiting player decision; no fare paid"
+}
