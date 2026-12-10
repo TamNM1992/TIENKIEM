@@ -69,7 +69,8 @@
         "loi_anh_bo": 100,
         "bat_hoang_tran_nhac_kiem": 100,
         "vo_tuong_liem_tuc_quyet": 2.3941684365885574,
-        "van_tuong_quy_nguyen_quyet": 12.7
+        "van_tuong_quy_nguyen_quyet": 100,
+        "huyen_am_duong_hon_quyet": 0
       },
       "inventory": {
         "low_spirit_stone": 45745.958,
@@ -110,7 +111,9 @@
         "huyen_nguyen_dan_formula": 1,
         "vo_tuong_liem_tuc_quyet_manual": 1,
         "cuu_diep_tinh_linh_lien": 0,
-        "van_tuong_quy_nguyen_quyet_manual": 1
+        "van_tuong_quy_nguyen_quyet_manual": 1,
+        "huyen_am_duong_hon_quyet_manual": 1,
+        "huyen_nguyen_dan": 0
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -10495,8 +10498,21 @@
             "linh_total": 26000,
             "meditation_minutes": 100,
             "independent_of_environment": true,
-            "breakthrough_bonus": 0
-          }
+            "breakthrough_bonus": 0,
+            "linh_per_second": 4.333333333333333
+          },
+          "recipe": "Huyền Nguyên Đan",
+          "required_roots": [
+            "Mộc",
+            "Hỏa"
+          ],
+          "materials_per_batch": {
+            "Huyền Nguyên Thảo": 3,
+            "Tụ Linh Chi": 1,
+            "Ngưng Khí Quả": 2
+          },
+          "material_policy": "One set per attempted batch, success or failure. Newly initialized ingredients; no stock granted. Do not assume market price or availability.",
+          "provenance": "Existing auction recipe parameters preserved. Root requirements and ingredient composition newly initialized."
         }
       },
       "age_body_multiplier": 1,
@@ -27888,7 +27904,8 @@
         "tay_tuy_dan": 21,
         "hoi_linh_dan": 12,
         "bich_doc_dan": 10,
-        "ho_tam_dan": 28
+        "ho_tam_dan": 28,
+        "huyen_nguyen_dan": 0
       },
       "private_alchemy": {
         "rent_monthly": 20,
@@ -74322,6 +74339,12 @@
         "cuu_diep_tinh_linh_lien_spent": 1,
         "duong_hon_dang_holder": "Bích Dao",
         "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
+      },
+      "huyen_am_duong_hon_quyet_study": {
+        "hours": 0,
+        "mastery_percent": 0,
+        "active": false,
+        "checkpoint": "Story/58-12-04-ma-long-manual-recipe-sync.json"
       }
     },
     "chu_binh": {
@@ -89735,6 +89758,17 @@
       },
       "checkpoint": "Story/58-12-04-ma-long-full-linh-exit.json",
       "elapsed_seconds": 5461925.250120753
+    },
+    {
+      "type": "manual_recipe_sync",
+      "date": {
+        "year": 58,
+        "month": 12,
+        "day": 4,
+        "hours_into_cultivation_day": 19.39145836676471,
+        "phase": "late_day"
+      },
+      "checkpoint": "Story/58-12-04-ma-long-manual-recipe-sync.json"
     }
   ],
   "reconstruction": {
@@ -91895,7 +91929,9 @@
         "ngu_hanh_ho_the": 2000,
         "loi_anh_bo": 1800,
         "bat_hoang_tran_nhac_kiem": 3200,
-        "vo_tuong_liem_tuc_quyet": 4500
+        "vo_tuong_liem_tuc_quyet": 4500,
+        "huyen_am_duong_hon_quyet": 5500,
+        "van_tuong_quy_nguyen_quyet": 5200
       },
       "scope": "martial arts and alchemy",
       "effective": "confirmed correction"
@@ -92236,6 +92272,11 @@
       "reservoir": "Captured yin energy is separate from assimilated Linh and Linh max",
       "method": "Process stored yin into compatible dark Linh at individual Phát, without ambient cap; fractional yin consumption allowed; stop intake if reservoir and dantian full and breakthrough cannot proceed",
       "breakthrough": "At full Linh automatically use existing minor/major breakthrough cost, root/luck probability and individual growth. Continue after failures while supply remains. Advance only during actual elapsed narrative time; no instantaneous conversion, guaranteed success or extra physique bonus."
+    },
+    "soul_training": {
+      "source": "MaLong_SkillDefinitions.json",
+      "stat_base_policy": "Derived effective Khống/Ẩn only, never compound into growth base",
+      "active": false
     }
   },
   "pending_events": [

@@ -1,0 +1,122 @@
+{
+  "date": {
+    "year": 58,
+    "month": 12,
+    "day": 4,
+    "hours_into_cultivation_day": 19.39145836676471,
+    "phase": "late_day"
+  },
+  "source_commit": "54a37500935afcd61038068ff9056ab5c1c31278",
+  "scope": "Definition and ownership synchronization; no time advance or spending",
+  "manuals": {
+    "huyen_am_duong_hon_quyet": {
+      "name": "Huyền Âm Dưỡng Hồn Quyết",
+      "grade": 3,
+      "quality": "thượng",
+      "type": "soul_training",
+      "difficulty": 5500,
+      "mastery_percent": 0,
+      "hours": 0,
+      "required_roots": [],
+      "minimum_realm": "3.1",
+      "base_linh_per_hour": 600,
+      "training": {
+        "formula": "mastery_percent=min(100,hours*tri/(100*difficulty)); while practicing consume 600 Linh per actual hour, no simultaneous absorption unless independently authorized",
+        "permanent_effect": "At mastery M (fraction), effective Khống and Ẩn = realm/body base * (1+0.15*M). Separate derived modifier, not included in realm growth base, cannot compound or stack with itself. No passive increase without study; no new soul stat or automatic damage immunity.",
+        "soul_injury": "No quantified healing of others or resurrection; no automatic use on Thanh Nhi."
+      },
+      "provenance": "Ownership/name/grade carried from immediately preceding conversation; no prior Git acquisition record found. Difficulty, cost and effect newly initialized as instance parameters under player instruction, not general growth rules."
+    },
+    "vo_tuong_liem_tuc_quyet": {
+      "name": "Vô Tướng Liễm Tức Quyết",
+      "grade": 3,
+      "quality": "trung",
+      "type": "concealment",
+      "price": 50000,
+      "difficulty": 4500,
+      "mastery_percent": 2.3941684365885574,
+      "required_roots": [],
+      "base_an_bonus_percent": 140,
+      "base_linh_per_s": 20,
+      "mastered_an_bonus_percent": 168,
+      "mastered_linh_per_s": 16,
+      "active": false,
+      "effect": "Conceal spiritual signature and realm; subject to existing detection rules; no automatic success.",
+      "hours": 165.75012253305397,
+      "scaling": "M=mastery/100; active An bonus percent=140*(1+0.2*M); cost Linh/s=20*(1-0.2*M); only while activated, no permanent stat increase",
+      "provenance": "Story/57-06-lac-ha-auction-inspection.json and current GameState; linear intermediate interpolation initialized, endpoints preserved"
+    },
+    "van_tuong_quy_nguyen_quyet": {
+      "id": "van_tuong_quy_nguyen_quyet",
+      "name": "Vạn Tượng Quy Nguyên Quyết",
+      "grade": "3 upper",
+      "realm_range": [
+        "2.10",
+        "3.10"
+      ],
+      "tri": 5200,
+      "attributes": "all",
+      "max_absorption_multiplier": 4,
+      "max_breakthrough_multiplier": 2,
+      "scaling": "1+3*M and 1+M respectively, M=mastery fraction; no active bonus before training",
+      "hours_per_mastery_percent_ma_long": 80,
+      "extra_linh_fraction_per_additional_root": 0.02,
+      "major_base_cost_fraction": 0.9,
+      "extra_linh_supply": "external concurrent supply, not extra dantian capacity",
+      "seed": 57062111,
+      "major_base_probability": 0.05,
+      "ma_long_root_multiplier": 0.75,
+      "mastery_percent": 100,
+      "hours": 8000,
+      "type": "cultivation",
+      "difficulty": 5200,
+      "provenance": "Story/57-06-21-ouson-auction-settlement.json and confirmed completion checkpoint"
+    }
+  },
+  "recipe": {
+    "name": "Huyền Nguyên Đan",
+    "grade": 2,
+    "quality": "trung",
+    "type": "alchemy_recipe",
+    "price": 6000,
+    "difficulty": 2400,
+    "required_khong": 300,
+    "linh_cost": 320,
+    "batch_hours": 5,
+    "max_yield": 10,
+    "mastery_percent": 0,
+    "hours": 0,
+    "effect": {
+      "linh_total": 26000,
+      "meditation_minutes": 100,
+      "independent_of_environment": true,
+      "breakthrough_bonus": 0,
+      "linh_per_second": 4.333333333333333
+    },
+    "recipe": "Huyền Nguyên Đan",
+    "required_roots": [
+      "Mộc",
+      "Hỏa"
+    ],
+    "materials_per_batch": {
+      "Huyền Nguyên Thảo": 3,
+      "Tụ Linh Chi": 1,
+      "Ngưng Khí Quả": 2
+    },
+    "material_policy": "One set per attempted batch, success or failure. Newly initialized ingredients; no stock granted. Do not assume market price or availability.",
+    "provenance": "Existing auction recipe parameters preserved. Root requirements and ingredient composition newly initialized."
+  },
+  "derived": {
+    "soul_hours_per_percent": 84.61538461538461,
+    "soul_total_hours": 8461.538461538461,
+    "alchemy_hours_per_percent": 36.92307692307692,
+    "alchemy_total_hours": 3692.3076923076924,
+    "success_at_zero": 0.3125,
+    "success_at_100": 0.99
+  },
+  "notes": [
+    "Soul manual ownership recovered from conversation, not independently corroborated in Git. No acquisition price or date invented.",
+    "No ingredient batches or pills granted; no training performed. Existing manual mastery mismatch corrected from 12.7 to 100.",
+    "No changes to locked Kim Dan stat growth, no NPC changes."
+  ]
+}

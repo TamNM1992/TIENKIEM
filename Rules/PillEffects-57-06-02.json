@@ -56,6 +56,13 @@
       "training_effective_hours_bonus_percent": 25,
       "duration_hours": 24,
       "rule": "Adds 0.25 effective body-training hours per actual hour of body training during duration, separately from method bonus; no permanent stat gain directly and no breakthrough bonus."
+    },
+    "huyen_nguyen_dan": {
+      "grade": "2 trung phẩm",
+      "linh_total": 26000,
+      "meditation_minutes": 100,
+      "linh_per_second": 4.333333333333333,
+      "rule": "Independent pill energy, meditation only, capped at Linh max, no breakthrough bonus, same-effect doses queue."
     }
   },
   "common_rules": [
