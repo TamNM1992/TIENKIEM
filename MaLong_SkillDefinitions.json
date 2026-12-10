@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "character": "ma_long",
+  "effective_checkpoint": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "source_checkpoint": "3f1c7a2eb208eabd8a892287601025549e9de28c",
+  "rule_sources": [
+    "Rules/05_Promt_vo_ki(4).txt",
+    "Rules/04_Promt_chi_so(2).txt"
+  ],
+  "initialization": {
+    "seed": 570602,
+    "method": "Python random.Random, inclusive integer ranges restricted to upper band for grade 2 high quality; category-specific ranges are newly chosen instance parameters, not global rules.",
+    "mastery_policy": "For newly initialized spell/defense skills at 100%, apply 1.2 output and 0.8 minimum cost; round minimum Linh up to integer. For ranged, projectile velocity x1.2 and decay x0.7. For Lôi Ảnh Bộ, scale speed-point bonus above baseline x1.2, not total multiplier; duration fixed. Retain previously locked actual combat Kĩ for Bát Hoang and Thập Tam Kiếm, do not multiply again.",
+    "status": "locked for this playthrough, unless player revises"
+  },
+  "skills": {
+    "thap_tam_kiem": {
+      "name": "Thập Tam Kiếm",
+      "grade": "phàm tục",
+      "difficulty": 100,
+      "forms": 13,
+      "mastery_percent": 100,
+      "attribute": "neutral",
+      "type": "physical_sword",
+      "effective_ki_percent": 120,
+      "min_linh": 0,
+      "stamina_per_strike": {
+        "ordinary_sword": 12,
+        "heavy_sword": 20
+      },
+      "provenance": "prior acquisition and player-confirmed Ki"
+    },
+    "dan_khi_quyet": {
+      "name": "Dẫn Khí Quyết",
+      "grade": 1,
+      "quality": "hạ",
+      "type": "cultivation",
+      "attribute": "neutral",
+      "difficulty": null,
+      "mastery_percent": null,
+      "absorption_multiplier": 1,
+      "realm_ceiling": "1.10",
+      "breakthrough_bonus": 0,
+      "provenance": "prior acquisition"
+    },
+    "thiet_cot_cong": {
+      "name": "Thiết Cốt Công",
+      "grade": 1,
+      "quality": "trung",
+      "difficulty": 300,
+      "mastery_percent": 100,
+      "type": "body_training",
+      "base_efficiency": 2,
+      "base_linh_per_hour": 10,
+      "effective_efficiency": 2.4,
+      "effective_linh_per_hour": 8,
+      "provenance": "prior acquisition and GameState confirmed current training"
+    },
+    "ngu_hanh_luan_chuyen_quyet": {
+      "name": "Ngũ Hành Luân Chuyển Quyết",
+      "grade": 2,
+      "quality": "thượng",
+      "difficulty": 2000,
+      "mastery_percent": 100,
+      "type": "cultivation",
+      "required_attributes": [
+        "Kim",
+        "Mộc",
+        "Thủy",
+        "Hỏa",
+        "Thổ"
+      ],
+      "absorption_multiplier": 3,
+      "breakthrough_bonus": 0,
+      "provenance": "prior acquisition; preserve documented absorption multiplier without additional mastery scaling"
+    },
+    "huyen_bang_kiem_khi": {
+      "name": "Huyền Băng Kiếm Khí",
+      "grade": 2,
+      "quality": "thượng",
+      "difficulty": 1500,
+      "mastery_percent": 100,
+      "type": "ranged_spell",
+      "required_attributes": [
+        "Băng"
+      ],
+      "base_ki_percent": 170,
+      "effective_ki_percent": 204,
+      "base_min_linh": 152,
+      "effective_min_linh": 122,
+      "base_projectile_m_s": 163,
+      "effective_projectile_m_s": 195.6,
+      "base_decay_percent_per_second": 12,
+      "effective_decay_percent_per_second": 8.4,
+      "damage_formula": "Linh_emitted*Cong*2.04*Van*(1-0.084)^(distance/195.6), then subtract Thu_linh and apply existing defenses",
+      "additional_effects": [],
+      "provenance": "grade and difficulty recovered; numerical combat parameters newly generated"
+    },
+    "ngu_hanh_ho_the": {
+      "name": "Ngũ Hành Hộ Thể",
+      "grade": 2,
+      "quality": "thượng",
+      "difficulty": 2000,
+      "mastery_percent": 100,
+      "type": "shield_spell",
+      "required_attributes": [
+        "Kim",
+        "Mộc",
+        "Thủy",
+        "Hỏa",
+        "Thổ"
+      ],
+      "attribute_split": "equal",
+      "base_ki_percent": 173,
+      "effective_ki_percent": 207.6,
+      "base_min_linh": 246,
+      "effective_min_linh": 197,
+      "duration_seconds": 6,
+      "shield_formula": "Linh_used*Cong*2.076*Van",
+      "ends_on": [
+        "shield_depleted",
+        "duration_elapsed"
+      ],
+      "auto_refill": false,
+      "provenance": "grade and difficulty recovered; numerical combat parameters newly generated"
+    },
+    "loi_anh_bo": {
+      "name": "Lôi Ảnh Bộ",
+      "grade": 2,
+      "quality": "thượng",
+      "difficulty": 1800,
+      "mastery_percent": 100,
+      "type": "movement",
+      "required_attributes": [
+        "Lôi"
+      ],
+      "base_ki_percent": 169,
+      "base_speed_points_bonus_percent": 69,
+      "effective_speed_points_bonus_percent": 82.8,
+      "base_linh_per_activation": 90,
+      "effective_linh_per_activation": 72,
+      "duration_seconds": 5,
+      "stacking": false,
+      "affects_lien": false,
+      "provenance": "grade and difficulty recovered; numerical combat parameters newly generated"
+    },
+    "bat_hoang_tran_nhac_kiem": {
+      "name": "Bát Hoang Trấn Nhạc Kiếm",
+      "grade": 3,
+      "quality": "hạ",
+      "difficulty": 3200,
+      "mastery_percent": 100,
+      "type": "melee_heavy_sword",
+      "forms": 8,
+      "attribute": "neutral",
+      "locked_ki_percent": 225,
+      "locked_min_linh": 350,
+      "stamina_per_strike": 20,
+      "provenance": "GameState and latest resolved combat, preserve all locked values"
+    }
+  },
+  "notes": [
+    "This is a supplemental skill-definition registry; GameState unchanged, no in-world time or resource changes.",
+    "No generic cross-grade penalty, armor penetration, extra debuff, or changes to existing cultivation outcomes introduced.",
+    "Bát Hoang current combat uses 225% at 100% mastery, not 270%; retain actual locked implementation."
+  ]
+}
