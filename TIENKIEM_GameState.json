@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 57061.60698713396,
+          "current": 56859.26858425231,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 188022.821095173,
+          "current": 187672.821095173,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41681.393273923975,
+          "current": 41661.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "Dismounted at river shore, sword ready; creature approaching at 11.5 m",
+      "current_activity": "River creature first melee exchange resolved; on foot at close range",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-combat-dismount.json",
+        "path": "Story/57-06-02-river-combat-first-melee.json",
         "date": {
           "year": 57,
           "month": 6,
@@ -73165,7 +73165,7 @@
         "rider_linh_cost": 0,
         "acquisition_cost": null,
         "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone",
-        "mounted": true
+        "mounted": false
       },
       "active_combat": {
         "checkpoint": "Story/57-06-02-bach-thach-tran-combat-04.json",
