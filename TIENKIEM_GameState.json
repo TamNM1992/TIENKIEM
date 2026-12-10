@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56879.49960459416,
+          "current": 56886.34790680865,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 178835.30082812288,
+          "current": 178156.4618651154,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41377.393273923975,
+          "current": 41333.893273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -88,14 +88,14 @@
         "tay_tuy_dan": 599,
         "tu_nguyen_dan": 971,
         "grade2_alchemy_access_token": 1,
-        "ngoc_huyet_dan": 1037,
+        "ngoc_huyet_dan": 1036,
         "hoi_mach_dan": 959,
         "lenh_ho_xung_sealed_letter": 0,
         "grade2_alchemy_certificate": 1,
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 5524,
+        "hoi_linh_dan": 5523,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
@@ -9510,8 +9510,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "Donated 300 wen and received directions to upstream temple; remains at river shore",
+      "location": "Hà Thần Miếu",
+      "current_activity": "Temple combat",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73168,28 +73168,19 @@
         "mounted": false
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-bach-thach-tran-combat-04.json",
-        "phase": "disengaged",
-        "equipment_active": [
-          "huyen_kim_trong_kiem",
-          "tu_linh_chien_giap"
-        ],
-        "effective": {
-          "vat": 6403.6432541866625,
-          "cong_percent": 191.61325487952456,
-          "giap": 3748.691102778017,
-          "thu": 2301.79206152192,
-          "sword_suc": 4800,
-          "ki": 225,
-          "van": 100
+        "checkpoint": "Story/57-06-02-temple-pill-and-strike.json",
+        "phase": "priest dead; entity emerging",
+        "mounted": false
+      },
+      "active_pills": {
+        "ngoc_huyet_dan": {
+          "remaining_seconds": 1198.7303377804503,
+          "hp_per_s": 5
         },
-        "lao_ngu_status": "dead",
-        "remaining_group_count": 7,
-        "approaching": [],
-        "elapsed_seconds_since_previous": 2,
-        "dien_ba_quang_status": "withdrawing",
-        "huyet_lang_nhi_giai_status": "wounded, disengaged",
-        "mounted": true
+        "hoi_linh_dan": {
+          "remaining_seconds": 598.7303377804504,
+          "linh_per_s": 16.666666666666668
+        }
       }
     },
     "chu_binh": {
@@ -89607,7 +89598,8 @@
         "acquisition_cost": null,
         "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone"
       }
-    }
+    },
+    "pill_effects_registry": "Rules/PillEffects-57-06-02.json"
   },
   "pending_events": [
     {
