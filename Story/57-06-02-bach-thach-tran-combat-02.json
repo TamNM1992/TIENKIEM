@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bạch Thạch Trấn, đông thành",
+  "previous": "Story/57-06-02-bach-thach-tran-combat-01.json",
+  "base_state_blob": "5acb4df2e5578cb46b54606c00af8dd6f4d9dfe0",
+  "elapsed_seconds": 0.26966221954957087,
+  "new_npc_equipment_and_skills": {
+    "dien_ba_quang": {
+      "weapon": {
+        "name": "Huyết Lang Đao",
+        "realm_grade": "2.5",
+        "vat_add": 250,
+        "cong_add": 0,
+        "suc": 1800
+      },
+      "skill": {
+        "name": "Huyết Lang Đao Pháp",
+        "grade": 2,
+        "ki": 170,
+        "mastery": 100,
+        "linh": 350
+      }
+    },
+    "huyet_lang_nhi_giai": {
+      "skill": {
+        "name": "Liệt Nha Phác",
+        "grade": 2,
+        "ki": 160,
+        "mastery": 100,
+        "linh": 0
+      }
+    }
+  },
+  "assumptions": [
+    "Direct front target is Điền Bá Quang under continued attack order; no new player defensive action or shield.",
+    "Positions not numerically established; first enemy contact assigned t=0.15s and second t=0.22s, while Ma Long charges 350 Linh at Phát. Điền's 350 Linh charged during previously narrated approach, not instantaneous.",
+    "New enemy weapon and skill instance values initialized and locked within rank rules; no extra special effects. Wolf attack physical only.",
+    "Chuẩn differences yield capped hit chances for these exchanges under current rule; no separate Tốc check.",
+    "NPC uses attack not active guard. No regeneration during active exchange."
+  ],
+  "timeline": [
+    {
+      "t": 0.15,
+      "actor": "dien_ba_quang",
+      "target": "ma_long",
+      "hit": true,
+      "guard": false,
+      "shield": 0,
+      "physical_raw": 4836.986310450307,
+      "physical_blocked": 3748.691102778017,
+      "linh_raw": 345.32357491713884,
+      "linh_blocked": 345.32357491713884,
+      "hp_loss": 1088.2952076722904,
+      "linh_spent": 350,
+      "the_spent": 12
+    },
+    {
+      "t": 0.22,
+      "actor": "huyet_lang_nhi_giai",
+      "target": "ma_long",
+      "hit": true,
+      "guard": false,
+      "shield": 0,
+      "physical_raw": 5395.056140343617,
+      "physical_blocked": 3748.691102778017,
+      "linh_raw": 0,
+      "hp_loss": 1646.3650375655998,
+      "the_spent": 20
+    },
+    {
+      "t": 0.26966221954957087,
+      "actor": "ma_long",
+      "target": "dien_ba_quang",
+      "hit": true,
+      "guard": false,
+      "linh": 350,
+      "suc": 4800,
+      "cong": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 1277.679293524071,
+      "linh_raw": 670.6463920783359,
+      "linh_blocked": 670.6463920783359,
+      "hp_loss": 13130.51802839592,
+      "the_spent": 20
+    }
+  ],
+  "settlement": {
+    "ma_long": {
+      "hp": 55731.50759376022,
+      "linh": 189670.74113968137,
+      "the": 41701.393273923975,
+      "van": 100,
+      "sword_linh": 0
+    },
+    "dien_ba_quang": {
+      "hp": 11624.518283632955,
+      "linh": 2039756.9727385603,
+      "the": 16358.26594827716,
+      "van": 75,
+      "action": "orders wolf to obstruct opponent, begins withdrawing toward alley"
+    },
+    "huyet_lang_nhi_giai": {
+      "hp": 33719.100877147604,
+      "linh": 858993.4592,
+      "the": 18583.64186325385,
+      "van": 100,
+      "action": "blocks frontal approach"
+    },
+    "group": {
+      "remaining": 7,
+      "action": "hesitates; two move toward alley at leader's order"
+    }
+  }
+}
