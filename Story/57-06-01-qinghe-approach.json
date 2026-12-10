@@ -1,0 +1,28 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "evening",
+    "elapsed_hours_from_departure": 8.55
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "evening",
+      "elapsed_hours_from_departure": 8.55
+    },
+    "event": "Ma Long crosses the reopened bridge and continues east on the trade road. After approximately four more hours of ordinary travel he arrives outside Qinghe (Thanh Hà) Trấn, a small fortified settlement preparing to close its gate for the night. Guards are checking travelers; Ma Long has not entered or disclosed his identity.",
+    "checkpoint": "Story/57-06-01-qinghe-approach.json"
+  },
+  "location": "Ngoài cổng Thanh Hà Trấn, quan đạo phía đông Hoa Sơn",
+  "travel": {
+    "elapsed_hours": 4,
+    "distance_km": null
+  },
+  "assumptions": [
+    "Four hours of ordinary travel estimated, no training credit or running stamina inferred. Thanh Hà Trấn introduced as a narrative local settlement; exact coordinates, population and spiritual energy not established."
+  ]
+}
