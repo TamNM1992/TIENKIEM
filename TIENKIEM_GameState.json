@@ -18,7 +18,7 @@
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 176498.27339096298,
+          "current": 205053.30082812288,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -73181,6 +73181,40 @@
           "remaining_seconds": 593.2216462295951,
           "linh_per_s": 16.666666666666668
         }
+      },
+      "linh_settlement": {
+        "scope": "Linh settlement only; remaining narrative and inventory synchronization pending",
+        "location": "Lạc Hà Thành, khách điếm thông thường",
+        "narrative_anchor": "After three days of absorption, before auction",
+        "source_checkpoint": "Story/57-06-02-temple-cellar-descent.json",
+        "opening_linh": 176498.27339096298,
+        "remaining_pill_seconds": 593.2216462295951,
+        "pill_linh_per_s": 16.666666666666668,
+        "pill_recovery": 9887.027437159919,
+        "post_checkpoint_skill_costs": {
+          "bat_hoang_tran_nhac_kiem": 700,
+          "loi_anh_bo": 72
+        },
+        "absorption_hours": 54,
+        "environment_linh_per_s": 0.1,
+        "absorbed": 19440,
+        "closing_linh": 205053.30082812288,
+        "max_linh": 218183.10707200004,
+        "breakthrough_attempts": 0,
+        "assumptions": [
+          "Honor costs already adjudicated in chat. Physical-only attacks cost no Linh.",
+          "Remaining pill fully absorbed during travel; no additional absorption outside explicitly ordered cultivation.",
+          "Do not overwrite other historical fields without reconciliation."
+        ],
+        "city_environment_linh_per_s": {
+          "outside": 0.025,
+          "residential": 0.06,
+          "ordinary_inn": 0.1,
+          "cultivation_room": 0.3,
+          "spirit_vein_area": 0.8,
+          "spirit_vein_center": 1.5
+        },
+        "checkpoint": "Story/57-06-lac-ha-thanh-linh-settlement.json"
       }
     },
     "chu_binh": {
