@@ -83117,41 +83117,41 @@
       "companion_of": "ma_long",
       "root": "Ám linh căn",
       "root_count": 1,
-      "realm": "2.1",
+      "realm": "2.10",
       "stats": {
         "hp": {
-          "max": 14775.080426063663,
-          "current": 14775.080426063663
+          "max": 156682.33111421674,
+          "current": 156682.33111421674
         },
         "linh": {
-          "max": 5540.6551597738735,
-          "current": 2770.3275798869367
+          "max": 58755.874167831265,
+          "current": 58755.874167831265
         },
-        "suc": 1477.5080426063662,
-        "phat": 394.002144695031,
-        "cong_percent": 80.03729827759649,
-        "thu": 861.8796915203803,
-        "khong": 738.7540213031831,
-        "an": 788.004289390062,
-        "chuan": 800.3168564117817,
-        "vat": 1292.8195372805706,
-        "giap": 701.816320238024,
+        "suc": 15668.233111421672,
+        "phat": 4178.195496379113,
+        "cong_percent": 104.43052049875052,
+        "thu": 9139.80264832931,
+        "khong": 7834.116555710836,
+        "an": 8356.390992758226,
+        "chuan": 8486.959602020073,
+        "vat": 13709.703972493964,
+        "giap": 7442.410727925297,
         "the": {
-          "max": 6771.911861945845,
-          "current": 6771.911861945845
+          "max": 71812.735094016,
+          "current": 71812.735094016
         },
         "toc": {
-          "base_points": 1248.9302310441992,
-          "points": 1248.9302310441992,
+          "base_points": 14259.640449864963,
+          "points": 14259.640449864963,
           "B": 11,
-          "muscle_m_s": 50.181435920245555
+          "muscle_m_s": 87.53249330073358
         },
         "lien": {
-          "base_points": 1248.9302310441992,
-          "points": 1248.9302310441992,
+          "base_points": 14259.640449864963,
+          "points": 14259.640449864963,
           "base_per_second": 0.6,
-          "per_second": 3.311974770736206,
-          "interval_seconds": 0.3019346671465477
+          "per_second": 5.777144557848415,
+          "interval_seconds": 0.17309589365242237
         },
         "tri": 160
       },
@@ -83165,16 +83165,18 @@
         "am_linh_dan_grade3": 3
       },
       "cultivation": {
-        "active": true,
+        "active": false,
         "source": "stored yin energy",
-        "yin_current": 50980,
-        "yin_consumed": 0,
-        "dark_equivalent_remaining": 50980000,
-        "rate_dark_per_second": 394.002144695031,
-        "automatic_breakthrough": true
+        "yin_current": 50054.52625954124,
+        "yin_consumed": 925.4737404587567,
+        "dark_equivalent_remaining": 50054526.25954124,
+        "rate_dark_per_second": 4178.195496379113,
+        "automatic_breakthrough": true,
+        "major_breakthrough_ready": true
       },
       "stat_provenance": "Rules/YinEnergyAndTieuBach-57-06-21.json",
-      "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately"
+      "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
+      "latest_locked_checkpoint": "Story/57-06-21-tieu-bach-travel-cultivation.json"
     }
   },
   "events": [
@@ -89494,6 +89496,19 @@
       },
       "event": "Player requests graded spirit mounts, active spirit/demonic beasts, independent complex factions and adapted wuxia/manhua NPCs, and harsher dark fantasy narrative. Mount speed initialized; new world rules activated; no story time advanced.",
       "checkpoint": "Rules/WorldExpansion-57-06-01.json"
+    },
+    {
+      "type": "tieu_bach_travel_cultivation",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 21,
+        "phase": "morning",
+        "hours_into_cultivation_day": 0
+      },
+      "checkpoint": "Story/57-06-21-tieu-bach-travel-cultivation.json",
+      "elapsed_seconds": 584.1346153846155,
+      "realm": "2.10"
     }
   ],
   "reconstruction": {
