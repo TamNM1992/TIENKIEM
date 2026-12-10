@@ -1,0 +1,25 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 22,
+    "phase": "morning"
+  },
+  "location": "Phía đông Ô Sơn Thành — chân núi Hắc Phong Cốc",
+  "scene": "Điền Bá Quang meets the party at entrance after guard summons. He claims control of valley for 17 years after expelling Thanh Vân Kiếm Môn; south slope now herb garden. Lý Mạc Sầu requests a retreat. He quotes 2000 low spirit stones per cave per month, forbids outsiders entering vein core; offer only, no acceptance.",
+  "intelligence": {
+    "source": "Điền Bá Quang, unverified claims",
+    "faction": "Hắc Phong Cốc",
+    "leader_claim": "Điền Bá Quang",
+    "former_occupant_claim": "Thanh Vân Kiếm Môn",
+    "rent_low_stones_month_per_cave": 2000,
+    "environment_linh_per_s": null
+  },
+  "ma_long": {
+    "expense": 0,
+    "manual_mastery_percent": 0.0125,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false
+  },
+  "elapsed_seconds": null
+}
