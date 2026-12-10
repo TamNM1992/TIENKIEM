@@ -1,0 +1,75 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "relative_anchor": "Following O Son merchant stop; Ma Long pays private auction room fee",
+  "elapsed_seconds": 30,
+  "ma_long": {
+    "room_fee_low_spirit_stones": 200,
+    "remaining_low_spirit_stones": 177745.958,
+    "concealment_incremental_linh": 597.1269978760937
+  },
+  "tieu_bach": {
+    "realm": "3.4",
+    "stats": {
+      "hp": {
+        "max": 1719745.2663096427,
+        "current": 1719745.2663096427
+      },
+      "linh": {
+        "max": 644904.4748661158,
+        "current": 533900.3934096445
+      },
+      "suc": 171974.52663096425,
+      "phat": 45859.87376825714,
+      "cong_percent": 152.71117291339849,
+      "thu": 100318.4738680625,
+      "khong": 85987.26331548212,
+      "an": 91719.74753651427,
+      "chuan": 93152.8685917723,
+      "vat": 150477.71080209373,
+      "giap": 81687.90014970803,
+      "the": {
+        "max": 788216.5803919194,
+        "current": 788216.5803919194
+      },
+      "toc": {
+        "base_points": 157054.1575777178,
+        "points": 157054.1575777178,
+        "B": 11,
+        "muscle_m_s": 270.6084806772598
+      },
+      "lien": {
+        "base_points": 157054.1575777178,
+        "points": 157054.1575777178,
+        "base_per_second": 0.6,
+        "per_second": 17.860159724699148,
+        "interval_seconds": 0.05599054070144072
+      },
+      "tri": 160
+    },
+    "attempts": [
+      {
+        "from": "3.4",
+        "cost": 322452.2374330579,
+        "success": false,
+        "elapsed_seconds": 5.675223214285323
+      },
+      {
+        "from": "3.4",
+        "cost": 322452.2374330579,
+        "success": false,
+        "elapsed_seconds": 12.706473214285321
+      }
+    ],
+    "seed": 57062121,
+    "yin_consumed": 794.165413623452,
+    "yin_remaining": 0,
+    "am_linh_dan_grade3": 3
+  },
+  "scene": "Private auction room rented; no further purchases, auction begins in about four hours. Merchant shows catalogue."
+}
