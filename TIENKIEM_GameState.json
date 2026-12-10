@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56886.34790680865,
+          "current": 56887.783807443004,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 178156.4618651154,
+          "current": 177810.9562354412,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41333.893273923975,
+          "current": 41305.893273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -73168,17 +73168,17 @@
         "mounted": false
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-temple-pill-and-strike.json",
-        "phase": "priest dead; entity emerging",
+        "checkpoint": "Story/57-06-02-temple-cord-strike.json",
+        "phase": "cord severed; creature alive",
         "mounted": false
       },
       "active_pills": {
         "ngoc_huyet_dan": {
-          "remaining_seconds": 1198.7303377804503,
+          "remaining_seconds": 1198.4606755609007,
           "hp_per_s": 5
         },
         "hoi_linh_dan": {
-          "remaining_seconds": 598.7303377804504,
+          "remaining_seconds": 598.4606755609009,
           "linh_per_s": 16.666666666666668
         }
       }
