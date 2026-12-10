@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56860.61178426173,
+          "current": 56861.634942198914,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 182729.06096164795,
+          "current": 178835.30082812288,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "Three departing ferries breached by Huyen Bang Kiem Khi; occupants reacting",
+      "current_activity": "Attempted ice escape path; swimmers approaching shore, boats flooding",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-ferry-barrage.json",
+        "path": "Story/57-06-02-river-ice-escape-attempt.json",
         "date": {
           "year": 57,
           "month": 6,
