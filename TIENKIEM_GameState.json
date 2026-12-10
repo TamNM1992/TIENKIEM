@@ -69,7 +69,7 @@
         "loi_anh_bo": 100,
         "bat_hoang_tran_nhac_kiem": 100,
         "vo_tuong_liem_tuc_quyet": 2.3941684365885574,
-        "van_tuong_quy_nguyen_quyet": 0
+        "van_tuong_quy_nguyen_quyet": 0.0125
       },
       "inventory": {
         "low_spirit_stone": 45745.958,
@@ -10501,7 +10501,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Ô Sơn Thành — khách điếm, phòng",
-      "current_activity": "Returned to inn; companions await further manual inspection",
+      "current_activity": "Researching Vạn Tượng Quy Nguyên Quyết at inn",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74287,6 +74287,14 @@
         "ma_long_low_stones_spent": 132000,
         "concealment_active": false,
         "major_breakthrough_authorized": false
+      },
+      "van_tuong_quy_nguyen_quyet_study": {
+        "hours": 1,
+        "mastery_percent": 0.0125,
+        "manual_source": "Story/57-06-21-ouson-auction-settlement.json",
+        "active_cultivation": false,
+        "assistance": "U di, Lý Mạc Sầu and Bích Dao discuss theory; no quantified bonus",
+        "last_date": "57-06-21"
       }
     },
     "chu_binh": {
@@ -89606,6 +89614,21 @@
       },
       "checkpoint": "Story/57-06-21-ouson-return-inn.json",
       "elapsed_seconds": 900
+    },
+    {
+      "type": "ouson_manual_study",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 21,
+        "phase": "evening"
+      },
+      "elapsed_seconds": 3600,
+      "skill": "van_tuong_quy_nguyen_quyet",
+      "mastery_before": 0,
+      "mastery_after": 0.0125,
+      "linh_spent": 0,
+      "notes": "First hour of theoretical study; no activation, breakthrough, or consumables. Exact clock hour unestablished."
     }
   ],
   "reconstruction": {
