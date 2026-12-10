@@ -2,10 +2,10 @@
   "schema_version": 1,
   "date": {
     "year": 58,
-    "month": 10,
-    "day": 24,
-    "hours_into_cultivation_day": 2.19,
-    "phase": "morning"
+    "month": 12,
+    "day": 4,
+    "hours_into_cultivation_day": 19.39145836676471,
+    "phase": "late_day"
   },
   "characters": {
     "ma_long": {
@@ -20,7 +20,7 @@
         },
         "linh": {
           "max": 27855818.77561584,
-          "current": 0
+          "current": 27855818.77561584
         },
         "suc": 207710.20412091617,
         "phat": 165707.721511345,
@@ -10501,7 +10501,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
-      "current_activity": "Kim Đan 3.1 breakthrough completed",
+      "current_activity": "Exited retreat after filling Linh; no further breakthrough authorized",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -10533,10 +10533,10 @@
       "stats_locked": true,
       "stat_lock_date": {
         "year": 58,
-        "month": 10,
-        "day": 24,
-        "hours_into_cultivation_day": 2.19,
-        "phase": "morning"
+        "month": 12,
+        "day": 4,
+        "hours_into_cultivation_day": 19.39145836676471,
+        "phase": "late_day"
       },
       "alchemy_plan": [
         "tu_nguyen_dan",
@@ -74073,13 +74073,13 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/58-10-24-ma-long-kim-dan-growth.json",
+        "path": "Story/58-12-04-ma-long-full-linh-exit.json",
         "date": {
           "year": 58,
-          "month": 10,
-          "day": 24,
-          "hours_into_cultivation_day": 2.19,
-          "phase": "morning"
+          "month": 12,
+          "day": 4,
+          "hours_into_cultivation_day": 19.39145836676471,
+          "phase": "late_day"
         }
       },
       "martial_arts": {
@@ -74271,11 +74271,9 @@
       },
       "breakthrough_override": {
         "major_auto": false,
-        "scope": "Ma Long, TC2.10 to KD3.1",
-        "until": "explicit player authorization",
-        "source": "Story/57-06-lac-ha-cultivation-rollback-tc10.json",
-        "status": "authorized and completed",
-        "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
+        "scope": "Do not attempt 3.2 or further during this refill",
+        "status": "Stopped at full Linh per player instruction",
+        "checkpoint": "Story/58-12-04-ma-long-full-linh-exit.json"
       },
       "concealment_training": {
         "checkpoint": "Story/57-06-21-lac-ha-concealment-training.json",
@@ -74294,7 +74292,7 @@
         "hours": 8000,
         "mastery_percent": 100,
         "manual_source": "Story/57-06-21-ouson-auction-settlement.json",
-        "active_cultivation": true,
+        "active_cultivation": false,
         "assistance": "U di, Lý Mạc Sầu and Bích Dao discuss theory; no quantified bonus",
         "last_date": "58-10-24",
         "retreat_schedule": {
@@ -89725,6 +89723,18 @@
         "phase": "morning"
       },
       "checkpoint": "Story/58-10-24-ma-long-kim-dan-growth.json"
+    },
+    {
+      "type": "ma_long_full_linh_exit",
+      "date": {
+        "year": 58,
+        "month": 12,
+        "day": 4,
+        "hours_into_cultivation_day": 19.39145836676471,
+        "phase": "late_day"
+      },
+      "checkpoint": "Story/58-12-04-ma-long-full-linh-exit.json",
+      "elapsed_seconds": 5461925.250120753
     }
   ],
   "reconstruction": {
@@ -94973,6 +94983,15 @@
       },
       "status": "closed western gate; guards address mounted traveler; arrival duration unverified",
       "checkpoint": "Story/57-06-01-baithach-arrival.json"
+    },
+    {
+      "type": "remote_monthly_reconciliation",
+      "months": [
+        "58-10",
+        "58-11"
+      ],
+      "checkpoint": "Story/58-12-04-ma-long-full-linh-exit.json",
+      "status": "pending verification; not credited"
     }
   ],
   "age_tracking": {

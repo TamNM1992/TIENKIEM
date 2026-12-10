@@ -1,0 +1,38 @@
+{
+  "date": {
+    "year": 58,
+    "month": 12,
+    "day": 4,
+    "hours_into_cultivation_day": 19.39145836676471,
+    "phase": "late_day"
+  },
+  "opening": {
+    "year": 58,
+    "month": 10,
+    "day": 24,
+    "hours_into_cultivation_day": 2.19,
+    "phase": "morning"
+  },
+  "source_commit": "8558aedd3f37ea4bd049bc622c350b5f960bd00a",
+  "realm": "3.1",
+  "linh_before": 0,
+  "linh_after": 27855818.77561584,
+  "environment_phat": 5.1,
+  "absorption_seconds": 5461925.250120753,
+  "elapsed_days": 50.57338194556253,
+  "rest_assumption": "Continuous absorption; same convention as preceding agreed major breakthrough simulation; no separate rest charged for this Kim Dan refill.",
+  "inventory_delta": {
+    "hoi_linh_dan": 0,
+    "low_spirit_stone": 0,
+    "medium_spirit_stone": 0
+  },
+  "breakthrough_attempts_added": 0,
+  "monthly_reconciliation": {
+    "crossed": [
+      "58-10-35",
+      "58-11-35"
+    ],
+    "status": "pending remote payroll and independent NPC progression; previous unresolved ledger retained, no unsupported credits"
+  },
+  "scene": "Ma Long exits cave after full Linh. Bích Dao has Dưỡng Hồn Đăng; no transfer without player action."
+}
