@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "previous": "Story/57-06-02-bach-thach-tran-combat-04.json",
+  "type": "travel",
+  "from": "Bạch Thạch Trấn, đông thành",
+  "to": "Ngoài cửa nam Bạch Thạch Trấn, quan đạo phía nam",
+  "assumptions": [
+    "Elapsed 5 minutes assigned for intra-town mounted exit; exact urban road distance not previously established.",
+    "No gate fee or combat during exit; no rider stamina or Linh cost per existing mount rule."
+  ],
+  "elapsed_hours": 0.08333333333333333,
+  "hp_before": 54624.64817022899,
+  "hp_after": 54722.09178329399,
+  "linh_cost": 0,
+  "the_cost": 0,
+  "mounted": true,
+  "observations": [
+    "Huyết Lang bang members searching a medicine shop; no recognition or confrontation",
+    "South gate open; guards allow exit",
+    "Abandoned fields and low hills along southern road"
+  ]
+}
