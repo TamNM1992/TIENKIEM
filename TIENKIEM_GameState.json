@@ -14,7 +14,7 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56861.634942198914,
+          "current": 56865.53268672151,
           "max": 58466.16783899811
         },
         "linh": {
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41579.393273923975,
+          "current": 41383.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "Attempted ice escape path; swimmers approaching shore, boats flooding",
+      "current_activity": "Returned to shore after rescuing six ferry passengers",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-ice-escape-attempt.json",
+        "path": "Story/57-06-02-river-ferry-rescue.json",
         "date": {
           "year": 57,
           "month": 6,
