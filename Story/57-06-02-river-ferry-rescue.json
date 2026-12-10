@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
+  "previous": "Story/57-06-02-river-ice-escape-attempt.json",
+  "type": "river_ferry_rescue",
+  "elapsed_seconds": 12,
+  "player_action": "Leap/fly to ferries and rescue those needing rescue.",
+  "assumptions": [
+    "No established flight ability for current branch; interpret airborne movement as physical leaps rather than creating spirit flight. Sheathe weapon as incidental rescue preparation. Prior established jump cost twice running = 1 The/m.",
+    "Three short round trips to damaged ferries, urgent third first. Distances 42/32/24m and two vulnerable occupants each newly simulated encounter values. Total 196m over 12s including boarding, carrying and landing, comfortably below locked 66.07m/s; no additional burden modifier established. Other cultivators assist swimmers independently; overall passenger count not established, no new deaths confirmed.",
+    "No Linh expenditure; no recovery of The during strenuous action. Natural HP recovery 2% max/hour. No automatic release of six shore captives, loot or further player action."
+  ],
+  "trips": [
+    {
+      "boat": "river_ferry_03",
+      "distance_each_way_m": 42,
+      "rescued": 2
+    },
+    {
+      "boat": "river_ferry_02",
+      "distance_each_way_m": 32,
+      "rescued": 2
+    },
+    {
+      "boat": "river_ferry_01",
+      "distance_each_way_m": 24,
+      "rescued": 2
+    }
+  ],
+  "total_distance_m": 196,
+  "rescued_by_ma_long": 6,
+  "boats": [
+    {
+      "id": "river_ferry_01",
+      "initial_distance_m": 8,
+      "outward_speed_m_s": 3.2,
+      "structural_hp_max": 6200,
+      "release_seconds": 1,
+      "flight_seconds": 0.05821205821205821,
+      "impact_seconds": 1.0582120582120582,
+      "range_m": 11.386278586278586,
+      "linh_used": 1297.920044508352,
+      "damage": 4505.700177805184,
+      "structural_hp_after": 1694.2998221948164,
+      "hit": true,
+      "condition": "damaged, flooding; urgent trapped occupants evacuated, other occupants assisted by fellow cultivators"
+    },
+    {
+      "id": "river_ferry_02",
+      "initial_distance_m": 12,
+      "outward_speed_m_s": 3.6,
+      "structural_hp_max": 7100,
+      "release_seconds": 2,
+      "flight_seconds": 0.09999999999999999,
+      "impact_seconds": 2.1,
+      "range_m": 19.56,
+      "linh_used": 1297.920044508352,
+      "damage": 4489.210597021313,
+      "structural_hp_after": 2610.7894029786867,
+      "hit": true,
+      "condition": "damaged, flooding; urgent trapped occupants evacuated, other occupants assisted by fellow cultivators"
+    },
+    {
+      "id": "river_ferry_03",
+      "initial_distance_m": 16,
+      "outward_speed_m_s": 4,
+      "structural_hp_max": 5800,
+      "release_seconds": 3,
+      "flight_seconds": 0.14613778705636743,
+      "impact_seconds": 3.1461377870563676,
+      "range_m": 28.58455114822547,
+      "linh_used": 1297.920044508352,
+      "damage": 4471.0746489730145,
+      "structural_hp_after": 1328.9253510269855,
+      "hit": true,
+      "condition": "damaged, flooding; urgent trapped occupants evacuated, other occupants assisted by fellow cultivators"
+    }
+  ],
+  "npc": {
+    "id": "east_river_yellow_robed_daoist",
+    "realm": "2.1",
+    "base": {
+      "hp": 641,
+      "vat": 53,
+      "giap": 29,
+      "the": 403,
+      "chuan": 98,
+      "linh": 574,
+      "suc": 90,
+      "phat": 23,
+      "cong_percent": 42,
+      "thu": 38,
+      "khong": 55,
+      "an": 58,
+      "tri": 148
+    },
+    "base_origin": {
+      "hp": "0.0",
+      "vat": "0.0",
+      "giap": "0.0",
+      "the": "0.0",
+      "chuan": "0.0",
+      "other": "1.1"
+    },
+    "growth": {
+      "lk": 0.19,
+      "tc": 0.23,
+      "major": 3.29,
+      "B": 12,
+      "base_lien": 0.6
+    },
+    "stats": {
+      "hp": 12009.461698142208,
+      "vat": 992.982012482897,
+      "giap": 543.3297804151701,
+      "the": 7550.410396803915,
+      "chuan": 1836.079947609885,
+      "linh": 966891.52,
+      "suc": 1416.9713195411566,
+      "phat": 362.1148927716289,
+      "cong_percent": 61.146109448866376,
+      "thu": 598.2767793618216,
+      "khong": 865.9269174973733,
+      "an": 913.1592948154118,
+      "tri": 148,
+      "toc_points": 536.9724036152721,
+      "toc_m_s": 35.137353907922254,
+      "lien_per_s": 2.529889481370402
+    },
+    "current_hp": 0,
+    "current_the": 7542.410396803915,
+    "current_linh": 966793.8712942833,
+    "current_van_percent": 0,
+    "equipment": {
+      "iron_chain": {
+        "type": "ordinary ritual implement",
+        "magical_effects": [],
+        "linh_current": 97.6487057167523
+      }
+    },
+    "claimed_affiliation": "Huyết Hà Giáo; unverified",
+    "behavior": "dead near sacrificial stakes; no loot collected",
+    "dead": true
+  },
+  "internal_encounter": {
+    "id": "east_river_hac_van_mang_01",
+    "species": "Hắc Văn Thủy Mãng",
+    "realm": "2.4",
+    "base_at_1_1": {
+      "hp": 1350,
+      "linh": 310,
+      "suc": 105,
+      "phat": 26,
+      "cong_percent": 52,
+      "thu": 38,
+      "khong": 43,
+      "an": 47,
+      "chuan": 72,
+      "vat": 140,
+      "giap": 65,
+      "the": 460,
+      "tri": 90
+    },
+    "growth": {
+      "lk": 0.17,
+      "tc": 0.29,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 38100.05770367816,
+      "linh": 1090311.9298560002,
+      "suc": 2963.3378213971905,
+      "phat": 733.7788891078758,
+      "cong_percent": 80.44478122023628,
+      "thu": 1072.446068696126,
+      "khong": 1213.5573935245638,
+      "an": 1326.4464533873138,
+      "chuan": 2032.0030775295022,
+      "vat": 3951.117095196254,
+      "giap": 1834.4472227696895,
+      "the": 12982.241884216264,
+      "tri": 90,
+      "toc_points": 4865.577461975452,
+      "lien_points": 4865.577461975452,
+      "lien_per_s": 2.3351637134197714,
+      "swim_m_s": 64.86565870610477,
+      "hp_max": 38100.05770367816,
+      "linh_max": 1090311.9298560002,
+      "the_max": 12982.241884216264,
+      "van": 100
+    },
+    "habitat": "deep channel near ferry",
+    "length_m": 23,
+    "spiritual_anomaly": "foreign yin-energy residue concentrated on iron collar embedded around anterior trunk; source not yet established",
+    "distance_m": 1,
+    "behavior": "dead; body lies partly on shore, collar remains attached",
+    "current_hp": 0,
+    "aware_of_player": true,
+    "current_the": 12966.241884216264,
+    "current_van_percent": 0,
+    "dead": true
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56865.53268672151,
+      "linh": 178835.30082812288,
+      "the": 41383.393273923975,
+      "body_reservoir": 0,
+      "mounted": false,
+      "weapon_drawn": null,
+      "sword_linh": 0
+    }
+  },
+  "status": "Ma Long returned to shore after six rescues; other cultivators assisting remaining swimmers; six captives remain tied, no new confirmed death."
+}
