@@ -10500,8 +10500,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Hắc Phong Cốc — khu động phủ sườn đông",
-      "current_activity": "Inspecting caves, rental not accepted",
+      "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
+      "current_activity": "Settled in shared cave with Bích Dao; cultivation not started",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74295,6 +74295,15 @@
         "active_cultivation": false,
         "assistance": "U di, Lý Mạc Sầu and Bích Dao discuss theory; no quantified bonus",
         "last_date": "57-06-21"
+      },
+      "retreat_rental": {
+        "checkpoint": "Story/57-06-22-hac-phong-coc-rental.json",
+        "cave_id": 3,
+        "shared_with": "Bích Dao",
+        "environment_phat_linh_s": 5.1,
+        "term_months": 12,
+        "payer": "Bích Dao",
+        "ma_long_cost": 0
       }
     },
     "chu_binh": {
@@ -89662,6 +89671,17 @@
       },
       "checkpoint": "Story/57-06-22-hac-phong-coc-cave-inspection.json",
       "elapsed_seconds": 900
+    },
+    {
+      "type": "hac_phong_coc_rental",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 22,
+        "phase": "morning"
+      },
+      "checkpoint": "Story/57-06-22-hac-phong-coc-rental.json",
+      "elapsed_seconds": null
     }
   ],
   "reconstruction": {
