@@ -11,7 +11,9 @@
   "ma_long": {
     "room_fee_low_spirit_stones": 200,
     "remaining_low_spirit_stones": 177745.958,
-    "concealment_incremental_linh": 597.1269978760937
+    "concealment_incremental_linh": 0,
+    "concealment_active": false,
+    "concealment_note": "Player correction: stopped upon entering merchant hall, before room rental."
   },
   "tieu_bach": {
     "realm": "3.4",
