@@ -14,7 +14,7 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56871.37930350541,
+          "current": 56879.49960459416,
           "max": 58466.16783899811
         },
         "linh": {
@@ -74,7 +74,7 @@
         "cash_wen": null,
         "disciple_uniform": 1,
         "disciple_token": 1,
-        "cash_wen_confirmed_increment": 120310,
+        "cash_wen_confirmed_increment": 120010,
         "tu_khi_dan": 0,
         "alchemy_token": 1,
         "bo_huyet_dan": 0,
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "Six river sacrifice captives released; upstream temple report unverified",
+      "current_activity": "Donated 300 wen and received directions to upstream temple; remains at river shore",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-captives-release.json",
+        "path": "Story/57-06-02-river-temple-directions.json",
         "date": {
           "year": 57,
           "month": 6,
