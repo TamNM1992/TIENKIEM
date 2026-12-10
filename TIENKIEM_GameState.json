@@ -15,41 +15,41 @@
       "realm": "2.10",
       "stats": {
         "hp": {
-          "current": 440223.11552577827,
-          "max": 440223.11552577827
+          "max": 1185776.957679146,
+          "current": 1185776.957679146
         },
         "linh": {
-          "current": 1380557.7310266423,
-          "max": 1380557.7310266423
+          "max": 4325437.698076994,
+          "current": 4325437.698076994
         },
-        "suc": 41542.04082418324,
-        "phat": 8212.613596657326,
-        "cong_percent": 752.249907447178,
-        "thu": 11201.332491442792,
-        "khong": 7409.4176607821255,
-        "an": 7409.4176607821255,
+        "suc": 41542.040824183234,
+        "phat": 25731.012657041152,
+        "cong_percent": 127.83229503678625,
+        "thu": 32239.13370231615,
+        "khong": 36448.50304946752,
+        "an": 36448.50304946752,
         "toc": {
-          "points": 24198.73623277306,
-          "muscle_m_s": 87.85278955697328,
-          "base_points": 19358.988986218446,
+          "points": 102531.41308662087,
+          "muscle_m_s": 108.70934361849653,
+          "base_points": 82025.1304692967,
           "body_multiplier": 1.25,
           "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
           "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
           "B": 12
         },
-        "chuan": 12428.700592279698,
-        "vat": 44021.43521355562,
-        "giap": 25153.85392324677,
+        "chuan": 61139.42447007456,
+        "vat": 44773.93837949561,
+        "giap": 25583.834332172293,
         "the": {
-          "current": 314443.91406616836,
-          "max": 314443.91406616836
+          "max": 319819.02370839095,
+          "current": 319819.02370839095
         },
         "lien": {
           "base_per_second": 0.7,
-          "base_points": 19358.988986218446,
-          "points": 24198.73623277306,
-          "per_second": 7.379634322785754,
-          "interval_seconds": 0.1355080694056,
+          "base_points": 41274.61150569079,
+          "points": 51593.264382113484,
+          "per_second": 8.29761508332642,
+          "interval_seconds": 0.12051655686095182,
           "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
           "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
           "body_multiplier": 1.25
@@ -227,7 +227,7 @@
         }
       },
       "combat_ready": true,
-      "stat_provenance": "54-01-35 monthly settlement",
+      "stat_provenance": "Story/57-06-21-ma-long-growth-recalculated.json",
       "status": "Đệ tử nội môn Dược đường Hoa Sơn",
       "slave_contract": false,
       "monthly_wage_wen": 600,
@@ -10531,8 +10531,9 @@
       "stat_lock_date": {
         "year": 57,
         "month": 6,
-        "day": 2,
-        "phase": "morning"
+        "day": 21,
+        "phase": "morning",
+        "hours_into_cultivation_day": 0
       },
       "alchemy_plan": [
         "tu_nguyen_dan",
@@ -74069,7 +74070,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-21-lac-ha-concealment-training.json",
+        "path": "Story/57-06-21-ma-long-growth-recalculated.json",
         "date": {
           "year": 57,
           "month": 6,
@@ -91658,7 +91659,12 @@
       "note": "Physique-specific stat growth remains effective; no extra breakthrough chance or automatic success from physique. Existing recorded breakthroughs unchanged."
     },
     "ma_long_growth": {
-      "TC_minor": {
+      "status": "player_confirmed",
+      "physique": "Hỗn Độn Tổ Long Ma Thể",
+      "base_growth_selection": "always upper bound of applicable realm growth band",
+      "formula": "G_effective = G_upper * (1 + physique_bonus); Công effective growth = G_effective * 0.1; ordinary scalar stat = previous * (1 + G_effective)",
+      "TC_minor_base": 0.4,
+      "TC_minor_physique_bonus": {
         "hp": 0.4,
         "linh": 0.36,
         "phat": 0.36,
@@ -91669,8 +91675,35 @@
         "toc": 0.28,
         "chuan": 0.26
       },
-      "default_TC_for_missing_stats": 0.4,
-      "priority": "explicit physique rate then general rule"
+      "TC_to_KD_physique_bonus": {
+        "hp": 4,
+        "linh": 3.6,
+        "phat": 3.6,
+        "thu": 3.8,
+        "cong": 0.95,
+        "khong": 0.9,
+        "an": 0.9,
+        "toc": 0.95,
+        "chuan": 0.9
+      },
+      "TC_minor_effective": {
+        "hp": 0.56,
+        "linh": 0.544,
+        "suc": 0.4,
+        "phat": 0.544,
+        "cong_percent": 0.0512,
+        "thu": 0.552,
+        "khong": 0.504,
+        "an": 0.504,
+        "chuan": 0.504,
+        "vat": 0.4,
+        "giap": 0.4,
+        "the": 0.4
+      },
+      "toc_point_growth": 0.512,
+      "lien_point_growth": 0.4,
+      "notes": "Missing physique bonus is zero. Trí fixed. Tốc/Liên use existing point recurrence and conversion. No physique breakthrough probability change.",
+      "checkpoint": "Story/57-06-21-ma-long-growth-recalculated.json"
     },
     "thiet_cot_cong_training": {
       "efficiency_at_100": 2.4,
