@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": {
     "year": 57,
-    "month": 6,
+    "month": 7,
     "day": 22,
     "phase": "morning",
     "hours_into_cultivation_day": 0
@@ -69,7 +69,7 @@
         "loi_anh_bo": 100,
         "bat_hoang_tran_nhac_kiem": 100,
         "vo_tuong_liem_tuc_quyet": 2.3941684365885574,
-        "van_tuong_quy_nguyen_quyet": 0.0125
+        "van_tuong_quy_nguyen_quyet": 12.7
       },
       "inventory": {
         "low_spirit_stone": 45745.958,
@@ -10501,7 +10501,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
-      "current_activity": "Settled in shared cave with Bích Dao; cultivation not started",
+      "current_activity": "Exclusive manual study interrupted by Lý Mạc Sầu's monthly sword practice invitation",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74289,12 +74289,18 @@
         "major_breakthrough_authorized": false
       },
       "van_tuong_quy_nguyen_quyet_study": {
-        "hours": 1,
-        "mastery_percent": 0.0125,
+        "hours": 1016,
+        "mastery_percent": 12.7,
         "manual_source": "Story/57-06-21-ouson-auction-settlement.json",
         "active_cultivation": false,
         "assistance": "U di, Lý Mạc Sầu and Bích Dao discuss theory; no quantified bonus",
-        "last_date": "57-06-21"
+        "last_date": "57-07-22",
+        "retreat_schedule": {
+          "study_hours_daily": 29,
+          "rest_hours_daily": 1,
+          "temporary": true
+        },
+        "checkpoint": "Story/57-07-22-hac-phong-coc-first-study-month.json"
       },
       "retreat_rental": {
         "checkpoint": "Story/57-06-22-hac-phong-coc-rental.json",
@@ -74303,7 +74309,9 @@
         "environment_phat_linh_s": 5.1,
         "term_months": 12,
         "payer": "Bích Dao",
-        "ma_long_cost": 0
+        "ma_long_cost": 0,
+        "elapsed_months": 1,
+        "remaining_months": 11
       }
     },
     "chu_binh": {
@@ -89682,6 +89690,18 @@
       },
       "checkpoint": "Story/57-06-22-hac-phong-coc-rental.json",
       "elapsed_seconds": null
+    },
+    {
+      "type": "hac_phong_coc_first_study_month",
+      "date": {
+        "year": 57,
+        "month": 7,
+        "day": 22,
+        "phase": "morning",
+        "hours_into_cultivation_day": 0
+      },
+      "checkpoint": "Story/57-07-22-hac-phong-coc-first-study-month.json",
+      "elapsed_seconds": 3780000
     }
   ],
   "reconstruction": {
@@ -95322,6 +95342,24 @@
         "reference": "exam_49_10_03",
         "remaining_day_hours": 18,
         "remaining_day_status": "not simulated; awaiting next player activity"
+      },
+      {
+        "type": "exclusive_retreat_study",
+        "from": {
+          "year": 57,
+          "month": 6,
+          "day": 22
+        },
+        "to": {
+          "year": 57,
+          "month": 7,
+          "day": 22
+        },
+        "days": 35,
+        "study_hours": 1015,
+        "status": "study settled; remote sect payroll and pre-retreat June activities separate and unresolved",
+        "no_double_count": true,
+        "settlement": "Story/57-07-22-hac-phong-coc-first-study-month.json"
       }
     ],
     "pending_schedule_segments": [
