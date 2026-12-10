@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Hà Thần Miếu",
+  "previous": "Story/57-06-02-temple-coffin-inspection.json",
+  "player_action": "Stab the pulsating mass in the coffin with ordinary heavy sword strike.",
+  "elapsed_seconds": 0.18019022655385453,
+  "assumptions": [
+    "No named skill or Linh charge ordered; physical strike Kĩ 100%, 20 Thể. New separate stationary organic ritual component initialized at 5200 HP and 850 Giáp, weaker than the previous cord; no active defense or counterattack. These are instance parameters, not global rules. No extra damage to player or unverified people below assumed. No loot taken."
+  ],
+  "attack": {
+    "hit": true,
+    "suc": 4800,
+    "linh": 0,
+    "cong_percent": 191.61325487952456,
+    "ki": 100,
+    "van": 100,
+    "physical_raw": 6403.6432541866625,
+    "giap_blocked": 850,
+    "net_damage": 5553.6432541866625,
+    "hp_loss": 5200,
+    "the_spent": 20
+  },
+  "ritual_heart": {
+    "hp_max": 5200,
+    "hp_current": 0,
+    "destroyed": true
+  },
+  "observation": "Heartbeat stops; tubes contract, a stone slab beside coffin shifts slightly, damp air escapes; cries from below and sound of rushing water. No verified casualties or source of water.",
+  "active_pills": {
+    "ngoc_huyet_dan": {
+      "remaining_seconds": 1197.2018364561486,
+      "hp_per_s": 5
+    },
+    "hoi_linh_dan": {
+      "remaining_seconds": 597.2018364561488,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56894.48688906888,
+      "linh": 176431.93688718707,
+      "the": 41204.393273923975
+    }
+  },
+  "status": "Heart destroyed; underground space unresolved."
+}
