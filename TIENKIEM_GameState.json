@@ -10497,8 +10497,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Lạc Hà Thành — khách điếm",
-      "current_activity": "Completed study of Vô Tướng Liễm Tức Quyết; awaiting expedition rendezvous",
+      "location": "Ô Sơn Thành — thương lâu, nhã gian số 7",
+      "current_activity": "Tham dự đấu giá",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -89562,6 +89562,18 @@
       },
       "checkpoint": "Story/57-06-21-ouson-auction-room.json",
       "elapsed_seconds": 30
+    },
+    {
+      "type": "ouson_auction_opening",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 21,
+        "phase": "morning",
+        "hours_into_cultivation_day": 0
+      },
+      "checkpoint": "Story/57-06-21-ouson-auction-opening.json",
+      "elapsed_seconds": 14400
     }
   ],
   "reconstruction": {
