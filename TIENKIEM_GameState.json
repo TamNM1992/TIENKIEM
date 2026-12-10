@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56911.42080428802,
+          "current": 56915.68065392286,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 176484.94005762963,
+          "current": 176498.27339096298,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41196.393273923975,
+          "current": 41193.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9510,7 +9510,7 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Hà Thần Miếu",
+      "location": "Địa lao dưới Hà Thần Miếu",
       "current_activity": "Temple combat",
       "daily_schedule_override": {
         "effective": "50-09-01",
@@ -73168,17 +73168,17 @@
         "mounted": false
       },
       "active_combat": {
-        "checkpoint": "Story/57-06-02-temple-rescue-order.json",
-        "phase": "villagers begin rescue; flooding ongoing",
+        "checkpoint": "Story/57-06-02-temple-cellar-descent.json",
+        "phase": "cellar creature approaching; rescue ongoing",
         "mounted": false
       },
       "active_pills": {
         "ngoc_huyet_dan": {
-          "remaining_seconds": 1194.0216462295948,
+          "remaining_seconds": 1193.2216462295949,
           "hp_per_s": 5
         },
         "hoi_linh_dan": {
-          "remaining_seconds": 594.021646229595,
+          "remaining_seconds": 593.2216462295951,
           "linh_per_s": 16.666666666666668
         }
       }
