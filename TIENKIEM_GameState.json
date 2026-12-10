@@ -14,7 +14,7 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 57061.444581112184,
+          "current": 57061.60698713396,
           "max": 58466.16783899811
         },
         "linh": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "River creature alerted and wounded; first spell hit resolved",
+      "current_activity": "Dismounted at river shore, sword ready; creature approaching at 11.5 m",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-creature-opening-attack.json",
+        "path": "Story/57-06-02-river-combat-dismount.json",
         "date": {
           "year": 57,
           "month": 6,
