@@ -4,8 +4,8 @@
     "year": 57,
     "month": 6,
     "day": 1,
-    "phase": "afternoon",
-    "elapsed_hours_from_departure": 4.55
+    "phase": "evening",
+    "elapsed_hours_from_departure": 8.55
   },
   "characters": {
     "ma_long": {
@@ -9511,8 +9511,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Quan đạo phía đông Hoa Sơn, trước một cầu đá chưa xác định tên",
-      "current_activity": "Waiting alongside merchant convoy at reopened bridge",
+      "location": "Ngoài cổng Thanh Hà Trấn, quan đạo phía đông Hoa Sơn",
+      "current_activity": "Eastbound solo exploration; approaching Thanh Hà Trấn before gate closure",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -88229,6 +88229,17 @@
       },
       "event": "Ma Long returned to sit and wait alongside the merchant convoy. After approximately half an hour, soldiers wrapped and removed the unidentified corpse, completed their roadside inspection and reopened the bridge, ordering travelers to cross in sequence without stopping. A merchant convoy begins preparing to move. Ma Long has not yet crossed or joined the convoy formally.",
       "checkpoint": "Story/57-06-01-bridge-reopened.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "evening",
+        "elapsed_hours_from_departure": 8.55
+      },
+      "event": "Ma Long crosses the reopened bridge and continues east on the trade road. After approximately four more hours of ordinary travel he arrives outside Qinghe (Thanh Hà) Trấn, a small fortified settlement preparing to close its gate for the night. Guards are checking travelers; Ma Long has not entered or disclosed his identity.",
+      "checkpoint": "Story/57-06-01-qinghe-approach.json"
     }
   ],
   "reconstruction": {
@@ -92014,6 +92025,18 @@
       },
       "status": "Passage reopened; corpse removed by patrol; identity and inspection findings not disclosed.",
       "checkpoint": "Story/57-06-01-eastbound-departure.json"
+    },
+    {
+      "type": "qinghe_gate_check",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "evening",
+        "elapsed_hours_from_departure": 8.55
+      },
+      "status": "unresolved; gate still open, night closure approaching",
+      "checkpoint": "Story/57-06-01-qinghe-approach.json"
     }
   ],
   "age_tracking": {
