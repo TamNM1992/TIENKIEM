@@ -1,0 +1,34 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "afternoon",
+    "elapsed_hours_from_departure": 4
+  },
+  "previous": {
+    "commit": "0c7ea1eab638344600ec6b859125574b15bc3ecb"
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "afternoon",
+      "elapsed_hours_from_departure": 4
+    },
+    "event": "Ma Long departed Hoa Sơn alone eastbound along the known trade road, after Trình Linh Tố saw him off at the sect gate. After approximately four hours of ordinary travel he reached an unnamed roadside bridge where a halted merchant convoy and patrol were gathered. Bridge passage was temporarily stopped after a patrol found an unidentified body on the far bank; the patrol is examining the site. No combat, dialogue, purchase, route change or further player action adjudicated.",
+    "checkpoint": "Story/57-06-01-eastbound-departure.json"
+  },
+  "location": "Quan đạo phía đông Hoa Sơn, trước một cầu đá chưa xác định tên",
+  "travel": {
+    "direction": "east",
+    "elapsed_hours": 4,
+    "mode": "ordinary travel",
+    "distance_km": null
+  },
+  "assumptions": [
+    "Four hours of elapsed ordinary travel is a narrative estimate, exact distance not established; no running or combat stamina expenditure inferred.",
+    "Unnamed local incident and minor NPCs are new narrative content; no hidden outcome revealed. No inventory division or new supplies assumed. No routine cultivation hours credited during travel."
+  ]
+}
