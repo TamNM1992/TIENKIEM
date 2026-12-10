@@ -5,7 +5,7 @@
     "month": 6,
     "day": 1,
     "phase": "night",
-    "elapsed_hours_from_departure": 11.8
+    "elapsed_hours_from_departure": 11.989199737881547
   },
   "characters": {
     "ma_long": {
@@ -41,7 +41,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41761.393273923975,
+          "current": 19261.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9511,8 +9511,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Quan đạo giữa Thanh Hà Trấn và Bạch Thạch Trấn, đoạn rừng thưa",
-      "current_activity": "Eastbound solo travel; approaching stranded roadside caravan",
+      "location": "Ngoài cổng tây Bạch Thạch Trấn",
+      "current_activity": "At closed western gate after running east",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -88262,6 +88262,17 @@
       },
       "event": "Ma Long left Thanh Hà Trấn through the eastern gate and continued on the eastbound trade road for approximately three hours. In a sparse forest he encountered three stationary carts, one with a broken axle, and roughly ten travelers around a fire. A guard noticed him and called out, warning that unusual activity had been heard farther down the road. No interaction, detour or combat yet.",
       "checkpoint": "Story/57-06-01-east-road-stranded-caravan.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "night",
+        "elapsed_hours_from_departure": 11.989199737881547
+      },
+      "event": "Ma Long tells the guard he can run very fast, leaves the stranded caravan and runs east towards Bạch Thạch Trấn, passing an overturned cart without stopping. He reaches the closed western gate at night. Guards call down to the traveler; no entry or combat adjudicated.",
+      "checkpoint": "Story/57-06-01-baithach-arrival.json"
     }
   ],
   "reconstruction": {
@@ -92069,8 +92080,20 @@
         "phase": "night",
         "elapsed_hours_from_departure": 11.8
       },
-      "status": "unresolved; roadside encounter",
+      "status": "Ma Long continued east; caravan outcome unknown",
       "checkpoint": "Story/57-06-01-east-road-stranded-caravan.json"
+    },
+    {
+      "type": "baithach_night_gate",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "night",
+        "elapsed_hours_from_departure": 11.989199737881547
+      },
+      "status": "closed western gate; guards address traveler",
+      "checkpoint": "Story/57-06-01-baithach-arrival.json"
     }
   ],
   "age_tracking": {
