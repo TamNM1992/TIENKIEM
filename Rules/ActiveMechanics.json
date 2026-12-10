@@ -86,6 +86,16 @@
       "pacing": "No chain of repetitive gate questions; routine passage and travel advance automatically when covered by player instruction; stop at consequential choices or combat adjudication. Vary social conflict, hostile ecology, economic pressure, investigations, horror, warfare, bargains, quiet interludes. Not every event targets Ma Long, not every encounter is combat.",
       "agency": "Only user controls Ma Long's significant action, speech and decisions; no inner monologue invented. NPCs act concurrently and independently. Keep combat calculations and hidden rolls consistent; no stat screen unless requested.",
       "persistence": "Update rules, GameState, relevant NPC/faction and Story checkpoints when actual events occur; verify readback. No retroactive change to existing narrative unless specifically ordered."
+    },
+    "ma_long_growth_canon": {
+      "source": "Rules/MaLongGrowthCanon.json",
+      "mandatory": true,
+      "override_legacy": true,
+      "verify_inputs": true,
+      "programmatic_calculation": true,
+      "per_stat_audit": true,
+      "stop_on_conflict": true,
+      "verify_readback": true
     }
   },
   "mechanics": {
@@ -96,7 +106,7 @@
       ],
       "initial_points": 0,
       "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
-      "growth_rate": "same as Toc, full basic growth",
+      "growth_rate": "For Ma Long use full applicable Gmax with zero physique growth bonus, per Rules/MaLongGrowthCanon.json; retain point formula and conversion.",
       "body_bonus_applies_to": "points",
       "conversion_formula": "F0*(1+A^2*log10(1+points/100))"
     },

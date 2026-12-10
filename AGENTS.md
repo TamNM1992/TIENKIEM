@@ -15,3 +15,9 @@
 - Diễn giải các diễn biến đáng chú ý, biến động thế giới, quan hệ và tiến độ tu luyện theo trình tự thời gian; sự kiện không cần quyết định của Ma Long tự diễn biến. Không tự quyết định lời nói/hành động có hệ quả của Ma Long.
 - Quyết toán và lưu Git từng tháng vẫn bắt buộc khi timeline vượt ngày 35. Tách mốc kế toán khỏi mốc dừng kể chuyện; ghi nhận tiến độ dở tháng khi cần phân định, tránh tính trùng.
 - Trước khi đưa NPC vào phân cảnh, kiểm tra trạng thái sống/chết/mất tích, vị trí, lịch sử và quan hệ từ GameState và Story. Không tự cho NPC mất tích trở lại vô căn cứ. Chu Bình vẫn mất tích; cảnh tới thăm ngày 35/5 năm 52 bị hủy, giữ nguyên số liệu tháng 5.
+
+## Tăng trưởng Ma Long — kiểm định bắt buộc (10/12/2026)
+
+- Nguồn canon duy nhất cho cách áp dụng tăng trưởng: `Rules/MaLongGrowthCanon.json`. Đọc trước mọi lần đột phá; quy tắc này ưu tiên hơn mọi tỷ lệ thể chất trực tiếp trong tệp lịch sử.
+- Luôn lấy trần biên độ chính thức; G thực = Gmax × (1 + bổ sung thể chất), riêng Công nhân thêm 0,1. Tốc/Liên tính trên điểm; Trí cố định. Không suy diễn biên độ hoặc dùng hệ số nhân toàn chỉ số làm tỷ lệ tăng trưởng.
+- Bắt buộc tính bằng chương trình, kiểm tra test vectors và lập audit từng chỉ số từ snapshot gốc. Thiếu dữ liệu hoặc có xung đột thì không chốt bảng mới; không reroll kết quả đột phá đã xác nhận. Ghi Git và đọc lại xác minh trước khi tiếp diễn.

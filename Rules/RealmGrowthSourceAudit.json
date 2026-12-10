@@ -54,11 +54,13 @@
     "TC_minor_linh_growth": 0.2,
     "linh_max_TC_2_2": 104084.4,
     "calculation": "86737*1.2",
-    "note": "20% is supported by the ordinary-body source, not arbitrary; do not apply old A Lang special body. Other stats must reconcile later 15-stat and point formulas, not indiscriminately copy old 12-stat prompt."
+    "note": "20% is supported by the ordinary-body source, not arbitrary; do not apply old A Lang special body. Other stats must reconcile later 15-stat and point formulas, not indiscriminately copy old 12-stat prompt.",
+    "status": "historical ordinary-body inference, superseded; not active"
   },
   "remaining_uncertainty": [
     "The old prompt has conflicting earlier ranges in another section; latest confirmed branch-specific revisions supersede old ranges.",
     "Main GameState is stale; no retroactive reroll or stat overwrite in this audit.",
     "Alchemy probability and yield audit separate."
-  ]
+  ],
+  "current_growth_application": "Rules/MaLongGrowthCanon.json"
 }

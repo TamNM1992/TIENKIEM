@@ -5,7 +5,7 @@
     "day": 35,
     "phase": "afternoon"
   },
-  "status": "authoritative_growth_correction_and_recomputed_linh_overlay",
+  "status": "historical_only_superseded_for_growth_calculation",
   "player_confirmation": "thể chất đột phá chính là Hỗn Độn Tổ Long Ma Thể",
   "supersedes": "ordinary body inference and 20% Linh growth in Rules/RealmGrowthSourceAudit.json and monthly provisional settlements",
   "source": "Promt.txt section Thể Chất Đỉnh Phong Đứng Đầu — Hỗn Độn Tổ Long Ma Thể",
@@ -386,5 +386,7 @@
     }
   },
   "unchanged": "Inventory, finance, alchemy mastery, body training, martial mastery, probability multiplier for breakthroughs; no new realm success or narrative time advance.",
-  "limitations": "Prior 49 year-end success was provisional; no other stats recalculated here; main GameState not overwritten; this overlay supersedes earlier Linh figures. Newer point formulas and separate body bonuses must apply to other stats; no unstated physique perks introduced."
+  "limitations": "Prior 49 year-end success was provisional; no other stats recalculated here; main GameState not overwritten; this overlay supersedes earlier Linh figures. Newer point formulas and separate body bonuses must apply to other stats; no unstated physique perks introduced.",
+  "superseded_by": "Rules/MaLongGrowthCanon.json",
+  "growth_warning": "Legacy rates below are historical records, not active growth rates. Do not use them directly."
 }

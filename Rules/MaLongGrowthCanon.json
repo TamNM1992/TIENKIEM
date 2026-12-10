@@ -1,0 +1,112 @@
+{
+  "version": "2026-12-10",
+  "status": "authoritative_player_confirmed",
+  "scope": "Ma Long — Hỗn Độn Tổ Long Ma Thể; all minor and major breakthroughs from Luyện Khí onward",
+  "precedence": "Overrides all conflicting growth interpretations in legacy prompts, historical corrections, checkpoints, memory and chat; does not change unrelated mechanics.",
+  "base_growth": "Choose the maximum of the confirmed applicable realm growth band; never roll. Gmax is a decimal growth rate, not a whole-stat multiplier. If source gives whole-stat multiplier M, Gmax=M-1. Do not infer an unknown band.",
+  "physique_bonus": {
+    "hp": 0.4,
+    "linh": 0.36,
+    "suc": 0,
+    "phat": 0.36,
+    "cong": 0.28,
+    "thu": 0.38,
+    "khong": 0.26,
+    "an": 0.26,
+    "toc": 0.28,
+    "chuan": 0.26,
+    "vat": 0,
+    "giap": 0,
+    "the": 0,
+    "lien": 0,
+    "tri": 0
+  },
+  "formula": "Greal=Gmax*(1+physique_bonus[stat]); new=old*(1+Greal)",
+  "exceptions": {
+    "cong": "Greal=Gmax*(1+0.28)*0.1; multiplicative increase of existing Công, not percentage-point addition.",
+    "toc": "Apply Greal to stored points via existing confirmed point formula, never multiply speed directly.",
+    "lien": "Apply full Gmax to stored points via existing confirmed point formula; no physique growth bonus, never multiply attack frequency directly.",
+    "tri": "Fixed 6500",
+    "van": "State dependent, no realm growth"
+  },
+  "verified_TC_minor": {
+    "Gmax": 0.4,
+    "rates": {
+      "hp": 0.56,
+      "linh": 0.544,
+      "suc": 0.4,
+      "phat": 0.544,
+      "cong": 0.0512,
+      "thu": 0.552,
+      "khong": 0.504,
+      "an": 0.504,
+      "toc": 0.512,
+      "chuan": 0.504,
+      "vat": 0.4,
+      "giap": 0.4,
+      "the": 0.4,
+      "lien": 0.4,
+      "tri": 0
+    }
+  },
+  "reference_TC_to_KD": {
+    "source": "Rules/RealmGrowthSourceAudit.json: 200–400% basic, 60–100% other; older source contains conflicts",
+    "basic_ceiling": 4,
+    "other_ceiling": 1,
+    "policy": "Do not silently choose between distinct basic/other bands; verify applicability from current rules and player-confirmed branch before computation. User's universal formula overrides old direct physique rates, not unconfirmed band mapping."
+  },
+  "validation": {
+    "required": [
+      "Read latest canonical rule, applicable band source, and verified pre-breakthrough raw stat/point snapshot from Git before any growth.",
+      "Compute every stat separately; check zero bonus means full applicable Gmax; Công receives 10% of adjusted rate; Trí unchanged; Tốc/Liên derive from points.",
+      "Use programmatic calculation and compare against independently computed expected values; retain full precision internally.",
+      "Persist calculation audit with source commit, old values, band and Gmax per stat, bonus, Greal, new values and point conversions; verify readback before declaring growth complete.",
+      "If input is missing/conflicting, block numerical growth; never invent rates, reverse-engineer from invalid output, or reuse a superseded table.",
+      "Preserve confirmed breakthrough outcomes; do not reroll or modify resources/time as part of rule-only update."
+    ],
+    "test_vectors": [
+      {
+        "Gmax": 0.4,
+        "stat": "hp",
+        "old": 100,
+        "new": 156
+      },
+      {
+        "Gmax": 0.4,
+        "stat": "linh",
+        "old": 100,
+        "new": 154.4
+      },
+      {
+        "Gmax": 0.4,
+        "stat": "cong",
+        "old": 100,
+        "new": 105.12
+      },
+      {
+        "Gmax": 0.4,
+        "stat": "lien",
+        "expected_Greal": 0.4
+      },
+      {
+        "Gmax": 4,
+        "stat": "hp",
+        "old": 100,
+        "new": 660
+      },
+      {
+        "Gmax": 4,
+        "stat": "cong",
+        "old": 100,
+        "new": 151.2
+      },
+      {
+        "Gmax": 4,
+        "stat": "tri",
+        "old": 6500,
+        "new": 6500
+      }
+    ]
+  },
+  "current_state_note": "Chat-confirmed Kim Đan 3.1 success retained; erroneous post-breakthrough stat table revoked. No GameState recalculation or timeline change in this rule-only commit."
+}

@@ -2,8 +2,8 @@
   "effective": "51-02-35",
   "player_confirmation": "thông số nào không có thì tăng trưởng theo thiết lập chung",
   "priority": [
-    "explicit physique-specific growth for the relevant stat and realm",
-    "existing general growth rule for that stat and realm, including stat-specific formulas"
+    "Rules/MaLongGrowthCanon.json for Ma Long",
+    "confirmed applicable realm band and point mechanics"
   ],
   "scope": "all stats without explicit physique-specific growth, including Súc, Vật, Giáp, Thể; preserve existing Tốc/Liên point mechanics and fixed Trí",
   "source": {
@@ -12,5 +12,7 @@
   },
   "no_new_growth_rates_invented": true,
   "no_time_advance": true,
-  "stat_recalculation": "not performed in this rule-only update"
+  "stat_recalculation": "not performed in this rule-only update",
+  "status": "superseded_for_Ma_Long_growth",
+  "superseded_by": "Rules/MaLongGrowthCanon.json"
 }
