@@ -1,0 +1,67 @@
+{
+  "location": "Lạc Hà Thành — Thiên Bảo Các",
+  "anchor": "Auction, Cửu Huyền Kiếm current bid 22000; no player bid",
+  "items": {
+    "tu_loi_tinh_thach": {
+      "name": "Tử Lôi Tinh Thạch",
+      "grade": 2,
+      "quality": "thượng",
+      "quantity": 1,
+      "weight_traditional": "2 cân 7 lượng",
+      "element": "Lôi",
+      "type": "crafting_material",
+      "price": 3000,
+      "effect": "Material for lightning equipment; no passive stat gain."
+    },
+    "huyen_nguyen_dan": {
+      "name": "Huyền Nguyên Đan",
+      "grade": 2,
+      "quality": "trung",
+      "type": "alchemy_recipe",
+      "price": 6000,
+      "difficulty": 2400,
+      "required_khong": 300,
+      "linh_cost": 320,
+      "batch_hours": 5,
+      "max_yield": 10,
+      "mastery_percent": 0,
+      "hours": 0,
+      "effect": {
+        "linh_total": 26000,
+        "meditation_minutes": 100,
+        "independent_of_environment": true,
+        "breakthrough_bonus": 0
+      }
+    },
+    "vo_tuong_liem_tuc_quyet": {
+      "name": "Vô Tướng Liễm Tức Quyết",
+      "grade": 3,
+      "quality": "trung",
+      "type": "concealment",
+      "price": 50000,
+      "difficulty": 4500,
+      "mastery_percent": 0,
+      "required_roots": [],
+      "base_an_bonus_percent": 140,
+      "base_linh_per_s": 20,
+      "mastered_an_bonus_percent": 168,
+      "mastered_linh_per_s": 16,
+      "active": false,
+      "effect": "Conceal spiritual signature and realm; subject to existing detection rules; no automatic success."
+    }
+  },
+  "spending_low_stone": 59000,
+  "known_post_cellar_loot_net": {
+    "low_spirit_stone": 4818,
+    "medium_spirit_stone": 1,
+    "hoi_linh_dan_grade1": 14,
+    "hoi_linh_dan_grade2": 7,
+    "ngoc_huyet_dan_grade1": 7,
+    "ngoc_huyet_dan_grade2": 4,
+    "huyet_hon_dan_remaining": 0
+  },
+  "low_stone_before_known_deltas": 232127.958,
+  "low_stone_after_known_deltas": 177945.958,
+  "unresolved": "Unspecified travel, entry and lodging fees not charged; no new time, action, cultivation or additional auction bid; other narrative fields not reconciled.",
+  "initialization": "Newly inspected item's instance-specific properties; preserve confirmed prices, quantities and locked existing mechanics."
+}
