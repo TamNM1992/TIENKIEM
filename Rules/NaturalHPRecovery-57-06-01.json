@@ -1,0 +1,32 @@
+{
+  "effective": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "morning"
+  },
+  "status": "confirmed by player",
+  "natural_hp_regeneration": {
+    "rate_percent_max_hp_per_hour": {
+      "min": 1,
+      "max": 2
+    },
+    "individual_rate_basis": "physique",
+    "ma_long": {
+      "physique": "Hỗn Độn Tổ Long Ma Thể",
+      "rate_percent_max_hp_per_hour": 2
+    },
+    "formula": "HP_new = min(HP_max, HP_current + HP_max * rate_percent_per_hour / 100 * elapsed_hours)",
+    "conditions": "No additional activity or combat restrictions specified by player; no additional restrictions introduced."
+  },
+  "current_checkpoint_correction": {
+    "previous_hp": 25369.33,
+    "max_hp": 58466.16783899811,
+    "hp_per_hour": 1169.3233567799623,
+    "hours_to_full": 28.304264724634347,
+    "available_elapsed_hours": 1050,
+    "current_hp": 58466.16783899811,
+    "van_percent": 100,
+    "reason": "May elapsed time sufficient for full recovery, no further injury recorded; no pill consumed. Historical checkpoints not retroactively recalculated."
+  }
+}
