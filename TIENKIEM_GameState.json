@@ -14,11 +14,11 @@
       "realm": "2.4",
       "stats": {
         "hp": {
-          "current": 56859.26858425231,
+          "current": 56859.443763325515,
           "max": 58466.16783899811
         },
         "linh": {
-          "current": 187672.821095173,
+          "current": 186972.821095173,
           "max": 218183.10707200004
         },
         "suc": 5517.2112629759995,
@@ -40,7 +40,7 @@
         "vat": 5846.500397043806,
         "giap": 3340.691102778017,
         "the": {
-          "current": 41661.393273923975,
+          "current": 41621.393273923975,
           "max": 41761.393273923975
         },
         "lien": {
@@ -9511,7 +9511,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
-      "current_activity": "River creature first melee exchange resolved; on foot at close range",
+      "current_activity": "River creature killed; remains at river shore, collar and NPCs unresolved",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -73080,7 +73080,7 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-02-river-combat-first-melee.json",
+        "path": "Story/57-06-02-river-combat-creature-death.json",
         "date": {
           "year": 57,
           "month": 6,
