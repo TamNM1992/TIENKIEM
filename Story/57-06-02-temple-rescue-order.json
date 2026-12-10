@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Hà Thần Miếu",
+  "previous": "Story/57-06-02-temple-coffin-displacement.json",
+  "player_action": "Tell people above to hurry, take the keys and free the prisoners.",
+  "elapsed_seconds": 3,
+  "assumptions": [
+    "Three seconds for spoken order and initial independent villager response. Most villagers previously dispersed; three who remained at a distance hear the order, one recognizes a relative's voice and rushes into the temple with another, third stays at stairs; no automatic obedience by all villagers. They retrieve keys from dead priest and begin descent; no cell opened yet. Flooding continues, no confirmed casualty; no exact hydraulic rate established. No player movement or stamina cost."
+  ],
+  "npc_actions": {
+    "villagers_approaching": 3,
+    "keys_retrieved": true,
+    "rescuers_descending": 2,
+    "lookout": 1
+  },
+  "observation": "One villager identifies his brother among the voices. Two carry keys down, one calls for others. A growl from the far corridor causes the leading rescuer to hesitate.",
+  "active_pills": {
+    "ngoc_huyet_dan": {
+      "remaining_seconds": 1194.0216462295948,
+      "hp_per_s": 5
+    },
+    "hoi_linh_dan": {
+      "remaining_seconds": 594.021646229595,
+      "linh_per_s": 16.666666666666668
+    }
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56911.42080428802,
+      "linh": 176484.94005762963,
+      "the": 41196.393273923975
+    }
+  },
+  "status": "Rescue initiated by villagers; no prisoners freed yet."
+}
