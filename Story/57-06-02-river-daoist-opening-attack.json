@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bến sông trên quan đạo phía đông Bạch Thạch Trấn",
+  "previous": "Story/57-06-02-river-combat-creature-death.json",
+  "type": "river_daoist_opening_attack",
+  "elapsed_seconds": 0.18019022655385453,
+  "dialogue_before": [
+    "Player challenges the Daoist for refusing to identify the creature before it was killed.",
+    "Daoist says he is only responsible for river sacrifices and claims he lacks authority; Huyet Ha Giao affiliation remains unverified."
+  ],
+  "player_action": "Vậy thì chết đi. Rush toward Daoist and attack with drawn heavy sword.",
+  "assumptions": [
+    "Previously uninitialized Daoist sampled with deterministic seed 57060217 (LCG), independent base ranges, ordinary physique, plausible ritual overseer realm 2.1–2.6; result 2.1. Base HP/Vat/Giap/The/Chuan at 0.0, other stats at 1.1, Linh doubles per LK minor, major and growth consistent with prior NPC checkpoint. No new sect strength or relation assumed.",
+    "Distance 4m following earlier retreat; close and swing within ordinary attack interval 0.18019 s. Daoist attempts active guard with an ordinary iron ruler concealed in sleeve; no magical properties assigned. Both no other offensive action yet. No named player skill or Linh transfer specified, hence ordinary physical strike, Kĩ 100%.",
+    "Guard +25% Giap, costs 4 Thể. Run 4m costs 2 Thể and heavy swing 20. HP recovery 2% max/hour."
+  ],
+  "npc": {
+    "id": "east_river_yellow_robed_daoist",
+    "realm": "2.1",
+    "base": {
+      "hp": 641,
+      "vat": 53,
+      "giap": 29,
+      "the": 403,
+      "chuan": 98,
+      "linh": 574,
+      "suc": 90,
+      "phat": 23,
+      "cong_percent": 42,
+      "thu": 38,
+      "khong": 55,
+      "an": 58,
+      "tri": 148
+    },
+    "base_origin": {
+      "hp": "0.0",
+      "vat": "0.0",
+      "giap": "0.0",
+      "the": "0.0",
+      "chuan": "0.0",
+      "other": "1.1"
+    },
+    "growth": {
+      "lk": 0.19,
+      "tc": 0.23,
+      "major": 3.29,
+      "B": 12,
+      "base_lien": 0.6
+    },
+    "stats": {
+      "hp": 12009.461698142208,
+      "vat": 992.982012482897,
+      "giap": 543.3297804151701,
+      "the": 7550.410396803915,
+      "chuan": 1836.079947609885,
+      "linh": 966891.52,
+      "suc": 1416.9713195411566,
+      "phat": 362.1148927716289,
+      "cong_percent": 61.146109448866376,
+      "thu": 598.2767793618216,
+      "khong": 865.9269174973733,
+      "an": 913.1592948154118,
+      "tri": 148,
+      "toc_points": 536.9724036152721,
+      "toc_m_s": 35.137353907922254,
+      "lien_per_s": 2.529889481370402
+    },
+    "current_hp": 6284.9806694745075,
+    "current_the": 7546.410396803915,
+    "current_linh": 966891.52,
+    "current_van_percent": 90,
+    "equipment": {
+      "iron_ruler": {
+        "type": "ordinary ritual implement",
+        "magical_effects": []
+      }
+    },
+    "claimed_affiliation": "Huyết Hà Giáo; unverified",
+    "behavior": "guarded, wounded, hostile, in melee reach"
+  },
+  "attack": {
+    "hit": true,
+    "guard": true,
+    "suc": 4800,
+    "linh": 0,
+    "cong_percent": 191.61325487952456,
+    "ki_percent": 100,
+    "van": 100,
+    "physical_raw": 6403.6432541866625,
+    "physical_blocked": 679.1622255189627,
+    "hp_loss": 5724.4810286677,
+    "the_spent": 22
+  },
+  "internal_encounter": {
+    "id": "east_river_hac_van_mang_01",
+    "species": "Hắc Văn Thủy Mãng",
+    "realm": "2.4",
+    "base_at_1_1": {
+      "hp": 1350,
+      "linh": 310,
+      "suc": 105,
+      "phat": 26,
+      "cong_percent": 52,
+      "thu": 38,
+      "khong": 43,
+      "an": 47,
+      "chuan": 72,
+      "vat": 140,
+      "giap": 65,
+      "the": 460,
+      "tri": 90
+    },
+    "growth": {
+      "lk": 0.17,
+      "tc": 0.29,
+      "major": 3.2
+    },
+    "stats": {
+      "hp": 38100.05770367816,
+      "linh": 1090311.9298560002,
+      "suc": 2963.3378213971905,
+      "phat": 733.7788891078758,
+      "cong_percent": 80.44478122023628,
+      "thu": 1072.446068696126,
+      "khong": 1213.5573935245638,
+      "an": 1326.4464533873138,
+      "chuan": 2032.0030775295022,
+      "vat": 3951.117095196254,
+      "giap": 1834.4472227696895,
+      "the": 12982.241884216264,
+      "tri": 90,
+      "toc_points": 4865.577461975452,
+      "lien_points": 4865.577461975452,
+      "lien_per_s": 2.3351637134197714,
+      "swim_m_s": 64.86565870610477,
+      "hp_max": 38100.05770367816,
+      "linh_max": 1090311.9298560002,
+      "the_max": 12982.241884216264,
+      "van": 100
+    },
+    "habitat": "deep channel near ferry",
+    "length_m": 23,
+    "spiritual_anomaly": "foreign yin-energy residue concentrated on iron collar embedded around anterior trunk; source not yet established",
+    "distance_m": 1,
+    "behavior": "dead; body lies partly on shore, collar remains attached",
+    "current_hp": 0,
+    "aware_of_player": true,
+    "current_the": 12966.241884216264,
+    "current_van_percent": 0,
+    "dead": true
+  },
+  "settlement": {
+    "ma_long": {
+      "hp": 56859.50229128123,
+      "linh": 186972.821095173,
+      "the": 41599.393273923975,
+      "body_reservoir": 0,
+      "mounted": false,
+      "weapon_drawn": "huyen_kim_trong_kiem",
+      "sword_linh": 0
+    }
+  },
+  "status": "Daoist combat initiated; first blow resolved; no further player action"
+}
