@@ -10,13 +10,15 @@
   "elapsed_seconds": 14400,
   "scene": "Auction opening; Ma Long, Li Mo Chou, Bi Dao, U di, Thanh Nhi, Tieu Bach in private room 7. No purchases other than prior room fee.",
   "ma_long_incremental": {
-    "concealment_linh": 286620.95898052497,
-    "hoi_linh_dan_grade2_recovery_estimate": 240000,
-    "new_pills_estimate": 24,
-    "net_linh_expense_estimate": 46620.95898052497,
-    "assumptions": [
-      "Single active pill continuously replenished while deficit exceeds threshold; earlier expedition deficit and active pill timing are not reconciled. Estimate only; do not overwrite historical stock or current Linh pending reconciliation.",
-      "No explicit ambient absorption or training ordered during wait."
+    "concealment_active": false,
+    "concealment_stopped_at": "Entry into the auction merchant hall, before four-hour wait (player correction)",
+    "concealment_linh": 0,
+    "hoi_linh_dan_grade2_recovery_from_concealment": 0,
+    "new_pills_from_concealment": 0,
+    "net_linh_expense_from_concealment": 0,
+    "hoi_linh_dan_grade2_stock_preserved": 3914,
+    "notes": [
+      "No further concealment expense or pill consumption during four-hour wait. Earlier expedition deficit remains separate."
     ]
   },
   "tieu_bach": {
