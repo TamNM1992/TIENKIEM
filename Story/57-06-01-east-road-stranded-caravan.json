@@ -1,0 +1,28 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "night",
+    "elapsed_hours_from_departure": 11.8
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "night",
+      "elapsed_hours_from_departure": 11.8
+    },
+    "event": "Ma Long left Thanh Hà Trấn through the eastern gate and continued on the eastbound trade road for approximately three hours. In a sparse forest he encountered three stationary carts, one with a broken axle, and roughly ten travelers around a fire. A guard noticed him and called out, warning that unusual activity had been heard farther down the road. No interaction, detour or combat yet.",
+    "checkpoint": "Story/57-06-01-east-road-stranded-caravan.json"
+  },
+  "location": "Quan đạo giữa Thanh Hà Trấn và Bạch Thạch Trấn, đoạn rừng thưa",
+  "travel": {
+    "elapsed_hours": 3,
+    "distance_km": null
+  },
+  "assumptions": [
+    "Three hours estimated ordinary travel; distance unspecified. No cultivation, extra resource use or hidden NPC information disclosed."
+  ]
+}
