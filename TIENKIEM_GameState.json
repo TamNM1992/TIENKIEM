@@ -4,8 +4,8 @@
     "year": 57,
     "month": 6,
     "day": 1,
-    "phase": "evening",
-    "elapsed_hours_from_departure": 8.8
+    "phase": "night",
+    "elapsed_hours_from_departure": 11.8
   },
   "characters": {
     "ma_long": {
@@ -9511,8 +9511,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Cổng đông Thanh Hà Trấn",
-      "current_activity": "Passing through Thanh Hà Trấn eastbound; at eastern gate before night closure",
+      "location": "Quan đạo giữa Thanh Hà Trấn và Bạch Thạch Trấn, đoạn rừng thưa",
+      "current_activity": "Eastbound solo travel; approaching stranded roadside caravan",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -88251,6 +88251,17 @@
       },
       "event": "Ma Long passed the routine infection screening at Thanh Hà Trấn and walked through the town toward its eastern gate without stopping or shopping. At the eastern gate, guards are preparing to close it; one warns that night travel beyond the town is dangerous but outgoing passage is still possible. Ma Long has not yet left the eastern gate.",
       "checkpoint": "Story/57-06-01-qinghe-east-gate.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "night",
+        "elapsed_hours_from_departure": 11.8
+      },
+      "event": "Ma Long left Thanh Hà Trấn through the eastern gate and continued on the eastbound trade road for approximately three hours. In a sparse forest he encountered three stationary carts, one with a broken axle, and roughly ten travelers around a fire. A guard noticed him and called out, warning that unusual activity had been heard farther down the road. No interaction, detour or combat yet.",
+      "checkpoint": "Story/57-06-01-east-road-stranded-caravan.json"
     }
   ],
   "reconstruction": {
@@ -92046,8 +92057,20 @@
         "phase": "evening",
         "elapsed_hours_from_departure": 8.55
       },
-      "status": "Routine screening passed; no infection detected; at eastern gate before closure",
+      "status": "Completed; Ma Long departed east before closure",
       "checkpoint": "Story/57-06-01-qinghe-approach.json"
+    },
+    {
+      "type": "east_road_stranded_caravan",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "night",
+        "elapsed_hours_from_departure": 11.8
+      },
+      "status": "unresolved; roadside encounter",
+      "checkpoint": "Story/57-06-01-east-road-stranded-caravan.json"
     }
   ],
   "age_tracking": {
