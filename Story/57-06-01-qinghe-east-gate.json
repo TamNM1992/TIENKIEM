@@ -1,0 +1,24 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "evening",
+    "elapsed_hours_from_departure": 8.8
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "evening",
+      "elapsed_hours_from_departure": 8.8
+    },
+    "event": "Ma Long passed the routine infection screening at Thanh Hà Trấn and walked through the town toward its eastern gate without stopping or shopping. At the eastern gate, guards are preparing to close it; one warns that night travel beyond the town is dangerous but outgoing passage is still possible. Ma Long has not yet left the eastern gate.",
+    "checkpoint": "Story/57-06-01-qinghe-east-gate.json"
+  },
+  "location": "Cổng đông Thanh Hà Trấn",
+  "assumptions": [
+    "15 minutes estimated for routine screening and walking through small town; no fee, purchase, identity revelation, or additional cultivation time inferred."
+  ]
+}
