@@ -1,0 +1,34 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "start": {
+    "year": 57,
+    "month": 6,
+    "day": 15,
+    "phase": "morning",
+    "hours_into_cultivation_day": 8.249877466946039
+  },
+  "skill": "Vô Tướng Liễm Tức Quyết",
+  "difficulty": 4500,
+  "tri": 6500,
+  "training_hours": 165.75012253305397,
+  "rest_hours": 6,
+  "mastery_before": 0,
+  "mastery_after": 2.3941684365885574,
+  "mastery_formula": "min(100, mastery + hours * tri / (100 * difficulty))",
+  "linh": {
+    "current": 1380557.7310266423,
+    "max": 1380557.7310266423
+  },
+  "pills_remaining": 3914,
+  "unused_pill_effect_expired_linh": 5007.3519832377015,
+  "assumptions": [
+    "Rendezvous day 21 morning selected because no precise hour specified. All available non-rest time devoted to study and comprehension; no continuous active concealment or training-specific resource cost defined, therefore no new Linh cost, no new pills used. Existing active pill expires at full reservoir. No new NPC actions or outcomes simulated."
+  ],
+  "status": "locked"
+}
