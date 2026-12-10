@@ -1,0 +1,1266 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 15,
+    "phase": "afternoon"
+  },
+  "initial": {
+    "realm": "2.4",
+    "linh": 205053.30082812288,
+    "max": 218183.10707200004,
+    "pills": 5530
+  },
+  "assumptions": [
+    "15 days between auction invitation and expedition; auction date inferred 57-06-06 from prior sequence, time phase approximate.",
+    "30h day; 1h rest for Trúc Cơ per ActiveMechanics; 29h/day cultivation. Only grade-2 Hồi Linh Đan, sequential use as authorized, no overlapping rate or other consumables.",
+    "Use 0.1 Linh/s environment fixed at ordinary inn; Ngũ Hành Luân Chuyển Quyết x3 limited by environment. Doses align to day boundaries if complete.",
+    "Use TC probability 10% at 2.1, decrease 0.5 percentage points per tier, x0.75 roots, x1 physique and luck; preserve earlier 2.4 rate 6.375%. No breakthrough time specified; instantaneous at fill. Preserve body multiplier, log10 conversion and locked growth."
+  ],
+  "time": {
+    "days_completed": 9.277623114134082,
+    "hours": 269.05107030988836,
+    "rest_hours": 9
+  },
+  "absorbed_environment": 96858.38531155982,
+  "absorbed_pills": 16143064.218593303,
+  "pills_used": 1615,
+  "spent_breakthrough": 15064418.173706349,
+  "attempts": [
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 783.089835618916,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.9342887591418823,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 7289.544320867426,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.1635484783776876,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 13795.998806115937,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.08455241941013769,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 20302.453291364447,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.846585761251647,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 26808.907776612956,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.34758537797361966,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 33315.36226186147,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.10662434929071052,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 39821.81674710998,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.24531379694649447,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 46328.271232358486,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.7652271866135071,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 52834.725717607,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.6788677513134579,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 59341.18020285551,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.1255818891764423,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 65847.63468810402,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.7461790243876478,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 72354.08917335253,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.8961909633927398,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 78860.54365860103,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.9697512003860934,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 85366.99814384955,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.3866291952187223,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 91873.45262909806,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.989557159237787,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 6
+      },
+      "cultivation_seconds": 98379.90711434657,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.8627926091768563,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 104886.36159959508,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.9739226386943863,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 111392.8160848436,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.08640312724670662,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 117899.2705700921,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.3430026659608202,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 124405.7250553406,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.23795572317227098,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 130912.17954058912,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.5526491343946746,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 137418.63402583764,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.09792461030140742,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 143925.08851108613,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.5425690194627976,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 150431.54299633464,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.2740496735304443,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 156937.99748158315,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.9274414028848688,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 163444.45196683166,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.9390583182209709,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 169950.90645208018,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.3935694561047979,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 176457.3609373287,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.581860627984013,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 182963.8154225772,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.5816266224956055,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 189470.2699078257,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.218472017279564,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 195976.72439307423,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.33531353534464636,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 7
+      },
+      "cultivation_seconds": 202483.17887832274,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.19165861868419176,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 208989.63336357125,
+      "from": "2.4",
+      "to": "2.4",
+      "p": 0.06375,
+      "roll": 0.40769403565314344,
+      "cost": 109091.55353600002,
+      "success": false,
+      "linh_after": 109091.55353600002,
+      "max_after": 218183.10707200004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 215496.08784881976,
+      "from": "2.4",
+      "to": "2.5",
+      "p": 0.06375,
+      "roll": 0.05248281863903925,
+      "cost": 109091.55353600002,
+      "success": true,
+      "linh_after": 109091.55353600002,
+      "max_after": 296729.02561792004
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 226687.1895634472,
+      "from": "2.5",
+      "to": "2.6",
+      "p": 0.06,
+      "roll": 0.054521198653721736,
+      "cost": 148364.51280896002,
+      "success": true,
+      "linh_after": 148364.51280896002,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 241907.0878953405,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.6942630822486954,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 253941.42611125615,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.22332151967809288,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 265975.7643271718,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.1874281911535618,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 278010.10254308744,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.9023765124870456,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 290044.44075900305,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.3333397216734034,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 8
+      },
+      "cultivation_seconds": 302078.7789749187,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.5214295297175046,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 314113.11719083437,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.9439716381441507,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 326147.45540674997,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.6204321497452501,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 338181.79362266563,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.6494965162951376,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 350216.1318385813,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.12381626692578118,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 362250.4700544969,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.3031719263543693,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 374284.80827041256,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.05686542868845301,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 386319.1464863282,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.45045964064508903,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 398353.4847022438,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.6383348694096168,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 9
+      },
+      "cultivation_seconds": 410387.8229181595,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.5964058911660729,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 422422.16113407514,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.9659073557016216,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 434456.49934999074,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.13161815859268267,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 446490.8375659064,
+      "from": "2.6",
+      "to": "2.6",
+      "p": 0.05625000000000001,
+      "roll": 0.962245808858606,
+      "cost": 201775.73742018561,
+      "success": false,
+      "linh_after": 201775.73742018561,
+      "max_after": 403551.47484037123
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 458525.17578182206,
+      "from": "2.6",
+      "to": "2.7",
+      "p": 0.05625000000000001,
+      "roll": 0.0009799757595926328,
+      "cost": 201775.73742018561,
+      "success": true,
+      "linh_after": 201775.73742018561,
+      "max_after": 548830.0057829048
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 479224.23751319695,
+      "from": "2.7",
+      "to": "2.7",
+      "p": 0.052500000000000005,
+      "roll": 0.1485576316843381,
+      "cost": 274415.0028914524,
+      "success": false,
+      "linh_after": 274415.0028914524,
+      "max_after": 548830.0057829048
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 495590.9374868422,
+      "from": "2.7",
+      "to": "2.7",
+      "p": 0.052500000000000005,
+      "roll": 0.7802165193573934,
+      "cost": 274415.0028914524,
+      "success": false,
+      "linh_after": 274415.0028914524,
+      "max_after": 548830.0057829048
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 10
+      },
+      "cultivation_seconds": 511957.6374604875,
+      "from": "2.7",
+      "to": "2.7",
+      "p": 0.052500000000000005,
+      "roll": 0.9327452479603177,
+      "cost": 274415.0028914524,
+      "success": false,
+      "linh_after": 274415.0028914524,
+      "max_after": 548830.0057829048
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 11
+      },
+      "cultivation_seconds": 528324.3374341328,
+      "from": "2.7",
+      "to": "2.7",
+      "p": 0.052500000000000005,
+      "roll": 0.6963528129335342,
+      "cost": 274415.0028914524,
+      "success": false,
+      "linh_after": 274415.0028914524,
+      "max_after": 548830.0057829048
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 11
+      },
+      "cultivation_seconds": 544691.0374077781,
+      "from": "2.7",
+      "to": "2.8",
+      "p": 0.052500000000000005,
+      "roll": 0.016439481075527063,
+      "cost": 274415.0028914524,
+      "success": true,
+      "linh_after": 274415.0028914524,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 11
+      },
+      "cultivation_seconds": 572841.7613624479,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.48027268084777486,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 11
+      },
+      "cultivation_seconds": 595100.4733266055,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.077926579945505,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 11
+      },
+      "cultivation_seconds": 617359.185290763,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.3445190489498491,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 12
+      },
+      "cultivation_seconds": 639617.8972549206,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.6696949368878876,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 12
+      },
+      "cultivation_seconds": 661876.6092190782,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.5783857064568105,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 12
+      },
+      "cultivation_seconds": 684135.3211832357,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.22761174980706522,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 12
+      },
+      "cultivation_seconds": 706394.0331473934,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.6205762346353869,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 12
+      },
+      "cultivation_seconds": 728652.7451115509,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.6401943664856518,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 13
+      },
+      "cultivation_seconds": 750911.4570757084,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.28440113524158717,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 13
+      },
+      "cultivation_seconds": 773170.1690398661,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.16493037261843468,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 13
+      },
+      "cultivation_seconds": 795428.8810040236,
+      "from": "2.8",
+      "to": "2.8",
+      "p": 0.04875,
+      "roll": 0.4475328062769981,
+      "cost": 373204.40393237525,
+      "success": false,
+      "linh_after": 373204.40393237525,
+      "max_after": 746408.8078647505
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 13
+      },
+      "cultivation_seconds": 817687.5929681811,
+      "from": "2.8",
+      "to": "2.9",
+      "p": 0.04875,
+      "roll": 0.025796591150496928,
+      "cost": 373204.40393237525,
+      "success": true,
+      "linh_after": 373204.40393237525,
+      "max_after": 1015115.9786960606
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 14
+      },
+      "cultivation_seconds": 855972.5775465321,
+      "from": "2.9",
+      "to": "2.9",
+      "p": 0.045000000000000005,
+      "roll": 0.36518303160944565,
+      "cost": 507557.9893480303,
+      "success": false,
+      "linh_after": 507557.9893480303,
+      "max_after": 1015115.9786960606
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 14
+      },
+      "cultivation_seconds": 886244.4258177865,
+      "from": "2.9",
+      "to": "2.9",
+      "p": 0.045000000000000005,
+      "roll": 0.8166537101114528,
+      "cost": 507557.9893480303,
+      "success": false,
+      "linh_after": 507557.9893480303,
+      "max_after": 1015115.9786960606
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 14
+      },
+      "cultivation_seconds": 916516.2740890408,
+      "from": "2.9",
+      "to": "2.10",
+      "p": 0.045000000000000005,
+      "roll": 0.033384534930750664,
+      "cost": 507557.9893480303,
+      "success": true,
+      "linh_after": 507557.9893480303,
+      "max_after": 1380557.7310266423
+    }
+  ],
+  "final": {
+    "realm": "2.10",
+    "linh": 1380557.7310266423,
+    "max": 1380557.7310266423,
+    "pills": 3915,
+    "stats": {
+      "hp": {
+        "current": 440223.11552577827,
+        "max": 440223.11552577827
+      },
+      "linh": {
+        "current": 1380557.7310266423,
+        "max": 1380557.7310266423
+      },
+      "suc": 41542.04082418324,
+      "phat": 8212.613596657326,
+      "cong_percent": 752.249907447178,
+      "thu": 11201.332491442792,
+      "khong": 7409.4176607821255,
+      "an": 7409.4176607821255,
+      "toc": {
+        "points": 24198.73623277306,
+        "muscle_m_s": 87.85278955697328,
+        "base_points": 19358.988986218446,
+        "body_multiplier": 1.25,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 12428.700592279698,
+      "vat": 44021.43521355562,
+      "giap": 25153.85392324677,
+      "the": {
+        "current": 314443.91406616836,
+        "max": 314443.91406616836
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 19358.988986218446,
+        "points": 24198.73623277306,
+        "per_second": 7.379634322785754,
+        "interval_seconds": 0.1355080694056,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.25
+      },
+      "tri": 6500
+    }
+  },
+  "stop": "Reached full TC 2.10; major realm parameters require separate verification",
+  "unreconciled": "Unspecified historical travel/lodging costs and other NPC data remain pending; no new NPC story resolution."
+}
