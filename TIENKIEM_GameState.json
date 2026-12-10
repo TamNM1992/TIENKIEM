@@ -71,7 +71,7 @@
         "vo_tuong_liem_tuc_quyet": 2.3941684365885574
       },
       "inventory": {
-        "low_spirit_stone": 177945.958,
+        "low_spirit_stone": 177745.958,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -83125,7 +83125,7 @@
         },
         "linh": {
           "max": 644904.4748661158,
-          "current": 384639.4546523084
+          "current": 533900.3934096445
         },
         "suc": 171974.52663096425,
         "phat": 45859.87376825714,
@@ -83167,18 +83167,18 @@
         "am_linh_dan_grade3": 3
       },
       "cultivation": {
-        "active": true,
+        "active": false,
         "source": "stored yin energy",
-        "yin_current": 794.165413623452,
-        "yin_consumed": 50185.83458637655,
-        "dark_equivalent_remaining": 794165.413623452,
+        "yin_current": 0,
+        "yin_consumed": 50980,
+        "dark_equivalent_remaining": 0,
         "rate_dark_per_second": 45859.87376825714,
         "automatic_breakthrough": true,
         "major_breakthrough_ready": false
       },
       "stat_provenance": "Rules/YinEnergyAndTieuBach-57-06-21.json",
       "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
-      "latest_locked_checkpoint": "Story/57-06-21-ouson-merchant-cultivation.json"
+      "latest_locked_checkpoint": "Story/57-06-21-ouson-auction-room.json"
     }
   },
   "events": [
@@ -89550,6 +89550,18 @@
       "checkpoint": "Story/57-06-21-ouson-merchant-cultivation.json",
       "elapsed_seconds": 600,
       "realm": "3.4"
+    },
+    {
+      "type": "ouson_auction_room",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 21,
+        "phase": "morning",
+        "hours_into_cultivation_day": 0
+      },
+      "checkpoint": "Story/57-06-21-ouson-auction-room.json",
+      "elapsed_seconds": 30
     }
   ],
   "reconstruction": {
