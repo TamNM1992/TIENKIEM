@@ -1,0 +1,95 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "evening"
+  },
+  "relative_anchor": "Auction concluded; Ma Long inspects new manual in room 7. Exact auction elapsed time not established.",
+  "ma_long": {
+    "low_spirit_stones_before": 177745.958,
+    "expenses": [
+      {
+        "item": "Cửu Diệp Tịnh Linh Liên",
+        "quantity": 1,
+        "low_stones": 70000
+      },
+      {
+        "item": "Vạn Tượng Quy Nguyên Quyết",
+        "quantity": 1,
+        "low_stones": 62000
+      }
+    ],
+    "low_spirit_stones_after": 45745.958,
+    "medium_spirit_stone": 1,
+    "hoi_linh_dan_grade2": 3914,
+    "concealment_active": false,
+    "major_breakthrough_authorized": false,
+    "manual_mastery_percent": 0,
+    "inspection_only": true
+  },
+  "manual": {
+    "id": "van_tuong_quy_nguyen_quyet",
+    "name": "Vạn Tượng Quy Nguyên Quyết",
+    "grade": "3 upper",
+    "realm_range": [
+      "2.10",
+      "3.10"
+    ],
+    "tri": 5200,
+    "attributes": "all",
+    "max_absorption_multiplier": 4,
+    "max_breakthrough_multiplier": 2,
+    "scaling": "1+3*M and 1+M respectively, M=mastery fraction; no active bonus before training",
+    "hours_per_mastery_percent_ma_long": 80,
+    "extra_linh_fraction_per_additional_root": 0.02,
+    "major_base_cost_fraction": 0.9,
+    "extra_linh_supply": "external concurrent supply, not extra dantian capacity",
+    "seed": 57062111,
+    "major_base_probability": 0.05,
+    "ma_long_root_multiplier": 0.75
+  },
+  "lotus": {
+    "id": "cuu_diep_tinh_linh_lien",
+    "name": "Cửu Diệp Tịnh Linh Liên",
+    "grade": "3.6",
+    "age_years": 600,
+    "quantity": 1,
+    "major_breakthrough_bonus_percentage_points": 3,
+    "consumed_per_attempt": 1,
+    "scope": "TC to KD only; additive after other multipliers; not automatically used",
+    "seed": 57062111
+  },
+  "companions_observed_purchases": [
+    {
+      "buyer": "Lý Mạc Sầu",
+      "item": "Bích Lân Độc Châu",
+      "grade": "3.2",
+      "price_low_stones": 12000
+    },
+    {
+      "buyer": "Lý Mạc Sầu",
+      "item": "Vô Ảnh Hàn Châm",
+      "grade": "3.5",
+      "quantity": 36,
+      "price_low_stones": 43000
+    },
+    {
+      "buyer": "Bích Dao",
+      "recipient": "Thanh Nhi",
+      "item": "Dưỡng Hồn Ngọc",
+      "price_low_stones": 18000
+    }
+  ],
+  "tieu_bach": {
+    "realm": "3.4",
+    "stored_yin": 0,
+    "unused_grade3_yin_pills": 3
+  },
+  "notes": [
+    "No additional Ma Long consumables or breakthrough during auction or inspection.",
+    "Earlier expedition linh settlement not reconciled; retain existing game state stat baseline separately.",
+    "Manual and lotus effects newly initialized under item creation rule; NPC item detailed effects not established.",
+    "Evening phase observed; exact hour not inferred."
+  ]
+}
