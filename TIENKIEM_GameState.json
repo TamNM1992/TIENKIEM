@@ -3,9 +3,9 @@
   "date": {
     "year": 57,
     "month": 6,
-    "day": 14,
-    "phase": "evening",
-    "hours_into_cultivation_day": 22.58785391362245
+    "day": 15,
+    "phase": "morning",
+    "hours_into_cultivation_day": 8.249877466946039
   },
   "characters": {
     "ma_long": {
@@ -19,7 +19,7 @@
           "max": 440223.11552577827
         },
         "linh": {
-          "current": 507557.9893480303,
+          "current": 1380557.7310266423,
           "max": 1380557.7310266423
         },
         "suc": 41542.04082418324,
@@ -97,7 +97,7 @@
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 4002,
+        "hoi_linh_dan": 3914,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
@@ -10498,7 +10498,7 @@
       },
       "age_body_multiplier": 1,
       "location": "Lạc Hà Thành — khách điếm",
-      "current_activity": "Paused cultivation immediately upon reaching Trúc Cơ đại viên mãn; do not attempt Kim Đan until explicitly authorized",
+      "current_activity": "Filled body and equipment reservoirs; no major breakthrough",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -74016,7 +74016,7 @@
             "vat_add": 650,
             "cong_percentage_points_add": 24,
             "suc": 4800,
-            "linh_current": 0,
+            "linh_current": 4800,
             "the_base_per_strike": 20
           },
           "price": 6500,
@@ -74047,7 +74047,9 @@
           ],
           "stats": {
             "giap_add": 510,
-            "thu_add": 850
+            "thu_add": 850,
+            "suc": 7200,
+            "linh_current": 7200
           },
           "special": "Có thể dẫn Linh gia cường phòng ngự; hiệu quả bổ sung và tiêu hao chưa xác định, không tự kích hoạt.",
           "price": 10800,
@@ -74067,13 +74069,13 @@
       "root": "Thập linh căn",
       "tay_tuy_hours_carry": 0,
       "latest_locked_checkpoint": {
-        "path": "Story/57-06-lac-ha-cultivation-rollback-tc10.json",
+        "path": "Story/57-06-15-lac-ha-full-linh-equipment.json",
         "date": {
           "year": 57,
           "month": 6,
-          "day": 14,
-          "phase": "evening",
-          "hours_into_cultivation_day": 22.58785391362245
+          "day": 15,
+          "phase": "morning",
+          "hours_into_cultivation_day": 8.249877466946039
         }
       },
       "martial_arts": {
@@ -74158,7 +74160,7 @@
       "active_combat": null,
       "active_pills": {
         "hoi_linh_dan": {
-          "remaining_seconds": 283.72591095918324,
+          "remaining_seconds": 300.44111899426207,
           "linh_per_s": 16.666666666666668
         }
       },
