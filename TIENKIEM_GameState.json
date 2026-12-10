@@ -4,7 +4,8 @@
     "year": 57,
     "month": 6,
     "day": 1,
-    "phase": "morning"
+    "phase": "afternoon",
+    "elapsed_hours_from_departure": 4
   },
   "characters": {
     "ma_long": {
@@ -9510,8 +9511,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
-      "current_activity": "Ready to depart Hoa Sơn on approved solo exploration",
+      "location": "Quan đạo phía đông Hoa Sơn, trước một cầu đá chưa xác định tên",
+      "current_activity": "Eastbound solo exploration; at temporarily closed roadside bridge",
       "daily_schedule_override": {
         "effective": "50-09-01",
         "daily_hours": {
@@ -88188,6 +88189,17 @@
       },
       "event": "Player confirms natural HP recovery 1–2% max HP per hour; Ma Long 2%. Predeparture HP restored to full from elapsed May cultivation; Vận 100%. No pills consumed or time advanced.",
       "checkpoint": "Rules/NaturalHPRecovery-57-06-01.json"
+    },
+    {
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "afternoon",
+        "elapsed_hours_from_departure": 4
+      },
+      "event": "Ma Long departed Hoa Sơn alone eastbound along the known trade road, after Trình Linh Tố saw him off at the sect gate. After approximately four hours of ordinary travel he reached an unnamed roadside bridge where a halted merchant convoy and patrol were gathered. Bridge passage was temporarily stopped after a patrol found an unidentified body on the far bank; the patrol is examining the site. No combat, dialogue, purchase, route change or further player action adjudicated.",
+      "checkpoint": "Story/57-06-01-eastbound-departure.json"
     }
   ],
   "reconstruction": {
@@ -91955,12 +91967,24 @@
         "day": 1,
         "phase": "morning"
       },
-      "status": "approved; planned departure 57-06-01; at departure threshold",
+      "status": "in progress; Ma Long departed alone on 57-06-01; Trình Linh Tố remains at Hoa Sơn",
       "participants": [
         "ma_long",
         "trinh_linh_to"
       ],
       "checkpoint": "Story/57-05-01-private-cave-exploration-intent.json"
+    },
+    {
+      "type": "eastbound_bridge_closure",
+      "date": {
+        "year": 57,
+        "month": 6,
+        "day": 1,
+        "phase": "afternoon",
+        "elapsed_hours_from_departure": 4
+      },
+      "status": "unresolved; patrol checking unidentified body; Ma Long at near bank",
+      "checkpoint": "Story/57-06-01-eastbound-departure.json"
     }
   ],
   "age_tracking": {
