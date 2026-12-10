@@ -21,7 +21,72 @@
     "alchemy_khong_hard_requirement": false,
     "npc_shared_environment_absorption": 20,
     "luck_multiplier_all_breakthroughs": true,
-    "direct_linh_to_speed": false
+    "direct_linh_to_speed": false,
+    "beast_ecology": {
+      "source": "Rules/WorldExpansion-57-06-01.json",
+      "types": {
+        "Linh thú": "Cultivated or wild beasts using spiritual energy, not inherently benign; mounts, livestock, companions, predators and trading resources.",
+        "Yêu thú/Yêu tộc": "Wild beasts and intelligent peoples with territories, social structures, alliances and resources; not inherently hostile; individual intelligence determines communication.",
+        "Ma thú": "Beasts adapted to or corrupted by demonic energy; some can be trained or negotiate; separate from thi nhân; not automatically mindless.",
+        "Thi nhân": "Retain dedicated transformation rules; do not treat as generic beasts."
+      },
+      "distribution": "Preserve existing 30% human-held / 70% nonhuman territory world reference; regional density varies. Within towns: mounts, beast markets, handlers, transport, livestock and confiscation. Roads: spoor, migration, nests, livestock loss, attacks and trade. Wilds: territorial food webs, prey/predators, reproduction, seasonal competition, spirit-vein occupation and independent beast factions.",
+      "initialization": "Use existing species rules: 1–3 base stats ×2–3 human equivalent before realm progression; for specialist speed, trade off armor/HP/physical strength rather than maximize all. Apply confirmed growth once; lock individual ID, grade, realm, full stats, habitat, behavior, food, skills and resources before combat. For known variants reuse existing records. No arbitrary stronger enemy to match protagonist; no guaranteed loot.",
+      "events": "Each meaningful travel segment check independently for local ecology, factions, weather and human activity; encounter probability depends on actual location, patrols, time, activity and current world events, not forced fight each segment; observed signs may be only evidence. Preserve events with no contact. Beast tribes can trade, flee, ambush, negotiate, raid or wage war. Death/harvest has ecological and faction consequences."
+    },
+    "faction_runtime": {
+      "source": "Rules/WorldExpansion-57-06-01.json",
+      "existing_rule": "Rules/FactionManagement.md",
+      "activation": "For each reached settlement initialize relevant local factions when needed, check existing canon first. At least 3 distinct interest groups for a substantial town as a design target, not forced named group per village. Include state authority, sect/clan, trade/guild, underworld/cult, militias and nonhuman groups where plausible. Do not invent existing leadership changes or territorial ownership without adjudication.",
+      "record": [
+        "ID",
+        "scope",
+        "territory",
+        "leadership and succession",
+        "resources and income",
+        "military and cultivator strength",
+        "dependencies",
+        "public agenda",
+        "private agenda",
+        "internal factions",
+        "allies and rivals",
+        "current operations and timeline",
+        "intelligence and uncertainty",
+        "reputation by observer"
+      ],
+      "dynamics": "Advance independent actions concurrently at meaningful time steps. Track concrete costs, opportunities, deadlines and consequences; faction conflicts can continue without player. Enforce scarcity, supply chains, corruption, betrayals, coercion, refuge, extortion, alliances, legal and social consequences. No forced report or cooperation; no universal knowledge, no hidden facts in narrative.",
+      "resolution": "Use existing mortality for aggregate equal-strength conflicts and actual damage for direct combat; never both; casualties persist, no plot armor for named characters. Retain existing unresolved strength aggregation if no source formula; do not invent one as confirmed."
+    },
+    "npc_runtime": {
+      "source": "Rules/WorldExpansion-57-06-01.json",
+      "sources": "Wuxia and manhua: Kim Dung, Cổ Long, Ôn Thụy An, Phong Vân, Hiệp Khách Giang Hồ, Tuyết Trung Hãn Đao Hành, other compatible settings; original NPCs also allowed.",
+      "adaptation": "Preserve character core, recognizable skills, relative status and aptitude; adapt age, realm, physique, roots, allegiances and relationships to current world, no copied plot or forced meetings. Existing canon overrides new variants.",
+      "fields": [
+        "ID",
+        "identity and alias",
+        "birth year",
+        "realm",
+        "affiliation",
+        "skills and full combat stats when needed",
+        "observable appearance",
+        "personal objectives",
+        "obligations",
+        "relationships",
+        "risk tolerance",
+        "values",
+        "known information and misconceptions",
+        "current independent action"
+      ],
+      "ethics": "Retain existing 95% harsh/pragmatic tendency and 5% principled reference as broad world design, not identical behavior or automatic malice. Kindness, greed, loyalty, fear and hypocrisy may coexist. NPCs choose survival, retreat, bargaining, mercy, retaliation or sacrifice by context. No narrative mind reading; hidden traits kept separate.",
+      "presentation": "Use consistent avatar for named NPC per existing rule; no hidden stats, motives or roots unless disclosed or observed; no free resources, guaranteed success or forced protagonism."
+    },
+    "dark_fantasy_runtime": {
+      "source": "Rules/WorldExpansion-57-06-01.json",
+      "tone": "Original dark fantasy cultivation fiction: ruthless resource competition, moral ambiguity, brutal consequences, war, loss, dread, unreliable perception and cost of power. Draw on broad themes of Cổ Chân Nhân, Berserk, Đạo Quỷ Dị Tiên; not copy passages or reproduce their prose. Violence may be consequential and intense, not gratuitous.",
+      "pacing": "No chain of repetitive gate questions; routine passage and travel advance automatically when covered by player instruction; stop at consequential choices or combat adjudication. Vary social conflict, hostile ecology, economic pressure, investigations, horror, warfare, bargains, quiet interludes. Not every event targets Ma Long, not every encounter is combat.",
+      "agency": "Only user controls Ma Long's significant action, speech and decisions; no inner monologue invented. NPCs act concurrently and independently. Keep combat calculations and hidden rolls consistent; no stat screen unless requested.",
+      "persistence": "Update rules, GameState, relevant NPC/faction and Story checkpoints when actual events occur; verify readback. No retroactive change to existing narrative unless specifically ordered."
+    }
   },
   "mechanics": {
     "lien": {
@@ -134,6 +199,131 @@
       },
       "skill_parameters": "defined per skill; mastery rules apply",
       "stacking": "not yet defined"
+    },
+    "spirit_mounts": {
+      "source": "Rules/WorldExpansion-57-06-01.json",
+      "formula": "Vmax=(100/B)*(1+A^2*log10(1+P/100))",
+      "base_B_seconds": 6,
+      "grade_bands": [
+        {
+          "grade": 1,
+          "points_reference": [
+            20,
+            200
+          ],
+          "sprint_m_s": [
+            17.98635410079375,
+            24.618687578661042
+          ],
+          "cruise_km_h": [
+            35.61298111957163,
+            48.745001405748866
+          ]
+        },
+        {
+          "grade": 2,
+          "points_reference": [
+            200,
+            1000
+          ],
+          "sprint_m_s": [
+            48.47475031464416,
+            86.092845677215
+          ],
+          "cruise_km_h": [
+            95.98000562299545,
+            170.4638344408857
+          ]
+        },
+        {
+          "grade": 3,
+          "points_reference": [
+            1000,
+            5000
+          ],
+          "sprint_m_s": [
+            172.87556944040043,
+            272.80219308135713
+          ],
+          "cruise_km_h": [
+            342.2936274919929,
+            540.1483423010872
+          ]
+        },
+        {
+          "grade": 4,
+          "points_reference": [
+            5000,
+            20000
+          ],
+          "sprint_m_s": [
+            472.0187136261164,
+            630.8522819787971
+          ],
+          "cruise_km_h": [
+            934.5970529797106,
+            1249.0875183180185
+          ]
+        },
+        {
+          "grade": 5,
+          "points_reference": [
+            20000,
+            80000
+          ],
+          "sprint_m_s": [
+            976.3316905918705,
+            1226.5135483684323
+          ],
+          "cruise_km_h": [
+            1933.1367473719038,
+            2428.4968257694964
+          ]
+        }
+      ],
+      "grade_sublevels": 10,
+      "band_policy": "Reference bands for ordinary transport breeds at each major grade, not caps or forced rerolls. Existing growth formula applies after initial stats; avoid applying speed multiplier twice.",
+      "pace": {
+        "walk": 0.2,
+        "trot": 0.4,
+        "cruise": 0.55,
+        "sprint": 1
+      },
+      "terrain_factor": {
+        "good_road": 1,
+        "rough_path": 0.7,
+        "dense_forest_or_steep_slope": 0.4,
+        "impassable": 0
+      },
+      "travel_formula": "distance / (Vmax * pace * terrain); add pauses separately",
+      "rider_cost": {
+        "stamina": 0,
+        "linh": 0
+      },
+      "mount_logistics": {
+        "ordinary_cruise": "Track hours, load, terrain, weather, hunger and rest, no per-meter running stamina debit for routine cruise; ordinary reference 6h continuous then >=1h rest; 12h cruising per 30h day; individualized by breed/health when established",
+        "sprint": "Use existing running stamina cost 0.5/m on mount, not rider; initialize mount stamina before sprint/combat. Apply existing recovery rules; no new hidden rider expense.",
+        "feeding": "Routine need for water, feed/appropriate spirit nourishment. Consumption/price only when known and authorized, no automatic new purchase.",
+        "danger": "Mount can panic, be wounded, stolen, refuse, flee or die; taming does not guarantee loyalty. Terrain and rider load matter; no flight assumed."
+      },
+      "current_mount": {
+        "id": "ma_long_linh_ma_01",
+        "species": "Linh mã",
+        "grade": 1,
+        "realm": null,
+        "breed": "linh mã phổ thông",
+        "B": 6,
+        "toc_points": 100,
+        "speed_m_s": 21.683833261066354,
+        "cruise_m_s": 11.926108293586497,
+        "cruise_km_h": 42.93398985691139,
+        "walk_m_s": 4.336766652213271,
+        "stamina": null,
+        "rider_stamina_cost": 0,
+        "rider_linh_cost": 0,
+        "acquisition_cost": null,
+        "status": "player-declared existing mount; speed fixed at this checkpoint; combat stats not yet initialized; subrealm not inferred from grade alone"
+      }
     }
   }
 }
