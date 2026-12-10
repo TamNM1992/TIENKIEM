@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bạch Thạch Trấn, đông thành",
+  "type": "combat_reconciliation",
+  "baseline": {
+    "game_state_blob": "beea5a739339a8eeac7658829065ad045426754e",
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "night",
+      "elapsed_hours_from_departure": null,
+      "elapsed_hours_before_final_travel": 11.8,
+      "elapsed_hours_status": "final mounted travel duration not established; previous exact arrival estimate superseded"
+    },
+    "stats": {
+      "hp": {
+        "current": 58466.16783899811,
+        "max": 58466.16783899811
+      },
+      "linh": {
+        "current": 190303.28113968138,
+        "max": 218183.10707200004
+      },
+      "suc": 5517.2112629759995,
+      "phat": 1297.920044508352,
+      "cong_percent": 171.04182630809598,
+      "thu": 1621.7920615219198,
+      "khong": 1851.65812629504,
+      "an": 1851.65812629504,
+      "toc": {
+        "points": 5295.508042424321,
+        "muscle_m_s": 66.0677448074791,
+        "base_points": 4236.406433939456,
+        "body_multiplier": 1.25,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "100/B*(1+A^2*log10(1+points/100))",
+        "B": 12
+      },
+      "chuan": 3106.00717959168,
+      "vat": 5846.500397043806,
+      "giap": 3340.691102778017,
+      "the": {
+        "current": 41761.393273923975,
+        "max": 41761.393273923975
+      },
+      "lien": {
+        "base_per_second": 0.7,
+        "base_points": 4236.406433939456,
+        "points": 5295.508042424321,
+        "per_second": 5.5496905638282445,
+        "interval_seconds": 0.18019022655385453,
+        "growth_formula": "(previous_base_points + 10*A + T)*(1+G)",
+        "conversion_formula": "F0*(1+A^2*log10(1+points/100))",
+        "body_multiplier": 1.25
+      },
+      "tri": 6500
+    },
+    "equipment": {
+      "huyen_kim_trong_kiem": {
+        "id": "van_bao_huyen_kim_trong_kiem_49_10_10",
+        "name": "Huyền Kim Trọng Kiếm",
+        "grade": "Nhị giai thượng phẩm",
+        "realm_grade": "2.8",
+        "type": "attack_heavy_sword",
+        "length_cm": 165,
+        "weight_kg": 42,
+        "element": "neutral",
+        "materials": [
+          "Huyền Kim",
+          "Hắc Thiết Tinh"
+        ],
+        "stats": {
+          "vat_add": 650,
+          "cong_percentage_points_add": 24,
+          "suc": 4800,
+          "linh_current": 297.46,
+          "the_base_per_strike": 20
+        },
+        "price": 6500,
+        "currency": "low_spirit_stone",
+        "owner": "ma_long",
+        "status": "owned",
+        "provenance": "New item instance initialized for inspection; base properties locked, no global price/stat standard. Effective realm adjustment not calculated. Heavy weapon base stamina and independent weapon Súc consistent with Rules/05_Promt_vo_ki(4).txt and Rules/04_Promt_chi_so(2).txt; active branch mechanics take priority if conflicting.",
+        "acquired_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        },
+        "accessories": [
+          "custom_scabbard"
+        ]
+      },
+      "tu_linh_chien_giap": {
+        "id": "van_bao_tu_linh_chien_giap_49_10_10",
+        "name": "Tử Linh Chiến Giáp",
+        "grade": "Nhị giai cực phẩm",
+        "realm_grade": "2.10",
+        "type": "defense_medium_armor",
+        "weight_kg": 24,
+        "materials": [
+          "Tử Linh Kim",
+          "Linh Tàm Ti"
+        ],
+        "stats": {
+          "giap_add": 510,
+          "thu_add": 850
+        },
+        "special": "Có thể dẫn Linh gia cường phòng ngự; hiệu quả bổ sung và tiêu hao chưa xác định, không tự kích hoạt.",
+        "price": 10800,
+        "currency": "low_spirit_stone",
+        "owner": "ma_long",
+        "status": "owned",
+        "provenance": "NPC simulated individual stock; locked base stats and asking prices; effective realm adjustment not yet applied; no new global rule.",
+        "acquired_date": {
+          "year": 49,
+          "month": 10,
+          "day": 10,
+          "phase": "late_afternoon"
+        }
+      }
+    }
+  },
+  "rules": [
+    "Rules/04_Promt_chi_so(2).txt",
+    "Rules/05_Promt_vo_ki(4).txt",
+    "mechanics.skill_damage_type"
+  ],
+  "assumptions": [
+    "New NPCs initialized from sampled in-range base and growth; base at 1.1 for 0.0-origin stats derives from admissible 0.0 values.",
+    "Minor rank 2.10 encoded 30 for activation ratio; independent sword storage unchanged.",
+    "Inn absorption total 6 hours (2 confirmed, 4 newly assigned for remaining night), environment 20 Linh/hour newly initialized.",
+    "Unspecified grade2 gift settled as one Hồi Linh Đan, available in inventory.",
+    "Minimum 350 Linh per Bát Hoang activation retained for both strikes, even when physical damage alone kills.",
+    "No active armor reinforcement or shield. Defense 25% bonus on successful guard; no extra skill effect. Plain bang member weapon +50 Vật; representative group.",
+    "NPC attacks already resolved in earlier narration reconciled; both ordinary blows hit under capped Chuẩn difference rule. Điền and wolf are approaching, no contact adjudicated yet."
+  ],
+  "effective": {
+    "vat": 6403.6432541866625,
+    "cong_percent": 191.61325487952456,
+    "giap": 3748.691102778017,
+    "thu": 2301.79206152192,
+    "sword_suc": 4800,
+    "ki": 225,
+    "van": 100
+  },
+  "npcs": {
+    "lao_ngu": {
+      "base_at_1_1": {
+        "hp": 650,
+        "linh": 380,
+        "suc": 112,
+        "phat": 29,
+        "cong_percent": 57,
+        "thu": 36,
+        "khong": 45,
+        "an": 42,
+        "chuan": 82,
+        "vat": 64,
+        "giap": 35,
+        "the": 420,
+        "tri": 110
+      },
+      "realm": "2.3",
+      "growth": {
+        "LK": 0.18,
+        "TC": 0.32,
+        "major_multiplier": 3.5,
+        "base_lien": 0.7,
+        "B": 12,
+        "beast": false
+      },
+      "stats": {
+        "hp": 17581.961679521493,
+        "linh": 1186504.7040000001,
+        "suc": 3029.507243240627,
+        "phat": 784.4259826248051,
+        "cong_percent": 89.09929450415649,
+        "thu": 973.7701853273443,
+        "khong": 1217.2127316591805,
+        "an": 1136.065216215235,
+        "chuan": 2218.0320888011734,
+        "vat": 1731.146996137501,
+        "giap": 946.7210135126959,
+        "the": 11360.65216215235,
+        "tri": 110,
+        "toc_points": 4475.036882405708,
+        "lien_points": 4475.036882405708,
+        "toc_m_s": 63.679819985078325,
+        "lien_per_s": 5.349104878746579,
+        "hp_max": 17581.961679521493,
+        "linh_max": 1186504.7040000001,
+        "the_max": 11360.65216215235,
+        "van": 100
+      }
+    },
+    "dien_ba_quang": {
+      "base_at_1_1": {
+        "hp": 620,
+        "linh": 410,
+        "suc": 126,
+        "phat": 32,
+        "cong_percent": 61,
+        "thu": 38,
+        "khong": 51,
+        "an": 48,
+        "chuan": 92,
+        "vat": 65,
+        "giap": 32,
+        "the": 410,
+        "tri": 125
+      },
+      "realm": "2.5",
+      "growth": {
+        "LK": 0.17,
+        "TC": 0.31,
+        "major_multiplier": 3.3,
+        "base_lien": 0.8,
+        "B": 12,
+        "beast": false
+      },
+      "stats": {
+        "hp": 24755.036312028875,
+        "linh": 2040106.9727385603,
+        "suc": 5030.86221825103,
+        "phat": 1277.679293524071,
+        "cong_percent": 98.66387854775395,
+        "thu": 1517.2441610598344,
+        "khong": 2036.3013740539882,
+        "an": 1916.5189402861065,
+        "chuan": 3673.3279688817042,
+        "vat": 2595.286064970769,
+        "giap": 1277.679293524071,
+        "the": 16370.26594827716,
+        "tri": 125,
+        "toc_points": 6929.306024799819,
+        "lien_points": 6929.306024799819,
+        "toc_m_s": 69.89708169944213,
+        "lien_per_s": 6.710119843146444,
+        "hp_max": 24755.036312028875,
+        "linh_max": 2040106.9727385603,
+        "the_max": 16370.26594827716,
+        "van": 100
+      }
+    },
+    "huyet_lang_bang_group": {
+      "base_at_1_1": {
+        "hp": 500,
+        "linh": 250,
+        "suc": 75,
+        "phat": 23,
+        "cong_percent": 49,
+        "thu": 27,
+        "khong": 37,
+        "an": 32,
+        "chuan": 67,
+        "vat": 55,
+        "giap": 24,
+        "the": 300,
+        "tri": 85
+      },
+      "realm": "1.8",
+      "growth": {
+        "LK": 0.15,
+        "TC": 0.25,
+        "major_multiplier": 3,
+        "base_lien": 0.65,
+        "B": 12,
+        "beast": false
+      },
+      "stats": {
+        "hp": 1330.0099402343744,
+        "linh": 32000,
+        "suc": 199.50149103515616,
+        "phat": 61.18045725078122,
+        "cong_percent": 54.3824007321872,
+        "thu": 71.82053677265621,
+        "khong": 98.4207355773437,
+        "an": 85.12063617499996,
+        "chuan": 178.22133199140617,
+        "vat": 146.30109342578118,
+        "giap": 63.84047713124997,
+        "the": 798.0059641406247,
+        "tri": 85,
+        "toc_points": 375.4082938430077,
+        "lien_points": 375.4082938430077,
+        "toc_m_s": 13.975556283674555,
+        "lien_per_s": 1.0900933901266152,
+        "hp_max": 1330.0099402343744,
+        "linh_max": 32000,
+        "the_max": 798.0059641406247,
+        "van": 100
+      },
+      "count": 7,
+      "weapon_vat_add": 50
+    },
+    "huyet_lang_nhi_giai": {
+      "base_at_1_1": {
+        "hp": 1450,
+        "linh": 320,
+        "suc": 95,
+        "phat": 25,
+        "cong_percent": 50,
+        "thu": 70,
+        "khong": 36,
+        "an": 40,
+        "chuan": 75,
+        "vat": 145,
+        "giap": 68,
+        "the": 800,
+        "tri": 60
+      },
+      "realm": "2.3",
+      "growth": {
+        "LK": 0.18,
+        "TC": 0.28,
+        "major_multiplier": 3.2,
+        "base_lien": 0.7,
+        "B": 12,
+        "beast": true
+      },
+      "stats": {
+        "hp": 33719.100877147604,
+        "linh": 858993.4592,
+        "suc": 2209.1824712613948,
+        "phat": 581.3638082266829,
+        "cong_percent": 75.69131777990883,
+        "thu": 1627.8186630347118,
+        "khong": 837.1638838464232,
+        "an": 930.1820931626925,
+        "chuan": 1744.0914246800485,
+        "vat": 3371.9100877147603,
+        "giap": 1581.3095583765773,
+        "the": 18603.64186325385,
+        "tri": 60,
+        "toc_points": 3859.392834849016,
+        "lien_points": 3859.392834849016,
+        "toc_m_s": 30.793809880359134,
+        "lien_per_s": 2.586680029950167,
+        "hp_max": 33719.100877147604,
+        "linh_max": 858993.4592,
+        "the_max": 18603.64186325385,
+        "van": 100
+      }
+    }
+  },
+  "timeline": [
+    {
+      "event": "first_strike_mounted",
+      "target": "lao_ngu",
+      "guard": true,
+      "physical_raw": 14408.19732191999,
+      "linh_raw": 670.6463920783359,
+      "guard_giap": 1183.40126689087,
+      "guard_thu": 1217.2127316591805,
+      "damage": 13224.79605502912,
+      "actual_hp_loss": 13224.79605502912,
+      "target_hp_after": 4357.165624492372,
+      "linh_used": 350,
+      "the_used": 20
+    },
+    {
+      "event": "second_strike_dismounted",
+      "target": "lao_ngu",
+      "guard": true,
+      "physical_raw": 14408.19732191999,
+      "linh_raw": 670.6463920783359,
+      "guard_giap": 1183.40126689087,
+      "guard_thu": 1217.2127316591805,
+      "damage": 13224.79605502912,
+      "actual_hp_loss": 4357.165624492372,
+      "target_hp_after": 0,
+      "linh_used": 350,
+      "the_used": 20
+    },
+    {
+      "event": "two_group_counterattacks",
+      "count": 2,
+      "hit": true,
+      "physical_per_hit": 196.30109342578118,
+      "giap": 3748.691102778017,
+      "linh_damage": 0,
+      "hp_loss": 0
+    },
+    {
+      "event": "approaching",
+      "actors": [
+        "dien_ba_quang",
+        "huyet_lang_nhi_giai"
+      ]
+    }
+  ],
+  "settlement": {
+    "spirit_stones_spent": 4.5,
+    "gift": {
+      "hoi_linh_dan": 1
+    },
+    "absorption_hours": 6,
+    "absorption_linh": 120,
+    "sword_charge_from_dantian": 402.54,
+    "sword_linh_current": 0,
+    "linh_current": 190020.74113968137,
+    "hp_current": 58466.16783899811,
+    "the_current": 41721.393273923975,
+    "van": 100,
+    "lao_ngu_hp": 0,
+    "lao_ngu_status": "dead"
+  },
+  "status": "reconciled_checkpoint"
+}
