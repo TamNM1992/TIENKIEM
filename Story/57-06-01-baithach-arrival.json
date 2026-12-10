@@ -1,0 +1,31 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 1,
+    "phase": "night",
+    "elapsed_hours_from_departure": 11.989199737881547
+  },
+  "event": {
+    "date": {
+      "year": 57,
+      "month": 6,
+      "day": 1,
+      "phase": "night",
+      "elapsed_hours_from_departure": 11.989199737881547
+    },
+    "event": "Ma Long tells the guard he can run very fast, leaves the stranded caravan and runs east towards Bạch Thạch Trấn, passing an overturned cart without stopping. He reaches the closed western gate at night. Guards call down to the traveler; no entry or combat adjudicated.",
+    "checkpoint": "Story/57-06-01-baithach-arrival.json"
+  },
+  "travel": {
+    "distance_m": 45000,
+    "speed_m_s": 66.0677448074791,
+    "seconds": 681.1190563735701,
+    "stamina_cost": 22500,
+    "stamina_before": 41761.393273923975,
+    "stamina_after": 19261.393273923975
+  },
+  "assumptions": [
+    "Local road length previously stated 120 dặm; provisional 0.5 km/dặm and ordinary pace 5 km/h over preceding three hours give 45 km remaining. These are route estimates, not global conversion or speed rule. Running at recorded muscle speed, no movement skill or Linh spent; stamina cost 0.5 per metre per Rules/04_Promt_chi_so(2).txt. No additional injury or training."
+  ]
+}
