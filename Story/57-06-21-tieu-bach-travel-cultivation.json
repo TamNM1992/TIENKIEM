@@ -1,0 +1,551 @@
+{
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "relative_anchor": "Departure toward Quỷ Vương Tông after accepting invitation",
+  "location": "Road outside Vạn Linh Sơn",
+  "summary": {
+    "elapsed_seconds": 584.1346153846155,
+    "realm": "2.10",
+    "attempts": 80,
+    "successes": 9,
+    "yin_consumed": 925.4737404587567,
+    "yin_remaining": 50054.52625954124,
+    "linh": {
+      "max": 58755.874167831265,
+      "current": 58755.874167831265
+    },
+    "ready": true,
+    "phat": 4178.195496379113
+  },
+  "roll_method": "Fixed seeded LCG, seed 57062117; no rerolls",
+  "breakthrough_policy": "TC minor P0=10% minus 0.5 percentage points per tier, single dị root factor 2, luck .75, cost half old max; full 2.10 pauses until safe major breakthrough site",
+  "attempts": [
+    {
+      "tier": 1,
+      "elapsed": 7.03125,
+      "cost": 2770.3275798869367,
+      "success": false
+    },
+    {
+      "tier": 1,
+      "elapsed": 14.0625,
+      "cost": 2770.3275798869367,
+      "success": true
+    },
+    {
+      "tier": 2,
+      "elapsed": 22.716346153846153,
+      "cost": 3601.425853853018,
+      "success": false
+    },
+    {
+      "tier": 2,
+      "elapsed": 29.747596153846153,
+      "cost": 3601.425853853018,
+      "success": false
+    },
+    {
+      "tier": 2,
+      "elapsed": 36.77884615384615,
+      "cost": 3601.425853853018,
+      "success": false
+    },
+    {
+      "tier": 2,
+      "elapsed": 43.81009615384615,
+      "cost": 3601.425853853018,
+      "success": false
+    },
+    {
+      "tier": 2,
+      "elapsed": 50.84134615384615,
+      "cost": 3601.425853853018,
+      "success": false
+    },
+    {
+      "tier": 2,
+      "elapsed": 57.87259615384615,
+      "cost": 3601.425853853018,
+      "success": true
+    },
+    {
+      "tier": 3,
+      "elapsed": 66.5264423076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 73.5576923076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 80.5889423076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 87.6201923076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 94.6514423076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 101.6826923076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 108.7139423076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 115.7451923076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 122.7764423076923,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 129.80769230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 136.83894230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 143.87019230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 150.90144230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 157.93269230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 164.96394230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 171.99519230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 179.02644230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 186.05769230769232,
+      "cost": 4681.853610008923,
+      "success": false
+    },
+    {
+      "tier": 3,
+      "elapsed": 193.08894230769232,
+      "cost": 4681.853610008923,
+      "success": true
+    },
+    {
+      "tier": 4,
+      "elapsed": 201.74278846153848,
+      "cost": 6086.4096930116,
+      "success": false
+    },
+    {
+      "tier": 4,
+      "elapsed": 208.77403846153848,
+      "cost": 6086.4096930116,
+      "success": false
+    },
+    {
+      "tier": 4,
+      "elapsed": 215.80528846153848,
+      "cost": 6086.4096930116,
+      "success": true
+    },
+    {
+      "tier": 5,
+      "elapsed": 224.45913461538464,
+      "cost": 7912.332600915081,
+      "success": true
+    },
+    {
+      "tier": 6,
+      "elapsed": 233.1129807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 240.1442307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 247.1754807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 254.2067307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 261.2379807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 268.2692307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 275.3004807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 282.3317307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 289.3629807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 296.3942307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 303.4254807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 310.4567307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 317.4879807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 324.5192307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 331.5504807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 338.5817307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 345.6129807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 352.6442307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 359.6754807692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 366.7067307692308,
+      "cost": 10286.032381189605,
+      "success": false
+    },
+    {
+      "tier": 6,
+      "elapsed": 373.7379807692308,
+      "cost": 10286.032381189605,
+      "success": true
+    },
+    {
+      "tier": 7,
+      "elapsed": 382.3918269230769,
+      "cost": 13371.842095546486,
+      "success": false
+    },
+    {
+      "tier": 7,
+      "elapsed": 389.4230769230769,
+      "cost": 13371.842095546486,
+      "success": false
+    },
+    {
+      "tier": 7,
+      "elapsed": 396.4543269230769,
+      "cost": 13371.842095546486,
+      "success": true
+    },
+    {
+      "tier": 8,
+      "elapsed": 405.10817307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 412.13942307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 419.17067307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 426.20192307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 433.23317307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 440.26442307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 447.29567307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 454.32692307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 461.35817307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 468.38942307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 475.42067307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 482.45192307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 489.48317307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 496.51442307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 503.54567307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 510.57692307692304,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 517.6081730769231,
+      "cost": 17383.394724210433,
+      "success": false
+    },
+    {
+      "tier": 8,
+      "elapsed": 524.6394230769231,
+      "cost": 17383.394724210433,
+      "success": true
+    },
+    {
+      "tier": 9,
+      "elapsed": 533.2932692307693,
+      "cost": 22598.413141473564,
+      "success": false
+    },
+    {
+      "tier": 9,
+      "elapsed": 540.3245192307693,
+      "cost": 22598.413141473564,
+      "success": false
+    },
+    {
+      "tier": 9,
+      "elapsed": 547.3557692307693,
+      "cost": 22598.413141473564,
+      "success": false
+    },
+    {
+      "tier": 9,
+      "elapsed": 554.3870192307693,
+      "cost": 22598.413141473564,
+      "success": false
+    },
+    {
+      "tier": 9,
+      "elapsed": 561.4182692307693,
+      "cost": 22598.413141473564,
+      "success": false
+    },
+    {
+      "tier": 9,
+      "elapsed": 568.4495192307693,
+      "cost": 22598.413141473564,
+      "success": false
+    },
+    {
+      "tier": 9,
+      "elapsed": 575.4807692307693,
+      "cost": 22598.413141473564,
+      "success": true
+    }
+  ],
+  "stats": {
+    "hp": {
+      "max": 156682.33111421674,
+      "current": 156682.33111421674
+    },
+    "linh": {
+      "max": 58755.874167831265,
+      "current": 58755.874167831265
+    },
+    "suc": 15668.233111421672,
+    "phat": 4178.195496379113,
+    "cong_percent": 104.43052049875052,
+    "thu": 9139.80264832931,
+    "khong": 7834.116555710836,
+    "an": 8356.390992758226,
+    "chuan": 8486.959602020073,
+    "vat": 13709.703972493964,
+    "giap": 7442.410727925297,
+    "the": {
+      "max": 71812.735094016,
+      "current": 71812.735094016
+    },
+    "toc": {
+      "base_points": 14259.640449864963,
+      "points": 14259.640449864963,
+      "B": 11,
+      "muscle_m_s": 87.53249330073358
+    },
+    "lien": {
+      "base_points": 14259.640449864963,
+      "points": 14259.640449864963,
+      "base_per_second": 0.6,
+      "per_second": 5.777144557848415,
+      "interval_seconds": 0.17309589365242237
+    },
+    "tri": 160
+  },
+  "ma_long_incremental": {
+    "concealment_linh_consumed": 11626.751641337403,
+    "note": "Prior expedition ledger and absolute time not fully settled in main state; no fabricated cumulative pill balance; this segment consumption recorded separately."
+  },
+  "narrative": "Group travels toward Quỷ Vương Tông; Tiểu Bạch reaches a cultivation transition or travel segment ends. No major attempt during movement."
+}
