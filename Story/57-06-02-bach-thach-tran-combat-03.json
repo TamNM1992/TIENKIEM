@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "date": {
+    "year": 57,
+    "month": 6,
+    "day": 2,
+    "phase": "morning"
+  },
+  "location": "Bạch Thạch Trấn, đông thành",
+  "previous": "Story/57-06-02-bach-thach-tran-combat-02.json",
+  "base_state_blob": "763d7722352b1be8d94c734d67187e31bf1cab30",
+  "elapsed_seconds": 0.26966221954957087,
+  "assumptions": [
+    "Continue Bát Hoang Trấn Nhạc Kiếm at 350 Linh per prior continuous combat order.",
+    "Wolf braces actively with successful guard, spending 4 Thể; no simultaneous dodge. Wolf next offensive interval has not elapsed. Điền Bá Quang continues withdrawal, exact distance not established."
+  ],
+  "timeline": [
+    {
+      "t": 0.26966221954957087,
+      "actor": "ma_long",
+      "target": "huyet_lang_nhi_giai",
+      "hit": true,
+      "guard": true,
+      "suc": 4800,
+      "linh": 350,
+      "cong": 191.61325487952456,
+      "ki": 225,
+      "van": 100,
+      "physical_raw": 14408.19732191999,
+      "physical_blocked": 1976.6369479707216,
+      "linh_raw": 670.6463920783359,
+      "linh_blocked": 670.6463920783359,
+      "hp_loss": 12431.560373949269,
+      "the_spent": 20,
+      "target_guard_the_spent": 4
+    }
+  ],
+  "settlement": {
+    "ma_long": {
+      "hp": 55731.50759376022,
+      "linh": 189320.74113968137,
+      "the": 41681.393273923975,
+      "van": 100,
+      "sword_linh": 0
+    },
+    "dien_ba_quang": {
+      "hp": 11624.518283632955,
+      "linh": 2039756.9727385603,
+      "the": 16358.26594827716,
+      "van": 75,
+      "action": "continues withdrawal into alley"
+    },
+    "huyet_lang_nhi_giai": {
+      "hp": 21287.540503198336,
+      "linh": 858993.4592,
+      "the": 18579.64186325385,
+      "van": 90,
+      "action": "wounded, remains interposed"
+    },
+    "group": {
+      "remaining": 7,
+      "action": "hesitates; two move toward alley at leader's order"
+    }
+  }
+}
