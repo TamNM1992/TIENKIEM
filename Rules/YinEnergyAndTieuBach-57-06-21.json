@@ -1,0 +1,61 @@
+{
+  "status": "player_confirmed",
+  "effective_date": {
+    "year": 57,
+    "month": 6,
+    "day": 21,
+    "phase": "morning",
+    "hours_into_cultivation_day": 0
+  },
+  "yin_energy": {
+    "definition": "Highly condensed Ám linh khí",
+    "dark_linh_per_yin_linh": 1000,
+    "rarity": "Âm and Dương are the two rarest dị linh căn; exact population frequencies not initialized",
+    "root_distinction": "Ám and Âm remain distinct; absorption does not change the root"
+  },
+  "conversion": {
+    "scope": "Tiểu Bạch Bạch Linh Thú, Ám linh căn",
+    "reservoir": "Captured yin energy is separate from assimilated Linh and Linh max",
+    "method": "Process stored yin into compatible dark Linh at individual Phát, without ambient cap; fractional yin consumption allowed; stop intake if reservoir and dantian full and breakthrough cannot proceed",
+    "breakthrough": "At full Linh automatically use existing minor/major breakthrough cost, root/luck probability and individual growth. Continue after failures while supply remains. Advance only during actual elapsed narrative time; no instantaneous conversion, guaranteed success or extra physique bonus."
+  },
+  "initialization": {
+    "reason": "No prior exact realm or stats found for Tiểu Bạch; instance-specific initialization under autonomous runtime rule, not historical fact.",
+    "realm": "2.1",
+    "root": "single Ám (initialized from known Ám affinity; no additional roots assigned)",
+    "base_stats": {
+      "hp": 1200,
+      "linh": 450,
+      "suc": 120,
+      "phat": 32,
+      "cong_percent": 56,
+      "thu": 70,
+      "khong": 60,
+      "an": 64,
+      "chuan": 65,
+      "vat": 105,
+      "giap": 57,
+      "the": 550
+    },
+    "ordinary_growth": {
+      "LK_minor": 0.15,
+      "LK_to_TC": 2.5,
+      "TC_minor": 0.3
+    },
+    "cong_growth_fraction": 0.1,
+    "starting_linh_fraction": 0.5,
+    "individual_luck": 0.75,
+    "personal_breakthrough_multiplier": 1,
+    "beast_traits": "Small agile yin-feeding Bạch Linh Thú; base physical stats reflect race before growth; no extra physique advancement bonus."
+  },
+  "ledger": {
+    "captured_yin": 50980,
+    "dark_equivalent": 50980000,
+    "processed_yin": 0,
+    "remaining_yin": 50980,
+    "previous_huyet_hon_dan": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
+    "am_linh_dan_grade3_received": 3,
+    "am_linh_dan_grade3_consumed": 0
+  },
+  "time_policy": "No scene time advanced by rule creation; active autonomous assimilation begins now in scene."
+}
