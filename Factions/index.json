@@ -1,1 +1,30 @@
-{"checkpoint":{"year":48,"month":12,"day":35,"phase":"end"},"factions":[{"id":"hoa_son","name":"Hoa Sơn","path":"Factions/hoa_son.json"}]}
+{
+  "checkpoint": {
+    "year": 48,
+    "month": 12,
+    "day": 35,
+    "phase": "end"
+  },
+  "factions": [
+    {
+      "id": "hoa_son",
+      "name": "Hoa Sơn",
+      "path": "Factions/hoa_son.json"
+    },
+    {
+      "id": "van_linh_phu_authority",
+      "name": "Phủ nha Vạn Lĩnh",
+      "path": "Factions/van_linh_phu_authority.json"
+    },
+    {
+      "id": "van_linh_thuong_hoi",
+      "name": "Vạn Lĩnh thương hội",
+      "path": "Factions/van_linh_thuong_hoi.json"
+    },
+    {
+      "id": "van_linh_linh_duoc_phuong",
+      "name": "Linh Dược phường",
+      "path": "Factions/van_linh_linh_duoc_phuong.json"
+    }
+  ]
+}
