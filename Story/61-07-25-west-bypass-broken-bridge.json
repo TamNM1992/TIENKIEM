@@ -1,0 +1,60 @@
+{
+  "type": "travel_and_environment_observation",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 25,
+    "phase": "after_early_afternoon_departure",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-25-north-road-alternate-route.json",
+  "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+  "route_id": "north_road_west_woodcutters_bypass",
+  "player_intent": "Party takes alternate route",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "travel": {
+    "backtrack_li": 10,
+    "woodcutters_path_distance_li": null,
+    "elapsed_hours": null,
+    "reason": "Group's current transport, effective speed, li conversion and exact departure time not all established; no fabricated clock or resource debit"
+  },
+  "new_world_observations": {
+    "bridge": "collapsed wooden bridge; two rope ends visibly cut",
+    "stream": "fast current",
+    "opposite_bank": "trail continues",
+    "cloth": "wet red fabric tied to nearby tree; origin and meaning unknown",
+    "cause": "not confirmed; character inference from cuts, not verified culprit"
+  },
+  "narrative": "Đoàn quay lại mười dặm, rẽ vào đường vận củi phía tây. Đường đất hẹp dần, ven núi có những đống củi bỏ lại và vết bánh xe cũ. Đi sâu thêm một đoạn, đường bị khe núi cắt ngang. Cây cầu gỗ đã sập, hai đầu dây chão có vết cắt. Dưới khe nước chảy xiết; bờ bên kia còn nguyên đường mòn. Lý Mạc Sầu dừng bên đầu cầu, nhìn xuống khe rồi nói: — Cầu bị người chặt dây. Ma đạo hữu, bên kia còn đường. Chỉ không biết kẻ phá cầu đã đi đâu. Trên thân cây cạnh cầu có một mảnh vải đỏ buộc bằng nút thắt, vẫn còn ướt.",
+  "consequences": "Group stops at physical obstacle. No crossing, combat, new NPC, resource use, or forced Ma Long action. No alteration to global accounting checkpoint.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "TIENKIEM_GameState.json",
+      "Rules/01_Promt_the_gioi_dia_ly(1).txt",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Story/61-07-25-north-road-alternate-route.json",
+      "Story/61-07-25-north-road-ly-mac-sau-reply.json",
+      "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "Characters/trinh_linh_to.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/to_tieu_nguyet.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "steps_1_to_6": "Profiles consulted for traveling companions; no unverified physical feats, dialogue limited to Ly using established address. Continuing agreed route is consistent with voluntary plans, no separate action or decision imposed on others beyond group travel specified by user. Ly observes visible damage and does not enter danger or assert culprit. No new actor instantiated. Avatar unavailable.",
+    "step_7": "Write and readback scene and changed profile states."
+  }
+}
