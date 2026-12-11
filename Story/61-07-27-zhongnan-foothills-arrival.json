@@ -1,0 +1,81 @@
+{
+  "type": "routine_travel_to_zhongnan_foothills",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 27,
+    "phase": "after_daytime_travel",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-25-west-bypass-flight-crossing.json",
+  "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "travel": {
+    "mode": "ordinary on foot, after crossing; no mounts assumed present, no additional self-flight",
+    "pace_m_s": 2,
+    "segments": [
+      {
+        "day": 25,
+        "hours": 6,
+        "distance_km": 43.2
+      },
+      {
+        "day": 26,
+        "hours": 12,
+        "distance_km": 86.4
+      },
+      {
+        "day": 27,
+        "hours": 7,
+        "distance_km": 50.4
+      }
+    ],
+    "total_km": 180.00000000000003,
+    "elapsed_moving_hours": 25,
+    "overnight_rests": 2,
+    "initialization": "New local route length and sustainable walking pace initialized for unmeasured remaining route; no retroactive correction to earlier travel; no exact arrival hour",
+    "encounter_checks": "Local terrain and human activity: abandoned stretch then open main road, no contact requiring adjudication; wildlife no contact; no combat; ordinary rest and food without invented item deductions",
+    "flight_linh": 0,
+    "calendar": "Narrative only; no month boundary; global accounting checkpoint remains unreconciled, preserve existing flight debit"
+  },
+  "new_world_observations": {
+    "destination": "Chung Nam Sơn foothills",
+    "route": "Bypass reconnects with northern road, avoids Thanh Phong dịch",
+    "local_destination": "Cổ Mộ and Toàn Chân giáo are separate destinations for current world; exact access and distance not yet established"
+  },
+  "narrative": "Sau khi vượt khe núi, đoàn tiếp tục men theo chân núi về phương bắc. Đường vòng dài nhưng không xảy ra giao chiến. Qua một ngày đường và hai đêm nghỉ, đoàn trở lại quan đạo, bỏ vùng Thanh Phong dịch ở phía sau. Ngày 27, những dãy núi trùng điệp của Chung Nam Sơn hiện ra. Lý Mạc Sầu đứng nhìn sườn núi một lúc, rồi rời mắt khỏi con đường lớn. — Ta muốn đến Cổ Mộ trước. Ma đạo hữu, ta không định lên Toàn Chân giáo.",
+  "consequences": "Reach mountain foothills; Lý expresses own next destination. No party split yet, no action or speech assigned to Ma Long beyond authorized travel, no new NPC actor.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Rules/01_Promt_the_gioi_dia_ly(1).txt",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-25-west-bypass-flight-crossing.json",
+      "Story/61-07-25-north-road-alternate-route.json",
+      "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "Characters/ma_long.json",
+      "Characters/trinh_linh_to.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/to_tieu_nguyet.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "All companions checked, ordinary journey consistent with their independent plans; no new expenditure or capability check requiring numeric combat statistics. Lý selects Cổ Mộ independently rather than assuming Ma Long chooses it; no other NPC speech or significant choice. Prior beliefs and constraints preserved; avatar unavailable.",
+    "step_7": "Verify both scene and profile after write."
+  }
+}
