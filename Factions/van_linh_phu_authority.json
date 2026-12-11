@@ -5,7 +5,8 @@
   "territory": "Vạn Lĩnh phủ; jurisdiction extent unknown",
   "economy": {
     "confirmed_activities": [
-      "quản lý thành nội, bến vận tải"
+      "quản lý thành nội, bến vận tải",
+      "thu mua đan dược phục vụ vật tư hộ vệ"
     ]
   },
   "public_agenda": "Duy trì trật tự và thu thuế",
@@ -14,15 +15,20 @@
     "year": 61,
     "month": 7,
     "day": 32,
-    "hours_into_cultivation_day": 14.11111111111111,
-    "phase": "arrival_at_van_linh_port"
+    "hours_into_cultivation_day": 14.638888888888888,
+    "phase": "procurement_inquiry"
   },
   "location": {
     "map_id": "van_linh_phu",
     "anchor_only": true
   },
   "leadership": null,
-  "organization": null,
+  "organization": {
+    "procurement_office": {
+      "map_id": "van_linh_procurement_office",
+      "officer_id": "van_linh_procurement_clerk_01"
+    }
+  },
   "scale": null,
   "resources": null,
   "military": null,
@@ -43,6 +49,17 @@
       },
       "type": "initialization",
       "source": "Story/61-07-32-van-linh-arrival.json"
+    },
+    {
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 32,
+        "hours_into_cultivation_day": 14.638888888888888,
+        "phase": "procurement_inquiry"
+      },
+      "type": "procurement_inquiry",
+      "source": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
     }
   ],
   "provenance": "New local institution initialized at first arrival; unknown details not assigned."
