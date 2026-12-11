@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "effective": "2026-12-11 user correction",
+  "confirmed": {
+    "planet_circumference_km": 4000000000,
+    "continent_count_historical": 5,
+    "continental_scale": "hundreds of millions of km",
+    "thien_nam": "A small region on a continent, enormous in absolute scale; latest user correction supersedes earlier text calling it an isolated small continent.",
+    "thien_nam_parent_continent": null,
+    "travel_objective": "Find a secluded place near Chung Nam Sơn for cultivation; no planned visit to Toàn Chân giáo or mandatory Cổ Mộ visit."
+  },
+  "provisional_design_reference": {
+    "status": "System-proposed initialization ranges, not player-confirmed universal dimensions; do not reroll established places.",
+    "extent_km": {
+      "village": [
+        1,
+        20
+      ],
+      "town": [
+        10,
+        100
+      ],
+      "city_influence": [
+        100,
+        1000
+      ],
+      "mountain_range": [
+        1000,
+        50000
+      ],
+      "sect_territory": [
+        1000,
+        100000
+      ],
+      "country": [
+        10000,
+        500000
+      ],
+      "thien_nam": "millions",
+      "continent": "hundreds of millions"
+    }
+  },
+  "adjudication": [
+    "Read existing geographical records and latest correction before initializing new travel. Preserve fixed previously established locations and distances unless explicitly corrected.",
+    "Store persistent location IDs, parent geography, relative positions, distances, routes, terrain, faction influence, environment Linh and encounter context when established. Unknown values remain unknown; do not invent a full map as known to the player.",
+    "Distinguish regional journey from local detour. Do not shrink regional destinations to a few local road segments. Use actual group pace, available mounts/artifacts, terrain, rests and calendar; calculate moving time and accounting independently of scene pacing.",
+    "Travel may span weeks, months or longer. Simulate meaningful intermediate events independently, no forced encounter density or arbitrary arrival. Monthly settlement remains mandatory.",
+    "For current route, use Story/61-07-27-geography-correction.json; no arrival at Chung Nam Sơn yet. No automatic commitment to any sect or Cổ Mộ; NPC individual goals remain independent."
+  ],
+  "conflicts": [
+    "Older source names Thiên Nam Tiểu Lục as one of five principal landmasses and calls it an isolated southern continent. User now describes Thiên Nam as a region on a continent; retain old source as history, parent identity and fifth-landmass naming remain unresolved. Do not invent parent continent or change global continent count without evidence."
+  ]
+}
