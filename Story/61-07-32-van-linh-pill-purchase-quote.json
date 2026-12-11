@@ -1,0 +1,247 @@
+{
+  "type": "conditional_bulk_pill_purchase_offer",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "shortly_after_procurement_inquiry",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-32-van-linh-pill-sale-inquiry.json",
+  "location": "Phòng thu mua phủ nha Vạn Lĩnh",
+  "actors": [
+    "ma_long",
+    "van_linh_procurement_clerk_01"
+  ],
+  "player_disclosure": [
+    {
+      "id": "sinh_huyet_dan",
+      "name": "Sinh Huyết Đan",
+      "grade": 1,
+      "listed": 60
+    },
+    {
+      "id": "ho_mach_dan",
+      "name": "Hộ Mạch Đan",
+      "grade": 1,
+      "listed": 95
+    },
+    {
+      "id": "thanh_doc_dan",
+      "name": "Thanh Độc Đan",
+      "grade": 1,
+      "listed": 40
+    },
+    {
+      "id": "tay_tuy_dan",
+      "name": "Tẩy Tủy Đan",
+      "grade": 1,
+      "listed": 599
+    },
+    {
+      "id": "hoi_linh_dan_grade1",
+      "name": "Hồi Linh Đan",
+      "grade": 1,
+      "listed": 14
+    },
+    {
+      "id": "ngoc_huyet_dan_grade1",
+      "name": "Ngọc Huyết Đan",
+      "grade": 1,
+      "listed": 7
+    },
+    {
+      "id": "tu_nguyen_dan",
+      "name": "Tụ Nguyên Đan",
+      "grade": 2,
+      "listed": 971
+    },
+    {
+      "id": "ngoc_huyet_dan",
+      "name": "Ngọc Huyết Đan",
+      "grade": 2,
+      "listed": 1092
+    },
+    {
+      "id": "hoi_mach_dan",
+      "name": "Hồi Mạch Đan",
+      "grade": 2,
+      "listed": 959
+    },
+    {
+      "id": "hoi_linh_dan",
+      "name": "Hồi Linh Đan",
+      "grade": 2,
+      "listed": 404
+    },
+    {
+      "id": "bich_doc_dan",
+      "name": "Bích Độc Đan",
+      "grade": 2,
+      "listed": 3128
+    },
+    {
+      "id": "ho_tam_dan",
+      "name": "Hộ Tâm Đan",
+      "grade": 2,
+      "listed": 232
+    },
+    {
+      "id": "huyen_nguyen_dan",
+      "name": "Huyền Nguyên Đan",
+      "grade": 2,
+      "listed": 3040
+    }
+  ],
+  "offer": {
+    "id": "van_linh_pill_offer_61_07_32_01",
+    "currency": "hạ phẩm linh thạch",
+    "rows": [
+      {
+        "id": "sinh_huyet_dan",
+        "name": "Sinh Huyết Đan",
+        "grade": 1,
+        "listed": 60,
+        "quantity_offered": 60,
+        "unit_price_low_stone": 5,
+        "subtotal": 300
+      },
+      {
+        "id": "ho_mach_dan",
+        "name": "Hộ Mạch Đan",
+        "grade": 1,
+        "listed": 95,
+        "quantity_offered": 95,
+        "unit_price_low_stone": 5,
+        "subtotal": 475
+      },
+      {
+        "id": "thanh_doc_dan",
+        "name": "Thanh Độc Đan",
+        "grade": 1,
+        "listed": 40,
+        "quantity_offered": 40,
+        "unit_price_low_stone": 5,
+        "subtotal": 200
+      },
+      {
+        "id": "tay_tuy_dan",
+        "name": "Tẩy Tủy Đan",
+        "grade": 1,
+        "listed": 599,
+        "quantity_offered": 0,
+        "unit_price_low_stone": null,
+        "subtotal": 0
+      },
+      {
+        "id": "hoi_linh_dan_grade1",
+        "name": "Hồi Linh Đan",
+        "grade": 1,
+        "listed": 14,
+        "quantity_offered": 14,
+        "unit_price_low_stone": 8,
+        "subtotal": 112
+      },
+      {
+        "id": "ngoc_huyet_dan_grade1",
+        "name": "Ngọc Huyết Đan",
+        "grade": 1,
+        "listed": 7,
+        "quantity_offered": 7,
+        "unit_price_low_stone": 10,
+        "subtotal": 70
+      },
+      {
+        "id": "tu_nguyen_dan",
+        "name": "Tụ Nguyên Đan",
+        "grade": 2,
+        "listed": 971,
+        "quantity_offered": 400,
+        "unit_price_low_stone": 40,
+        "subtotal": 16000
+      },
+      {
+        "id": "ngoc_huyet_dan",
+        "name": "Ngọc Huyết Đan",
+        "grade": 2,
+        "listed": 1092,
+        "quantity_offered": 1092,
+        "unit_price_low_stone": 50,
+        "subtotal": 54600
+      },
+      {
+        "id": "hoi_mach_dan",
+        "name": "Hồi Mạch Đan",
+        "grade": 2,
+        "listed": 959,
+        "quantity_offered": 959,
+        "unit_price_low_stone": 45,
+        "subtotal": 43155
+      },
+      {
+        "id": "hoi_linh_dan",
+        "name": "Hồi Linh Đan",
+        "grade": 2,
+        "listed": 404,
+        "quantity_offered": 404,
+        "unit_price_low_stone": 43,
+        "subtotal": 17372
+      },
+      {
+        "id": "bich_doc_dan",
+        "name": "Bích Độc Đan",
+        "grade": 2,
+        "listed": 3128,
+        "quantity_offered": 1200,
+        "unit_price_low_stone": 42,
+        "subtotal": 50400
+      },
+      {
+        "id": "ho_tam_dan",
+        "name": "Hộ Tâm Đan",
+        "grade": 2,
+        "listed": 232,
+        "quantity_offered": 232,
+        "unit_price_low_stone": 46,
+        "subtotal": 10672
+      },
+      {
+        "id": "huyen_nguyen_dan",
+        "name": "Huyền Nguyên Đan",
+        "grade": 2,
+        "listed": 3040,
+        "quantity_offered": 600,
+        "unit_price_low_stone": 60,
+        "subtotal": 36000
+      }
+    ],
+    "total": 229356,
+    "count": 5103,
+    "status": "conditional quote; no acceptance, sample inspection, transfer or payment",
+    "price_basis": "Prior grade-1 sect purchase 3.2 for three common pills; prior grade-2 producer prices 41.8/52.25/47.025 and Hồi Linh direct bulk sale 45; independent local first offer. Grade-1 variants, Bích Độc, Hộ Tâm and Huyền Nguyên prices newly initialized as local quote, not universal prices. Huyền Nguyên recipe price 6000 not a per-pill price. Prior grade/quality data preserved; quoted prices assume ordinary verified grade and matching quality."
+  },
+  "narrative": "Hàn chấp sự đọc hết danh sách, ngón tay đang gõ trên mặt án chợt dừng lại. — Hơn vạn viên? Đạo hữu mang cả một kho đan dược theo người đấy à? Hắn đối chiếu sổ vật tư rồi ghi số lượng và đơn giá lên một tờ giấy. — Trị thương, hồi mạch và hồi linh, ta lấy hết số ngươi kê. Bích Độc Đan cùng hai loại đan tu luyện, ta chỉ lấy số lượng ghi ở đây. Tẩy Tủy Đan không thuộc đợt thu mua này. — Giá này tính cho cả lô, hàng đúng phẩm chất mới giao nhận. Phần còn lại ngươi có thể đem tới Linh Dược phường.",
+  "consequences": "No inventory movement or money. Quantities capped by local purchase needs and new allocated procurement budget, not by player desired sale. No actual quality test without player supplying samples.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Maps/WorldMap.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-32-van-linh-pill-sale-inquiry.json",
+      "Factions/van_linh_phu_authority.json",
+      "Rules/PillEffects-57-06-02.json",
+      "Rules/FactionManagement.md",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Characters/ma_long.json",
+      "Story/52-01-35-hoi-linh-dan-sale.json",
+      "Story/61-07-20-assets-and-disciples-settlement.json",
+      "Library avatars"
+    ],
+    "resolution": "Only clerk speaks. Evaluate reject, buy all, or partial according to procurement goals and limits. New scoped budget and local quantity demand initialized; prioritize healing and recovery, decline noncurrent Tẩy Tủy, cap surplus. Conditional pricing does not imply quality verified or funds transferred. Clerk knows listed types and quantities only. Established address, no player actions added, fixed avatar unavailable.",
+    "step_7": "Persist and verify."
+  }
+}
