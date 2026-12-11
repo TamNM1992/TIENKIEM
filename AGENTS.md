@@ -37,3 +37,9 @@
 
 - Đọc `Rules/GeographyScaleCanon.json` trước mọi hành trình liên vùng. Tinh cầu chu vi 4 tỷ km; Thiên Nam là vùng nhỏ trên đại lục nhưng quy mô tuyệt đối rất lớn. Không dùng khoảng cách kiểu võ hiệp/Địa Cầu để rút ngắn hành trình. Cố định địa điểm, tuyến, cự ly và điều kiện môi trường trên Git khi khởi tạo; biên độ mới là tham chiếu thiết kế, không phải tất cả đã được người chơi chốt.
 - Tính thời gian theo cự ly, tốc độ thực của đoàn, địa hình, nghỉ và phương tiện; phân biệt đường vòng cục bộ với đích liên vùng. Mô phỏng độc lập các sự kiện trên đường, quyết toán từng tháng khi vượt mốc. Không tự đưa đoàn đến đích, nhập tông hoặc đổi mục tiêu. Đính chính hiện tại: tìm nơi yên tĩnh gần Chung Nam Sơn để tu luyện, không có kế hoạch lên Toàn Chân giáo; xem checkpoint sửa địa lý.
+
+## Bản đồ tọa độ cố định — nguồn phân định hành trình
+
+- Trước mọi hành trình, đọc `Maps/WorldMap.json` (nguồn tọa độ duy nhất), `Rules/GeographyScaleCanon.json`, `Rules/FlightAndTerrainCanon.json`, checkpoint hiện tại và phương tiện thực tế. `Maps/WorldMap.svg` và `Maps/ThienNam.svg` là sơ đồ dựng từ dữ liệu. Không dùng thước tỷ lệ ảnh minh họa PNG.
+- Tính khoảng cách liên vùng từ tọa độ kinh/vĩ độ theo cung tròn lớn với bán kính C/(2π); trong Thiên Nam dùng tọa độ km. Cự ly hành trình là tổng đoạn tuyến thực tế đã xác lập, không mặc định đường chim bay. Các tuyến chưa có dữ liệu phải được khởi tạo và ghi Git trước khi di chuyển; không thay đổi tọa độ để phù hợp tiến độ cốt truyện.
+- Ghim các địa điểm/thế lực mới bằng ID cố định; ghi nguồn, phạm vi và đường kết nối khi xác lập. Không coi điểm trụ sở là ranh giới thế lực hoặc thông tin mặc định người chơi biết. Chỉ thay đổi tọa độ theo đính chính rõ ràng. Theo dõi tiến độ km và thời gian thực, các mốc quyết toán vẫn bắt buộc. Vị trí ngày 27/07 năm 61 và tuyến Chung Nam Sơn đã có trong WorldMap.json.
