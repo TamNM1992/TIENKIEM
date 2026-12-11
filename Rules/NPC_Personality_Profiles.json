@@ -2459,7 +2459,7 @@
           "resentment": null,
           "obligation": null,
           "last_contact": "61-07-32",
-          "evidence": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
+          "evidence": "Story/61-07-32-van-linh-pill-purchase-quote.json"
         }
       },
       "knowledge": {
@@ -2469,6 +2469,12 @@
             "claim": "Một đạo hữu đến hỏi bán đan dược, chưa nêu loại, phẩm cấp, số lượng",
             "source": "Trao đổi trực tiếp",
             "certainty": "observed",
+            "time": "61-07-32"
+          },
+          {
+            "claim": "Khách kê 13 loại/lô đan dược nhất và nhị giai; số lượng theo lời khách, chưa kiểm định.",
+            "source": "Danh sách người bán",
+            "certainty": "reported, not verified",
             "time": "61-07-32"
           }
         ],
@@ -2482,13 +2488,13 @@
       "obligations": [
         "Đối chiếu chất lượng và nhu cầu trước khi báo giá chính thức"
       ],
-      "independent_plan": "Chờ thông tin hàng để cân nhắc nhu cầu và báo giá; không cam kết giao dịch.",
+      "independent_plan": "Đã đưa báo giá có điều kiện trong phạm vi nhu cầu, chờ người bán chấp thuận hoặc thương lượng; kiểm định hàng trước giao nhận.",
       "last_observed_location": {
         "location": "Phòng thu mua phủ nha Vạn Lĩnh",
         "relative_time": "61-07-32 14:38:20",
         "evidence": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
       },
-      "last_update": "61-07-32; Story/61-07-32-van-linh-pill-sale-inquiry.json",
+      "last_update": "61-07-32; Story/61-07-32-van-linh-pill-purchase-quote.json",
       "provenance": "New procurement role initialized under world faction rules; no earlier acquaintance.",
       "requires_completion": false
     }
