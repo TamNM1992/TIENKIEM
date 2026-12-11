@@ -994,8 +994,27 @@
         "y_km": 1515474.4,
         "kind": "regional_transport_destination",
         "source": "New northbound commercial connection initialized on current route",
-        "faction_control": null,
-        "environment_phat": null
+        "faction_control": "van_linh_phu_authority",
+        "environment_phat": null,
+        "local_factions": [
+          "van_linh_phu_authority",
+          "van_linh_thuong_hoi",
+          "van_linh_linh_duoc_phuong"
+        ],
+        "facilities": [
+          "phi chu passenger and cargo port",
+          "commercial market",
+          "medicine market"
+        ],
+        "description": "Regional transport hub in a basin surrounded by mountain ranges; exact extent and local terrain routes not yet mapped.",
+        "initialized_at": {
+          "year": 61,
+          "month": 7,
+          "day": 32,
+          "hours_into_cultivation_day": 14.11111111111111,
+          "phase": "arrival_at_van_linh_port"
+        },
+        "detail_source": "Story/61-07-32-van-linh-arrival.json"
       }
     ],
     "additional_known_locations_unpinned": [
@@ -1013,9 +1032,9 @@
         "zhongnan_outer"
       ],
       "length_km": 24000,
-      "completed_km": 525.6,
-      "remaining_km": 23474.4,
-      "current": "bac_lo_thuong_tram",
+      "completed_km": 8525.6,
+      "remaining_km": 15474.4,
+      "current": "van_linh_phu",
       "source": "Story/61-07-27-geography-correction.json; provisional local alignment chosen to preserve recorded distance; not a claim that detailed roads are straight elsewhere",
       "edges": [
         {
@@ -1048,7 +1067,7 @@
             "unit": "hạ phẩm linh thạch / hành khách"
           },
           "scheduled_departure": "next day after 61-07-31",
-          "status": "departed",
+          "status": "completed",
           "vessel": {
             "id": "bac_lo_phi_chu_03",
             "name": "Thanh Vân số 3",
@@ -1084,17 +1103,17 @@
               "to_tieu_nguyet"
             ],
             "amount_low_spirit_stone": 720,
-            "status": "boarded",
+            "status": "journey_completed",
             "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
           }
         }
       ],
-      "last_progress_checkpoint": "Story/61-07-32-thanh-van-03-boarding.json",
+      "last_progress_checkpoint": "Story/61-07-32-van-linh-arrival.json",
       "active_transport": {
         "vessel_id": "bac_lo_phi_chu_03",
         "from": "bac_lo_thuong_tram",
         "to": "van_linh_phu",
-        "status": "in_transit",
+        "status": "arrived",
         "departure": {
           "year": 61,
           "month": 7,
@@ -1111,8 +1130,16 @@
           "second": 40
         },
         "distance_km": 8000,
-        "actual_distance_km": 0,
-        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
+        "actual_distance_km": 8000,
+        "evidence": "Story/61-07-32-van-linh-arrival.json",
+        "actual_elapsed_seconds": 40000,
+        "actual_arrival": {
+          "year": 61,
+          "month": 7,
+          "day": 32,
+          "hours_into_cultivation_day": 14.11111111111111,
+          "phase": "arrival_at_van_linh_port"
+        }
       }
     }
   },
