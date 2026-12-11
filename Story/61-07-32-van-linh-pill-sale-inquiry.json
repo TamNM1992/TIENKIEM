@@ -1,0 +1,63 @@
+{
+  "type": "government_pill_sale_inquiry",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 14.638888888888888,
+    "phase": "procurement_inquiry"
+  },
+  "previous_scene": "Story/61-07-32-van-linh-city-entry.json",
+  "location": "Phòng thu mua phủ nha Vạn Lĩnh",
+  "location_id": "van_linh_procurement_office",
+  "player_intent": "tôi qua phủ nha nói muốn bán đan dược",
+  "actors": [
+    "ma_long",
+    "van_linh_procurement_clerk_01"
+  ],
+  "travel": {
+    "from": "van_linh_south_market",
+    "to": "van_linh_procurement_office",
+    "distance_km": 0.8,
+    "pace_m_s": 2,
+    "elapsed_seconds": 400,
+    "local_only": true
+  },
+  "observations": {
+    "procurement_categories": [
+      "healing",
+      "spiritual energy recovery",
+      "detoxification"
+    ],
+    "grades": "1 and 2 ordinary; grade 3 separately appraised",
+    "quantity": "bulk purchase possible depending on actual quality and needs",
+    "quote": null
+  },
+  "narrative": "Ma Long đến phòng thu mua của phủ nha. Sau một án gỗ, Hàn chấp sự đang xem sổ vật tư. Nghe nói có đan dược muốn bán, hắn đặt sổ xuống.\n— Phủ nha đang thu mua đan dược trị thương, hồi phục linh lực và giải độc. Nhất giai, nhị giai đều có nhu cầu; tam giai phải định giá riêng. Đạo hữu có những loại nào, phẩm cấp và số lượng bao nhiêu? Nếu hàng đủ tốt, ta có thể thu mua số lượng lớn.",
+  "consequences": "No inventory shown or transferred, no price agreed, no financial debit. Ma Long at office; companions not individually directed, last confirmed locations retained except previously carried Tiểu Bạch and Thanh Nhi; exact grouping of other companions at this instant unconfirmed.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Maps/WorldMap.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Rules/GeographyScaleCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Rules/FactionManagement.md",
+      "Rules/PillEffects-57-06-02.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-32-van-linh-city-entry.json",
+      "Story/61-07-32-van-linh-arrival.json",
+      "Factions/van_linh_phu_authority.json",
+      "Factions/van_linh_thuong_hoi.json",
+      "Factions/van_linh_linh_duoc_phuong.json",
+      "Characters/ma_long.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "New procurement actor and office saved and verified before contact. Officer weighs purchase, referral or rejection against stated procurement needs; gives categories but no firm quote without product specification. Does not know player inventory or hidden realm. Neutral address. No other NPC foreground action. No fixed avatar found.",
+    "step_7": "Persist and verify."
+  }
+}
