@@ -1,11 +1,32 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "effective": "2026-12-11 user correction",
   "priority": "Mandatory across narrative, NPC behavior, travel and combat; overrides mundane terrain assumptions, retains established numerical mechanics",
   "confirmed": {
     "flight": "Cultivators from Trúc Cơ (2.1) onward can fly; Luyện Khí does not gain flight by default.",
     "mounts": "Routine travel commonly uses linh mã to conserve physical/spiritual effort; mount usage does not imply inability to fly.",
-    "adjudication": "Cultivation-world capabilities, not mundane wuxia limitations, determine feasibility."
+    "adjudication": "Cultivation-world capabilities, not mundane wuxia limitations, determine feasibility.",
+    "self_flight_cost": {
+      "user_wording": "việc phi hành tiêu hao 1 linh /1m/s nếu tự phi hành. pháp khí phi hành có thông số riêng",
+      "interpretation": "1 Linh per second for each 1 m/s of actual flight speed; interpretation of time dimension made explicit",
+      "rate_linh_per_second": "v_m_s",
+      "total_linh": "integral(v_m_s dt); at constant speed v_m_s * elapsed_seconds = distance_m",
+      "hover_cost": "not specified; do not assume a separate hovering cost or free hovering as canon",
+      "speed_cap": "not specified by this revision; use established applicable speed mechanics if available, otherwise unresolved",
+      "load_modifier": "not specified; no invented modifier"
+    },
+    "flight_artifacts": {
+      "cost": "Individual artifact-specific stats, not self-flight cost",
+      "fields": [
+        "grade",
+        "flight_speed",
+        "linh_consumption and unit",
+        "capacity/load",
+        "energy source",
+        "special effects if any"
+      ],
+      "initialization": "Use existing recorded artifact values; initialize individual missing parameters under applicable item rules before use; do not equate ordinary weapons with flight artifacts without established function."
+    }
   },
   "application": [
     "Before staging an obstacle, verify actual realm, flight ability, transport, available skills and equipment for every relevant actor; distinguish person from mount and account for passengers or cargo.",
@@ -13,7 +34,8 @@
     "For mixed-realm groups and mounts assess feasible assistance and load; do not assume free unlimited carrying, flying mounts, or unconfirmed artifact functions. A lower-realm member is not automatically flight-capable.",
     "NPCs consider their own established abilities, motives, risk, resources and options including flight, and must undergo full NPC gate. Do not force a dramatic impasse for a minor obstacle.",
     "Actual impediments may include established flight suppression, hostile aerial creatures, weather, spiritual exhaustion, restrictive terrain or significant cargo/party constraints; do not invent them solely to force a stop.",
-    "Travel can continue automatically under prior user instruction for routine actions only; preserve player agency for material cost or danger. Use established flight costs and speed if available; do not invent exact numerical cost or speed."
+    "Travel can continue automatically under prior user instruction for routine actions only; preserve player agency for material cost or danger. Use established flight costs and speed if available; do not invent exact numerical cost or speed.",
+    "For each self-flight segment debit actual traveled distance in Linh under the confirmed cost interpretation, check available Linh and track concurrent recovery only under existing rules; do not double-count ground stamina or add unspecified cost. Keep artifact flight calculations separate. Ordinary mount travel retains prior rules."
   ],
   "scene_correction": {
     "path": "Story/61-07-25-west-bypass-broken-bridge.json",
