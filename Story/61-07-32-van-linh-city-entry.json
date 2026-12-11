@@ -1,0 +1,70 @@
+{
+  "type": "routine_city_entry",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 14.527777777777777,
+    "phase": "entry_southern_commercial_street"
+  },
+  "previous_scene": "Story/61-07-32-van-linh-arrival.json",
+  "location": "Nam nhai — Vạn Lĩnh phủ",
+  "location_id": "van_linh_south_market",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "player_intent": "xuống phủ vạn lĩnh",
+  "travel": {
+    "distance_km": 3,
+    "speed_m_s": 2,
+    "elapsed_seconds": 1500,
+    "mode": "ordinary walking, established group pace",
+    "local_only": true,
+    "regional_route_progress_km": 8525.6,
+    "regional_remaining_km": 15474.4
+  },
+  "observations": {
+    "street": "commercial district; visible signs for medicines, artifacts, beast materials",
+    "notices": [
+      "purchase beast cores",
+      "escort recruitment",
+      "cave rental"
+    ],
+    "map_shop": "Vạn Lĩnh thương hội storefront, sells regional maps; no prices or inventory confirmed"
+  },
+  "narrative": "Rời phi chu, đoàn theo con đường lát đá dài ba km tiến vào phía nam thành Vạn Lĩnh. Hai bên đường là những cửa hiệu bán pháp khí, đan dược và da yêu thú. Phía trên mái nhà, từng đạo độn quang lướt qua, hướng về các ngọn núi ngoài thành. Trên vách đá ở đầu phố có một bảng cáo thị của phủ nha: thu mua yêu đan, tuyển tu sĩ hộ tống thương đội và cho thuê động phủ. Gần đó, một cửa hiệu mang biển Vạn Lĩnh thương hội bày bán địa đồ các vùng lân cận. Đoàn đã vào Nam nhai.",
+  "consequences": "Routine access, no new interaction, payment, purchase, cultivation or automatic decision. Environment Phat not used or established yet; no extra regional progress.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Maps/WorldMap.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/GeographyScaleCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-32-van-linh-arrival.json",
+      "Factions/van_linh_phu_authority.json",
+      "Factions/van_linh_thuong_hoi.json",
+      "Factions/van_linh_linh_duoc_phuong.json",
+      "Characters/ma_long.json",
+      "Characters/trinh_linh_to.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/to_tieu_nguyet.json",
+      "Story/cuu-u-yin-companions-breakthrough-settlement.json"
+    ],
+    "resolution": "Routine group movement consistent with existing companion plans, no new individual dialogue or foreground actors. Ambient city activity described without individualized encounters. No change to stable traits or relationships; no avatar displayed as no dialogue or new individual portrait scene.",
+    "step_7": "Persist and verify scene, map and profiles."
+  }
+}
