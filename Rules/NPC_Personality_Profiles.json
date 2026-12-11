@@ -1969,24 +1969,51 @@
       ],
       "speech": {
         "register": "Mệnh lệnh ngắn; thực dụng, giữ lễ theo chênh lệch thực lực.",
-        "address_pairs": {},
+        "address_pairs": {
+          "ma_long": {
+            "self": "bản quan",
+            "other": "các vị",
+            "context": "formal address to unfamiliar traveling group"
+          }
+        },
         "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
       },
-      "relationships": {},
+      "relationships": {
+        "ma_long": {
+          "role": "Khách qua dịch trạm, đã hỏi về thi thể và lộ trình",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-25 đầu chiều",
+          "evidence": "Story/61-07-25-north-road-alternate-route.json"
+        }
+      },
       "knowledge": {
         "verified_history": "Tình tiết dịch trạm hiện tại, chưa đồng bộ.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Đường vận củi phía tây có lối nối lại quan đạo; tin người qua đường gần nhất cách ba ngày, tình trạng hiện tại chưa rõ",
+            "source": "Hiểu biết địa phương và tin tức dịch trạm (khởi tạo tại cảnh)",
+            "certainty": "route known, present condition unknown",
+            "time": "61-07-25 đầu chiều"
+          }
+        ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
       },
       "emotion": {
-        "state": null,
-        "cause": null,
-        "time": null
+        "state": "cảnh giác",
+        "cause": "Nguy cơ thi hóa tại dịch trạm",
+        "time": "61-07-25 đầu chiều"
       },
-      "obligations": [],
-      "independent_plan": "Đang đối mặt nguy cơ 17 người mang tử khí.",
-      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
-      "provenance": "Tình tiết dịch trạm hiện tại, chưa đồng bộ.",
+      "obligations": [
+        "Duy trì phong tỏa quan đạo và giữ người bị cách ly theo lệnh đã nhận"
+      ],
+      "independent_plan": "Duy trì kiểm soát dịch trạm; không cản khách đi đường vòng ngoài vùng phong tỏa, không cho đưa người đang bị giữ đi.",
+      "last_update": "61-07-25 đầu chiều; Story/61-07-25-north-road-alternate-route.json",
+      "provenance": "Tình tiết dịch trạm hiện tại, chưa đồng bộ.; Story/61-07-25-north-road-alternate-route.json",
       "requires_completion": false
     },
     "road_station_guard_61_07_25": {
