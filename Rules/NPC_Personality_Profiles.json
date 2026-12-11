@@ -1115,8 +1115,8 @@
           "fear": null,
           "resentment": null,
           "obligation": null,
-          "last_contact": "61-07-25 đầu chiều",
-          "evidence": "Lời hỏi hiện tại, cùng đoàn tới Chung Nam Sơn; Story/61-07-25-north-road-ly-mac-sau-reply.json"
+          "last_contact": "61-07-32 after departure",
+          "evidence": "Story/61-07-32-van-linh-question.json"
         }
       },
       "knowledge": {
@@ -1133,6 +1133,12 @@
             "source": "Quan sát trực tiếp",
             "certainty": "visible damage confirmed; culprit unknown",
             "time": "61-07-25 after departure"
+          },
+          {
+            "claim": "Vạn Lĩnh phủ là điểm đến tuyến phi chu tam giai từ Bắc Lộ; có thể là đầu mối thương vận đáng kể, chưa xác minh quy mô, thế lực và linh mạch.",
+            "source": "Thông tin chuyến đi và suy luận",
+            "certainty": "route known; scale inferred; other facts unknown",
+            "time": "61-07-32 after departure"
           }
         ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
@@ -1144,7 +1150,7 @@
       },
       "obligations": [],
       "independent_plan": "Đồng hành trên phi chu tới Vạn Lĩnh phủ, tiếp tục hướng Chung Nam Sơn.",
-      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
+      "last_update": "61-07-32; Story/61-07-32-van-linh-question.json",
       "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.; Current scene: Story/61-07-25-north-road-ly-mac-sau-reply.json",
       "requires_completion": false,
       "last_observed_location": {
