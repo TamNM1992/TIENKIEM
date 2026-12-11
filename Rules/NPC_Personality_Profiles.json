@@ -132,13 +132,13 @@
       },
       "obligations": [],
       "independent_plan": "Đồng hành về bắc theo tình tiết chưa đồng bộ; quan tâm nguy cơ thi hóa.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "Hôn nhân 53-05-16; đan sư, từng chuẩn bị thuốc cho chuyến đi; không xác nhận phụ thuộc toàn diện.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -223,13 +223,13 @@
       },
       "obligations": [],
       "independent_plan": "Tiếp tục đồng hành; không còn trực tiếp ở dịch trạm, tình hình thi hóa tại đó chưa rõ.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "Đồng hành 4.7; không có quan hệ cũ với Mạc trưởng lão; không bịa ký ức.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       }
     },
     "thanh_nhi": {
@@ -303,13 +303,13 @@
       },
       "obligations": [],
       "independent_plan": "Trạng thái thực tế cần xác minh trước khi xuất hiện.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "Âm hồn đồng hành 4.7; một Huyết Hồn Đan đã phân bổ, hiệu quả chưa xác nhận.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       }
     },
     "luc_tuyet": {
@@ -404,13 +404,13 @@
       },
       "obligations": [],
       "independent_plan": "Tái nhập đoàn theo tình tiết hiện tại, chưa đồng bộ lịch sử sau 61-07-20.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -505,13 +505,13 @@
       },
       "obligations": [],
       "independent_plan": "Đi cùng đoàn, chưa chốt nghĩa vụ hay hợp đồng mới.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       }
     },
     "to_tieu_nguyet": {
@@ -601,13 +601,13 @@
       },
       "obligations": [],
       "independent_plan": "Đi cùng đoàn; quan sát tài nguyên và khả năng hành nghề.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -1070,30 +1070,24 @@
             "source": "Quan sát trực tiếp",
             "certainty": "visible damage confirmed; culprit unknown",
             "time": "61-07-25 after departure"
-          },
-          {
-            "claim": "Đường vòng đã đi qua và đến chân Chung Nam Sơn",
-            "source": "Quan sát trực tiếp hành trình",
-            "certainty": "observed",
-            "time": "61-07-27"
           }
         ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
       },
       "emotion": {
-        "state": "trầm lặng",
-        "cause": "Đã tới Chung Nam Sơn",
+        "state": "cảnh giác",
+        "cause": "Tin thi họa và đường bị phá; hành trình chưa tới đích",
         "time": "61-07-27"
       },
       "obligations": [],
-      "independent_plan": "Đã đến chân Chung Nam Sơn; muốn đến Cổ Mộ trước, không định lên Toàn Chân giáo. Chưa tách đoàn.",
-      "last_update": "61-07-27 after daytime travel; Story/61-07-27-zhongnan-foothills-arrival.json",
+      "independent_plan": "Tiếp tục hướng Chung Nam Sơn, chưa đến nơi; tự quyết quan hệ với Cổ Mộ, chưa có kế hoạch ghé thăm được phân định.",
+      "last_update": "61-07-27 geographic correction; Story/61-07-27-geography-correction.json",
       "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.; Current scene: Story/61-07-25-north-road-ly-mac-sau-reply.json",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Chân núi Chung Nam Sơn — quan đạo tiếp cận",
+        "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
         "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-27-zhongnan-foothills-arrival.json"
+        "evidence": "Story/61-07-27-geography-correction.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
