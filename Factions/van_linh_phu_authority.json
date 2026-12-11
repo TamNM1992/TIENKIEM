@@ -15,8 +15,8 @@
     "year": 61,
     "month": 7,
     "day": 32,
-    "hours_into_cultivation_day": 14.638888888888888,
-    "phase": "procurement_inquiry"
+    "phase": "shortly_after_procurement_inquiry",
+    "exact_hour": null
   },
   "location": {
     "map_id": "van_linh_phu",
@@ -26,7 +26,69 @@
   "organization": {
     "procurement_office": {
       "map_id": "van_linh_procurement_office",
-      "officer_id": "van_linh_procurement_clerk_01"
+      "officer_id": "van_linh_procurement_clerk_01",
+      "current_purchase_round": {
+        "id": "van_linh_pill_offer_61_07_32_01",
+        "authorized_budget_low_stone": 250000,
+        "budget_spent": 0,
+        "quantity_limits": [
+          {
+            "id": "sinh_huyet_dan",
+            "max_this_offer": 60
+          },
+          {
+            "id": "ho_mach_dan",
+            "max_this_offer": 95
+          },
+          {
+            "id": "thanh_doc_dan",
+            "max_this_offer": 40
+          },
+          {
+            "id": "tay_tuy_dan",
+            "max_this_offer": 0
+          },
+          {
+            "id": "hoi_linh_dan_grade1",
+            "max_this_offer": 14
+          },
+          {
+            "id": "ngoc_huyet_dan_grade1",
+            "max_this_offer": 7
+          },
+          {
+            "id": "tu_nguyen_dan",
+            "max_this_offer": 400
+          },
+          {
+            "id": "ngoc_huyet_dan",
+            "max_this_offer": 1092
+          },
+          {
+            "id": "hoi_mach_dan",
+            "max_this_offer": 959
+          },
+          {
+            "id": "hoi_linh_dan",
+            "max_this_offer": 404
+          },
+          {
+            "id": "bich_doc_dan",
+            "max_this_offer": 1200
+          },
+          {
+            "id": "ho_tam_dan",
+            "max_this_offer": 232
+          },
+          {
+            "id": "huyen_nguyen_dan",
+            "max_this_offer": 600
+          }
+        ],
+        "status": "quote outstanding",
+        "source": "Story/61-07-32-van-linh-pill-purchase-quote.json",
+        "initialization": "New limited purchase budget for this round only; total treasury unknown."
+      }
     }
   },
   "scale": null,
@@ -60,6 +122,17 @@
       },
       "type": "procurement_inquiry",
       "source": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
+    },
+    {
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 32,
+        "phase": "shortly_after_procurement_inquiry",
+        "exact_hour": null
+      },
+      "type": "conditional_bulk_offer",
+      "source": "Story/61-07-32-van-linh-pill-purchase-quote.json"
     }
   ],
   "provenance": "New local institution initialized at first arrival; unknown details not assigned."
