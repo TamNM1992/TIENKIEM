@@ -70,15 +70,16 @@
         "bat_hoang_tran_nhac_kiem": 100,
         "vo_tuong_liem_tuc_quyet": 60.02750176992189,
         "van_tuong_quy_nguyen_quyet": 100,
-        "huyen_am_duong_hon_quyet": 100
+        "huyen_am_duong_hon_quyet": 100,
+        "cuu_u_hoa_linh_quyet": 100
       },
       "inventory": {
-        "low_spirit_stone": 28009.958,
+        "low_spirit_stone": 195349.75799999997,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
         "disciple_token": 1,
-        "cash_wen_confirmed_increment": 120010,
+        "cash_wen_confirmed_increment": 149410,
         "tu_khi_dan": 0,
         "alchemy_token": 1,
         "bo_huyet_dan": 0,
@@ -86,25 +87,25 @@
         "duong_mach_dan": 0,
         "truc_co_dan": 0,
         "giai_doc_dan": 0,
-        "sinh_huyet_dan": 12,
-        "ho_mach_dan": 0,
-        "thanh_doc_dan": 0,
+        "sinh_huyet_dan": 60,
+        "ho_mach_dan": 95,
+        "thanh_doc_dan": 40,
         "tay_tuy_dan": 599,
         "tu_nguyen_dan": 971,
         "grade2_alchemy_access_token": 1,
-        "ngoc_huyet_dan": 1040,
+        "ngoc_huyet_dan": 1092,
         "hoi_mach_dan": 959,
         "lenh_ho_xung_sealed_letter": 0,
         "grade2_alchemy_certificate": 1,
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 318,
+        "hoi_linh_dan": 404,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
         "ho_tam_dan": 232,
-        "medium_spirit_stone": 1,
+        "medium_spirit_stone": 38,
         "hoi_linh_dan_grade1": 14,
         "ngoc_huyet_dan_grade1": 7,
         "tu_loi_tinh_thach": 1,
@@ -113,7 +114,15 @@
         "cuu_diep_tinh_linh_lien": 0,
         "van_tuong_quy_nguyen_quyet_manual": 1,
         "huyen_am_duong_hon_quyet_manual": 1,
-        "huyen_nguyen_dan": 3040
+        "huyen_nguyen_dan": 3040,
+        "huyet_hon_dan_grade3": 18,
+        "storage_ring_tung_son": 4,
+        "flying_sword_grade3": 4,
+        "soul_guard_bell_grade3": 1,
+        "tung_son_manual_jade": 6,
+        "tung_son_internal_jade": 3,
+        "bich_dao_communication_jade": 1,
+        "cuu_u_hoa_linh_quyet_manual": 1
       },
       "medicine_knowledge": {
         "recognized": 300,
@@ -10533,8 +10542,8 @@
         }
       },
       "age_body_multiplier": 1,
-      "location": "Hắc Phong Cốc — động phủ số 3, sườn đông",
-      "current_activity": "Six-month concealment and body retreat completed; rental term ended, preparing for eastward journey",
+      "location": "Động phủ chung Ma Long và Trình Linh Tố, Hoa Sơn",
+      "current_activity": "Returned to Hoa Sơn; asset reconciliation completed",
       "daily_schedule_override": {
         "concealment_study": 19,
         "body": 10,
@@ -27891,9 +27900,9 @@
       },
       "training_output_unallocated": {},
       "material_stock_batches": {
-        "sinh_huyet_dan": 157,
-        "ho_mach_dan": 37,
-        "thanh_doc_dan": 10,
+        "sinh_huyet_dan": 5,
+        "ho_mach_dan": 14,
+        "thanh_doc_dan": 5,
         "tu_nguyen_dan": 29,
         "ngoc_huyet_dan": 1,
         "hoi_mach_dan": 2,
@@ -28005,6 +28014,1107 @@
               "tay_tuy_dan_proposed_producer_price": 55.666666666666664,
               "contract_acceptance": "pending"
             }
+          }
+        },
+        "return_settlement": {
+          "date": {
+            "year": 61,
+            "month": 7,
+            "day": 20,
+            "hours_into_cultivation_day": 18.48197094758507,
+            "phase": "arrival_at_huashan_gate"
+          },
+          "checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json",
+          "net": -19080.2,
+          "unpaid_pill_wages": 63,
+          "monthly_ledger": [
+            {
+              "day_index": 24149,
+              "output": {
+                "sinh_huyet_dan": 18,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 7
+              },
+              "sold": {
+                "sinh_huyet_dan": 18,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 7
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 144
+            },
+            {
+              "day_index": 24184,
+              "output": {
+                "sinh_huyet_dan": 8,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 8
+              },
+              "sold": {
+                "sinh_huyet_dan": 8,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 8
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 115.2
+            },
+            {
+              "day_index": 24219,
+              "output": {
+                "sinh_huyet_dan": 15,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 7
+              },
+              "sold": {
+                "sinh_huyet_dan": 15,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 7
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 134.4
+            },
+            {
+              "day_index": 24254,
+              "output": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 10
+              },
+              "sold": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 10
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 137.6
+            },
+            {
+              "day_index": 24289,
+              "output": {
+                "sinh_huyet_dan": 9,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 14
+              },
+              "sold": {
+                "sinh_huyet_dan": 9,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 14
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 137.6
+            },
+            {
+              "day_index": 24324,
+              "output": {
+                "sinh_huyet_dan": 18,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 15
+              },
+              "sold": {
+                "sinh_huyet_dan": 18,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 15
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 169.60000000000002
+            },
+            {
+              "day_index": 24359,
+              "output": {
+                "sinh_huyet_dan": 6,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 14
+              },
+              "sold": {
+                "sinh_huyet_dan": 6,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 14
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 128
+            },
+            {
+              "day_index": 24394,
+              "output": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 18
+              },
+              "sold": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 18
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 163.20000000000002
+            },
+            {
+              "day_index": 24429,
+              "output": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 11
+              },
+              "sold": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 11
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 153.60000000000002
+            },
+            {
+              "day_index": 24464,
+              "output": {
+                "sinh_huyet_dan": 11,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 12
+              },
+              "sold": {
+                "sinh_huyet_dan": 11,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 12
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 137.6
+            },
+            {
+              "day_index": 24499,
+              "output": {
+                "sinh_huyet_dan": 8,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 15
+              },
+              "sold": {
+                "sinh_huyet_dan": 8,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 15
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 137.6
+            },
+            {
+              "day_index": 24534,
+              "output": {
+                "sinh_huyet_dan": 6,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 8
+              },
+              "sold": {
+                "sinh_huyet_dan": 6,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 8
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 108.80000000000001
+            },
+            {
+              "day_index": 24569,
+              "output": {
+                "sinh_huyet_dan": 16,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 12
+              },
+              "sold": {
+                "sinh_huyet_dan": 16,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 12
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 153.60000000000002
+            },
+            {
+              "day_index": 24604,
+              "output": {
+                "sinh_huyet_dan": 11,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 19
+              },
+              "sold": {
+                "sinh_huyet_dan": 11,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 19
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 160
+            },
+            {
+              "day_index": 24639,
+              "output": {
+                "sinh_huyet_dan": 22,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 21
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 1
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 192
+            },
+            {
+              "day_index": 24674,
+              "output": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 6
+              },
+              "sold": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 6
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 124.80000000000001
+            },
+            {
+              "day_index": 24709,
+              "output": {
+                "sinh_huyet_dan": 2,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 14
+              },
+              "sold": {
+                "sinh_huyet_dan": 2,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 14
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 115.2
+            },
+            {
+              "day_index": 24744,
+              "output": {
+                "sinh_huyet_dan": 14,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 10
+              },
+              "sold": {
+                "sinh_huyet_dan": 14,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 10
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 140.8
+            },
+            {
+              "day_index": 24779,
+              "output": {
+                "sinh_huyet_dan": 10,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 17
+              },
+              "sold": {
+                "sinh_huyet_dan": 10,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 17
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 150.4
+            },
+            {
+              "day_index": 24814,
+              "output": {
+                "sinh_huyet_dan": 4,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 18
+              },
+              "sold": {
+                "sinh_huyet_dan": 4,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 18
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 134.4
+            },
+            {
+              "day_index": 24849,
+              "output": {
+                "sinh_huyet_dan": 19,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 18
+              },
+              "sold": {
+                "sinh_huyet_dan": 19,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 18
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 0
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 182.4
+            },
+            {
+              "day_index": 24884,
+              "output": {
+                "sinh_huyet_dan": 19,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 19,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 188.8
+            },
+            {
+              "day_index": 24919,
+              "output": {
+                "sinh_huyet_dan": 14,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 14,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 172.8
+            },
+            {
+              "day_index": 24954,
+              "output": {
+                "sinh_huyet_dan": 9,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 9,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 156.8
+            },
+            {
+              "day_index": 24989,
+              "output": {
+                "sinh_huyet_dan": 23,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 67,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            },
+            {
+              "day_index": 25024,
+              "output": {
+                "sinh_huyet_dan": 22,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 18
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 18
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 185.60000000000002
+            },
+            {
+              "day_index": 25059,
+              "output": {
+                "sinh_huyet_dan": 14,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 22
+              },
+              "sold": {
+                "sinh_huyet_dan": 14,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 2
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 172.8
+            },
+            {
+              "day_index": 25094,
+              "output": {
+                "sinh_huyet_dan": 21,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            },
+            {
+              "day_index": 25129,
+              "output": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 182.4
+            },
+            {
+              "day_index": 25164,
+              "output": {
+                "sinh_huyet_dan": 25,
+                "ho_mach_dan": 23,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 69,
+              "material_purchased": 120,
+              "material_cost": 960,
+              "receipt": 192
+            },
+            {
+              "day_index": 25199,
+              "output": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 13,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 169.60000000000002
+            },
+            {
+              "day_index": 25234,
+              "output": {
+                "sinh_huyet_dan": 11,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 11,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 163.20000000000002
+            },
+            {
+              "day_index": 25269,
+              "output": {
+                "sinh_huyet_dan": 22,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 192
+            },
+            {
+              "day_index": 25304,
+              "output": {
+                "sinh_huyet_dan": 18,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 18,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 185.60000000000002
+            },
+            {
+              "day_index": 25339,
+              "output": {
+                "sinh_huyet_dan": 19,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 25
+              },
+              "sold": {
+                "sinh_huyet_dan": 19,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 120,
+              "material_cost": 960,
+              "receipt": 188.8
+            },
+            {
+              "day_index": 25374,
+              "output": {
+                "sinh_huyet_dan": 2,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 2,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 134.4
+            },
+            {
+              "day_index": 25409,
+              "output": {
+                "sinh_huyet_dan": 22,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 22
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 192
+            },
+            {
+              "day_index": 25444,
+              "output": {
+                "sinh_huyet_dan": 23,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 69,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 192
+            },
+            {
+              "day_index": 25479,
+              "output": {
+                "sinh_huyet_dan": 24,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 67,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 192
+            },
+            {
+              "day_index": 25514,
+              "output": {
+                "sinh_huyet_dan": 21,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            },
+            {
+              "day_index": 25549,
+              "output": {
+                "sinh_huyet_dan": 10,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 25
+              },
+              "sold": {
+                "sinh_huyet_dan": 10,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 160
+            },
+            {
+              "day_index": 25584,
+              "output": {
+                "sinh_huyet_dan": 25,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 25
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 67,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            },
+            {
+              "day_index": 25619,
+              "output": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 90,
+              "material_cost": 720,
+              "receipt": 182.4
+            },
+            {
+              "day_index": 25654,
+              "output": {
+                "sinh_huyet_dan": 23,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 30,
+              "material_cost": 240,
+              "receipt": 192
+            },
+            {
+              "day_index": 25689,
+              "output": {
+                "sinh_huyet_dan": 12,
+                "ho_mach_dan": 24,
+                "thanh_doc_dan": 22
+              },
+              "sold": {
+                "sinh_huyet_dan": 12,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 120,
+              "material_cost": 960,
+              "receipt": 166.4
+            },
+            {
+              "day_index": 25724,
+              "output": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 26,
+                "thanh_doc_dan": 23
+              },
+              "sold": {
+                "sinh_huyet_dan": 17,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 70,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 182.4
+            },
+            {
+              "day_index": 25759,
+              "output": {
+                "sinh_huyet_dan": 25,
+                "ho_mach_dan": 25,
+                "thanh_doc_dan": 24
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 69,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            },
+            {
+              "day_index": 25794,
+              "output": {
+                "sinh_huyet_dan": 25,
+                "ho_mach_dan": 27,
+                "thanh_doc_dan": 25
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 69,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            },
+            {
+              "day_index": 25829,
+              "output": {
+                "sinh_huyet_dan": 25,
+                "ho_mach_dan": 27,
+                "thanh_doc_dan": 25
+              },
+              "sold": {
+                "sinh_huyet_dan": 20,
+                "ho_mach_dan": 20,
+                "thanh_doc_dan": 20
+              },
+              "wages": {
+                "sinh_huyet_dan": 0,
+                "ho_mach_dan": 3,
+                "thanh_doc_dan": 3
+              },
+              "batches": 65,
+              "material_purchased": 60,
+              "material_cost": 480,
+              "receipt": 192
+            }
+          ],
+          "partial_month": {
+            "output": {
+              "sinh_huyet_dan": 0,
+              "ho_mach_dan": 25,
+              "thanh_doc_dan": 23
+            },
+            "batches": 38,
+            "material_cost": 240
           }
         }
       },
@@ -74355,6 +75465,16 @@
         "an_multiplier": 1.15,
         "derived_only": true,
         "source": "MaLong_SkillDefinitions.json"
+      },
+      "asset_reconciliation": {
+        "checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json",
+        "unresolved": {
+          "travel_and_other_loot": "Other post-60-06 unquantified transactions and consumption not credited; no inferred duplicate of existing Huyết Hà loot",
+          "trinh_family": "49 complete months of contract not proven delivered; no booked receivable or debt unless verified",
+          "artifact_identification": "Tung Son loot unopened; no ability or value invented",
+          "tieu_bach": "One Cửu U Âm Châu received upfront by Tiểu Bạch in prior scene; use/disposition not quantified, do not count as available to Ma Long",
+          "huyet_hon_dan": "One allocated to Thanh Nhi; purification result pending"
+        }
       }
     },
     "chu_binh": {
@@ -74661,18 +75781,18 @@
         "Thủy"
       ],
       "hired": "45-03-33",
-      "combat_ready": false,
+      "combat_ready": true,
       "monthly_wage": 2,
       "location": "Vĩnh An (departed Hoa Sơn; exact residence unconfirmed)",
-      "age": 20,
-      "realm": "1.10",
+      "age": 32,
+      "realm": "2.1",
       "alchemy_mastery_percent": {
         "tu_khi_dan": 92,
         "bo_huyet_dan": 95,
         "tu_linh_dan": 65,
         "duong_mach_dan": 78,
         "giai_doc_dan": 72,
-        "sinh_huyet_dan": 26.951000000000136,
+        "sinh_huyet_dan": 35.001250000003374,
         "ho_mach_dan": 22.97500000000005,
         "thanh_doc_dan": 20.910000000000046
       },
@@ -74684,9 +75804,9 @@
         "low_spirit_stone": 24
       },
       "cultivation": {
-        "linh_current": 3687.5,
-        "linh_max": 4875,
-        "khong": 225.96201829783186,
+        "linh_current": 16512.5,
+        "linh_max": 17062.5,
+        "khong": 790.8670640424115,
         "individual_growth": 0.17,
         "historical_rolls": [
           [
@@ -76505,10 +77625,17 @@
             1110,
             "1.10"
           ]
-        ]
+        ],
+        "settlement_as_of": {
+          "year": 61,
+          "month": 7,
+          "day": 20,
+          "hours_into_cultivation_day": 18.48197094758507,
+          "phase": "arrival_at_huashan_gate"
+        }
       },
       "luck_multiplier": 0.18,
-      "current_activity": "Independent alchemy, seeking work in Vĩnh An",
+      "current_activity": "Modeled independent cultivation and alchemy; current location and life status not verified by Ma Long; reconstruction assumes survival pending narrative evidence",
       "tri": 325,
       "production_hours": 1424,
       "month48_12_progress": {
@@ -76561,7 +77688,49 @@
         "final_month_cash_wage_included_in_employer_ledger": 2,
         "final_month_pill_wage_due": 3,
         "checkpoint": "Story/53-09-35-settlement.json"
-      }
+      },
+      "birth_year": 29,
+      "age_as_of_year": 61,
+      "stats": {
+        "hp": {
+          "max": 9253.144649296215,
+          "current": 9253.144649296215
+        },
+        "linh": {
+          "max": 17062.5,
+          "current": 16512.5
+        },
+        "suc": 1598.2704394238915,
+        "phat": 420.5974840589188,
+        "cong_percent": 77.6745678405643,
+        "thu": 504.71698087070246,
+        "khong": 790.8670640424115,
+        "an": 757.0754713060537,
+        "toc": {
+          "B": 13,
+          "base_points": 2367.7234429268283,
+          "points": 2367.7234429268283,
+          "muscle_m_s": 50.5321995946977
+        },
+        "chuan": 1261.7924521767563,
+        "vat": 925.3144649296211,
+        "giap": 462.65723246481053,
+        "the": {
+          "max": 5888.364776824862,
+          "current": 5888.364776824862
+        },
+        "lien": {
+          "base_per_second": 0.6,
+          "base_points": 2367.7234429268283,
+          "points": 2367.7234429268283,
+          "per_second": 3.9415115683864204,
+          "interval_seconds": 0.253709771657319
+        },
+        "tri": 325
+      },
+      "van_percent": 100,
+      "stat_provenance": "Existing Linh, Khống, Trí, personal growth retained; missing combat bases initialized at human midpoint then realm growth. No body training inferred.",
+      "latest_locked_checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json"
     },
     "bach_linh": {
       "name": "Bạch Linh",
@@ -76574,10 +77743,10 @@
         "Thổ"
       ],
       "hired": "45-03-33",
-      "combat_ready": false,
+      "combat_ready": true,
       "monthly_wage": 2,
-      "age": 18,
-      "realm": "1.6",
+      "age": 30,
+      "realm": "1.10",
       "location": "Đan phòng riêng, Hoa Sơn",
       "alchemy_mastery_percent": {
         "tu_khi_dan": 85,
@@ -76585,21 +77754,21 @@
         "tu_linh_dan": 58,
         "duong_mach_dan": 69,
         "giai_doc_dan": 75,
-        "sinh_huyet_dan": 21,
-        "ho_mach_dan": 28.61119999999982,
+        "sinh_huyet_dan": 28.634431999999045,
+        "ho_mach_dan": 42.119456000004625,
         "thanh_doc_dan": 28.840639999999958
       },
       "progression_provenance": "Retrospective luck replay, original seed",
       "monthly_pill_wage": 3,
       "inventory": {
         "low_spirit_stone_confirmed_bonus": 100,
-        "ho_mach_dan": 36,
-        "low_spirit_stone": 24
+        "ho_mach_dan": 183,
+        "low_spirit_stone": 122
       },
       "cultivation": {
-        "linh_current": 1614,
-        "linh_max": 1628,
-        "khong": 137.26546540799998,
+        "linh_current": 474.3652946561069,
+        "linh_max": 3156.330193279999,
+        "khong": 266.1272315490796,
         "individual_growth": 0.18,
         "historical_rolls": [
           [
@@ -79488,7 +80657,14 @@
             640,
             "1.6"
           ]
-        ]
+        ],
+        "settlement_as_of": {
+          "year": 61,
+          "month": 7,
+          "day": 20,
+          "hours_into_cultivation_day": 18.48197094758507,
+          "phase": "arrival_at_huashan_gate"
+        }
       },
       "luck_multiplier": 0.15,
       "current_activity": "Hoàn thành chỉ tiêu luyện đan tháng 12 và tiếp tục tự tu luyện trong thời gian tự do",
@@ -79570,7 +80746,49 @@
             "ho_mach_dan": 3
           }
         }
-      }
+      },
+      "birth_year": 31,
+      "age_as_of_year": 61,
+      "stats": {
+        "hp": {
+          "max": 2878.609554589211,
+          "current": 2878.609554589211
+        },
+        "linh": {
+          "max": 3156.330193279999,
+          "current": 474.3652946561069
+        },
+        "suc": 497.2143776108637,
+        "phat": 130.84588884496412,
+        "cong_percent": 62.75337433825255,
+        "thu": 157.01506661395698,
+        "khong": 266.1272315490796,
+        "an": 235.52259992093536,
+        "toc": {
+          "B": 13,
+          "base_points": 671.4977178285628,
+          "points": 671.4977178285628,
+          "muscle_m_s": 14.517958813171441
+        },
+        "chuan": 392.5376665348924,
+        "vat": 287.860955458921,
+        "giap": 143.9304777294605,
+        "the": {
+          "max": 1831.8424438294978,
+          "current": 1831.8424438294978
+        },
+        "lien": {
+          "base_per_second": 0.6,
+          "base_points": 671.4977178285628,
+          "points": 671.4977178285628,
+          "per_second": 1.1324007874273723,
+          "interval_seconds": 0.8830795696211365
+        },
+        "tri": 296
+      },
+      "van_percent": 100,
+      "stat_provenance": "Existing Linh, Khống, Trí, personal growth retained; missing combat bases initialized at human midpoint then realm growth. No body training inferred.",
+      "latest_locked_checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json"
     },
     "to_tieu_nguyet": {
       "name": "Tô Tiểu Nguyệt",
@@ -79583,10 +80801,10 @@
         "Kim"
       ],
       "hired": "45-03-33",
-      "combat_ready": false,
+      "combat_ready": true,
       "monthly_wage": 2,
-      "age": 16,
-      "realm": "1.7",
+      "age": 28,
+      "realm": "2.1",
       "location": "Đan phòng riêng, Hoa Sơn",
       "alchemy_mastery_percent": {
         "tu_khi_dan": 68,
@@ -79594,21 +80812,21 @@
         "tu_linh_dan": 32,
         "duong_mach_dan": 45,
         "giai_doc_dan": 38,
-        "sinh_huyet_dan": 8.00976,
+        "sinh_huyet_dan": 9.46204800000013,
         "ho_mach_dan": 6,
-        "thanh_doc_dan": 10.816159999999996
+        "thanh_doc_dan": 26.729840000001072
       },
       "progression_provenance": "Retrospective luck replay, original seed",
       "monthly_pill_wage": 3,
       "inventory": {
         "low_spirit_stone_confirmed_bonus": 100,
-        "thanh_doc_dan": 33,
-        "low_spirit_stone": 24
+        "thanh_doc_dan": 117,
+        "low_spirit_stone": 122
       },
       "cultivation": {
-        "linh_current": 1726,
-        "linh_max": 1852,
-        "khong": 116.94702349516797,
+        "linh_current": 9274.536908800204,
+        "linh_max": 10117.727871999996,
+        "khong": 638.8974941492979,
         "individual_growth": 0.16,
         "historical_rolls": [
           [
@@ -82959,7 +84177,14 @@
             927,
             "1.7"
           ]
-        ]
+        ],
+        "settlement_as_of": {
+          "year": 61,
+          "month": 7,
+          "day": 20,
+          "hours_into_cultivation_day": 18.48197094758507,
+          "phase": "arrival_at_huashan_gate"
+        }
       },
       "luck_multiplier": 0.18,
       "current_activity": "Hoàn thành chỉ tiêu luyện đan tháng 12 và tiếp tục tự tu luyện trong thời gian tự do",
@@ -83041,7 +84266,49 @@
             "thanh_doc_dan": 3
           }
         }
-      }
+      },
+      "birth_year": 33,
+      "age_as_of_year": 61,
+      "stats": {
+        "hp": {
+          "max": 8492.012526401084,
+          "current": 8492.012526401084
+        },
+        "linh": {
+          "max": 10117.727871999996,
+          "current": 9274.536908800204
+        },
+        "suc": 1466.802163651096,
+        "phat": 386.0005693818673,
+        "cong_percent": 76.91417674216328,
+        "thu": 463.20068325824076,
+        "khong": 638.8974941492979,
+        "an": 694.8010248873611,
+        "toc": {
+          "B": 13,
+          "base_points": 2248.650749540208,
+          "points": 2248.650749540208,
+          "muscle_m_s": 49.8713366419261
+        },
+        "chuan": 1158.001708145602,
+        "vat": 849.2012526401084,
+        "giap": 424.6006263200542,
+        "the": {
+          "max": 5404.007971346143,
+          "current": 5404.007971346143
+        },
+        "lien": {
+          "base_per_second": 0.6,
+          "base_points": 2248.650749540208,
+          "points": 2248.650749540208,
+          "per_second": 3.8899642580702354,
+          "interval_seconds": 0.25707177075608606
+        },
+        "tri": 244
+      },
+      "van_percent": 100,
+      "stat_provenance": "Existing Linh, Khống, Trí, personal growth retained; missing combat bases initialized at human midpoint then realm growth. No body training inferred.",
+      "latest_locked_checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json"
     },
     "lenh_ho_xung": {
       "name": "Lệnh Hồ Xung",
@@ -89936,6 +91203,25 @@
       ],
       "rule": "No prior personal acquaintance with Hoa Sơn NPCs may be asserted without explicit historical evidence. First observed meeting at current scene for previously undocumented pairs; no invented shared memories. Distinguish hearsay, introduction and direct acquaintance.",
       "historical_first_meeting_with_ma_long": null
+    },
+    {
+      "type": "huashan_assets_and_disciple_settlement",
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 20,
+        "hours_into_cultivation_day": 18.48197094758507,
+        "phase": "arrival_at_huashan_gate"
+      },
+      "checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json",
+      "net_sect_assets": -19080.2,
+      "unresolved": {
+        "travel_and_other_loot": "Other post-60-06 unquantified transactions and consumption not credited; no inferred duplicate of existing Huyết Hà loot",
+        "trinh_family": "49 complete months of contract not proven delivered; no booked receivable or debt unless verified",
+        "artifact_identification": "Tung Son loot unopened; no ability or value invented",
+        "tieu_bach": "One Cửu U Âm Châu received upfront by Tiểu Bạch in prior scene; use/disposition not quantified, do not count as available to Ma Long",
+        "huyet_hon_dan": "One allocated to Thanh Nhi; purification result pending"
+      }
     }
   ],
   "reconstruction": {
@@ -89983,6 +91269,24 @@
       "checkpoint": "Story/61-07-20-huashan-return-calendar.json",
       "prior_untracked_events_allocated_days": 15,
       "other_narrative_ledgers_pending": true
+    },
+    "latest_assets_and_disciple_sync": {
+      "checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json",
+      "assumptions": [
+        "No replay of already booked predeparture assets; Huyết Hà loot already in baseline. No additional quantified loot found from Cửu U or other post-checkpoint battles; unresolved resource amounts excluded. Cửu U purified yin exhausted; promised crystals not received.",
+        "Reconstruct disciples from last dated rolls September 49 using 8h/day at 20 Linh/h, old 20 Linh every other day practice proxy through departure; independent Lục Tuyết same conservative rate throughout, no external income or confirmed location/survival news inferred. Existing personal luck and root modifiers retained. TC growth 30%, major TC +250% precedent; KD major +350% initialized. LK major base 15% provisional; cost 90%, minor 50%. Missing base combat stats initialized at human midpoint, fixed Trí, no extra physique.",
+        "Age based on hire age in year45 plus year difference; no exact birthday established. Alchemy practice uses existing mastery formula, not automatic rank certification.",
+        "Postdeparture private room old contract 20 of each grade1 pill/month at 3.2; model two assistants' flexible quota with 6.4h batches, 64 Linh, existing mastery formula and historical Khống conservative for production rolls. 8 stones/batch as last confirmed Thanh Độc spot price used as proxy for all three. Replenish only in lots of 30. Wages 2 stones/assistant/month and 3 pills; monthly rent 20; Ma Long stipend 3 stones +600 wen/month assumed continued under approved absence. July 61 partial output not sold yet. No grade2 deliveries assumed. No historical wage additions prior to departure because prior ledgers already booked, assistant personal inventory before departure incomplete.",
+        "Loot manuals and equipment unopened, not equipped, effects not initialized; no additional unidentified storage contents invented. Personal cash balance unknown; confirmed increments only.",
+        "Lục Tuyết's 2.1 is modeled system progression conditional on survival, not known by Ma Long or confirmation of actual whereabouts. No invented reunion or communication. Ages 30/28/32 derived from hire age in year45; prior ages at year48 reflect inconsistent older ledger. No exact birthday."
+      ],
+      "remaining_uncertainties": {
+        "travel_and_other_loot": "Other post-60-06 unquantified transactions and consumption not credited; no inferred duplicate of existing Huyết Hà loot",
+        "trinh_family": "49 complete months of contract not proven delivered; no booked receivable or debt unless verified",
+        "artifact_identification": "Tung Son loot unopened; no ability or value invented",
+        "tieu_bach": "One Cửu U Âm Châu received upfront by Tiểu Bạch in prior scene; use/disposition not quantified, do not count as available to Ma Long",
+        "huyet_hon_dan": "One allocated to Thanh Nhi; purification result pending"
+      }
     }
   },
   "rules": {
