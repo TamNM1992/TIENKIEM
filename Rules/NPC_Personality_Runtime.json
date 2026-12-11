@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "effective": "61-07-25 current narrative scene, no time advance",
+  "authority": "Mandatory NPC behavior rules; existing world facts and player agency remain binding",
+  "profile_path": "Rules/NPC_Personality_Profiles.json",
+  "scale": "0–100 independent traits; values are simulation parameters, not observed facts or moral scores; null unknown, never silently equate to 50",
+  "traits": [
+    "ambition",
+    "self_respect",
+    "arrogance",
+    "suspicion",
+    "greed",
+    "compassion",
+    "cruelty",
+    "deliberation",
+    "temper",
+    "patience",
+    "promise_keeping",
+    "attachment",
+    "vengefulness",
+    "survival",
+    "risk_taking",
+    "autonomy",
+    "obsession",
+    "discretion",
+    "adaptability",
+    "loyalty"
+  ],
+  "profile_required": [
+    "id",
+    "name",
+    "traits",
+    "confidence",
+    "goals ranked with priorities",
+    "values and red lines",
+    "speech register and pairwise pronouns",
+    "relationships with direction and evidence",
+    "knowledge and beliefs distinct from world truth",
+    "current emotional state",
+    "obligations",
+    "current independent plan",
+    "last update and provenance"
+  ],
+  "before_scene": [
+    "Fetch current GameState, this rule and profile registry from Git main, not conversation memory alone; select every speaking/acting NPC including offscreen actors; verify identity, location, relationships, obligations, current knowledge, goals and prior events.",
+    "If missing profile or required facts for a new NPC, initialize and save before using; for established NPC with missing past information preserve unknowns, use provisional personality only, no invented memories. Never infer NPC knowledge from player knowledge or source novel plot.",
+    "For each actor independently generate feasible actions including silence, refusal, departure, negotiation, concealment and opposition where appropriate; use own goals, available information, capability, risk, resources, commitments and relationship, not inferred player desired outcome.",
+    "Compare candidate actions by goal alignment, values, predicted risk/cost, obligations, trust and opportunity; discard impossible actions; hard constraints first; ties resolve by temperament and context. No fixed agreement/refusal quotas and no personality trait alone dictates outcome. Emotional state modifies judgment, does not erase identity.",
+    "Resolve simultaneous actions in world time; NPC does not wait for player unless justified. Do not supply player thoughts, words or significant actions. Only reveal observable behavior, speech, known facts; hidden motive and calculations remain internal.",
+    "Use pairwise address conventions with speaker and addressee direction; change only for contextual reason such as intimacy, anger, public formality, relationship event, and persist durable change. Preserve cadence, verbosity, vocabulary and characteristic behavior, not interchangeable moral commentary.",
+    "After action persist changed goals, emotions, relationships, plans, knowledge and consequences plus event and date; verify commit before advancing. Stable traits change only on documented major experience; no retroactive adjustment to fit player. If Git unavailable stop new NPC scene and disclose blocker."
+  ],
+  "relationship_model": {
+    "directional": true,
+    "fields": [
+      "role",
+      "trust",
+      "affection",
+      "respect",
+      "fear",
+      "resentment",
+      "obligation",
+      "last_contact",
+      "evidence"
+    ],
+    "unknown": "null, no invented acquaintance"
+  },
+  "state_model": {
+    "mood": "transient, with cause and timestamp",
+    "beliefs": "source, certainty, may be wrong",
+    "goals": "priority 0–100, horizon, conditions, conflicts, progress",
+    "plans": "own action and next trigger, not automatic compliance"
+  },
+  "scope": "All NPC humans, beasts, spirits, recurring and unnamed; minor NPC minimal profile with same required categories, detailed as needed. Ma Long excluded from autonomous generation.",
+  "migration": "Do not alter stats, dates, relationships or historical outcomes while initializing personality. Current narrative after 61-07-20 not yet reconciled; no time settlement here."
+}
