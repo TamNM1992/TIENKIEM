@@ -1,0 +1,49 @@
+{
+  "id": "van_linh_phu_authority",
+  "name": "Phủ nha Vạn Lĩnh",
+  "type": "regional civil authority",
+  "territory": "Vạn Lĩnh phủ; jurisdiction extent unknown",
+  "economy": {
+    "confirmed_activities": [
+      "quản lý thành nội, bến vận tải"
+    ]
+  },
+  "public_agenda": "Duy trì trật tự và thu thuế",
+  "current_operations": "Ordinary port administration",
+  "checkpoint": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 14.11111111111111,
+    "phase": "arrival_at_van_linh_port"
+  },
+  "location": {
+    "map_id": "van_linh_phu",
+    "anchor_only": true
+  },
+  "leadership": null,
+  "organization": null,
+  "scale": null,
+  "resources": null,
+  "military": null,
+  "dependencies": null,
+  "private_agenda": null,
+  "internal_factions": null,
+  "allies": null,
+  "rivals": null,
+  "intelligence": null,
+  "history": [
+    {
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 32,
+        "hours_into_cultivation_day": 14.11111111111111,
+        "phase": "arrival_at_van_linh_port"
+      },
+      "type": "initialization",
+      "source": "Story/61-07-32-van-linh-arrival.json"
+    }
+  ],
+  "provenance": "New local institution initialized at first arrival; unknown details not assigned."
+}
