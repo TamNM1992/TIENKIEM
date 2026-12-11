@@ -1,0 +1,61 @@
+{
+  "type": "commercial_transport_inquiry",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 31,
+    "phase": "after_daytime_travel",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-31-bac-lo-transport-station.json",
+  "location": "Bắc Lộ thương trạm",
+  "location_id": "bac_lo_thuong_tram",
+  "player_intent": "Companions ask about tickets, not purchase",
+  "actors": [
+    "to_tieu_nguyet",
+    "luc_tuyet",
+    "bach_linh",
+    "bac_lo_ticket_clerk_01"
+  ],
+  "offer": {
+    "vessel_id": "bac_lo_phi_chu_03",
+    "grade": 3,
+    "available_paid_seats": 11,
+    "paid_people": 6,
+    "unit_price_low_spirit_stones": 120,
+    "total_low_spirit_stones": 720,
+    "departure": {
+      "year": 61,
+      "month": 7,
+      "day": 32,
+      "hour": 3
+    },
+    "duration_hours": 11.11111111111111,
+    "small_beast_and_contained_soul": "No additional fare under stated conditions",
+    "reservation": false
+  },
+  "narrative": "Tô Tiểu Nguyệt cùng Lục Tuyết và Bạch Linh đến quầy vé. Tề quản sự giở sổ, đối chiếu số chỗ còn trống.\n— Còn mười một chỗ. Phi chu Thanh Vân số ba, tam giai, giờ thứ ba ngày mai khởi hành. Nếu không gặp trở ngại, hơn mười một giờ sẽ tới Vạn Lĩnh phủ. Giá niêm yết, không bớt. Trả tiền mới giữ chỗ.\nTô Tiểu Nguyệt hỏi thêm về linh thú nhỏ và hồn thể nằm trong pháp khí. Quản sự đáp rằng không chiếm chỗ riêng thì không tính thêm vé, miễn không gây nguy hiểm cho hành khách.\nBa người trở lại. Tô Tiểu Nguyệt nói:\n— Sư phụ, sáu người hết 720 linh thạch. Tiểu Bạch và Thanh Nhi không cần mua vé riêng theo điều kiện vừa hỏi. Đệ tử chưa đặt chỗ.\nLục Tuyết nói thêm:\n— Giá không thấp, nhưng đi bộ hết tám nghìn km thì tốn quá nhiều thời gian.",
+  "consequences": "No payment, no reservation, no movement along route; availability may change. No player action or speech added.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Maps/WorldMap.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Rules/GeographyScaleCanon.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-31-bac-lo-transport-station.json",
+      "Characters/to_tieu_nguyet.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/trinh_linh_to.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "New clerk and vessel initialized and verified before interaction. Three disciples act consistently with inquiry and goals, no spending authorization. Clerk applies posted tariff and capacity, no special discount or assumed knowledge of concealed cultivation. Disciples ask conditional rules, no concealed party identity disclosed. No new consequential action by others. No fixed avatars present.",
+    "step_7": "Persist and verify."
+  }
+}
