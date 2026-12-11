@@ -1,0 +1,42 @@
+{
+  "type": "companion_dialogue",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "after_declining_procurement_quote_and_rejoining_party_at_inn",
+    "exact_hour": null
+  },
+  "previous_verified_scene": "Story/61-07-32-van-linh-pill-purchase-quote.json",
+  "location": "Tiểu viện Thanh Vân khách điếm — phía đông Vạn Lĩnh",
+  "actors": [
+    "ma_long",
+    "ly_mac_sau"
+  ],
+  "prior_conversation_anchor": {
+    "quote_declined": true,
+    "inn_quote_low_stone_per_day": 8,
+    "inn_payment": "not confirmed",
+    "note": "Earlier conversation established lodging and rejection; not retroactively settling travel, money, other actors or exact time."
+  },
+  "player_dialogue": "Lý tỉ tỉ, ta định bán chút đan dược mà nha môn ép giá quá. Ta định ra đường mở quầy bán.",
+  "player_intent": "Để mọi người trong viện sắp xếp; dự định mở quầy, chưa thực hiện.",
+  "narrative": "Lý Mạc Sầu đặt phất trần lên bàn, nhướng mày.\n— Ngươi định ngồi ngoài phố bán từng bình đan dược thật đấy à? Cũng được, nhưng giá ở phủ nha thấp không có nghĩa là ngoài phố sẽ có người chịu trả giá cao.\nNàng liếc ra ngoài cửa viện.\n— Ta định qua Vạn Lĩnh thương hội xem địa đồ Chung Nam Sơn. Ngươi muốn mở quầy thì cứ làm, đừng tính cả ta vào việc trông hàng.",
+  "consequences": "No pill sale, no stall opened, no fee or lodging debit, no additional travel. Lý Mạc Sầu intends to examine regional maps independently, no purchase or departure yet. Others not individually simulated.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "TIENKIEM_GameState.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/AddressingCanon.json",
+      "Story/61-07-32-van-linh-question.json",
+      "Story/61-07-32-van-linh-city-entry.json",
+      "Story/61-07-32-van-linh-pill-purchase-quote.json",
+      "Factions/van_linh_phu_authority.json",
+      "Characters/ma_long.json"
+    ],
+    "resolution": "Only Lý Mạc Sầu foreground NPC; knows Ma Long's report, no exact price knowledge assumed. Established address ta/ngươi, existing independent map objective. No avatar located; no substitute. Master GameState older than story; event delta only, no numeric settlement."
+  }
+}
