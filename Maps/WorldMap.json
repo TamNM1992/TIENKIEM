@@ -1,0 +1,1003 @@
+{
+  "version": "1.0",
+  "status": "authoritative numerical layout initialized under user's delegated world-map design; new coordinates are system design, not historical facts",
+  "source": "Original atlas illustrations inspire layout only; their scale bars and marker pixel positions are not authoritative.",
+  "planet": {
+    "circumference_km": 4000000000,
+    "radius_km": 636619772.3675814,
+    "projection": "equirectangular",
+    "grid": {
+      "columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "AA",
+        "AB",
+        "AC",
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AH",
+        "AI",
+        "AJ",
+        "AK"
+      ],
+      "rows": 24,
+      "longitude_width_deg": 9.72972972972973,
+      "latitude_height_deg": 7.5
+    },
+    "distance": "Spherical great-circle haversine with R=C/(2*pi); use route edges for actual travel."
+  },
+  "landmasses": [
+    {
+      "id": "HY",
+      "name": "Hàn Uyên Băng Vực",
+      "color": "#d8edf2",
+      "poly": [
+        [
+          1.2,
+          1.3
+        ],
+        [
+          5,
+          0.6
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          15.8,
+          3.8
+        ],
+        [
+          13.2,
+          5.3
+        ],
+        [
+          9,
+          5.8
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          2.2,
+          3.8
+        ]
+      ]
+    },
+    {
+      "id": "WT",
+      "name": "Vạn Thần Thiên Vực",
+      "color": "#d5c68c",
+      "poly": [
+        [
+          9.2,
+          7
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          15,
+          5.5
+        ],
+        [
+          18,
+          5.9
+        ],
+        [
+          21,
+          6.8
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          26.6,
+          11
+        ],
+        [
+          25.2,
+          13.5
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          19,
+          17.1
+        ],
+        [
+          16,
+          15.8
+        ],
+        [
+          12,
+          14.8
+        ],
+        [
+          8.8,
+          12.5
+        ],
+        [
+          8.3,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "MA",
+      "name": "Huyết Ngục Ma Châu",
+      "color": "#c78c79",
+      "poly": [
+        [
+          1.1,
+          14.2
+        ],
+        [
+          4.5,
+          13.5
+        ],
+        [
+          7.7,
+          14.3
+        ],
+        [
+          10.2,
+          16.1
+        ],
+        [
+          11.4,
+          19.6
+        ],
+        [
+          9.1,
+          21.1
+        ],
+        [
+          5.5,
+          21
+        ],
+        [
+          2,
+          19.4
+        ],
+        [
+          0.8,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "YH",
+      "name": "Yêu Hoàng Hoang Nguyên",
+      "color": "#9bbb83",
+      "poly": [
+        [
+          28,
+          6
+        ],
+        [
+          31.5,
+          5
+        ],
+        [
+          35.2,
+          6.4
+        ],
+        [
+          36.5,
+          9.2
+        ],
+        [
+          36.3,
+          13.7
+        ],
+        [
+          34.1,
+          17.5
+        ],
+        [
+          31,
+          18.2
+        ],
+        [
+          28,
+          16
+        ],
+        [
+          27.1,
+          13.7
+        ],
+        [
+          28.1,
+          10.8
+        ],
+        [
+          27.2,
+          8.4
+        ]
+      ]
+    },
+    {
+      "id": "SOUTH",
+      "name": "Đại lục phương Nam (chưa định danh)",
+      "color": "#c6c48d",
+      "poly": [
+        [
+          14.2,
+          20
+        ],
+        [
+          17.4,
+          18.5
+        ],
+        [
+          20.8,
+          18.7
+        ],
+        [
+          23.2,
+          20.2
+        ],
+        [
+          23.4,
+          22.2
+        ],
+        [
+          21,
+          23.4
+        ],
+        [
+          17,
+          23.4
+        ],
+        [
+          14.4,
+          22.2
+        ]
+      ]
+    }
+  ],
+  "oceans": [
+    {
+      "name": "Vô Tận Hải",
+      "grid": [
+        4,
+        10
+      ]
+    },
+    {
+      "name": "Băng Phong Hải",
+      "grid": [
+        23,
+        3
+      ]
+    },
+    {
+      "name": "Huyết Lãng Hải",
+      "grid": [
+        8,
+        22.5
+      ]
+    },
+    {
+      "name": "Hắc Ám Hải Uyên",
+      "grid": [
+        30,
+        21
+      ]
+    }
+  ],
+  "world_factions": [
+    {
+      "id": "WT-1",
+      "name": "Thái Cổ Thần Đình",
+      "cell": "N11",
+      "parent": "WT",
+      "grid": [
+        13.5,
+        10.5
+      ],
+      "lon_deg": -48.648648648648646,
+      "lat_deg": 11.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-2",
+      "name": "Đại Đường Thần Quốc",
+      "cell": "P12",
+      "parent": "WT",
+      "grid": [
+        15.5,
+        11.5
+      ],
+      "lon_deg": -29.189189189189193,
+      "lat_deg": 3.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-3",
+      "name": "Đại Tần Tiên Triều",
+      "cell": "L13",
+      "parent": "WT",
+      "grid": [
+        11.5,
+        12.5
+      ],
+      "lon_deg": -68.10810810810811,
+      "lat_deg": -3.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-4",
+      "name": "Đại Tống Thương Quốc",
+      "cell": "T12",
+      "parent": "WT",
+      "grid": [
+        19.5,
+        11.5
+      ],
+      "lon_deg": 9.72972972972974,
+      "lat_deg": 3.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-5",
+      "name": "Cửu Tiêu Kiếm Tông",
+      "cell": "Q08",
+      "parent": "WT",
+      "grid": [
+        16.5,
+        7.5
+      ],
+      "lon_deg": -19.459459459459453,
+      "lat_deg": 33.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-6",
+      "name": "Đại Minh Hoàng Triều",
+      "cell": "V16",
+      "parent": "WT",
+      "grid": [
+        21.5,
+        15.5
+      ],
+      "lon_deg": 29.189189189189193,
+      "lat_deg": -26.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-7",
+      "name": "Thần Thoại Thánh Quốc",
+      "cell": "S07",
+      "parent": "WT",
+      "grid": [
+        18.5,
+        6.5
+      ],
+      "lon_deg": 0,
+      "lat_deg": 41.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-8",
+      "name": "Thiên Cơ Các",
+      "cell": "R10",
+      "parent": "WT",
+      "grid": [
+        17.5,
+        9.5
+      ],
+      "lon_deg": -9.72972972972974,
+      "lat_deg": 18.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-9",
+      "name": "Vạn Đan Thánh Cốc",
+      "cell": "M09",
+      "parent": "WT",
+      "grid": [
+        12.5,
+        8.5
+      ],
+      "lon_deg": -58.37837837837837,
+      "lat_deg": 26.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-10",
+      "name": "Thiên Công Thần Phủ",
+      "cell": "Y10",
+      "parent": "WT",
+      "grid": [
+        24.5,
+        9.5
+      ],
+      "lon_deg": 58.378378378378386,
+      "lat_deg": 18.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-11",
+      "name": "Di Hoa Cung",
+      "cell": "U14",
+      "parent": "WT",
+      "grid": [
+        20.5,
+        13.5
+      ],
+      "lon_deg": 19.459459459459453,
+      "lat_deg": -11.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "WT-12",
+      "name": "Bách Hoa Cốc",
+      "cell": "R15",
+      "parent": "WT",
+      "grid": [
+        17.5,
+        14.5
+      ],
+      "lon_deg": -9.72972972972974,
+      "lat_deg": -18.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "HY-1",
+      "name": "Bắc Minh Đế Quốc",
+      "cell": "J04",
+      "parent": "HY",
+      "grid": [
+        9.5,
+        3.5
+      ],
+      "lon_deg": -87.56756756756756,
+      "lat_deg": 63.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "HY-2",
+      "name": "Băng Phách Tiên Cung",
+      "cell": "L03",
+      "parent": "HY",
+      "grid": [
+        11.5,
+        2.5
+      ],
+      "lon_deg": -68.10810810810811,
+      "lat_deg": 71.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "HY-3",
+      "name": "Tuyết Vực Vương Triều",
+      "cell": "F04",
+      "parent": "HY",
+      "grid": [
+        5.5,
+        3.5
+      ],
+      "lon_deg": -126.48648648648648,
+      "lat_deg": 63.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "HY-4",
+      "name": "Tuyết Thần Điện",
+      "cell": "H02",
+      "parent": "HY",
+      "grid": [
+        7.5,
+        1.5
+      ],
+      "lon_deg": -107.02702702702703,
+      "lat_deg": 78.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "HY-5",
+      "name": "Huyền Băng Kiếm Phái",
+      "cell": "N04",
+      "parent": "HY",
+      "grid": [
+        13.5,
+        3.5
+      ],
+      "lon_deg": -48.648648648648646,
+      "lat_deg": 63.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-1",
+      "name": "U Minh Quỷ Đế Quốc",
+      "cell": "C16",
+      "parent": "MA",
+      "grid": [
+        2.5,
+        15.5
+      ],
+      "lon_deg": -155.67567567567568,
+      "lat_deg": -26.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-2",
+      "name": "Huyết Sát Ma Giáo",
+      "cell": "E18",
+      "parent": "MA",
+      "grid": [
+        4.5,
+        17.5
+      ],
+      "lon_deg": -136.21621621621622,
+      "lat_deg": -41.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-3",
+      "name": "Vạn Hồn Điện",
+      "cell": "G17",
+      "parent": "MA",
+      "grid": [
+        6.5,
+        16.5
+      ],
+      "lon_deg": -116.75675675675676,
+      "lat_deg": -33.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-4",
+      "name": "Huyết La Sát Quốc",
+      "cell": "F16",
+      "parent": "MA",
+      "grid": [
+        5.5,
+        15.5
+      ],
+      "lon_deg": -126.48648648648648,
+      "lat_deg": -26.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-5",
+      "name": "Vạn Độc Vương Triều",
+      "cell": "F20",
+      "parent": "MA",
+      "grid": [
+        5.5,
+        19.5
+      ],
+      "lon_deg": -126.48648648648648,
+      "lat_deg": -56.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-6",
+      "name": "Tu La Chiến Quốc",
+      "cell": "J18",
+      "parent": "MA",
+      "grid": [
+        9.5,
+        17.5
+      ],
+      "lon_deg": -87.56756756756756,
+      "lat_deg": -41.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-7",
+      "name": "Ngũ Độc Môn",
+      "cell": "H20",
+      "parent": "MA",
+      "grid": [
+        7.5,
+        19.5
+      ],
+      "lon_deg": -107.02702702702703,
+      "lat_deg": -56.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "MA-8",
+      "name": "Hợp Hoan Tông",
+      "cell": "D19",
+      "parent": "MA",
+      "grid": [
+        3.5,
+        18.5
+      ],
+      "lon_deg": -145.94594594594594,
+      "lat_deg": -48.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "YH-1",
+      "name": "Vạn Yêu Hoàng Triều",
+      "cell": "AE10",
+      "parent": "YH",
+      "grid": [
+        30.5,
+        9.5
+      ],
+      "lon_deg": 116.75675675675677,
+      "lat_deg": 18.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "YH-2",
+      "name": "Thanh Khâu Hồ Quốc",
+      "cell": "AG12",
+      "parent": "YH",
+      "grid": [
+        32.5,
+        11.5
+      ],
+      "lon_deg": 136.2162162162162,
+      "lat_deg": 3.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "YH-3",
+      "name": "Vạn Thú Sơn Trang",
+      "cell": "AC14",
+      "parent": "YH",
+      "grid": [
+        28.5,
+        13.5
+      ],
+      "lon_deg": 97.29729729729729,
+      "lat_deg": -11.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "YH-4",
+      "name": "Chân Long Cổ Quốc",
+      "cell": "AJ09",
+      "parent": "YH",
+      "grid": [
+        35.5,
+        8.5
+      ],
+      "lon_deg": 165.40540540540542,
+      "lat_deg": 26.25,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "YH-5",
+      "name": "Man Hoang Thú Quốc",
+      "cell": "AC08",
+      "parent": "YH",
+      "grid": [
+        28.5,
+        7.5
+      ],
+      "lon_deg": 97.29729729729729,
+      "lat_deg": 33.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    },
+    {
+      "id": "YH-6",
+      "name": "Yêu Thần Điện",
+      "cell": "AG08",
+      "parent": "YH",
+      "grid": [
+        32.5,
+        7.5
+      ],
+      "lon_deg": 136.2162162162162,
+      "lat_deg": 33.75,
+      "kind": "faction_anchor",
+      "status": "system_initialized_fixed",
+      "territory": null
+    }
+  ],
+  "thien_nam": {
+    "parent": "SOUTH",
+    "parent_name": "unresolved; southern landmass placeholder, not a newly named continent",
+    "global_center": {
+      "cell": "S22",
+      "lon_deg": 0,
+      "lat_deg": -71.25
+    },
+    "projection": "Local metric design grid, x east, y south; independent regional map, not equal to an entire world grid cell; global transform to be refined before intercontinental boundary travel",
+    "width_km": 8000000,
+    "height_km": 6000000,
+    "grid": {
+      "columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "rows": 6,
+      "cell_km": 1000000
+    },
+    "factions": [
+      {
+        "id": "TN-1",
+        "name": "Đại Chu Quốc",
+        "cell": "A2",
+        "x_km": 500000,
+        "y_km": 1500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-2",
+        "name": "Đại Lý Quốc",
+        "cell": "B5",
+        "x_km": 1500000,
+        "y_km": 4500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-3",
+        "name": "Đại Việt Quốc",
+        "cell": "B6",
+        "x_km": 1500000,
+        "y_km": 5500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-4",
+        "name": "Đại Kim Quốc",
+        "cell": "D3",
+        "x_km": 3500000,
+        "y_km": 2500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-5",
+        "name": "Nam Tống Quốc",
+        "cell": "E3",
+        "x_km": 4500000,
+        "y_km": 2500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-6",
+        "name": "Tây Hạ Quốc",
+        "cell": "F1",
+        "x_km": 5500000,
+        "y_km": 500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-7",
+        "name": "Thanh Vân Kiếm Tông",
+        "cell": "C4",
+        "x_km": 2500000,
+        "y_km": 3500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-8",
+        "name": "Toàn Chân Đạo Môn",
+        "cell": "F2",
+        "x_km": 5510000,
+        "y_km": 1490000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-9",
+        "name": "Thiên Tinh Thành",
+        "cell": "E4",
+        "x_km": 4500000,
+        "y_km": 3500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-10",
+        "name": "Âm Quỷ Tông",
+        "cell": "A5",
+        "x_km": 500000,
+        "y_km": 4500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-11",
+        "name": "Huyết Sát Phân Đà",
+        "cell": "H5",
+        "x_km": 7500000,
+        "y_km": 4500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-12",
+        "name": "Minh Giáo (Thiên Nam Phân Đàn)",
+        "cell": "G5",
+        "x_km": 6500000,
+        "y_km": 4500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      },
+      {
+        "id": "TN-13",
+        "name": "Cái Bang",
+        "cell": "G4",
+        "x_km": 6500000,
+        "y_km": 3500000,
+        "kind": "faction_anchor",
+        "status": "system_initialized_fixed",
+        "territory": null
+      }
+    ],
+    "locations": [
+      {
+        "id": "zhongnan_outer",
+        "name": "Ngoại vi Chung Nam Sơn",
+        "x_km": 5500000,
+        "y_km": 1500000,
+        "kind": "destination"
+      },
+      {
+        "id": "west_bypass_crossed",
+        "name": "Bờ bên kia khe núi đường vòng Thanh Phong dịch",
+        "x_km": 5500000,
+        "y_km": 1524000,
+        "kind": "route_origin"
+      },
+      {
+        "id": "party_61_07_27",
+        "name": "Vị trí đoàn ngày 27/07 năm 61",
+        "x_km": 5500000,
+        "y_km": 1523820,
+        "kind": "party_checkpoint"
+      }
+    ],
+    "additional_known_locations_unpinned": [
+      "Hoa Sơn",
+      "Vĩnh An",
+      "Thanh Phong dịch",
+      "Cổ Mộ"
+    ],
+    "route": {
+      "id": "north_route_zhongnan_61_07",
+      "waypoints": [
+        "west_bypass_crossed",
+        "zhongnan_outer"
+      ],
+      "length_km": 24000,
+      "completed_km": 180,
+      "remaining_km": 23820,
+      "current": "party_61_07_27",
+      "source": "Story/61-07-27-geography-correction.json; provisional local alignment chosen to preserve recorded distance; not a claim that detailed roads are straight elsewhere"
+    }
+  },
+  "rules": [
+    "Coordinates represent headquarters/reference anchors, never entire territory or knowledge automatically available to player.",
+    "World distances are geodesic; local distances Euclidean in km. Actual route = sum of mapped traversable edge distances; never shrink to fit desired arrival. Unmapped route edges must be initialized and persisted before simulation; avoid inventing speed/terrain multipliers.",
+    "Read current party position, route, transport and accounting before each journey, apply flight and mount rules, update progress by actual distance, and do not advance time across monthly settlement unaccounted.",
+    "Illustrated PNG from conversation remains visual-only and was not uploaded; SVG rendered from numerical registry is authoritative for coordinate placement.",
+    "Further factions and locations must reuse stable IDs, be assigned coordinates once and persist; changes require explicit correction and provenance."
+  ]
+}
