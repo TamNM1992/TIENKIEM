@@ -972,6 +972,30 @@
         "x_km": 5500000,
         "y_km": 1523820,
         "kind": "party_checkpoint"
+      },
+      {
+        "id": "bac_lo_thuong_tram",
+        "name": "Bắc Lộ thương trạm",
+        "x_km": 5500000,
+        "y_km": 1523474.4,
+        "kind": "commercial_transport_station",
+        "source": "New geographic feature initialized on existing north route before travel; fixed coordinates",
+        "facilities": [
+          "linh mã",
+          "commercial passenger flight artifacts"
+        ],
+        "faction_control": null,
+        "environment_phat": null
+      },
+      {
+        "id": "van_linh_phu",
+        "name": "Vạn Lĩnh phủ",
+        "x_km": 5500000,
+        "y_km": 1515474.4,
+        "kind": "regional_transport_destination",
+        "source": "New northbound commercial connection initialized on current route",
+        "faction_control": null,
+        "environment_phat": null
       }
     ],
     "additional_known_locations_unpinned": [
@@ -984,13 +1008,49 @@
       "id": "north_route_zhongnan_61_07",
       "waypoints": [
         "west_bypass_crossed",
+        "bac_lo_thuong_tram",
+        "van_linh_phu",
         "zhongnan_outer"
       ],
       "length_km": 24000,
       "completed_km": 180,
       "remaining_km": 23820,
       "current": "party_61_07_27",
-      "source": "Story/61-07-27-geography-correction.json; provisional local alignment chosen to preserve recorded distance; not a claim that detailed roads are straight elsewhere"
+      "source": "Story/61-07-27-geography-correction.json; provisional local alignment chosen to preserve recorded distance; not a claim that detailed roads are straight elsewhere",
+      "edges": [
+        {
+          "from": "west_bypass_crossed",
+          "to": "bac_lo_thuong_tram",
+          "length_km": 525.6,
+          "mode": "road"
+        },
+        {
+          "from": "bac_lo_thuong_tram",
+          "to": "van_linh_phu",
+          "length_km": 8000,
+          "mode": "road and advertised commercial flight corridor"
+        },
+        {
+          "from": "van_linh_phu",
+          "to": "zhongnan_outer",
+          "length_km": 15474.400000000001,
+          "mode": "planned regional road"
+        }
+      ],
+      "transport_offers": [
+        {
+          "id": "bac_lo_van_linh_passenger_offer",
+          "from": "bac_lo_thuong_tram",
+          "to": "van_linh_phu",
+          "advertised_distance_km": 8000,
+          "posted_price": {
+            "amount": 120,
+            "unit": "hạ phẩm linh thạch / hành khách"
+          },
+          "scheduled_departure": "next day after 61-07-31",
+          "status": "advertised only; no ticket purchased; artifact-specific capacity/speed/cost not yet verified"
+        }
+      ]
     }
   },
   "rules": [
