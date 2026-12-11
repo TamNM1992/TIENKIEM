@@ -1,0 +1,51 @@
+{
+  "type": "npc_scene_replacement",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 25,
+    "phase": "early_afternoon",
+    "exact_hour": null,
+    "source": "Recovered recent conversation; ledger reconciliation pending"
+  },
+  "location": "Dịch trạm trên quan đạo phía đông, tuyến đi phía bắc tới Chung Nam Sơn",
+  "relative_anchor": "Immediately after Ma Long asked Lý Mạc Sầu whether to continue to Chung Nam Sơn, after questioning three corpses.",
+  "party": [
+    "ma_long",
+    "trinh_linh_to",
+    "ly_mac_sau",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "prior_observed": {
+    "three_corpses": "Two dead, one undergoing thi hóa according to Tiểu Bạch; tử khí before death according to Tiểu Bạch. Hộ vệ reports Thanh Phong dịch over 200 dặm away and several hundred people alive when leaving.",
+    "road": "Station has imposed restrictions; three stations reportedly out of contact. Further details in current conversation are testimony, not verified world truth."
+  },
+  "player_dialogue": "Lý tỉ, tình hình này chúng ta có đến Chung Nam Sơn nữa không?",
+  "actor": "ly_mac_sau",
+  "narrative": "Lý Mạc Sầu nhìn về phía quan đạo bị phong tỏa, rồi thu ánh mắt về.\n— Chung Nam Sơn, ta vẫn muốn đến. Nhưng đường đi Chung Nam Sơn đâu chỉ có một con đường?\nNàng nhìn sang Ma Long.\n— Ma đạo hữu, ba dịch trạm mất liên lạc, ngay cả thi thể cũng bị gieo tử khí. Kẻ gây ra chuyện này là thứ gì còn chưa rõ. Ta không định xông vào Thanh Phong dịch chỉ vì nó nằm trên đường.\n— Hỏi xem có đường vòng qua vùng này hay không. Nếu không có, ta sẽ tự tìm đường.",
+  "observed_consequence": "Only her intended destination and route preference expressed; no movement, combat, new lore or decision for Ma Long. No other NPC action adjudicated.",
+  "supersedes": "Previous unvalidated reply with address đệ and unconditional northward continuation",
+  "state_effects": {
+    "time": "brief dialogue; exact elapsed time unmeasured; no calendar shift",
+    "resources": "none",
+    "world": "No route chosen or verified; current scene anchor separate from unreconciled accounting date"
+  },
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-20-huashan-return-calendar.json",
+      "Story/61-07-20-assets-and-disciples-settlement.json",
+      "Recent conversation recovery"
+    ],
+    "steps_1_to_6": "Completed for sole acting NPC; exact realm not verified and not used to adjudicate capability; no combat or other actors' actions. Relationship established by voluntary companionship; directional scores unknown. Avatar unavailable in Library folder; disclose per step 6.",
+    "step_7": "Requires successful write and readback of this scene and profile state."
+  }
+}
