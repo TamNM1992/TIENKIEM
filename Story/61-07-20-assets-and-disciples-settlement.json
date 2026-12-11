@@ -1262,7 +1262,7 @@
         "hired": "45-03-33",
         "combat_ready": true,
         "monthly_wage": 2,
-        "age": 31,
+        "age": 30,
         "realm": "1.10",
         "location": "Đan phòng riêng, Hoa Sơn",
         "alchemy_mastery_percent": {
@@ -4264,7 +4264,7 @@
             }
           }
         },
-        "birth_year": 30,
+        "birth_year": 31,
         "age_as_of_year": 61,
         "stats": {
           "hp": {
@@ -4358,7 +4358,7 @@
         "hired": "45-03-33",
         "combat_ready": true,
         "monthly_wage": 2,
-        "age": 29,
+        "age": 28,
         "realm": "2.1",
         "location": "Đan phòng riêng, Hoa Sơn",
         "alchemy_mastery_percent": {
@@ -7822,7 +7822,7 @@
             }
           }
         },
-        "birth_year": 32,
+        "birth_year": 33,
         "age_as_of_year": 61,
         "stats": {
           "hp": {
@@ -7917,7 +7917,7 @@
         "combat_ready": true,
         "monthly_wage": 2,
         "location": "Vĩnh An (departed Hoa Sơn; exact residence unconfirmed)",
-        "age": 33,
+        "age": 32,
         "realm": "2.1",
         "alchemy_mastery_percent": {
           "tu_khi_dan": 92,
@@ -9768,7 +9768,7 @@
           }
         },
         "luck_multiplier": 0.18,
-        "current_activity": "Independent alchemy, seeking work in Vĩnh An",
+        "current_activity": "Modeled independent cultivation and alchemy; current location and life status not verified by Ma Long; reconstruction assumes survival pending narrative evidence",
         "tri": 325,
         "production_hours": 1424,
         "month48_12_progress": {
@@ -9822,7 +9822,7 @@
           "final_month_pill_wage_due": 3,
           "checkpoint": "Story/53-09-35-settlement.json"
         },
-        "birth_year": 28,
+        "birth_year": 29,
         "age_as_of_year": 61,
         "stats": {
           "hp": {
@@ -9890,6 +9890,14 @@
     "Reconstruct disciples from last dated rolls September 49 using 8h/day at 20 Linh/h, old 20 Linh every other day practice proxy through departure; independent Lục Tuyết same conservative rate throughout, no external income or confirmed location/survival news inferred. Existing personal luck and root modifiers retained. TC growth 30%, major TC +250% precedent; KD major +350% initialized. LK major base 15% provisional; cost 90%, minor 50%. Missing base combat stats initialized at human midpoint, fixed Trí, no extra physique.",
     "Age based on hire age in year45 plus year difference; no exact birthday established. Alchemy practice uses existing mastery formula, not automatic rank certification.",
     "Postdeparture private room old contract 20 of each grade1 pill/month at 3.2; model two assistants' flexible quota with 6.4h batches, 64 Linh, existing mastery formula and historical Khống conservative for production rolls. 8 stones/batch as last confirmed Thanh Độc spot price used as proxy for all three. Replenish only in lots of 30. Wages 2 stones/assistant/month and 3 pills; monthly rent 20; Ma Long stipend 3 stones +600 wen/month assumed continued under approved absence. July 61 partial output not sold yet. No grade2 deliveries assumed. No historical wage additions prior to departure because prior ledgers already booked, assistant personal inventory before departure incomplete.",
-    "Loot manuals and equipment unopened, not equipped, effects not initialized; no additional unidentified storage contents invented. Personal cash balance unknown; confirmed increments only."
-  ]
+    "Loot manuals and equipment unopened, not equipped, effects not initialized; no additional unidentified storage contents invented. Personal cash balance unknown; confirmed increments only.",
+    "Lục Tuyết's 2.1 is modeled system progression conditional on survival, not known by Ma Long or confirmation of actual whereabouts. No invented reunion or communication. Ages 30/28/32 derived from hire age in year45; prior ages at year48 reflect inconsistent older ledger. No exact birthday."
+  ],
+  "unresolved": {
+    "travel_and_other_loot": "Other post-60-06 unquantified transactions and consumption not credited; no inferred duplicate of existing Huyết Hà loot",
+    "trinh_family": "49 complete months of contract not proven delivered; no booked receivable or debt unless verified",
+    "artifact_identification": "Tung Son loot unopened; no ability or value invented",
+    "tieu_bach": "One Cửu U Âm Châu received upfront by Tiểu Bạch in prior scene; use/disposition not quantified, do not count as available to Ma Long",
+    "huyet_hon_dan": "One allocated to Thanh Nhi; purification result pending"
+  }
 }
