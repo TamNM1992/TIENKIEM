@@ -1178,8 +1178,8 @@
           "phase": "arrival_at_van_linh_port"
         }
       },
-      "local_position": "van_linh_south_market",
-      "last_local_checkpoint": "Story/61-07-32-van-linh-city-entry.json"
+      "local_position": "van_linh_procurement_office",
+      "last_local_checkpoint": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
     }
   },
   "rules": [
