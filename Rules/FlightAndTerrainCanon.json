@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "effective": "2026-12-11 user correction",
+  "priority": "Mandatory across narrative, NPC behavior, travel and combat; overrides mundane terrain assumptions, retains established numerical mechanics",
+  "confirmed": {
+    "flight": "Cultivators from Trúc Cơ (2.1) onward can fly; Luyện Khí does not gain flight by default.",
+    "mounts": "Routine travel commonly uses linh mã to conserve physical/spiritual effort; mount usage does not imply inability to fly.",
+    "adjudication": "Cultivation-world capabilities, not mundane wuxia limitations, determine feasibility."
+  },
+  "application": [
+    "Before staging an obstacle, verify actual realm, flight ability, transport, available skills and equipment for every relevant actor; distinguish person from mount and account for passengers or cargo.",
+    "Broken bridges, cliffs, ordinary rivers, walls and similar ground obstacles are not intrinsically blocking to a flight-capable cultivator. If a routine crossing is feasible within the player's existing travel instruction, do not interrupt merely to ask how to cross.",
+    "For mixed-realm groups and mounts assess feasible assistance and load; do not assume free unlimited carrying, flying mounts, or unconfirmed artifact functions. A lower-realm member is not automatically flight-capable.",
+    "NPCs consider their own established abilities, motives, risk, resources and options including flight, and must undergo full NPC gate. Do not force a dramatic impasse for a minor obstacle.",
+    "Actual impediments may include established flight suppression, hostile aerial creatures, weather, spiritual exhaustion, restrictive terrain or significant cargo/party constraints; do not invent them solely to force a stop.",
+    "Travel can continue automatically under prior user instruction for routine actions only; preserve player agency for material cost or danger. Use established flight costs and speed if available; do not invent exact numerical cost or speed."
+  ],
+  "scene_correction": {
+    "path": "Story/61-07-25-west-bypass-broken-bridge.json",
+    "retain": "Physical observations: bridge collapse, cut ropes, fabric and continuing trail. These are environmental evidence, not proven danger.",
+    "invalidate": "Treating the broken bridge alone as a mandatory stop or meaningful choice.",
+    "status": "No time advance, crossing or further NPC action adjudicated by this rules change. Resume under corrected rules."
+  }
+}
