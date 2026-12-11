@@ -1014,7 +1014,26 @@
           "hours_into_cultivation_day": 14.11111111111111,
           "phase": "arrival_at_van_linh_port"
         },
-        "detail_source": "Story/61-07-32-van-linh-arrival.json"
+        "detail_source": "Story/61-07-32-van-linh-arrival.json",
+        "local_routes": [
+          {
+            "from": "van_linh_phu",
+            "to": "van_linh_south_market",
+            "distance_km": 3,
+            "mode": "road",
+            "source": "Story/61-07-32-van-linh-city-entry.json"
+          }
+        ]
+      },
+      {
+        "id": "van_linh_south_market",
+        "name": "Nam nhai — Vạn Lĩnh phủ",
+        "parent": "van_linh_phu",
+        "x_km": 5500000,
+        "y_km": 1515471.4,
+        "kind": "commercial_street",
+        "source": "Story/61-07-32-van-linh-city-entry.json",
+        "environment_phat": null
       }
     ],
     "additional_known_locations_unpinned": [
@@ -1140,7 +1159,9 @@
           "hours_into_cultivation_day": 14.11111111111111,
           "phase": "arrival_at_van_linh_port"
         }
-      }
+      },
+      "local_position": "van_linh_south_market",
+      "last_local_checkpoint": "Story/61-07-32-van-linh-city-entry.json"
     }
   },
   "rules": [
