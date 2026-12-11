@@ -2165,6 +2165,109 @@
       "control": "player exclusive; no autonomous dialogue, thought, goals, action or personality score generated",
       "traits": null,
       "requires_completion": false
+    },
+    "bac_lo_ticket_clerk_01": {
+      "id": "bac_lo_ticket_clerk_01",
+      "name": "Tề quản sự",
+      "identity": {
+        "surname": "Tề",
+        "role": "Quản sự bán vé Bắc Lộ thương trạm",
+        "realm": "2.2",
+        "life_state": "alive",
+        "affiliation": "bac_lo_transport_house",
+        "birth_year": 5
+      },
+      "traits": {
+        "ambition": 62,
+        "self_respect": 67,
+        "arrogance": 28,
+        "suspicion": 74,
+        "greed": 69,
+        "compassion": 24,
+        "cruelty": 33,
+        "deliberation": 84,
+        "temper": 35,
+        "patience": 64,
+        "promise_keeping": 76,
+        "attachment": 31,
+        "vengefulness": 51,
+        "survival": 87,
+        "risk_taking": 30,
+        "autonomy": 68,
+        "obsession": 42,
+        "discretion": 80,
+        "adaptability": 72,
+        "loyalty": 70
+      },
+      "confidence": "medium",
+      "initialization": "New NPC, parameters initialized before first interaction; no assumed historical acquaintance.",
+      "goals": [
+        {
+          "goal": "Bán hết chỗ đúng quy định, bảo toàn doanh thu",
+          "priority": 85,
+          "horizon": "current departure"
+        },
+        {
+          "goal": "Tránh hành khách gây rối hoặc vận chuyển hàng nguy hiểm",
+          "priority": 90,
+          "horizon": "ongoing"
+        },
+        {
+          "goal": "Giữ chức quản sự và uy tín",
+          "priority": 75,
+          "horizon": "ongoing"
+        }
+      ],
+      "values": [
+        "Sổ sách rõ ràng",
+        "Không nhận rủi ro vượt thẩm quyền"
+      ],
+      "red_lines": [
+        "Không tự giảm giá niêm yết",
+        "Không chấp nhận quá tải hoặc hành khách nguy hiểm công khai"
+      ],
+      "speech": {
+        "register": "Thực dụng, lịch sự khi giao dịch; trả lời cụ thể, không thân thiết vô cớ.",
+        "address_pairs": {
+          "to_tieu_nguyet": {
+            "self": "ta",
+            "other": "cô nương/đạo hữu"
+          },
+          "luc_tuyet": {
+            "self": "ta",
+            "other": "đạo hữu"
+          },
+          "bach_linh": {
+            "self": "ta",
+            "other": "cô nương"
+          }
+        },
+        "unmapped": "Neutral commercial address."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Quản sự có quyền đọc sổ chỗ, giá và lịch tàu; không biết đoàn Ma Long trước cuộc hỏi.",
+        "beliefs": [],
+        "unknowns": "Không biết thân phận, tài sản hay cảnh giới bị che giấu của khách."
+      },
+      "emotion": {
+        "state": "bình thường",
+        "cause": "Cuối ngày nhận khách",
+        "time": "61-07-31"
+      },
+      "obligations": [
+        "Kiểm tra sức chứa",
+        "Thu tiền trước khi xác nhận vé",
+        "Tuân quy định vận chuyển linh thú và hồn thể"
+      ],
+      "independent_plan": "Tiếp tục bán vé chuyến ngày 32, không giữ chỗ không trả tiền.",
+      "last_observed_location": {
+        "location": "Bắc Lộ thương trạm, quầy vé",
+        "relative_time": "after_daytime_travel"
+      },
+      "last_update": "61-07-31 before inquiry",
+      "provenance": "Initialized local NPC for commercial transport inquiry; no past event invented.",
+      "requires_completion": false
     }
   }
 }
