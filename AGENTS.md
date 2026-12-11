@@ -27,3 +27,8 @@
 - Mỗi lượt có NPC hành động, phát ngôn, im lặng có chủ ý, kể cả NPC vô danh, ngoài màn hình, chiến đấu hoặc tua nhanh, phải đọc mới `Rules/NPC_Personality_Runtime.json` và `Rules/NPC_Personality_Profiles.json` từ Git main cùng GameState, AddressingCanon và lịch sử liên quan. Hồ sơ tính cách nằm trong Rules, không chỉ trong Characters.
 - Thực hiện đủ 7 bước theo đúng thứ tự trong `mandatory_gate.steps` của runtime v1.1 hoặc bản mới hơn; áp dụng cho từng NPC. Không dùng trí nhớ thay cho truy xuất, không bỏ bước vì lời thoại ngắn, không suy diễn theo ý người chơi. NPC tự quyết theo nhận thức, mục tiêu, tính cách và quan hệ của mình; giữ bí mật nội tâm, không điều khiển Ma Long.
 - Nếu thiếu hồ sơ, khởi tạo và lưu theo quy tắc runtime trước khi dùng; không bịa lịch sử. Nếu bất kỳ bước nào không hoàn thành, dừng ở trạng thái xác minh cuối cùng và báo đúng trở ngại. Lưu diễn biến, trạng thái thay đổi và đọc lại xác minh trước khi hiển thị phân cảnh mới. Không giả định ghi Git thành công.
+
+## Phi hành và địa hình tu tiên (11/12/2026)
+
+- Bắt buộc đọc `Rules/FlightAndTerrainCanon.json` trước khi phân định hành trình/chướng ngại địa hình. Tu sĩ từ Trúc Cơ có thể phi hành; linh mã dùng thường xuyên để tiết kiệm sức, không phải vì tu sĩ không bay được. Không áp đặt hạn chế kiếm hiệp phàm tục.
+- Đánh giá cảnh giới, khả năng phi hành, trang bị, vật cưỡi và thành viên yếu hơn trước khi quyết định địa hình có thực sự cản trở. Chướng ngại thông thường nếu vượt được theo lệnh di chuyển hiện tại thì tự xử lý; không buộc dừng hỏi. NPC phải áp dụng đủ kiểm định 7 bước; không bịa chi phí phi hành, khả năng mang tải hoặc cấm không.
