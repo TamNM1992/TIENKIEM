@@ -1048,7 +1048,7 @@
             "unit": "hạ phẩm linh thạch / hành khách"
           },
           "scheduled_departure": "next day after 61-07-31",
-          "status": "confirmed at inquiry; no reservation or purchase",
+          "status": "departed",
           "vessel": {
             "id": "bac_lo_phi_chu_03",
             "name": "Thanh Vân số 3",
@@ -1058,7 +1058,7 @@
             "capacity_passengers": 80,
             "crew": 6,
             "cargo_capacity_kg": 12000,
-            "available_paid_seats": 11,
+            "available_paid_seats": 5,
             "energy_source": "hạ phẩm linh thạch, converter",
             "cruise_linh_per_s": 12,
             "cruise_seconds": 40000,
@@ -1072,10 +1072,48 @@
             "operating_note": "No self-flight Linh debit for passengers. Carrier energy cost based on artifact-specific stats. No extra cost for standard cabin cargo; small non-disruptive companion beast and contained soul artifact do not occupy paid seat; manifested separate seat charged ordinary fare. No transport of openly hostile beasts. No reservation without payment.",
             "status": "New artifact parameters initialized before dialogue; not derived from passenger realm."
           },
-          "last_inquiry": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+          "last_inquiry": "Story/61-07-31-bac-lo-ticket-inquiry.json",
+          "reservation": {
+            "transaction_id": "bac_lo_passage_61_07_31_ma_long",
+            "paid_passengers": [
+              "ma_long",
+              "ly_mac_sau",
+              "trinh_linh_to",
+              "luc_tuyet",
+              "bach_linh",
+              "to_tieu_nguyet"
+            ],
+            "amount_low_spirit_stone": 720,
+            "status": "boarded",
+            "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
+          }
         }
       ],
-      "last_progress_checkpoint": "Story/61-07-31-bac-lo-transport-station.json"
+      "last_progress_checkpoint": "Story/61-07-32-thanh-van-03-boarding.json",
+      "active_transport": {
+        "vessel_id": "bac_lo_phi_chu_03",
+        "from": "bac_lo_thuong_tram",
+        "to": "van_linh_phu",
+        "status": "in_transit",
+        "departure": {
+          "year": 61,
+          "month": 7,
+          "day": 32,
+          "hours_into_cultivation_day": 3,
+          "phase": "departure"
+        },
+        "planned_arrival": {
+          "year": 61,
+          "month": 7,
+          "day": 32,
+          "hour": 14,
+          "minute": 6,
+          "second": 40
+        },
+        "distance_km": 8000,
+        "actual_distance_km": 0,
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
+      }
     }
   },
   "rules": [
