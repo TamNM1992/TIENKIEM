@@ -2377,6 +2377,100 @@
       "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Initialized local NPC for commercial transport inquiry; no past event invented.",
       "requires_completion": false
+    },
+    "van_linh_procurement_clerk_01": {
+      "id": "van_linh_procurement_clerk_01",
+      "name": "Hàn chấp sự",
+      "identity": {
+        "surname": "Hàn",
+        "role": "Chấp sự thu mua vật tư phủ nha Vạn Lĩnh",
+        "realm": "2.5",
+        "life_state": "alive",
+        "affiliation": "van_linh_phu_authority",
+        "birth_year": null
+      },
+      "traits": {
+        "ambition": 64,
+        "self_respect": 72,
+        "arrogance": 42,
+        "suspicion": 70,
+        "greed": 58,
+        "compassion": 30,
+        "cruelty": 31,
+        "deliberation": 82,
+        "temper": 43,
+        "patience": 66,
+        "promise_keeping": 75,
+        "attachment": 40,
+        "vengefulness": 48,
+        "survival": 81,
+        "risk_taking": 38,
+        "autonomy": 75,
+        "obsession": 44,
+        "discretion": 76,
+        "adaptability": 72,
+        "loyalty": 74
+      },
+      "confidence": "medium",
+      "initialization": "New local NPC, independent baseline before interaction.",
+      "goals": [
+        {
+          "goal": "Bổ sung vật tư trị thương và hồi linh cho lực lượng hộ vệ",
+          "priority": 90,
+          "horizon": "current procurement"
+        },
+        {
+          "goal": "Giữ ngân sách và chất lượng hàng",
+          "priority": 85,
+          "horizon": "ongoing"
+        },
+        {
+          "goal": "Duy trì uy tín và chức vụ",
+          "priority": 70,
+          "horizon": "ongoing"
+        }
+      ],
+      "values": [
+        "Chất lượng thực tế",
+        "Giá phù hợp số lượng"
+      ],
+      "red_lines": [
+        "Không cam kết mua khi chưa biết loại và số lượng",
+        "Không tự ý xuất ngân sách vượt quyền"
+      ],
+      "speech": {
+        "register": "Gọn, mang tính thương lượng, lịch sự nhưng không hạ mình.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "đạo hữu",
+            "context": "first commercial contact"
+          }
+        },
+        "unmapped": "Neutral formal commercial address"
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Phụ trách tiếp nhận đề nghị bán vật tư của phủ nha; chưa quen Ma Long.",
+        "beliefs": [],
+        "unknowns": "Không biết đan dược, thân phận hay cảnh giới thực của khách trước khi được tiết lộ."
+      },
+      "emotion": {
+        "state": "bình thường",
+        "cause": "Đang làm việc",
+        "time": "61-07-32"
+      },
+      "obligations": [
+        "Đối chiếu chất lượng và nhu cầu trước khi báo giá chính thức"
+      ],
+      "independent_plan": "Tiếp nhận đề nghị mua bán, ưu tiên đan dược hồi phục thực dụng.",
+      "last_observed_location": {
+        "location": "Vạn Lĩnh phủ — phòng thu mua phủ nha",
+        "relative_time": "61-07-32 after city entry"
+      },
+      "last_update": "61-07-32 before contact",
+      "provenance": "New procurement role initialized under world faction rules; no earlier acquaintance.",
+      "requires_completion": false
     }
   }
 }
