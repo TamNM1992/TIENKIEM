@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "effective": "61-07-25 current narrative scene, no time advance",
   "authority": "Mandatory NPC behavior rules; existing world facts and player agency remain binding",
   "profile_path": "Rules/NPC_Personality_Profiles.json",
@@ -72,5 +72,43 @@
     "plans": "own action and next trigger, not automatic compliance"
   },
   "scope": "All NPC humans, beasts, spirits, recurring and unnamed; minor NPC minimal profile with same required categories, detailed as needed. Ma Long excluded from autonomous generation.",
-  "migration": "Do not alter stats, dates, relationships or historical outcomes while initializing personality. Current narrative after 61-07-20 not yet reconciled; no time settlement here."
+  "migration": "Do not alter stats, dates, relationships or historical outcomes while initializing personality. Current narrative after 61-07-20 not yet reconciled; no time settlement here.",
+  "mandatory_gate": {
+    "effective_real_date": "2026-12-11",
+    "authority": "User confirmed: every NPC step mandatory, no shortcuts",
+    "scope": "Every scene and continuation turn involving any NPC; including a single line, silent reaction, offscreen action, unnamed actor, fast-forward, combat and ellipsis. Repeat for each newly entering actor and each new scene.",
+    "execution": "Strict ordered gates; all must pass, never skip or assume prior reads from another turn are sufficient. Execute before rendering new NPC narrative, including persistence and readback. No visible internal trait or motive disclosure.",
+    "steps": [
+      {
+        "id": 1,
+        "requirement": "Fetch fresh Git main GameState, this runtime, full relevant profiles, character records where available, AddressingCanon and relevant Story history. Reconcile latest conversation scene against saved checkpoint; do not invent missing history."
+      },
+      {
+        "id": 2,
+        "requirement": "For every actor verify identity, life state, location, capability, all required personality traits, confidence, values, red lines, goals, emotional state, obligations and independent plan. For new or incomplete profiles follow before_scene initialization policy, persist and verify before proceeding; preserve unknown history."
+      },
+      {
+        "id": 3,
+        "requirement": "Verify directional relationship, evidence, previous interactions, pairwise address and voice register for each interlocutor. Do not change established pronouns without supported context."
+      },
+      {
+        "id": 4,
+        "requirement": "Construct actor-specific perception: what was observed, learned, believed, unknown or misinterpreted; account for time, environment, capability and risk. No player omniscience."
+      },
+      {
+        "id": 5,
+        "requirement": "Independently consider plausible alternatives and evaluate goals, red lines, commitments, costs, relationships and temperament as specified in before_scene. No agreement/refusal bias or steering toward inferred player preference."
+      },
+      {
+        "id": 6,
+        "requirement": "Resolve simultaneous behavior and consequences in world time using applicable mechanics. Preserve player control. Check resulting speech, address, actions, knowledge and characterization; locate fixed avatar if required, never substitute arbitrary image. If avatar cannot be retrieved disclose limitation without inventing one."
+      },
+      {
+        "id": 7,
+        "requirement": "Record event and date or explicitly unresolved relative anchor, update changed NPC states and applicable world state, persist to Git and verify by readback before presenting new scene or advancing. Maintain a private gate completion record without publishing hidden motives; never claim a step ran when it did not."
+      }
+    ],
+    "failure": "If any mandatory data, source, validation or persistence cannot be completed, do not bypass or fabricate. Stop at last verified state, explain precise blocker without revealing hidden NPC data. Repair from supported evidence or initialize permitted new profile, then repeat affected gates. Do not advance time, settle retroactive events, or reroll established outcomes merely to repair the gate.",
+    "precedence": "Adds enforcement to all existing before_scene requirements; does not replace, relax or remove them."
+  }
 }
