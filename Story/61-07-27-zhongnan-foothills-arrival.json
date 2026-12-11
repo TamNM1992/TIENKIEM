@@ -77,5 +77,8 @@
     ],
     "resolution": "All companions checked, ordinary journey consistent with their independent plans; no new expenditure or capability check requiring numeric combat statistics. Lý selects Cổ Mộ independently rather than assuming Ma Long chooses it; no other NPC speech or significant choice. Prior beliefs and constraints preserved; avatar unavailable.",
     "step_7": "Verify both scene and profile after write."
-  }
+  },
+  "status": "partially_superseded",
+  "superseded_by": "Story/61-07-27-geography-correction.json",
+  "valid_scope": "Only 180 km/25 h local travel and no combat retained; destination, arrival-dependent dialogue and locations invalid."
 }
