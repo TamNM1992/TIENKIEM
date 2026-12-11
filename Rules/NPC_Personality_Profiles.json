@@ -998,21 +998,40 @@
         },
         "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
       },
-      "relationships": {},
+      "relationships": {
+        "ma_long": {
+          "role": "Bạn đồng hành tự nguyện; Ma Long gọi Lý tỉ; không xác lập quan hệ tỷ đệ hai chiều",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-25 đầu chiều",
+          "evidence": "Lời hỏi hiện tại, cùng đoàn tới Chung Nam Sơn; Story/61-07-25-north-road-ly-mac-sau-reply.json"
+        }
+      },
       "knowledge": {
         "verified_history": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Ba dịch trạm mất liên lạc; ba thi thể từ Thanh Phong dịch; tử khí có trước khi chết theo Tiểu Bạch",
+            "source": "Cáo thị và lời khai tại dịch trạm, nhận định của Tiểu Bạch; không kiểm chứng trực tiếp nguyên nhân",
+            "certainty": "provisional",
+            "time": "61-07-25 đầu chiều"
+          }
+        ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
       },
       "emotion": {
-        "state": null,
-        "cause": null,
-        "time": null
+        "state": "cảnh giác",
+        "cause": "Tin thi họa và đường bị phong tỏa",
+        "time": "61-07-25 đầu chiều"
       },
       "obligations": [],
-      "independent_plan": "Đồng hành tự nguyện, việc định cư chưa chốt.",
-      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
-      "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.",
+      "independent_plan": "Vẫn muốn đến Chung Nam Sơn; ưu tiên tìm đường vòng qua vùng mất liên lạc, không tự nhận nhiệm vụ điều tra Thanh Phong dịch. Chưa khởi hành, chưa xác định tuyến.",
+      "last_update": "61-07-25 đầu chiều; Story/61-07-25-north-road-ly-mac-sau-reply.json",
+      "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.; Current scene: Story/61-07-25-north-road-ly-mac-sau-reply.json",
       "requires_completion": false
     },
     "bich_dao": {
