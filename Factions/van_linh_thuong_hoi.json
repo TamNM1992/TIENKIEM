@@ -1,0 +1,50 @@
+{
+  "id": "van_linh_thuong_hoi",
+  "name": "Vạn Lĩnh thương hội",
+  "type": "merchant association",
+  "territory": "Local commercial and port facilities; precise ownership unknown",
+  "economy": {
+    "confirmed_activities": [
+      "thương vận phi chu",
+      "giao thương"
+    ]
+  },
+  "public_agenda": "Duy trì các tuyến vận tải và lợi nhuận",
+  "current_operations": "Ordinary passenger and freight service",
+  "checkpoint": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 14.11111111111111,
+    "phase": "arrival_at_van_linh_port"
+  },
+  "location": {
+    "map_id": "van_linh_phu",
+    "anchor_only": true
+  },
+  "leadership": null,
+  "organization": null,
+  "scale": null,
+  "resources": null,
+  "military": null,
+  "dependencies": null,
+  "private_agenda": null,
+  "internal_factions": null,
+  "allies": null,
+  "rivals": null,
+  "intelligence": null,
+  "history": [
+    {
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 32,
+        "hours_into_cultivation_day": 14.11111111111111,
+        "phase": "arrival_at_van_linh_port"
+      },
+      "type": "initialization",
+      "source": "Story/61-07-32-van-linh-arrival.json"
+    }
+  ],
+  "provenance": "New local institution initialized at first arrival; unknown details not assigned."
+}
