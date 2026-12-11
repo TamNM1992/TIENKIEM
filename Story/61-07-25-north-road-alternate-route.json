@@ -1,0 +1,40 @@
+{
+  "type": "npc_dialogue_and_route_information",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 25,
+    "phase": "early_afternoon",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-25-north-road-ly-mac-sau-reply.json",
+  "location": "Dịch trạm trên tuyến tới Chung Nam Sơn",
+  "actor": "road_station_officer_61_07_25",
+  "player_intent": "Ask about another road",
+  "narrative": "Viên quan quân chỉ tay về phía con đường đoàn vừa đi qua.\n— Các vị quay lại khoảng mười dặm. Có một ngã rẽ về phía tây, dẫn vào đường vận củi men theo chân núi. Đi hết đường ấy có thể nhập lại quan đạo phía bắc mà không qua Thanh Phong dịch.\nHắn hạ tay xuống.\n— Đường núi không có quân tuần tra. Ba ngày trước còn có người đi qua, sau đó thì bản quan không nhận được tin tức gì nữa. Các vị muốn đi, bản quan không ngăn, nhưng đừng đưa những người đang bị giữ lại đây ra ngoài.",
+  "route": {
+    "id": "north_road_west_woodcutters_bypass",
+    "status": "new local route initialized; officer's description, present passability unknown",
+    "junction": "10 dặm back along arrival road",
+    "direction": "west, then along foothills, rejoin northern main road beyond Thanh Phong dịch",
+    "last_report": "3 days earlier; officer testimony",
+    "distance_total": null,
+    "condition": null
+  },
+  "consequences": "No movement, spending, combat or player decision; no alteration to accounting date.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "TIENKIEM_GameState.json",
+      "Rules/01_Promt_the_gioi_dia_ly(1).txt",
+      "Story/61-07-25-north-road-ly-mac-sau-reply.json",
+      "Characters directory",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "steps_1_to_6": "Sole speaking NPC, verified from profile and current scene; neutral formal address; no realm-dependent action, no fabricated acquaintance. Alternatives considered: deny passage, provide route with caveat, demand aid; provides information without surrendering quarantine authority. Route initialized as testimony, current safety unknown. Fixed avatar not found.",
+    "step_7": "Scene and profile must be written and read back."
+  }
+}
