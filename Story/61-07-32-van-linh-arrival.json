@@ -1,0 +1,87 @@
+{
+  "type": "commercial_flight_arrival",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 14.11111111111111,
+    "phase": "arrival_at_van_linh_port"
+  },
+  "previous_scene": "Story/61-07-32-van-linh-question.json",
+  "location": "Vạn Lĩnh phủ — bến phi chu",
+  "location_id": "van_linh_phu",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "player_intent": "Wait on vessel until destination",
+  "journey": {
+    "vessel_id": "bac_lo_phi_chu_03",
+    "distance_km": 8000,
+    "cruise_m_s": 200,
+    "elapsed_seconds": 40000,
+    "passenger_linh_debit": 0,
+    "vessel_linh_debit": 480000,
+    "additional_fare": 0,
+    "completed_km": 8525.6,
+    "remaining_km": 15474.4,
+    "checks": "Three route segments (0–3000, 3000–6000, 6000–8000 km): no consequential weather, aerial beast contact, traffic or faction interruption initialized for this trip. No forced encounter. No new individual actor shown.",
+    "accounting": "No month boundary; no invented cultivation or extra consumption. Prior 720 payment stays recorded once in boarding event; global checkpoint still day 20."
+  },
+  "observations": {
+    "new_local_factions": [
+      {
+        "id": "van_linh_phu_authority",
+        "name": "Phủ nha Vạn Lĩnh"
+      },
+      {
+        "id": "van_linh_thuong_hoi",
+        "name": "Vạn Lĩnh thương hội"
+      },
+      {
+        "id": "van_linh_linh_duoc_phuong",
+        "name": "Linh Dược phường"
+      }
+    ],
+    "city_features": [
+      "phi chu passenger and cargo port",
+      "commercial market",
+      "medicine market"
+    ],
+    "spiritual_environment": "not yet measured"
+  },
+  "narrative": "Suốt hơn mười một giờ, phi chu bay qua những dãy núi nối tiếp nhau, những vùng rừng bạt ngàn và sông lớn. Chuyến đi không gặp tập kích hay phải đổi tuyến. Khi phi chu hạ độ cao, một tòa thành rộng lớn nằm giữa lòng chảo hiện ra. Ngoài thành có bến phi chu, kho hàng và những dãy thương phường. Ba tấm biển lớn ở phía lối ra đề Phủ nha Vạn Lĩnh, Vạn Lĩnh thương hội và Linh Dược phường. Thanh Vân số ba đáp xuống bến. Cả đoàn đã đến Vạn Lĩnh phủ.",
+  "consequences": "Party arrives at port; no further itinerary, purchases, faction affiliation, or player dialogue. All passengers move with authorized voyage.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Maps/WorldMap.json",
+      "Rules/GeographyScaleCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-32-thanh-van-03-boarding.json",
+      "Story/61-07-32-van-linh-question.json",
+      "Rules/FactionManagement.md",
+      "Characters/ma_long.json",
+      "Characters/trinh_linh_to.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/to_tieu_nguyet.json",
+      "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "Existing companions verified, no individually depicted new actors or new dialogue; paid trip aligns with their independently established plans. No action attributed to hidden motives, no new decisions. Factions initialized as organizations before arrival; not treating their undisclosed affairs as player knowledge. No fixed avatars available.",
+    "step_7": "Persist and verify."
+  }
+}
