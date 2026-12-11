@@ -83195,41 +83195,41 @@
       "companion_of": "ma_long",
       "root": "Ám linh căn",
       "root_count": 1,
-      "realm": "3.4",
+      "realm": "4.7",
       "stats": {
         "hp": {
-          "max": 1719745.2663096427,
-          "current": 1719745.2663096427
+          "max": 1955215998.3627484,
+          "current": 1955215998.3627484
         },
         "linh": {
-          "max": 644904.4748661158,
-          "current": 533900.3934096445
+          "max": 733205999.3860307,
+          "current": 642027181.7710159
         },
-        "suc": 171974.52663096425,
-        "phat": 45859.87376825714,
-        "cong_percent": 152.71117291339849,
-        "thu": 100318.4738680625,
-        "khong": 85987.26331548212,
-        "an": 91719.74753651427,
-        "chuan": 93152.8685917723,
-        "vat": 150477.71080209373,
-        "giap": 81687.90014970803,
+        "suc": 195521599.83627483,
+        "phat": 52139093.2896733,
+        "cong_percent": 493.37659714478735,
+        "thu": 114054266.57116038,
+        "khong": 97760799.91813742,
+        "an": 104278186.5793466,
+        "chuan": 105907533.24464884,
+        "vat": 171081399.8567405,
+        "giap": 92872759.92223054,
         "the": {
-          "max": 788216.5803919194,
-          "current": 788216.5803919194
+          "max": 896140665.9162596,
+          "current": 896140665.9162596
         },
         "toc": {
-          "base_points": 157054.1575777178,
-          "points": 157054.1575777178,
+          "base_points": 178803795.0052244,
+          "points": 178803795.0052244,
           "B": 11,
-          "muscle_m_s": 270.6084806772598
+          "muscle_m_s": 918.527560013245
         },
         "lien": {
-          "base_points": 157054.1575777178,
-          "points": 157054.1575777178,
+          "base_points": 178803795.0052244,
+          "points": 178803795.0052244,
           "base_per_second": 0.6,
-          "per_second": 17.860159724699148,
-          "interval_seconds": 0.05599054070144072
+          "per_second": 60.622818960874156,
+          "interval_seconds": 0.01649543879913268
         },
         "tri": 160
       },
@@ -83239,24 +83239,97 @@
         "LK_to_TC": 2.5,
         "TC_minor": 0.3,
         "TC_to_KD": 3,
-        "KD_minor": 0.4
+        "KD_minor": 0.4,
+        "KD_to_NA": 8,
+        "NA_minor": 0.6,
+        "NA_to_HT": 25,
+        "HT_minor": 0.75
       },
       "inventory": {
         "am_linh_dan_grade3": 3
       },
       "cultivation": {
         "active": false,
-        "source": "stored yin energy",
+        "source": "purified yin energy from Cửu U seal",
         "yin_current": 0,
-        "yin_consumed": 50980,
+        "yin_consumed": 409055980,
         "dark_equivalent_remaining": 0,
-        "rate_dark_per_second": 45859.87376825714,
+        "rate_dark_per_second": 52139093.2896733,
         "automatic_breakthrough": true,
         "major_breakthrough_ready": false
       },
       "stat_provenance": "Rules/YinEnergyAndTieuBach-57-06-21.json",
       "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
-      "latest_locked_checkpoint": "Story/57-06-21-ouson-auction-room.json"
+      "latest_locked_checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json"
+    },
+    "thanh_nhi": {
+      "name": "Thanh Nhi",
+      "species": "Âm hồn",
+      "type": "âm hồn trong Dưỡng Hồn Đăng",
+      "companion_of": "ma_long",
+      "realm": "4.7",
+      "root": "Ám (tương thích âm lực; khởi tạo riêng, không xác nhận linh căn nhục thân cũ)",
+      "root_count": 1,
+      "stats": {
+        "hp": {
+          "max": 946167492.8282503,
+          "current": 946167492.8282503
+        },
+        "linh": {
+          "max": 394236455.3451042,
+          "current": 302204297.16685104
+        },
+        "suc": 70962561.9621188,
+        "phat": 27596551.874157302,
+        "cong_percent": 478.31559834179524,
+        "thu": 86732020.17592296,
+        "khong": 126155665.71043335,
+        "an": 118270936.60353129,
+        "chuan": 78847291.06902084,
+        "vat": 0,
+        "giap": 0,
+        "the": {
+          "max": 0,
+          "current": 0
+        },
+        "toc": {
+          "base_points": 0,
+          "points": 0,
+          "B": null,
+          "muscle_m_s": null
+        },
+        "lien": {
+          "base_points": 0,
+          "points": 0,
+          "base_per_second": null,
+          "per_second": null,
+          "interval_seconds": null
+        },
+        "tri": 200
+      },
+      "growth": {
+        "TC_minor": 0.3,
+        "TC_to_KD": 3.5,
+        "KD_minor": 0.35,
+        "KD_to_NA": 7,
+        "NA_minor": 0.55,
+        "NA_to_HT": 23,
+        "HT_minor": 0.7
+      },
+      "van_percent": 100,
+      "inventory": {},
+      "stat_provenance": "New individual soul cultivation baseline; spiritual integrity represented by hp. No physical body; physical stats zero and physical movement/attack frequency not defined. Soul combat mechanics not initialized.",
+      "cultivation": {
+        "active": false,
+        "source": "purified yin energy from Cửu U seal",
+        "yin_current": 0,
+        "dark_equivalent_remaining": 0,
+        "rate_dark_per_second": 27596551.874157302,
+        "automatic_breakthrough": true,
+        "major_breakthrough_ready": false,
+        "yin_consumed": 409005000
+      },
+      "latest_locked_checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json"
     }
   },
   "events": [
@@ -89803,6 +89876,18 @@
       },
       "checkpoint": "Story/60-06-03-ma-long-concealment-body-retreat.json",
       "elapsed_hours": 6300
+    },
+    {
+      "type": "cuu_u_companions_breakthrough_settlement",
+      "date": null,
+      "relative_anchor": "After eight Tỏa Hồn Đinh released; ninth at 0.4167%; Ma Long ordered companions to stop seal work and assimilate captured purified yin.",
+      "checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "elapsed_seconds": 45464.306829333225,
+      "realms": {
+        "tieu_bach": "4.7",
+        "thanh_nhi": "4.7"
+      },
+      "status": "Companion settlement only; preceding narrative and global date reconciliation pending"
     }
   ],
   "reconstruction": {
@@ -89840,6 +89925,11 @@
       "source": "Story/52-05-35-settlement.json",
       "source_sha": "81a44cc37127abfa0c71a253c936009c78085d25",
       "npc_progress": "not reconciled"
+    },
+    "latest_companion_sync": {
+      "checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "absolute_date": null,
+      "preceding_narrative_reconciliation_pending": true
     }
   },
   "rules": {
@@ -91935,7 +92025,8 @@
       },
       "retroactive": false,
       "seed": 481001,
-      "tieu_bach": 0.75
+      "tieu_bach": 0.75,
+      "thanh_nhi": 0.65
     },
     "movement_speed": {
       "confirmed": true,
