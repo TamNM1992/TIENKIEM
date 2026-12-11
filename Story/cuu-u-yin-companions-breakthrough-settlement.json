@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "relative_anchor": "After eight Tỏa Hồn Đinh released; ninth at 0.4167%; Ma Long ordered companions to stop seal work and assimilate captured purified yin.",
+  "source_commit": "61e6c7b432e2c615a586ab5ee34704c85753a677",
+  "absolute_date": null,
+  "elapsed_seconds": 45464.306829333225,
+  "resources": {
+    "purified_yin_total": 818010000,
+    "conversion": 1000,
+    "allocation": "equal split; runtime allocation because historical individual amounts not tracked",
+    "remaining": 0
+  },
+  "assumptions": [
+    "Treat explicitly recorded purified âm lực as units of condensed Âm linh khí, not preconverted Ám Linh; extension to compatible Thanh Nhi initialized for this individual.",
+    "Only individual Phát for stored conversion, no ambient cap and no unverified mastery multiplier. No additional ambient intake, pills or raw seal withdrawal.",
+    "Thanh Nhi's missing baseline initialized at TC2.1, single Ám compatibility for cultivation, luck 0.65, Trí 200; soul integrity hp only, no physical combat capability inferred.",
+    "Root multiplier 2, established Tiểu Bạch precedent; personal multiplier 1. Minor base probabilities TC 10% declining 0.5 pp per stage, KD 1%, NA 0.1%, HT 0.01%. Major TC to KD 5%, newly initialized KD to NA 1%, NA to HT 0.1%. Minor cost half, major cost 90%, major attempt duration 10s precedent; no separate minor attempt delay quantified.",
+    "Existing individual growth retained; newly initialized later realm growth in allowed bands. No separate injury/tribulation or species evolution rule imposed.",
+    "All processed resource tracked once; concurrent elapsed time equals longer individual duration. Absolute date, prior scene and unrelated NPC ledgers remain unsynchronized; do not use old global date as current narrative date."
+  ],
+  "initial_tieu_bach": {
+    "name": "Tiểu Bạch",
+    "species": "Bạch Linh Thú",
+    "type": "yêu thú",
+    "companion_of": "ma_long",
+    "root": "Ám linh căn",
+    "root_count": 1,
+    "realm": "3.4",
+    "stats": {
+      "hp": {
+        "max": 1719745.2663096427,
+        "current": 1719745.2663096427
+      },
+      "linh": {
+        "max": 644904.4748661158,
+        "current": 533900.3934096445
+      },
+      "suc": 171974.52663096425,
+      "phat": 45859.87376825714,
+      "cong_percent": 152.71117291339849,
+      "thu": 100318.4738680625,
+      "khong": 85987.26331548212,
+      "an": 91719.74753651427,
+      "chuan": 93152.8685917723,
+      "vat": 150477.71080209373,
+      "giap": 81687.90014970803,
+      "the": {
+        "max": 788216.5803919194,
+        "current": 788216.5803919194
+      },
+      "toc": {
+        "base_points": 157054.1575777178,
+        "points": 157054.1575777178,
+        "B": 11,
+        "muscle_m_s": 270.6084806772598
+      },
+      "lien": {
+        "base_points": 157054.1575777178,
+        "points": 157054.1575777178,
+        "base_per_second": 0.6,
+        "per_second": 17.860159724699148,
+        "interval_seconds": 0.05599054070144072
+      },
+      "tri": 160
+    },
+    "van_percent": 100,
+    "growth": {
+      "LK_minor": 0.15,
+      "LK_to_TC": 2.5,
+      "TC_minor": 0.3,
+      "TC_to_KD": 3,
+      "KD_minor": 0.4
+    },
+    "inventory": {
+      "am_linh_dan_grade3": 3
+    },
+    "cultivation": {
+      "active": false,
+      "source": "stored yin energy",
+      "yin_current": 0,
+      "yin_consumed": 50980,
+      "dark_equivalent_remaining": 0,
+      "rate_dark_per_second": 45859.87376825714,
+      "automatic_breakthrough": true,
+      "major_breakthrough_ready": false
+    },
+    "stat_provenance": "Rules/YinEnergyAndTieuBach-57-06-21.json",
+    "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
+    "latest_locked_checkpoint": "Story/57-06-21-ouson-auction-room.json"
+  },
+  "initial_thanh_nhi": {
+    "name": "Thanh Nhi",
+    "species": "Âm hồn",
+    "type": "âm hồn trong Dưỡng Hồn Đăng",
+    "companion_of": "ma_long",
+    "realm": "2.1",
+    "root": "Ám (tương thích âm lực; khởi tạo riêng, không xác nhận linh căn nhục thân cũ)",
+    "root_count": 1,
+    "stats": {
+      "hp": {
+        "max": 12000,
+        "current": 12000
+      },
+      "linh": {
+        "max": 5000,
+        "current": 0
+      },
+      "suc": 900,
+      "phat": 350,
+      "cong_percent": 85,
+      "thu": 1100,
+      "khong": 1600,
+      "an": 1500,
+      "chuan": 1000,
+      "vat": 0,
+      "giap": 0,
+      "the": {
+        "max": 0,
+        "current": 0
+      },
+      "toc": {
+        "base_points": 0,
+        "points": 0,
+        "B": null,
+        "muscle_m_s": null
+      },
+      "lien": {
+        "base_points": 0,
+        "points": 0,
+        "base_per_second": null,
+        "per_second": null,
+        "interval_seconds": null
+      },
+      "tri": 200
+    },
+    "growth": {
+      "TC_minor": 0.3,
+      "TC_to_KD": 3.5,
+      "KD_minor": 0.35,
+      "KD_to_NA": 7,
+      "NA_minor": 0.55,
+      "NA_to_HT": 23,
+      "HT_minor": 0.7
+    },
+    "van_percent": 100,
+    "inventory": {},
+    "stat_provenance": "New individual soul cultivation baseline; spiritual integrity represented by hp. No physical body; physical stats zero and physical movement/attack frequency not defined. Soul combat mechanics not initialized."
+  },
+  "tieu_bach": {
+    "character": {
+      "name": "Tiểu Bạch",
+      "species": "Bạch Linh Thú",
+      "type": "yêu thú",
+      "companion_of": "ma_long",
+      "root": "Ám linh căn",
+      "root_count": 1,
+      "realm": "4.7",
+      "stats": {
+        "hp": {
+          "max": 1955215998.3627484,
+          "current": 1955215998.3627484
+        },
+        "linh": {
+          "max": 733205999.3860307,
+          "current": 642027181.7710159
+        },
+        "suc": 195521599.83627483,
+        "phat": 52139093.2896733,
+        "cong_percent": 493.37659714478735,
+        "thu": 114054266.57116038,
+        "khong": 97760799.91813742,
+        "an": 104278186.5793466,
+        "chuan": 105907533.24464884,
+        "vat": 171081399.8567405,
+        "giap": 92872759.92223054,
+        "the": {
+          "max": 896140665.9162596,
+          "current": 896140665.9162596
+        },
+        "toc": {
+          "base_points": 178803795.0052244,
+          "points": 178803795.0052244,
+          "B": 11,
+          "muscle_m_s": 918.527560013245
+        },
+        "lien": {
+          "base_points": 178803795.0052244,
+          "points": 178803795.0052244,
+          "base_per_second": 0.6,
+          "per_second": 60.622818960874156,
+          "interval_seconds": 0.01649543879913268
+        },
+        "tri": 160
+      },
+      "van_percent": 100,
+      "growth": {
+        "LK_minor": 0.15,
+        "LK_to_TC": 2.5,
+        "TC_minor": 0.3,
+        "TC_to_KD": 3,
+        "KD_minor": 0.4,
+        "KD_to_NA": 8,
+        "NA_minor": 0.6,
+        "NA_to_HT": 25,
+        "HT_minor": 0.75
+      },
+      "inventory": {
+        "am_linh_dan_grade3": 3
+      },
+      "cultivation": {
+        "active": false,
+        "source": "purified yin energy from Cửu U seal",
+        "yin_current": 0,
+        "yin_consumed": 409055980,
+        "dark_equivalent_remaining": 0,
+        "rate_dark_per_second": 52139093.2896733,
+        "automatic_breakthrough": true,
+        "major_breakthrough_ready": false
+      },
+      "stat_provenance": "Rules/YinEnergyAndTieuBach-57-06-21.json",
+      "prior_pills": "6 grade 1 + 3 grade 2 previously consumed, unquantified historic contribution not credited again separately",
+      "latest_locked_checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json"
+    },
+    "summary": {
+      "realm": "4.7",
+      "attempts": 5168,
+      "successes": 13,
+      "failures": 5155,
+      "linh_spent": 408363506718.5895,
+      "seconds": 37539.17062844256,
+      "yin_allocated": 409005000,
+      "yin_consumed": 409005000,
+      "yin_remaining": 0,
+      "seed": 610701,
+      "tail": {
+        "attempts": 208,
+        "failures": 208
+      },
+      "rows": [
+        {
+          "from": "3.4",
+          "to": "3.5",
+          "attempts": 222,
+          "failures": 221,
+          "G": 0.4,
+          "cap": 902866.2648125621,
+          "phat": 64203.82327555999,
+          "secs": 1556.3267556040364,
+          "spent": 71584396.71013917
+        },
+        {
+          "from": "3.5",
+          "to": "3.6",
+          "attempts": 34,
+          "failures": 33,
+          "G": 0.4,
+          "cap": 1264012.770737587,
+          "phat": 89885.35258578398,
+          "secs": 1797.398184175465,
+          "spent": 86933123.21195267
+        },
+        {
+          "from": "3.6",
+          "to": "3.7",
+          "attempts": 280,
+          "failures": 279,
+          "G": 0.4,
+          "cap": 1769617.8790326216,
+          "phat": 125839.49362009756,
+          "secs": 3768.1571127468937,
+          "spent": 263894911.11521503
+        },
+        {
+          "from": "3.7",
+          "to": "3.8",
+          "attempts": 45,
+          "failures": 44,
+          "G": 0.4,
+          "cap": 2477465.03064567,
+          "phat": 176175.29106813658,
+          "secs": 4086.572291318322,
+          "spent": 303711313.3934488
+        },
+        {
+          "from": "3.8",
+          "to": "3.9",
+          "attempts": 15,
+          "failures": 14,
+          "G": 0.4,
+          "cap": 3468451.042903938,
+          "phat": 246645.40749539118,
+          "secs": 4194.04996988975,
+          "spent": 322292301.1232918
+        },
+        {
+          "from": "3.9",
+          "to": "3.10",
+          "attempts": 125,
+          "failures": 124,
+          "G": 0.4,
+          "cap": 4855831.460065513,
+          "phat": 345303.57049354765,
+          "secs": 5074.965148461179,
+          "spent": 539070491.3047856
+        },
+        {
+          "from": "3.10",
+          "to": "4.1",
+          "attempts": 75,
+          "failures": 74,
+          "G": 8,
+          "cap": 43702483.14058962,
+          "phat": 3107732.134441929,
+          "secs": 6770.567827032607,
+          "spent": 866839114.859212
+        },
+        {
+          "from": "4.1",
+          "to": "4.2",
+          "attempts": 2186,
+          "failures": 2185,
+          "G": 0.6,
+          "cap": 69923973.0249434,
+          "phat": 4972371.415107086,
+          "secs": 22147.755327032606,
+          "spent": 48633653187.5243
+        },
+        {
+          "from": "4.2",
+          "to": "4.3",
+          "attempts": 535,
+          "failures": 534,
+          "G": 0.6,
+          "cap": 111878356.83990943,
+          "phat": 7955794.264171339,
+          "secs": 25912.110795782606,
+          "spent": 67338315971.69792
+        },
+        {
+          "from": "4.3",
+          "to": "4.4",
+          "attempts": 7,
+          "failures": 6,
+          "G": 0.6,
+          "cap": 179005370.9438551,
+          "phat": 12729270.822674142,
+          "secs": 25963.966264532606,
+          "spent": 67729890220.63759
+        },
+        {
+          "from": "4.4",
+          "to": "4.5",
+          "attempts": 391,
+          "failures": 390,
+          "G": 0.6,
+          "cap": 286408593.5101682,
+          "phat": 20366833.31627863,
+          "secs": 28715.821733282606,
+          "spent": 102725440240.1598
+        },
+        {
+          "from": "4.5",
+          "to": "4.6",
+          "attempts": 117,
+          "failures": 116,
+          "G": 0.6,
+          "cap": 458253749.6162691,
+          "phat": 32586933.306045808,
+          "secs": 29541.114702032606,
+          "spent": 119480342960.5043
+        },
+        {
+          "from": "4.6",
+          "to": "4.7",
+          "attempts": 928,
+          "failures": 927,
+          "G": 0.6,
+          "cap": 733205999.3860307,
+          "phat": 52139093.2896733,
+          "secs": 36068.7514207826,
+          "spent": 332110082782.4469
+        }
+      ]
+    }
+  },
+  "thanh_nhi": {
+    "character": {
+      "name": "Thanh Nhi",
+      "species": "Âm hồn",
+      "type": "âm hồn trong Dưỡng Hồn Đăng",
+      "companion_of": "ma_long",
+      "realm": "4.7",
+      "root": "Ám (tương thích âm lực; khởi tạo riêng, không xác nhận linh căn nhục thân cũ)",
+      "root_count": 1,
+      "stats": {
+        "hp": {
+          "max": 946167492.8282503,
+          "current": 946167492.8282503
+        },
+        "linh": {
+          "max": 394236455.3451042,
+          "current": 302204297.16685104
+        },
+        "suc": 70962561.9621188,
+        "phat": 27596551.874157302,
+        "cong_percent": 478.31559834179524,
+        "thu": 86732020.17592296,
+        "khong": 126155665.71043335,
+        "an": 118270936.60353129,
+        "chuan": 78847291.06902084,
+        "vat": 0,
+        "giap": 0,
+        "the": {
+          "max": 0,
+          "current": 0
+        },
+        "toc": {
+          "base_points": 0,
+          "points": 0,
+          "B": null,
+          "muscle_m_s": null
+        },
+        "lien": {
+          "base_points": 0,
+          "points": 0,
+          "base_per_second": null,
+          "per_second": null,
+          "interval_seconds": null
+        },
+        "tri": 200
+      },
+      "growth": {
+        "TC_minor": 0.3,
+        "TC_to_KD": 3.5,
+        "KD_minor": 0.35,
+        "KD_to_NA": 7,
+        "NA_minor": 0.55,
+        "NA_to_HT": 23,
+        "HT_minor": 0.7
+      },
+      "van_percent": 100,
+      "inventory": {},
+      "stat_provenance": "New individual soul cultivation baseline; spiritual integrity represented by hp. No physical body; physical stats zero and physical movement/attack frequency not defined. Soul combat mechanics not initialized.",
+      "cultivation": {
+        "active": false,
+        "source": "purified yin energy from Cửu U seal",
+        "yin_current": 0,
+        "dark_equivalent_remaining": 0,
+        "rate_dark_per_second": 27596551.874157302,
+        "automatic_breakthrough": true,
+        "major_breakthrough_ready": false,
+        "yin_consumed": 409005000
+      },
+      "latest_locked_checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json"
+    },
+    "summary": {
+      "realm": "4.7",
+      "attempts": 6009,
+      "successes": 26,
+      "failures": 5983,
+      "linh_spent": 408702795702.886,
+      "seconds": 45464.306829333225,
+      "yin_allocated": 409005000,
+      "yin_consumed": 409005000,
+      "yin_remaining": 0,
+      "seed": 610702,
+      "tail": {
+        "attempts": 1278,
+        "failures": 1278
+      },
+      "rows": [
+        {
+          "from": "2.1",
+          "to": "2.2",
+          "attempts": 8,
+          "failures": 7,
+          "G": 0.3,
+          "cap": 6500,
+          "phat": 455,
+          "secs": 64.28571428571429,
+          "spent": 20000
+        },
+        {
+          "from": "2.2",
+          "to": "2.3",
+          "attempts": 17,
+          "failures": 16,
+          "G": 0.3,
+          "cap": 8450,
+          "phat": 591.5,
+          "secs": 187.36263736263732,
+          "spent": 75250
+        },
+        {
+          "from": "2.3",
+          "to": "2.4",
+          "attempts": 10,
+          "failures": 9,
+          "G": 0.3,
+          "cap": 10985,
+          "phat": 768.95,
+          "secs": 260.43956043956035,
+          "spent": 117500
+        },
+        {
+          "from": "2.4",
+          "to": "2.5",
+          "attempts": 2,
+          "failures": 1,
+          "G": 0.3,
+          "cap": 14280.5,
+          "phat": 999.6350000000001,
+          "secs": 276.37362637362634,
+          "spent": 128485
+        },
+        {
+          "from": "2.5",
+          "to": "2.6",
+          "attempts": 1,
+          "failures": 0,
+          "G": 0.3,
+          "cap": 18564.65,
+          "phat": 1299.5255000000002,
+          "secs": 285.16483516483515,
+          "spent": 135625.25
+        },
+        {
+          "from": "2.6",
+          "to": "2.7",
+          "attempts": 5,
+          "failures": 4,
+          "G": 0.3,
+          "cap": 24134.045000000002,
+          "phat": 1689.3831500000003,
+          "secs": 322.52747252747264,
+          "spent": 182036.87500000006
+        },
+        {
+          "from": "2.7",
+          "to": "2.8",
+          "attempts": 6,
+          "failures": 5,
+          "G": 0.3,
+          "cap": 31374.258500000004,
+          "phat": 2196.1980950000006,
+          "secs": 367.0329670329673,
+          "spent": 254439.01
+        },
+        {
+          "from": "2.8",
+          "to": "2.9",
+          "attempts": 12,
+          "failures": 11,
+          "G": 0.3,
+          "cap": 40786.53605,
+          "phat": 2855.057523500001,
+          "secs": 454.39560439560495,
+          "spent": 442684.561
+        },
+        {
+          "from": "2.9",
+          "to": "2.10",
+          "attempts": 27,
+          "failures": 26,
+          "G": 0.3,
+          "cap": 53022.49686500001,
+          "phat": 3711.5747805500014,
+          "secs": 648.901098901099,
+          "spent": 993302.7976749999
+        },
+        {
+          "from": "2.10",
+          "to": "3.1",
+          "attempts": 44,
+          "failures": 43,
+          "G": 3.5,
+          "cap": 238601.23589250003,
+          "phat": 16702.086512475005,
+          "secs": 1650.5494505494519,
+          "spent": 3092993.673529002
+        },
+        {
+          "from": "3.1",
+          "to": "3.2",
+          "attempts": 153,
+          "failures": 152,
+          "G": 0.35,
+          "cap": 322111.66845487506,
+          "phat": 22547.81679184126,
+          "secs": 2750.231990232009,
+          "spent": 21345988.219305232
+        },
+        {
+          "from": "3.2",
+          "to": "3.3",
+          "attempts": 31,
+          "failures": 30,
+          "G": 0.35,
+          "cap": 434850.75241408136,
+          "phat": 30439.5526689857,
+          "secs": 2973.5124135124383,
+          "spent": 26338719.08035584
+        },
+        {
+          "from": "3.3",
+          "to": "3.4",
+          "attempts": 102,
+          "failures": 101,
+          "G": 0.35,
+          "cap": 587048.5157590099,
+          "phat": 41093.3961031307,
+          "secs": 3703.9356939357385,
+          "spent": 48516107.45347392
+        },
+        {
+          "from": "3.4",
+          "to": "3.5",
+          "attempts": 24,
+          "failures": 23,
+          "G": 0.35,
+          "cap": 792515.4962746634,
+          "phat": 55476.08473922645,
+          "secs": 3877.2161172161664,
+          "spent": 55560689.64258199
+        },
+        {
+          "from": "3.5",
+          "to": "3.6",
+          "attempts": 8,
+          "failures": 7,
+          "G": 0.35,
+          "cap": 1069895.9199707955,
+          "phat": 74892.71439795571,
+          "secs": 3936.210826210877,
+          "spent": 58730751.62768065
+        },
+        {
+          "from": "3.6",
+          "to": "3.7",
+          "attempts": 98,
+          "failures": 97,
+          "G": 0.35,
+          "cap": 1444359.491960574,
+          "phat": 101105.16443724022,
+          "secs": 4638.0626780627135,
+          "spent": 111155651.70625025
+        },
+        {
+          "from": "3.7",
+          "to": "3.8",
+          "attempts": 68,
+          "failures": 67,
+          "G": 0.35,
+          "cap": 1949885.314146775,
+          "phat": 136491.97199027432,
+          "secs": 5125.628815628834,
+          "spent": 160263874.43291014
+        },
+        {
+          "from": "3.8",
+          "to": "3.9",
+          "attempts": 83,
+          "failures": 82,
+          "G": 0.35,
+          "cap": 2632345.1740981466,
+          "phat": 184264.16218687035,
+          "secs": 5720.337810337807,
+          "spent": 241184114.97000057
+        },
+        {
+          "from": "3.9",
+          "to": "3.10",
+          "attempts": 5,
+          "failures": 4,
+          "G": 0.35,
+          "cap": 3553665.9850324984,
+          "phat": 248756.618952275,
+          "secs": 5757.903947903944,
+          "spent": 247764977.9052459
+        },
+        {
+          "from": "3.10",
+          "to": "4.1",
+          "attempts": 114,
+          "failures": 113,
+          "G": 7,
+          "cap": 28429327.880259987,
+          "phat": 1990052.9516182,
+          "secs": 8359.755799755825,
+          "spent": 612371107.9695808
+        },
+        {
+          "from": "4.1",
+          "to": "4.2",
+          "attempts": 743,
+          "failures": 742,
+          "G": 0.55,
+          "cap": 44065458.21440298,
+          "phat": 3084582.07500821,
+          "secs": 13673.862942612775,
+          "spent": 11173866415.486246
+        },
+        {
+          "from": "4.2",
+          "to": "4.3",
+          "attempts": 622,
+          "failures": 621,
+          "G": 0.55,
+          "cap": 68301460.23232463,
+          "phat": 4781102.216262725,
+          "secs": 18119.25464768218,
+          "spent": 24878223920.165035
+        },
+        {
+          "from": "4.3",
+          "to": "4.4",
+          "attempts": 1896,
+          "failures": 1895,
+          "G": 0.55,
+          "cap": 105867263.36010318,
+          "phat": 7410708.435207224,
+          "secs": 31664.64635275426,
+          "spent": 89628008220.41312
+        },
+        {
+          "from": "4.4",
+          "to": "4.5",
+          "attempts": 129,
+          "failures": 128,
+          "G": 0.55,
+          "cap": 164094258.20815992,
+          "phat": 11486598.074571198,
+          "secs": 32588.60948639501,
+          "spent": 96456446707.14005
+        },
+        {
+          "from": "4.5",
+          "to": "4.6",
+          "attempts": 137,
+          "failures": 136,
+          "G": 0.55,
+          "cap": 254346100.22264788,
+          "phat": 17804227.015585355,
+          "secs": 33569.71547717822,
+          "spent": 107696903394.39903
+        },
+        {
+          "from": "4.6",
+          "to": "4.7",
+          "attempts": 386,
+          "failures": 385,
+          "G": 0.55,
+          "cap": 394236455.3451042,
+          "phat": 27596551.874157302,
+          "secs": 36329.39289653226,
+          "spent": 156785700737.37167
+        }
+      ]
+    }
+  },
+  "seal": {
+    "released": 8,
+    "final_remaining": 150570000,
+    "final_progress_percent": 0.4166666666666667,
+    "active": false
+  }
+}
