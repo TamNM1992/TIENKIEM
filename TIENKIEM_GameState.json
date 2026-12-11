@@ -91403,6 +91403,19 @@
     "ma_long_growth_canon": {
       "source": "Rules/MaLongGrowthCanon.json",
       "mandatory": true
+    },
+    "npc_personality_runtime": {
+      "mandatory": true,
+      "rule": "Rules/NPC_Personality_Runtime.json",
+      "profiles": "Rules/NPC_Personality_Profiles.json",
+      "read_before_each_scene": true,
+      "initialize_before_acting": true,
+      "independent_goals": true,
+      "pairwise_speech": true,
+      "hidden_internal_state": true,
+      "persist_and_verify_changes": true,
+      "stop_on_read_or_write_failure": true,
+      "ma_long_player_only": true
     }
   },
   "breakthrough_log": [
@@ -97560,6 +97573,7 @@
     "allow_multi_month_year": true,
     "check_npc_canon_before_scene": true,
     "retain_automatic_monthly_git_settlement": true,
-    "no_forced_dialogue_at_month_end": true
+    "no_forced_dialogue_at_month_end": true,
+    "npc_personality_preflight_required": true
   }
 }
