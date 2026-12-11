@@ -1048,7 +1048,30 @@
             "unit": "hạ phẩm linh thạch / hành khách"
           },
           "scheduled_departure": "next day after 61-07-31",
-          "status": "advertised only; no ticket purchased; artifact-specific capacity/speed/cost not yet verified"
+          "status": "inventory initialized; no reservation or purchase",
+          "vessel": {
+            "id": "bac_lo_phi_chu_03",
+            "name": "Thanh Vân số 3",
+            "grade": 3,
+            "cruise_m_s": 200,
+            "max_m_s": 250,
+            "capacity_passengers": 80,
+            "crew": 6,
+            "cargo_capacity_kg": 12000,
+            "available_paid_seats": 11,
+            "energy_source": "hạ phẩm linh thạch, converter",
+            "cruise_linh_per_s": 12,
+            "cruise_seconds": 40000,
+            "scheduled_departure": {
+              "year": 61,
+              "month": 7,
+              "day": 32,
+              "hour": 3
+            },
+            "duration_hours": 11.11111111111111,
+            "operating_note": "No self-flight Linh debit for passengers. Carrier energy cost based on artifact-specific stats. No extra cost for standard cabin cargo; small non-disruptive companion beast and contained soul artifact do not occupy paid seat; manifested separate seat charged ordinary fare. No transport of openly hostile beasts. No reservation without payment.",
+            "status": "New artifact parameters initialized before dialogue; not derived from passenger realm."
+          }
         }
       ],
       "last_progress_checkpoint": "Story/61-07-31-bac-lo-transport-station.json"
