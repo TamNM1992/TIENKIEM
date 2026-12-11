@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "effective": "2026-12-11 user correction",
   "priority": "Mandatory across narrative, NPC behavior, travel and combat; overrides mundane terrain assumptions, retains established numerical mechanics",
   "confirmed": {
@@ -12,8 +12,9 @@
       "rate_linh_per_second": "v_m_s",
       "total_linh": "integral(v_m_s dt); at constant speed v_m_s * elapsed_seconds = distance_m",
       "hover_cost": "not specified; do not assume a separate hovering cost or free hovering as canon",
-      "speed_cap": "not specified by this revision; use established applicable speed mechanics if available, otherwise unresolved",
-      "load_modifier": "not specified; no invented modifier"
+      "speed_cap": "Self-flight maximum speed equals that character's current maximum movement speed (Tốc tối đa), computed by the existing character speed rules. No separate flight multiplier or independent flight speed stat. Artifact flight retains its own stats.",
+      "load_modifier": "not specified; no invented modifier",
+      "speed_cap_formula": "0 <= v_flight <= Vmax_character"
     },
     "flight_artifacts": {
       "cost": "Individual artifact-specific stats, not self-flight cost",
@@ -35,7 +36,8 @@
     "NPCs consider their own established abilities, motives, risk, resources and options including flight, and must undergo full NPC gate. Do not force a dramatic impasse for a minor obstacle.",
     "Actual impediments may include established flight suppression, hostile aerial creatures, weather, spiritual exhaustion, restrictive terrain or significant cargo/party constraints; do not invent them solely to force a stop.",
     "Travel can continue automatically under prior user instruction for routine actions only; preserve player agency for material cost or danger. Use established flight costs and speed if available; do not invent exact numerical cost or speed.",
-    "For each self-flight segment debit actual traveled distance in Linh under the confirmed cost interpretation, check available Linh and track concurrent recovery only under existing rules; do not double-count ground stamina or add unspecified cost. Keep artifact flight calculations separate. Ordinary mount travel retains prior rules."
+    "For each self-flight segment debit actual traveled distance in Linh under the confirmed cost interpretation, check available Linh and track concurrent recovery only under existing rules; do not double-count ground stamina or add unspecified cost. Keep artifact flight calculations separate. Ordinary mount travel retains prior rules.",
+    "For self-flight use the character's current maximum Tốc under applicable existing modifiers, not raw Tốc points. At selected actual speed v, consume v Linh/s and distance_m Linh total. Do not apply this cap to artifact-specific speed by default."
   ],
   "scene_correction": {
     "path": "Story/61-07-25-west-bypass-broken-bridge.json",
