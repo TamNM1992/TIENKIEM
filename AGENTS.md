@@ -21,3 +21,9 @@
 - Nguồn canon duy nhất cho cách áp dụng tăng trưởng: `Rules/MaLongGrowthCanon.json`. Đọc trước mọi lần đột phá; quy tắc này ưu tiên hơn mọi tỷ lệ thể chất trực tiếp trong tệp lịch sử.
 - Luôn lấy trần biên độ chính thức; G thực = Gmax × (1 + bổ sung thể chất), riêng Công nhân thêm 0,1. Tốc/Liên tính trên điểm; Trí cố định. Không suy diễn biên độ hoặc dùng hệ số nhân toàn chỉ số làm tỷ lệ tăng trưởng.
 - Bắt buộc tính bằng chương trình, kiểm tra test vectors và lập audit từng chỉ số từ snapshot gốc. Thiếu dữ liệu hoặc có xung đột thì không chốt bảng mới; không reroll kết quả đột phá đã xác nhận. Ghi Git và đọc lại xác minh trước khi tiếp diễn.
+
+## Kiểm định NPC bắt buộc — không đi tắt (11/12/2026)
+
+- Mỗi lượt có NPC hành động, phát ngôn, im lặng có chủ ý, kể cả NPC vô danh, ngoài màn hình, chiến đấu hoặc tua nhanh, phải đọc mới `Rules/NPC_Personality_Runtime.json` và `Rules/NPC_Personality_Profiles.json` từ Git main cùng GameState, AddressingCanon và lịch sử liên quan. Hồ sơ tính cách nằm trong Rules, không chỉ trong Characters.
+- Thực hiện đủ 7 bước theo đúng thứ tự trong `mandatory_gate.steps` của runtime v1.1 hoặc bản mới hơn; áp dụng cho từng NPC. Không dùng trí nhớ thay cho truy xuất, không bỏ bước vì lời thoại ngắn, không suy diễn theo ý người chơi. NPC tự quyết theo nhận thức, mục tiêu, tính cách và quan hệ của mình; giữ bí mật nội tâm, không điều khiển Ma Long.
+- Nếu thiếu hồ sơ, khởi tạo và lưu theo quy tắc runtime trước khi dùng; không bịa lịch sử. Nếu bất kỳ bước nào không hoàn thành, dừng ở trạng thái xác minh cuối cùng và báo đúng trở ngại. Lưu diễn biến, trạng thái thay đổi và đọc lại xác minh trước khi hiển thị phân cảnh mới. Không giả định ghi Git thành công.
