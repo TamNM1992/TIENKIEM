@@ -1022,6 +1022,13 @@
             "distance_km": 3,
             "mode": "road",
             "source": "Story/61-07-32-van-linh-city-entry.json"
+          },
+          {
+            "from": "van_linh_south_market",
+            "to": "van_linh_procurement_office",
+            "distance_km": 0.8,
+            "mode": "road",
+            "source": "New fixed internal road, 61-07-32"
           }
         ]
       },
@@ -1034,6 +1041,17 @@
         "kind": "commercial_street",
         "source": "Story/61-07-32-van-linh-city-entry.json",
         "environment_phat": null
+      },
+      {
+        "id": "van_linh_procurement_office",
+        "name": "Phòng thu mua phủ nha Vạn Lĩnh",
+        "parent": "van_linh_phu",
+        "x_km": 5500000.8,
+        "y_km": 1515471.4,
+        "kind": "government_procurement_office",
+        "faction_control": "van_linh_phu_authority",
+        "environment_phat": null,
+        "source": "Initialized local office location prior to first visit 61-07-32"
       }
     ],
     "additional_known_locations_unpinned": [
