@@ -1,0 +1,104 @@
+{
+  "type": "paid_passage_and_boarding",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 3,
+    "phase": "departure"
+  },
+  "previous_scene": "Story/61-07-31-bac-lo-ticket-inquiry.json",
+  "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "player_intent": "đặt vé, rồi lên phi chu",
+  "payment": {
+    "transaction_id": "bac_lo_passage_61_07_31_ma_long",
+    "date": {
+      "year": 61,
+      "month": 7,
+      "day": 31,
+      "phase": "after_inquiry"
+    },
+    "payer": "ma_long",
+    "currency": "low_spirit_stone",
+    "debit": 720,
+    "baseline_checkpoint": "Story/61-07-20-assets-and-disciples-settlement.json",
+    "baseline_balance": 195349.75799999997,
+    "balance_after_known_debit": 194629.75799999997,
+    "settlement": "Authoritative post-checkpoint expense, book exactly once when reconciling global ledger; other unquantified intervening transactions not assumed zero. No change to historical opening balance."
+  },
+  "reservation": {
+    "vessel_id": "bac_lo_phi_chu_03",
+    "paid_passengers": [
+      "ma_long",
+      "ly_mac_sau",
+      "trinh_linh_to",
+      "luc_tuyet",
+      "bach_linh",
+      "to_tieu_nguyet"
+    ],
+    "companions_no_seat": [
+      "tieu_bach",
+      "thanh_nhi"
+    ],
+    "fare_each": 120,
+    "seats_before": 11,
+    "seats_after": 5,
+    "status": "paid_and_boarded"
+  },
+  "journey": {
+    "from": "bac_lo_thuong_tram",
+    "to": "van_linh_phu",
+    "distance_km": 8000,
+    "cruise_m_s": 200,
+    "planned_seconds": 40000,
+    "planned_arrival": {
+      "year": 61,
+      "month": 7,
+      "day": 32,
+      "hour": 14,
+      "minute": 6,
+      "second": 40
+    },
+    "actual_elapsed_seconds": 0,
+    "actual_distance_km": 0,
+    "passenger_linh_debit": 0,
+    "route_completed_km": 525.6,
+    "route_remaining_km": 23474.4
+  },
+  "narrative": "Tô Tiểu Nguyệt thanh toán 720 hạ phẩm linh thạch, nhận sáu thẻ lên phi chu từ Tề quản sự. Sáng sớm ngày 32, cả đoàn lên Thanh Vân số ba. Tiểu Bạch vẫn trên vai Ma Long, Thanh Nhi ở trong Dưỡng Hồn Đăng. Đúng giờ thứ ba, thân phi chu rung nhẹ, từ từ rời bến rồi hướng về phương bắc. Lý Mạc Sầu chọn chỗ cạnh cửa sổ, nhìn núi rừng lùi dần bên dưới.",
+  "consequences": "All party boarded, fare paid; departure only, no arrival or additional cultivation gains. No month boundary. No new actor individually depicted.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Maps/WorldMap.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-31-bac-lo-ticket-inquiry.json",
+      "Story/61-07-31-bac-lo-transport-station.json",
+      "Story/61-07-20-assets-and-disciples-settlement.json",
+      "Characters/ma_long.json",
+      "Characters/to_tieu_nguyet.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/trinh_linh_to.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "Clerk sells available seats at listed fare; Tiểu Nguyệt uses expressly authorized funds only. Companion interests align with paid passage and saving time; no change of goals or speech imposed; Lý chooses her own seat. Existing carried companions accepted per prior terms. Avatars not found. No additional NPC individually simulated.",
+    "step_7": "Write and verify scene, map and profiles."
+  }
+}
