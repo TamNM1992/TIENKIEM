@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "date": {
-    "year": 60,
-    "month": 6,
-    "day": 3,
-    "hours_into_cultivation_day": 24.929919905262068,
-    "phase": "retreat_end"
+    "year": 61,
+    "month": 7,
+    "day": 20,
+    "hours_into_cultivation_day": 18.48197094758507,
+    "phase": "arrival_at_huashan_gate"
   },
   "characters": {
     "ma_long": {
       "name": "Ma Long",
       "alias": "A Long",
-      "age": 33,
+      "age": 34,
       "realm": "3.1",
       "stats": {
         "hp": {
@@ -89888,6 +89888,18 @@
         "thanh_nhi": "4.7"
       },
       "status": "Companion settlement only; preceding narrative and global date reconciliation pending"
+    },
+    {
+      "type": "huashan_return_calendar",
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 20,
+        "hours_into_cultivation_day": 18.48197094758507,
+        "phase": "arrival_at_huashan_gate"
+      },
+      "checkpoint": "Story/61-07-20-huashan-return-calendar.json",
+      "elapsed_hours": 14153.552051042336
     }
   ],
   "reconstruction": {
@@ -89930,6 +89942,11 @@
       "checkpoint": "Story/cuu-u-yin-companions-breakthrough-settlement.json",
       "absolute_date": null,
       "preceding_narrative_reconciliation_pending": true
+    },
+    "latest_calendar_sync": {
+      "checkpoint": "Story/61-07-20-huashan-return-calendar.json",
+      "prior_untracked_events_allocated_days": 15,
+      "other_narrative_ledgers_pending": true
     }
   },
   "rules": {
