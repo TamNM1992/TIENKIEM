@@ -132,13 +132,13 @@
       },
       "obligations": [],
       "independent_plan": "Đồng hành về bắc theo tình tiết chưa đồng bộ; quan tâm nguy cơ thi hóa.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Hôn nhân 53-05-16; đan sư, từng chuẩn bị thuốc cho chuyến đi; không xác nhận phụ thuộc toàn diện.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -223,13 +223,13 @@
       },
       "obligations": [],
       "independent_plan": "Tiếp tục đồng hành; không còn trực tiếp ở dịch trạm, tình hình thi hóa tại đó chưa rõ.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Đồng hành 4.7; không có quan hệ cũ với Mạc trưởng lão; không bịa ký ức.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       }
     },
     "thanh_nhi": {
@@ -303,13 +303,13 @@
       },
       "obligations": [],
       "independent_plan": "Trạng thái thực tế cần xác minh trước khi xuất hiện.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Âm hồn đồng hành 4.7; một Huyết Hồn Đan đã phân bổ, hiệu quả chưa xác nhận.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       }
     },
     "luc_tuyet": {
@@ -423,13 +423,13 @@
       },
       "obligations": [],
       "independent_plan": "Tái nhập đoàn theo tình tiết hiện tại, chưa đồng bộ lịch sử sau 61-07-20.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -543,13 +543,13 @@
       },
       "obligations": [],
       "independent_plan": "Đi cùng đoàn, chưa chốt nghĩa vụ hay hợp đồng mới.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       }
     },
     "to_tieu_nguyet": {
@@ -663,14 +663,14 @@
         "time": null
       },
       "obligations": [],
-      "independent_plan": "Đã hỏi vé và báo giá; chưa đặt, không tự dùng quỹ chung.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
+      "independent_plan": "Đã mua sáu vé theo chỉ thị, lên phi chu; tiếp tục hành trình tới Vạn Lĩnh phủ.",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -1143,14 +1143,14 @@
         "time": "61-07-27"
       },
       "obligations": [],
-      "independent_plan": "Tiếp tục hướng Chung Nam Sơn, chưa đến nơi; tự quyết quan hệ với Cổ Mộ, chưa có kế hoạch ghé thăm được phân định.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "independent_plan": "Đồng hành trên phi chu tới Vạn Lĩnh phủ, tiếp tục hướng Chung Nam Sơn.",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.; Current scene: Story/61-07-25-north-road-ly-mac-sau-reply.json",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Bắc Lộ thương trạm",
-        "relative_time": "after_daytime_travel",
-        "evidence": "Story/61-07-31-bac-lo-transport-station.json"
+        "location": "Trên phi chu Thanh Vân số 3, vừa rời Bắc Lộ thương trạm",
+        "relative_time": "61-07-32 hour 3 departure",
+        "evidence": "Story/61-07-32-thanh-van-03-boarding.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
@@ -2343,6 +2343,12 @@
             "source": "Trao đổi trực tiếp",
             "certainty": "observed inquiry, not reservation",
             "time": "61-07-31"
+          },
+          {
+            "claim": "Đoàn sáu khách thanh toán 720 linh thạch, nhận thẻ và lên chuyến Thanh Vân số 3.",
+            "source": "Giao dịch trực tiếp",
+            "certainty": "confirmed",
+            "time": "61-07-31/32"
           }
         ],
         "unknowns": "Không biết thân phận, tài sản hay cảnh giới bị che giấu của khách."
@@ -2357,12 +2363,12 @@
         "Thu tiền trước khi xác nhận vé",
         "Tuân quy định vận chuyển linh thú và hồn thể"
       ],
-      "independent_plan": "Tiếp tục bán vé chuyến ngày 32, không giữ chỗ không trả tiền.",
+      "independent_plan": "Chuyến Thanh Vân số 3 đã rời bến; tiếp tục công việc thương trạm.",
       "last_observed_location": {
         "location": "Bắc Lộ thương trạm, quầy vé",
         "relative_time": "after_daytime_travel"
       },
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
+      "last_update": "61-07-32; Story/61-07-32-thanh-van-03-boarding.json",
       "provenance": "Initialized local NPC for commercial transport inquiry; no past event invented.",
       "requires_completion": false
     }
