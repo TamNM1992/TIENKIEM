@@ -32,3 +32,8 @@
 
 - Bắt buộc đọc `Rules/FlightAndTerrainCanon.json` trước khi phân định hành trình/chướng ngại địa hình. Tu sĩ từ Trúc Cơ có thể phi hành; linh mã dùng thường xuyên để tiết kiệm sức, không phải vì tu sĩ không bay được. Không áp đặt hạn chế kiếm hiệp phàm tục.
 - Đánh giá cảnh giới, khả năng phi hành, trang bị, vật cưỡi và thành viên yếu hơn trước khi quyết định địa hình có thực sự cản trở. Chướng ngại thông thường nếu vượt được theo lệnh di chuyển hiện tại thì tự xử lý; không buộc dừng hỏi. NPC phải áp dụng đủ kiểm định 7 bước; không bịa chi phí phi hành, khả năng mang tải hoặc cấm không.
+
+## Quy mô địa lý và hành trình (11/12/2026)
+
+- Đọc `Rules/GeographyScaleCanon.json` trước mọi hành trình liên vùng. Tinh cầu chu vi 4 tỷ km; Thiên Nam là vùng nhỏ trên đại lục nhưng quy mô tuyệt đối rất lớn. Không dùng khoảng cách kiểu võ hiệp/Địa Cầu để rút ngắn hành trình. Cố định địa điểm, tuyến, cự ly và điều kiện môi trường trên Git khi khởi tạo; biên độ mới là tham chiếu thiết kế, không phải tất cả đã được người chơi chốt.
+- Tính thời gian theo cự ly, tốc độ thực của đoàn, địa hình, nghỉ và phương tiện; phân biệt đường vòng cục bộ với đích liên vùng. Mô phỏng độc lập các sự kiện trên đường, quyết toán từng tháng khi vượt mốc. Không tự đưa đoàn đến đích, nhập tông hoặc đổi mục tiêu. Đính chính hiện tại: tìm nơi yên tĩnh gần Chung Nam Sơn để tu luyện, không có kế hoạch lên Toàn Chân giáo; xem checkpoint sửa địa lý.
