@@ -132,13 +132,18 @@
       },
       "obligations": [],
       "independent_plan": "Đồng hành về bắc theo tình tiết chưa đồng bộ; quan tâm nguy cơ thi hóa.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "Hôn nhân 53-05-16; đan sư, từng chuẩn bị thuốc cho chuyến đi; không xác nhận phụ thuộc toàn diện.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
+      },
+      "last_flight_expense": {
+        "gross_linh": 30,
+        "source": "Story/61-07-25-west-bypass-flight-crossing.json",
+        "settlement": "scene ledger; avoid double count on calendar reconciliation"
       }
     },
     "tieu_bach": {
@@ -218,13 +223,13 @@
       },
       "obligations": [],
       "independent_plan": "Đang khống chế nguy cơ thi hóa tại dịch trạm; hành động tiếp theo chưa quyết định.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "Đồng hành 4.7; không có quan hệ cũ với Mạc trưởng lão; không bịa ký ức.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
       }
     },
     "thanh_nhi": {
@@ -298,13 +303,13 @@
       },
       "obligations": [],
       "independent_plan": "Trạng thái thực tế cần xác minh trước khi xuất hiện.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "Âm hồn đồng hành 4.7; một Huyết Hồn Đan đã phân bổ, hiệu quả chưa xác nhận.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
       }
     },
     "luc_tuyet": {
@@ -399,13 +404,18 @@
       },
       "obligations": [],
       "independent_plan": "Tái nhập đoàn theo tình tiết hiện tại, chưa đồng bộ lịch sử sau 61-07-20.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
+      },
+      "last_flight_expense": {
+        "gross_linh": 30,
+        "source": "Story/61-07-25-west-bypass-flight-crossing.json",
+        "settlement": "scene ledger; avoid double count on calendar reconciliation"
       }
     },
     "bach_linh": {
@@ -495,13 +505,13 @@
       },
       "obligations": [],
       "independent_plan": "Đi cùng đoàn, chưa chốt nghĩa vụ hay hợp đồng mới.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
       }
     },
     "to_tieu_nguyet": {
@@ -591,13 +601,18 @@
       },
       "obligations": [],
       "independent_plan": "Đi cùng đoàn; quan sát tài nguyên và khả năng hành nghề.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
+      },
+      "last_flight_expense": {
+        "gross_linh": 30,
+        "source": "Story/61-07-25-west-bypass-flight-crossing.json",
+        "settlement": "scene ledger; avoid double count on calendar reconciliation"
       }
     },
     "nhac_linh_san": {
@@ -1065,14 +1080,19 @@
         "time": "61-07-25 after departure"
       },
       "obligations": [],
-      "independent_plan": "Tiếp tục tìm đường tới Chung Nam Sơn; đã đến khe núi, chưa vượt qua hoặc quyết định cách vượt.",
-      "last_update": "61-07-25, after departure; Story/61-07-25-west-bypass-broken-bridge.json",
+      "independent_plan": "Đã vượt khe núi trên đường vòng; tiếp tục hướng Chung Nam Sơn khi đoàn di chuyển.",
+      "last_update": "61-07-25, crossing completed; Story/61-07-25-west-bypass-flight-crossing.json",
       "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.; Current scene: Story/61-07-25-north-road-ly-mac-sau-reply.json",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Đường vận củi phía tây — khe núi, cầu gỗ sập",
+        "location": "Đường vận củi phía tây — bờ bên kia khe núi",
         "relative_time": "after_early_afternoon_departure",
-        "evidence": "Story/61-07-25-west-bypass-broken-bridge.json"
+        "evidence": "Story/61-07-25-west-bypass-flight-crossing.json"
+      },
+      "last_flight_expense": {
+        "gross_linh": 30,
+        "source": "Story/61-07-25-west-bypass-flight-crossing.json",
+        "settlement": "scene ledger; avoid double count on calendar reconciliation"
       }
     },
     "bich_dao": {
