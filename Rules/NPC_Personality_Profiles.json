@@ -223,13 +223,13 @@
       },
       "obligations": [],
       "independent_plan": "Tiếp tục đồng hành; không còn trực tiếp ở dịch trạm, tình hình thi hóa tại đó chưa rõ.",
-      "last_update": "61-07-32; Story/61-07-32-van-linh-city-entry.json",
+      "last_update": "61-07-32; Story/61-07-32-van-linh-pill-sale-inquiry.json",
       "provenance": "Đồng hành 4.7; không có quan hệ cũ với Mạc trưởng lão; không bịa ký ức.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Nam nhai — Vạn Lĩnh phủ",
-        "relative_time": "61-07-32 14:31:40",
-        "evidence": "Story/61-07-32-van-linh-city-entry.json"
+        "location": "Phòng thu mua phủ nha Vạn Lĩnh",
+        "relative_time": "61-07-32 14:38:20; carried companions",
+        "evidence": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
       }
     },
     "thanh_nhi": {
@@ -303,13 +303,13 @@
       },
       "obligations": [],
       "independent_plan": "Trạng thái thực tế cần xác minh trước khi xuất hiện.",
-      "last_update": "61-07-32; Story/61-07-32-van-linh-city-entry.json",
+      "last_update": "61-07-32; Story/61-07-32-van-linh-pill-sale-inquiry.json",
       "provenance": "Âm hồn đồng hành 4.7; một Huyết Hồn Đan đã phân bổ, hiệu quả chưa xác nhận.",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Nam nhai — Vạn Lĩnh phủ",
-        "relative_time": "61-07-32 14:31:40",
-        "evidence": "Story/61-07-32-van-linh-city-entry.json"
+        "location": "Phòng thu mua phủ nha Vạn Lĩnh",
+        "relative_time": "61-07-32 14:38:20; carried companions",
+        "evidence": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
       }
     },
     "luc_tuyet": {
@@ -2449,10 +2449,29 @@
         },
         "unmapped": "Neutral formal commercial address"
       },
-      "relationships": {},
+      "relationships": {
+        "ma_long": {
+          "role": "Người đến đề nghị bán đan dược lần đầu; tên chưa được giới thiệu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-32",
+          "evidence": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
+        }
+      },
       "knowledge": {
         "verified_history": "Phụ trách tiếp nhận đề nghị bán vật tư của phủ nha; chưa quen Ma Long.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Một đạo hữu đến hỏi bán đan dược, chưa nêu loại, phẩm cấp, số lượng",
+            "source": "Trao đổi trực tiếp",
+            "certainty": "observed",
+            "time": "61-07-32"
+          }
+        ],
         "unknowns": "Không biết đan dược, thân phận hay cảnh giới thực của khách trước khi được tiết lộ."
       },
       "emotion": {
@@ -2463,12 +2482,13 @@
       "obligations": [
         "Đối chiếu chất lượng và nhu cầu trước khi báo giá chính thức"
       ],
-      "independent_plan": "Tiếp nhận đề nghị mua bán, ưu tiên đan dược hồi phục thực dụng.",
+      "independent_plan": "Chờ thông tin hàng để cân nhắc nhu cầu và báo giá; không cam kết giao dịch.",
       "last_observed_location": {
-        "location": "Vạn Lĩnh phủ — phòng thu mua phủ nha",
-        "relative_time": "61-07-32 after city entry"
+        "location": "Phòng thu mua phủ nha Vạn Lĩnh",
+        "relative_time": "61-07-32 14:38:20",
+        "evidence": "Story/61-07-32-van-linh-pill-sale-inquiry.json"
       },
-      "last_update": "61-07-32 before contact",
+      "last_update": "61-07-32; Story/61-07-32-van-linh-pill-sale-inquiry.json",
       "provenance": "New procurement role initialized under world faction rules; no earlier acquaintance.",
       "requires_completion": false
     }
