@@ -1,0 +1,50 @@
+{
+  "id": "van_linh_linh_duoc_phuong",
+  "name": "Linh Dược phường",
+  "type": "local independent alchemist and medicine guild",
+  "territory": "Local market premises; exact extent unknown",
+  "economy": {
+    "confirmed_activities": [
+      "dược liệu",
+      "đan dược"
+    ]
+  },
+  "public_agenda": "Bảo vệ nguồn hàng và hoạt động dược phường",
+  "current_operations": "Ordinary trade",
+  "checkpoint": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "hours_into_cultivation_day": 14.11111111111111,
+    "phase": "arrival_at_van_linh_port"
+  },
+  "location": {
+    "map_id": "van_linh_phu",
+    "anchor_only": true
+  },
+  "leadership": null,
+  "organization": null,
+  "scale": null,
+  "resources": null,
+  "military": null,
+  "dependencies": null,
+  "private_agenda": null,
+  "internal_factions": null,
+  "allies": null,
+  "rivals": null,
+  "intelligence": null,
+  "history": [
+    {
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 32,
+        "hours_into_cultivation_day": 14.11111111111111,
+        "phase": "arrival_at_van_linh_port"
+      },
+      "type": "initialization",
+      "source": "Story/61-07-32-van-linh-arrival.json"
+    }
+  ],
+  "provenance": "New local institution initialized at first arrival; unknown details not assigned."
+}
