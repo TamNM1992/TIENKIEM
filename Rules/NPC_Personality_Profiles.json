@@ -1115,8 +1115,8 @@
           "fear": null,
           "resentment": null,
           "obligation": null,
-          "last_contact": "61-07-32 after departure",
-          "evidence": "Story/61-07-32-van-linh-question.json"
+          "last_contact": "61-07-32 at inn",
+          "evidence": "Story/61-07-32-van-linh-inn-stall-intent.json"
         }
       },
       "knowledge": {
@@ -1139,6 +1139,12 @@
             "source": "Thông tin chuyến đi và suy luận",
             "certainty": "route known; scale inferred; other facts unknown",
             "time": "61-07-32 after departure"
+          },
+          {
+            "claim": "Ma Long nói phủ nha ép giá đan dược, dự định bày quầy ngoài phố.",
+            "source": "Ma Long trực tiếp nói tại tiểu viện",
+            "certainty": "reported; actual prices and street demand unknown",
+            "time": "61-07-32 at inn"
           }
         ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
@@ -1149,14 +1155,14 @@
         "time": "61-07-27"
       },
       "obligations": [],
-      "independent_plan": "Đã tới Vạn Lĩnh phủ; quan tâm địa đồ vùng Chung Nam Sơn, chưa mua hoặc tách đoàn.",
-      "last_update": "61-07-32; Story/61-07-32-van-linh-city-entry.json",
+      "independent_plan": "Dự định qua Vạn Lĩnh thương hội xem địa đồ Chung Nam Sơn; chưa rời viện, chưa mua.",
+      "last_update": "61-07-32; Story/61-07-32-van-linh-inn-stall-intent.json",
       "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.; Current scene: Story/61-07-25-north-road-ly-mac-sau-reply.json",
       "requires_completion": false,
       "last_observed_location": {
-        "location": "Nam nhai — Vạn Lĩnh phủ",
-        "relative_time": "61-07-32 14:31:40",
-        "evidence": "Story/61-07-32-van-linh-city-entry.json"
+        "location": "Tiểu viện Thanh Vân khách điếm — Vạn Lĩnh",
+        "relative_time": "61-07-32 after procurement quote declined; exact hour unresolved",
+        "evidence": "Story/61-07-32-van-linh-inn-stall-intent.json"
       },
       "last_flight_expense": {
         "gross_linh": 30,
