@@ -1013,9 +1013,9 @@
         "zhongnan_outer"
       ],
       "length_km": 24000,
-      "completed_km": 180,
-      "remaining_km": 23820,
-      "current": "party_61_07_27",
+      "completed_km": 525.6,
+      "remaining_km": 23474.4,
+      "current": "bac_lo_thuong_tram",
       "source": "Story/61-07-27-geography-correction.json; provisional local alignment chosen to preserve recorded distance; not a claim that detailed roads are straight elsewhere",
       "edges": [
         {
@@ -1050,7 +1050,8 @@
           "scheduled_departure": "next day after 61-07-31",
           "status": "advertised only; no ticket purchased; artifact-specific capacity/speed/cost not yet verified"
         }
-      ]
+      ],
+      "last_progress_checkpoint": "Story/61-07-31-bac-lo-transport-station.json"
     }
   },
   "rules": [
