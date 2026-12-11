@@ -1,0 +1,100 @@
+{
+  "type": "north_route_transport_opportunity",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 31,
+    "phase": "after_daytime_travel",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-27-geography-correction.json",
+  "map": "Maps/WorldMap.json",
+  "location": "Bắc Lộ thương trạm",
+  "location_id": "bac_lo_thuong_tram",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "player_intent": "Continue northward journey",
+  "travel": {
+    "mode": "same ordinary walking as last verified segment",
+    "pace_m_s": 2,
+    "days": [
+      {
+        "day": 28,
+        "moving_hours": 12,
+        "distance_km": 86.4
+      },
+      {
+        "day": 29,
+        "moving_hours": 12,
+        "distance_km": 86.4
+      },
+      {
+        "day": 30,
+        "moving_hours": 12,
+        "distance_km": 86.4
+      },
+      {
+        "day": 31,
+        "moving_hours": 12,
+        "distance_km": 86.4
+      }
+    ],
+    "moving_hours": 48,
+    "distance_km": 345.6,
+    "completed_km": 525.6,
+    "remaining_km": 23474.4,
+    "rest": "18h/day nontravel including ordinary rest; no unconfirmed cultivation schedule or mount use",
+    "ecology": "No direct wildlife encounter or combat in these four segments. Existing local crisis not automatically resolved.",
+    "accounting": "No month boundary crossed. Global accounting checkpoint remains 61-07-20; do not invent cultivation or food deductions. Previous 30 Linh flight cost retained."
+  },
+  "observations": {
+    "transport_offer": {
+      "id": "bac_lo_van_linh_passenger_offer",
+      "from": "bac_lo_thuong_tram",
+      "to": "van_linh_phu",
+      "advertised_distance_km": 8000,
+      "posted_price": {
+        "amount": 120,
+        "unit": "hạ phẩm linh thạch / hành khách"
+      },
+      "scheduled_departure": "next day after 61-07-31",
+      "status": "advertised only; no ticket purchased; artifact-specific capacity/speed/cost not yet verified"
+    },
+    "facilities": "linh mã stables and two moored passenger vessels visible",
+    "uncertainty": "availability, exact travel time, flight artifact stats and passenger counting not yet verified"
+  },
+  "narrative": "Bốn ngày tiếp theo, đoàn men quan đạo về phương bắc. Những cánh rừng thưa dần, nhường chỗ cho các đồi đất đỏ và những đoạn đường được lát đá. Ngày 31, đoàn tới Bắc Lộ thương trạm. Bên đường là những dãy chuồng linh mã; phía trên bãi rộng có hai chiếc phi chu lớn đang neo đậu. Trên bảng cáo thị có ghi tuyến tới Vạn Lĩnh phủ: 8.000 km, khởi hành ngày mai, 120 hạ phẩm linh thạch mỗi hành khách. Tô Tiểu Nguyệt đứng đọc bảng giá. — Sư phụ, tuyến này dài đến vậy, Nếu đi phi chu, chúng ta đỡ mất mấy tháng đi đường. Đệ tử muốn hỏi xem còn chỗ không.",
+  "consequences": "No purchase, no booking, no new NPC interlocutor or action beyond existing companions. Stop at material transport opportunity. No forced change of destination.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "AGENTS.md",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "Rules/GeographyScaleCanon.json",
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Maps/WorldMap.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-27-geography-correction.json",
+      "Characters/ma_long.json",
+      "Characters/trinh_linh_to.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/to_tieu_nguyet.json",
+      "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "Existing companions checked; current ordinary movement consistent with individual plans. Tô Tiểu Nguyệt independently identifies value of time versus ticket price, uses established address sư phụ, expresses desire to check availability, no purchase or action imposed on player. Other companions no new consequential independent action narrated. No fixed avatars found.",
+    "step_7": "Verify scene, profiles and map after write."
+  }
+}
