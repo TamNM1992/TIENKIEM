@@ -1,0 +1,73 @@
+{
+  "type": "routine_self_flight_crossing",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 25,
+    "phase": "after_early_afternoon_departure",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-25-west-bypass-broken-bridge.json",
+  "location": "Đường vận củi phía tây — bờ bên kia khe núi",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "player_intent": "chúng ta phi hành qua bên kia",
+  "geometry": {
+    "path_m": 30,
+    "source": "new local terrain parameter initialized by simulator; not a prior measurement",
+    "speed_m_s": 5,
+    "duration_seconds": 6
+  },
+  "flight": {
+    "canon": "Rules/FlightAndTerrainCanon.json v1.2",
+    "rate_linh_s": 5,
+    "individual_gross_cost": {
+      "ma_long": 30,
+      "ly_mac_sau": 30,
+      "trinh_linh_to": 30,
+      "luc_tuyet": 30,
+      "to_tieu_nguyet": 30
+    },
+    "ma_long_carries": [
+      "bach_linh",
+      "tieu_bach (on shoulder)",
+      "thanh_nhi (in Dưỡng Hồn Đăng)"
+    ],
+    "load": "Ordinary short crossing with one adult passenger and existing carried companions; no extra load modifier specified. No mount confirmed at scene; no mount loss, relocation or flight inferred.",
+    "balances": "Gross cost booked once in this scene. Last confirmed Ma Long, Lục Tuyết, Tô Tiểu Nguyệt balances sufficient; Lý Mạc Sầu and Trình Linh Tố numerical reserves not recorded, treat short routine expenditure as minor under established approximation policy, record gross debt only; do not invent closing balances. Do not overwrite unreconciled 61-07-20 global accounting checkpoint or double debit."
+  },
+  "narrative": "Lý Mạc Sầu trực tiếp phi thân qua khe núi. Ma Long mang theo Bạch Linh, Tiểu Bạch vẫn trên vai, Thanh Nhi ở trong Dưỡng Hồn Đăng. Trình Linh Tố, Lục Tuyết và Tô Tiểu Nguyệt tự thân phi hành theo. Chỉ vài giây, cả đoàn đã đặt chân xuống con đường bên kia. Không gặp cản trở.",
+  "consequences": "All party members cross; no new attack, no further travel, no item/resource change except listed flight expense.",
+  "preflight": {
+    "runtime": "1.1",
+    "sources": [
+      "Rules/FlightAndTerrainCanon.json",
+      "Rules/NPC_Personality_Runtime.json",
+      "Rules/NPC_Personality_Profiles.json",
+      "Rules/AddressingCanon.json",
+      "TIENKIEM_GameState.json",
+      "Story/61-07-25-west-bypass-broken-bridge.json",
+      "Story/61-07-25-north-road-alternate-route.json",
+      "Story/61-07-20-assets-and-disciples-settlement.json",
+      "Story/cuu-u-yin-companions-breakthrough-settlement.json",
+      "Rules/WorldExpansion-57-06-01.json",
+      "Characters/ma_long.json",
+      "Characters/trinh_linh_to.json",
+      "Characters/luc_tuyet.json",
+      "Characters/bach_linh.json",
+      "Characters/to_tieu_nguyet.json",
+      "Recent conversation retrieval: party positions, Lý Mạc Sầu Nguyên Anh hậu kỳ, Tiểu Bạch on shoulder, Thanh Nhi in lamp",
+      "Library /TIENKIEM/Avatars"
+    ],
+    "resolution": "Independent party members have destination alignment and low-risk crossing; Lý initiates without asking permission, Linh Tố and two Trúc Cơ disciples self-fly, Bạch Linh accepts routine assistance, carried companions remain in established positions. No fabricated speech or durable relationship changes. No avatar found. Exact current numerical balances not established for two NPCs; cost recorded rather than invented closing stats.",
+    "step_7": "Verify both files after write."
+  }
+}
