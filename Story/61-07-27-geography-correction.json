@@ -1,0 +1,70 @@
+{
+  "type": "user_authorized_geographic_scale_correction",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 27,
+    "phase": "after_daytime_travel",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-25-west-bypass-flight-crossing.json",
+  "supersedes": "Story/61-07-27-zhongnan-foothills-arrival.json",
+  "location": "Quan đạo phía bắc, đoạn sau đường vòng Thanh Phong dịch — chưa đến Chung Nam Sơn",
+  "party": [
+    "ma_long",
+    "ly_mac_sau",
+    "trinh_linh_to",
+    "tieu_bach",
+    "thanh_nhi",
+    "luc_tuyet",
+    "bach_linh",
+    "to_tieu_nguyet"
+  ],
+  "objective": "Tìm một nơi yên tĩnh gần Chung Nam Sơn để tu luyện lâu dài; không có kế hoạch lên Toàn Chân giáo, không tự thêm mục tiêu vào Cổ Mộ.",
+  "retain": {
+    "travel_km": 180,
+    "moving_hours": 25,
+    "overnight_rests": 2,
+    "segments": [
+      {
+        "day": 25,
+        "hours": 6,
+        "distance_km": 43.2
+      },
+      {
+        "day": 26,
+        "hours": 12,
+        "distance_km": 86.4
+      },
+      {
+        "day": 27,
+        "hours": 7,
+        "distance_km": 50.4
+      }
+    ],
+    "flight_expense_previous_scene": "unchanged; 30 Linh per self-flyer",
+    "encounters": "No combat in retained segment; local detour reconnects with northern main road."
+  },
+  "invalidate": [
+    "Arrival at Chung Nam Sơn on day 27",
+    "Seeing Chung Nam Sơn mountain range",
+    "Dialogue and decisions predicated on arrival; no commitment to Cổ Mộ"
+  ],
+  "route": {
+    "id": "north_route_zhongnan_61_07",
+    "origin": "Bờ bên kia khe núi, đường vòng Thanh Phong dịch",
+    "destination": "Vùng ngoại vi Chung Nam Sơn (not a particular sect or cave)",
+    "planned_route_total_km": 24000,
+    "completed_km": 180,
+    "remaining_planned_km": 23820,
+    "source": "Provisional simulator geographic initialization based on continental scale and regional journey; not prior established distance or verified route known to characters. Fixed baseline until user correction or actual rerouting; route alternatives separately recorded.",
+    "estimates": {
+      "walking_2m_s_12h_day": 275.6944444444444,
+      "grade1_mount_42_9339898569_kmh_12h_day_good_road": 46.23376505690538
+    },
+    "constraints": "Actual terrain, party mounts, rests, events and route conditions change ETA, not fixed geography. Do not assume mounts are present; do not automatically purchase any."
+  },
+  "npc_state_correction": "Revert arrival-dependent knowledge, mood and plan only; preserve stable personality, personal Cổ Mộ-related goals, prior beliefs and independent motives. No new NPC actions or dialogue adjudicated.",
+  "accounting": "Keep narrative date 61-07-27, no rewind of valid 25 hours or costs, no month boundary. Global accounting checkpoint remains 61-07-20 unresolved; no new cultivation gain or expenditure invented.",
+  "rules": "Rules/GeographyScaleCanon.json"
+}
