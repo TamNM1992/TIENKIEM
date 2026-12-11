@@ -391,10 +391,29 @@
         },
         "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
       },
-      "relationships": {},
+      "relationships": {
+        "bac_lo_ticket_clerk_01": {
+          "role": "Khách hỏi vé lần đầu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-31",
+          "evidence": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+        }
+      },
       "knowledge": {
         "verified_history": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Phi chu Thanh Vân số 3 còn 11 chỗ lúc hỏi, 120 linh thạch/người; thời gian dự kiến hơn 11 giờ; trả tiền mới giữ chỗ; linh thú nhỏ và hồn thể trong pháp khí không chiếm chỗ được miễn vé nếu không gây nguy hiểm.",
+            "source": "Tề quản sự tại quầy vé",
+            "certainty": "commercial terms at inquiry; availability may change",
+            "time": "61-07-31"
+          }
+        ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
       },
       "emotion": {
@@ -404,7 +423,7 @@
       },
       "obligations": [],
       "independent_plan": "Tái nhập đoàn theo tình tiết hiện tại, chưa đồng bộ lịch sử sau 61-07-20.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
       "provenance": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
       "requires_completion": false,
       "last_observed_location": {
@@ -492,10 +511,29 @@
         },
         "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
       },
-      "relationships": {},
+      "relationships": {
+        "bac_lo_ticket_clerk_01": {
+          "role": "Khách hỏi vé lần đầu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-31",
+          "evidence": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+        }
+      },
       "knowledge": {
         "verified_history": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Phi chu Thanh Vân số 3 còn 11 chỗ lúc hỏi, 120 linh thạch/người; thời gian dự kiến hơn 11 giờ; trả tiền mới giữ chỗ; linh thú nhỏ và hồn thể trong pháp khí không chiếm chỗ được miễn vé nếu không gây nguy hiểm.",
+            "source": "Tề quản sự tại quầy vé",
+            "certainty": "commercial terms at inquiry; availability may change",
+            "time": "61-07-31"
+          }
+        ],
         "unknowns": "All unverified facts remain unknown; no omniscience."
       },
       "emotion": {
@@ -505,7 +543,7 @@
       },
       "obligations": [],
       "independent_plan": "Đi cùng đoàn, chưa chốt nghĩa vụ hay hợp đồng mới.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
       "provenance": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
       "requires_completion": false,
       "last_observed_location": {
@@ -588,7 +626,19 @@
         },
         "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
       },
-      "relationships": {},
+      "relationships": {
+        "bac_lo_ticket_clerk_01": {
+          "role": "Khách hỏi vé lần đầu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-31",
+          "evidence": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+        }
+      },
       "knowledge": {
         "verified_history": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
         "beliefs": [
@@ -596,6 +646,12 @@
             "claim": "Bảng cáo thị Bắc Lộ thương trạm ghi tuyến Vạn Lĩnh phủ 8.000 km, 120 hạ phẩm linh thạch mỗi hành khách, khởi hành ngày mai",
             "source": "Cáo thị nhìn thấy",
             "certainty": "posted offer; availability unknown",
+            "time": "61-07-31"
+          },
+          {
+            "claim": "Phi chu Thanh Vân số 3 còn 11 chỗ lúc hỏi, 120 linh thạch/người; thời gian dự kiến hơn 11 giờ; trả tiền mới giữ chỗ; linh thú nhỏ và hồn thể trong pháp khí không chiếm chỗ được miễn vé nếu không gây nguy hiểm.",
+            "source": "Tề quản sự tại quầy vé",
+            "certainty": "commercial terms at inquiry; availability may change",
             "time": "61-07-31"
           }
         ],
@@ -607,8 +663,8 @@
         "time": null
       },
       "obligations": [],
-      "independent_plan": "Muốn tìm hiểu chỗ trống và giá thực tế của tuyến phi chu đi Vạn Lĩnh phủ; chưa đặt vé, không tự sử dụng quỹ chung.",
-      "last_update": "61-07-31; Story/61-07-31-bac-lo-transport-station.json",
+      "independent_plan": "Đã hỏi vé và báo giá; chưa đặt, không tự dùng quỹ chung.",
+      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
       "provenance": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
       "requires_completion": false,
       "last_observed_location": {
@@ -2244,10 +2300,51 @@
         },
         "unmapped": "Neutral commercial address."
       },
-      "relationships": {},
+      "relationships": {
+        "to_tieu_nguyet": {
+          "role": "Khách hỏi vé lần đầu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-31",
+          "evidence": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+        },
+        "luc_tuyet": {
+          "role": "Khách hỏi vé lần đầu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-31",
+          "evidence": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+        },
+        "bach_linh": {
+          "role": "Khách hỏi vé lần đầu",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "61-07-31",
+          "evidence": "Story/61-07-31-bac-lo-ticket-inquiry.json"
+        }
+      },
       "knowledge": {
         "verified_history": "Quản sự có quyền đọc sổ chỗ, giá và lịch tàu; không biết đoàn Ma Long trước cuộc hỏi.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Ba khách nữ hỏi điều kiện vé cho nhóm sáu người, linh thú nhỏ và hồn thể chứa trong pháp khí; chưa mua",
+            "source": "Trao đổi trực tiếp",
+            "certainty": "observed inquiry, not reservation",
+            "time": "61-07-31"
+          }
+        ],
         "unknowns": "Không biết thân phận, tài sản hay cảnh giới bị che giấu của khách."
       },
       "emotion": {
@@ -2265,7 +2362,7 @@
         "location": "Bắc Lộ thương trạm, quầy vé",
         "relative_time": "after_daytime_travel"
       },
-      "last_update": "61-07-31 before inquiry",
+      "last_update": "61-07-31; Story/61-07-31-bac-lo-ticket-inquiry.json",
       "provenance": "Initialized local NPC for commercial transport inquiry; no past event invented.",
       "requires_completion": false
     }
