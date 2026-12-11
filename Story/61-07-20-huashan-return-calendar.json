@@ -1,0 +1,43 @@
+{
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 20,
+    "hours_into_cultivation_day": 18.48197094758507,
+    "phase": "arrival_at_huashan_gate"
+  },
+  "previous_date": {
+    "year": 60,
+    "month": 6,
+    "day": 3,
+    "hours_into_cultivation_day": 24.929919905262068,
+    "phase": "retreat_end"
+  },
+  "elapsed_hours": 14153.552051042336,
+  "calendar": {
+    "hours_per_day": 30,
+    "days_per_month": 35,
+    "months_per_year": 12
+  },
+  "breakdown": {
+    "study_hours_elapsed": 12020.923076923076,
+    "seal_work_hours_elapsed": 1670,
+    "companion_assimilation_hours": 12.62897411925923,
+    "untracked_events_and_travel_allocated_hours": 450
+  },
+  "ma_long": {
+    "age": 34,
+    "realm": "3.1",
+    "location": "Hoa Sơn — sơn môn"
+  },
+  "companions_present": [
+    "Lý Mạc Sầu",
+    "Tiểu Bạch",
+    "Thanh Nhi"
+  ],
+  "notes": [
+    "15 days allocated to previously unquantified events and travel; reconstruction, not original measured durations.",
+    "Calendar only; unsynchronized inventory, combat, NPC progression and other events not adjudicated here.",
+    "Tả Lãnh Thiền at Chính Khí Đường according to current narrative."
+  ]
+}
