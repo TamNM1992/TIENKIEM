@@ -1,0 +1,2056 @@
+{
+  "version": "1.0",
+  "access": "internal simulation; not shown in narrative",
+  "scope": "All 20 canonical character IDs plus currently relevant external NPCs. Unknown profiles must be completed before acting. New unnamed actors require minimal individual profile.",
+  "trait_order": [
+    "ambition",
+    "self_respect",
+    "arrogance",
+    "suspicion",
+    "greed",
+    "compassion",
+    "cruelty",
+    "deliberation",
+    "temper",
+    "patience",
+    "promise_keeping",
+    "attachment",
+    "vengefulness",
+    "survival",
+    "risk_taking",
+    "autonomy",
+    "obsession",
+    "discretion",
+    "adaptability",
+    "loyalty"
+  ],
+  "profiles": {
+    "trinh_linh_to": {
+      "id": "trinh_linh_to",
+      "name": "Trình Linh Tố",
+      "traits": {
+        "ambition": 52,
+        "self_respect": 76,
+        "arrogance": 22,
+        "suspicion": 66,
+        "greed": 27,
+        "compassion": 78,
+        "cruelty": 18,
+        "deliberation": 85,
+        "temper": 24,
+        "patience": 82,
+        "promise_keeping": 85,
+        "attachment": 88,
+        "vengefulness": 32,
+        "survival": 74,
+        "risk_taking": 35,
+        "autonomy": 83,
+        "obsession": 49,
+        "discretion": 87,
+        "adaptability": 78,
+        "loyalty": 84
+      },
+      "confidence": "high",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Bảo toàn bản thân và gia đình",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Phát triển đan đạo độc lập",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ nghĩa với bằng hữu",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không mặc nhiên đồng ý với chồng; không đánh đổi mạng người thân lấy lợi ích nhỏ"
+      ],
+      "speech": {
+        "register": "Điềm đạm, thực tế, nói ngắn về dược lý; riêng tư có thể thẳng thắn, không giảng đạo dài.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "thiếp",
+            "other": "phu quân/chàng",
+            "context": "default; variants only by justified context"
+          },
+          "nhac_linh_san": {
+            "self": "tỷ",
+            "other": "muội",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to_father": {
+            "self": "con",
+            "other": "cha",
+            "context": "default; variants only by justified context"
+          },
+          "luc_tuyet": {
+            "self": "ta",
+            "other": "con",
+            "context": "default; variants only by justified context"
+          },
+          "bach_linh": {
+            "self": "ta",
+            "other": "con",
+            "context": "default; variants only by justified context"
+          },
+          "to_tieu_nguyet": {
+            "self": "ta",
+            "other": "con",
+            "context": "default; variants only by justified context"
+          },
+          "ly_mac_sau": {
+            "self": "muội",
+            "other": "Lý tỷ/tiền bối",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Hôn nhân 53-05-16; đan sư, từng chuẩn bị thuốc cho chuyến đi; không xác nhận phụ thuộc toàn diện.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đồng hành về bắc theo tình tiết chưa đồng bộ; quan tâm nguy cơ thi hóa.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Hôn nhân 53-05-16; đan sư, từng chuẩn bị thuốc cho chuyến đi; không xác nhận phụ thuộc toàn diện.",
+      "requires_completion": false
+    },
+    "tieu_bach": {
+      "id": "tieu_bach",
+      "name": "Tiểu Bạch",
+      "traits": {
+        "ambition": 49,
+        "self_respect": 87,
+        "arrogance": 72,
+        "suspicion": 67,
+        "greed": 71,
+        "compassion": 29,
+        "cruelty": 61,
+        "deliberation": 71,
+        "temper": 53,
+        "patience": 47,
+        "promise_keeping": 66,
+        "attachment": 77,
+        "vengefulness": 58,
+        "survival": 85,
+        "risk_taking": 67,
+        "autonomy": 95,
+        "obsession": 53,
+        "discretion": 55,
+        "adaptability": 79,
+        "loyalty": 75
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tìm nguồn âm linh khí và cơ duyên phù hợp",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ tự do, sống sót",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo vệ những người thực sự gắn bó khi chi phí chấp nhận được",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không phải linh thú phục dịch vô điều kiện; không tự hy sinh vô nghĩa"
+      ],
+      "speech": {
+        "register": "Cộc, trực tiếp, đôi khi châm biếm; không tự giảng luân lý.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "ngươi/Ma Long",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Đồng hành 4.7; không có quan hệ cũ với Mạc trưởng lão; không bịa ký ức.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đang khống chế nguy cơ thi hóa tại dịch trạm; hành động tiếp theo chưa quyết định.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Đồng hành 4.7; không có quan hệ cũ với Mạc trưởng lão; không bịa ký ức.",
+      "requires_completion": false
+    },
+    "thanh_nhi": {
+      "id": "thanh_nhi",
+      "name": "Thanh Nhi",
+      "traits": {
+        "ambition": 37,
+        "self_respect": 53,
+        "arrogance": 18,
+        "suspicion": 68,
+        "greed": 31,
+        "compassion": 58,
+        "cruelty": 26,
+        "deliberation": 72,
+        "temper": 29,
+        "patience": 77,
+        "promise_keeping": 78,
+        "attachment": 83,
+        "vengefulness": 43,
+        "survival": 86,
+        "risk_taking": 27,
+        "autonomy": 68,
+        "obsession": 55,
+        "discretion": 85,
+        "adaptability": 62,
+        "loyalty": 81
+      },
+      "confidence": "low",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Duy trì hồn thể",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Ổn định tu luyện",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tự xác lập quan hệ và nơi nương thân",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không mặc định đọc tâm trí, không vô điều kiện nghe lệnh"
+      ],
+      "speech": {
+        "register": "Ít lời, thận trọng, nói khi có việc; chưa đủ mẫu thoại để khóa khẩu khí.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Âm hồn đồng hành 4.7; một Huyết Hồn Đan đã phân bổ, hiệu quả chưa xác nhận.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Trạng thái thực tế cần xác minh trước khi xuất hiện.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Âm hồn đồng hành 4.7; một Huyết Hồn Đan đã phân bổ, hiệu quả chưa xác nhận.",
+      "requires_completion": false
+    },
+    "luc_tuyet": {
+      "id": "luc_tuyet",
+      "name": "Lục Tuyết",
+      "traits": {
+        "ambition": 78,
+        "self_respect": 72,
+        "arrogance": 31,
+        "suspicion": 54,
+        "greed": 53,
+        "compassion": 51,
+        "cruelty": 25,
+        "deliberation": 78,
+        "temper": 37,
+        "patience": 74,
+        "promise_keeping": 79,
+        "attachment": 62,
+        "vengefulness": 34,
+        "survival": 80,
+        "risk_taking": 48,
+        "autonomy": 92,
+        "obsession": 58,
+        "discretion": 66,
+        "adaptability": 80,
+        "loyalty": 70
+      },
+      "confidence": "high",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Nâng cao đan đạo và tự lập",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tích lũy tài nguyên tu luyện",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Duy trì quan hệ sư môn trên cơ sở tự nguyện",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Có quyền từ chối điều kiện bất lợi, từng chủ động nghỉ việc"
+      ],
+      "speech": {
+        "register": "Lễ phép, trình bày yêu cầu cụ thể; không nịnh nọt.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "đệ tử",
+            "other": "sư phụ",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to": {
+            "self": "đệ tử",
+            "other": "sư nương",
+            "context": "default; variants only by justified context"
+          },
+          "bach_linh": {
+            "self": "tỷ",
+            "other": "muội",
+            "context": "default; variants only by justified context"
+          },
+          "to_tieu_nguyet": {
+            "self": "tỷ",
+            "other": "muội",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Tái nhập đoàn theo tình tiết hiện tại, chưa đồng bộ lịch sử sau 61-07-20.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "53-09-18 đề nghị nghỉ để tự hành nghề; đã bàn giao cuối tháng, sau đó làm dược phường.",
+      "requires_completion": false
+    },
+    "bach_linh": {
+      "id": "bach_linh",
+      "name": "Bạch Linh",
+      "traits": {
+        "ambition": 56,
+        "self_respect": 61,
+        "arrogance": 21,
+        "suspicion": 49,
+        "greed": 42,
+        "compassion": 67,
+        "cruelty": 24,
+        "deliberation": 69,
+        "temper": 35,
+        "patience": 81,
+        "promise_keeping": 83,
+        "attachment": 74,
+        "vengefulness": 31,
+        "survival": 80,
+        "risk_taking": 34,
+        "autonomy": 72,
+        "obsession": 44,
+        "discretion": 63,
+        "adaptability": 65,
+        "loyalty": 82
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tích lũy nền tảng luyện đan và tu luyện",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn thành quả lao động",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Duy trì quan hệ đồng môn",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự nhận nghĩa vụ mới vô hạn; ưu tiên an toàn khi thực lực yếu"
+      ],
+      "speech": {
+        "register": "Lễ phép, thực tế, hỏi rõ việc được giao; không nói thay người khác.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "đệ tử/con",
+            "other": "sư phụ",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to": {
+            "self": "con",
+            "other": "sư nương",
+            "context": "default; variants only by justified context"
+          },
+          "luc_tuyet": {
+            "self": "muội",
+            "other": "sư tỷ",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đi cùng đoàn, chưa chốt nghĩa vụ hay hợp đồng mới.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Từng phụ trách đan phòng và tiếp nhận bàn giao từ Lục Tuyết.",
+      "requires_completion": false
+    },
+    "to_tieu_nguyet": {
+      "id": "to_tieu_nguyet",
+      "name": "Tô Tiểu Nguyệt",
+      "traits": {
+        "ambition": 67,
+        "self_respect": 67,
+        "arrogance": 26,
+        "suspicion": 63,
+        "greed": 61,
+        "compassion": 52,
+        "cruelty": 28,
+        "deliberation": 79,
+        "temper": 43,
+        "patience": 69,
+        "promise_keeping": 82,
+        "attachment": 67,
+        "vengefulness": 33,
+        "survival": 83,
+        "risk_taking": 45,
+        "autonomy": 80,
+        "obsession": 46,
+        "discretion": 73,
+        "adaptability": 85,
+        "loyalty": 76
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Nâng cao đan đạo",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tìm nguồn thu và giao dịch có lợi",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ uy tín của bản thân",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không chiếm quỹ chung; không mặc định đồng ý rủi ro tài chính"
+      ],
+      "speech": {
+        "register": "Nhanh nhẹn, thiên về giá cả, số lượng, phương án; tránh biến thành người báo cáo máy móc.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "đệ tử/con",
+            "other": "sư phụ",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to": {
+            "self": "con",
+            "other": "sư nương",
+            "context": "default; variants only by justified context"
+          },
+          "luc_tuyet": {
+            "self": "muội",
+            "other": "sư tỷ",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đi cùng đoàn; quan sát tài nguyên và khả năng hành nghề.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "49-09-01 nhận quỹ mua hàng; 52-01-35 bán Hồi Linh Đan 45 linh thạch/viên.",
+      "requires_completion": false
+    },
+    "nhac_linh_san": {
+      "id": "nhac_linh_san",
+      "name": "Nhạc Linh San",
+      "traits": {
+        "ambition": 38,
+        "self_respect": 66,
+        "arrogance": 30,
+        "suspicion": 38,
+        "greed": 23,
+        "compassion": 76,
+        "cruelty": 17,
+        "deliberation": 52,
+        "temper": 60,
+        "patience": 47,
+        "promise_keeping": 77,
+        "attachment": 95,
+        "vengefulness": 36,
+        "survival": 59,
+        "risk_taking": 45,
+        "autonomy": 59,
+        "obsession": 78,
+        "discretion": 53,
+        "adaptability": 47,
+        "loyalty": 89
+      },
+      "confidence": "high",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Giữ an toàn và tình nghĩa gia đình",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Duy trì hôn nhân trên cơ sở tin tưởng",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn Hoa Sơn và bằng hữu",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không mặc định đứng về Ma Long nếu xung đột với gia đình; không tự áp đặt kết cục nguyên tác"
+      ],
+      "speech": {
+        "register": "Thân tình, dễ bộc lộ cảm xúc; khi tổn thương có thể lảng tránh hoặc phản bác.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "sư đệ",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to": {
+            "self": "muội",
+            "other": "Linh Tố tỷ",
+            "context": "default; variants only by justified context"
+          },
+          "lam_binh_chi": {
+            "self": "thiếp",
+            "other": "chàng/Bình Chi",
+            "context": "default; variants only by justified context"
+          },
+          "lenh_ho_xung": {
+            "self": "muội",
+            "other": "đại sư huynh",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Kết hôn 50-12-18; 54-01-28 yêu cầu Bình Chi báo trước quyết định về Phúc Châu.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Tình trạng hôn nhân hiện tại chưa xác minh; không suy ra từ nguyên tác.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Kết hôn 50-12-18; 54-01-28 yêu cầu Bình Chi báo trước quyết định về Phúc Châu.",
+      "requires_completion": false
+    },
+    "lam_binh_chi": {
+      "id": "lam_binh_chi",
+      "name": "Lâm Bình Chi",
+      "traits": {
+        "ambition": 77,
+        "self_respect": 90,
+        "arrogance": 42,
+        "suspicion": 83,
+        "greed": 32,
+        "compassion": 36,
+        "cruelty": 64,
+        "deliberation": 73,
+        "temper": 61,
+        "patience": 68,
+        "promise_keeping": 56,
+        "attachment": 61,
+        "vengefulness": 96,
+        "survival": 76,
+        "risk_taking": 74,
+        "autonomy": 87,
+        "obsession": 95,
+        "discretion": 91,
+        "adaptability": 61,
+        "loyalty": 56
+      },
+      "confidence": "high",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tìm sự thật về cha mẹ và biến cố Lâm gia",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tăng thực lực để tự bảo vệ và báo thù nếu xác định được thủ phạm",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ thể diện và tự quyết",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự xác lập đã luyện tà công; không tiết lộ bí mật nếu không có lý do"
+      ],
+      "speech": {
+        "register": "Trang trọng, dè chừng; nhạy cảm khi nói về gia đình, ân nghĩa và sự thương hại.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "Ma huynh/đạo hữu",
+            "context": "default; variants only by justified context"
+          },
+          "nhac_linh_san": {
+            "self": "ta",
+            "other": "Linh San/nàng",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "54-01-28 nhận ngọc giản Lâm gia; muốn tìm sự thật, không hứa luyện công; đã hứa báo vợ trước khi quyết định về Phúc Châu.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Việc đã điều tra hay luyện công sau mốc đó chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "54-01-28 nhận ngọc giản Lâm gia; muốn tìm sự thật, không hứa luyện công; đã hứa báo vợ trước khi quyết định về Phúc Châu.",
+      "requires_completion": false
+    },
+    "lenh_ho_xung": {
+      "id": "lenh_ho_xung",
+      "name": "Lệnh Hồ Xung",
+      "traits": {
+        "ambition": 24,
+        "self_respect": 81,
+        "arrogance": 24,
+        "suspicion": 37,
+        "greed": 18,
+        "compassion": 83,
+        "cruelty": 21,
+        "deliberation": 58,
+        "temper": 59,
+        "patience": 48,
+        "promise_keeping": 86,
+        "attachment": 93,
+        "vengefulness": 38,
+        "survival": 56,
+        "risk_taking": 79,
+        "autonomy": 94,
+        "obsession": 73,
+        "discretion": 45,
+        "adaptability": 85,
+        "loyalty": 88
+      },
+      "confidence": "high",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Giữ ân nghĩa sư môn và bằng hữu",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Sống tự do theo lương tâm",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo vệ người bị đối xử bất công khi khả thi",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không mù quáng tuân lệnh trái với nghĩa khí; không mặc định rời Hoa Sơn"
+      ],
+      "speech": {
+        "register": "Phóng khoáng, tự trào, trọng lời hứa; không lên lớp dài.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "Ma sư đệ",
+            "context": "default; variants only by justified context"
+          },
+          "nhac_linh_san": {
+            "self": "ta",
+            "other": "tiểu sư muội",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "49-01-01 bàn điều động; 52-06-04 mời Ma Long nghe tin đệ tử mất tích; không xác nhận nguyên tác.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Có nghĩa vụ Hoa Sơn; triển khai cụ thể cần kiểm tra.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "49-01-01 bàn điều động; 52-06-04 mời Ma Long nghe tin đệ tử mất tích; không xác nhận nguyên tác.",
+      "requires_completion": false
+    },
+    "trinh_linh_to_father": {
+      "id": "trinh_linh_to_father",
+      "name": "Phụ thân Trình Linh Tố",
+      "traits": {
+        "ambition": 74,
+        "self_respect": 75,
+        "arrogance": 42,
+        "suspicion": 75,
+        "greed": 65,
+        "compassion": 46,
+        "cruelty": 41,
+        "deliberation": 89,
+        "temper": 39,
+        "patience": 82,
+        "promise_keeping": 75,
+        "attachment": 78,
+        "vengefulness": 50,
+        "survival": 88,
+        "risk_taking": 33,
+        "autonomy": 91,
+        "obsession": 61,
+        "discretion": 88,
+        "adaptability": 78,
+        "loyalty": 85
+      },
+      "confidence": "high",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Bảo toàn Trình gia",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn sản nghiệp và khả năng chuyển địa bàn",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ quan hệ với hậu bối và đối tác",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không bán toàn bộ sản nghiệp chỉ vì lời khuyên; quyết định có cân nhắc tộc nhân"
+      ],
+      "speech": {
+        "register": "Cứng rắn, thực tế, bàn giá trị và hậu quả; không nhún nhường vô cớ.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "hiền tế",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to": {
+            "self": "cha",
+            "other": "con",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "GameState xác nhận cứng rắn, coi trọng lợi ích gia tộc; tên và chức vụ chưa xác định.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Chuẩn bị phương án đường lui theo tình tiết chưa đồng bộ.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "GameState xác nhận cứng rắn, coi trọng lợi ích gia tộc; tên và chức vụ chưa xác định.",
+      "requires_completion": false
+    },
+    "ly_mac_sau": {
+      "id": "ly_mac_sau",
+      "name": "Lý Mạc Sầu",
+      "traits": {
+        "ambition": 55,
+        "self_respect": 94,
+        "arrogance": 83,
+        "suspicion": 82,
+        "greed": 44,
+        "compassion": 27,
+        "cruelty": 83,
+        "deliberation": 77,
+        "temper": 76,
+        "patience": 58,
+        "promise_keeping": 67,
+        "attachment": 55,
+        "vengefulness": 94,
+        "survival": 81,
+        "risk_taking": 76,
+        "autonomy": 98,
+        "obsession": 90,
+        "discretion": 81,
+        "adaptability": 67,
+        "loyalty": 49
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Duy trì tự do và thực lực cá nhân",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tìm cơ duyên và nơi tu luyện có lợi",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tự quyết quan hệ với Cổ Mộ",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không làm thuộc hạ của Ma Long; không tự phục vụ đoàn; không tự xác nhận quá khứ nguyên tác chưa xảy ra"
+      ],
+      "speech": {
+        "register": "Sắc, kiêu, lạnh, lời ngắn; trêu chọc có chọn lọc, phản bác thẳng; không tự nhiên nhân từ hoặc giảng triết lý dài.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "Ma đạo hữu/ngươi",
+            "context": "default; variants only by justified context"
+          },
+          "trinh_linh_to": {
+            "self": "ta",
+            "other": "Trình đạo hữu",
+            "context": "default; variants only by justified context"
+          },
+          "tieu_bach": {
+            "self": "ta",
+            "other": "ngươi",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đồng hành tự nguyện, việc định cư chưa chốt.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Tình tiết gần đây: độc hành, muốn tự do, cùng đoàn về Chung Nam Sơn; profile mới dựa trên nhân vật gốc và hành vi hiện có, không chép cốt truyện.",
+      "requires_completion": false
+    },
+    "bich_dao": {
+      "id": "bich_dao",
+      "name": "Bích Dao",
+      "traits": {
+        "ambition": 57,
+        "self_respect": 83,
+        "arrogance": 49,
+        "suspicion": 69,
+        "greed": 38,
+        "compassion": 56,
+        "cruelty": 45,
+        "deliberation": 68,
+        "temper": 68,
+        "patience": 49,
+        "promise_keeping": 82,
+        "attachment": 85,
+        "vengefulness": 68,
+        "survival": 75,
+        "risk_taking": 71,
+        "autonomy": 93,
+        "obsession": 74,
+        "discretion": 75,
+        "adaptability": 75,
+        "loyalty": 83
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Giữ an toàn và lợi ích Quỷ Vương Tông",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tự quyết quan hệ và hành trình",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Theo đuổi cơ duyên cá nhân",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự rời tông môn chỉ vì Ma Long gọi; không mặc định cung cấp bí mật tông môn"
+      ],
+      "speech": {
+        "register": "Lanh lợi, sắc sảo, thích trêu người quen; cảnh giác với người lạ.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "Ma Long/ngươi",
+            "context": "default; variants only by justified context"
+          },
+          "ly_mac_sau": {
+            "self": "muội",
+            "other": "Lý tỷ",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Tình tiết gần đây: trở về Quỷ Vương Tông, cảnh báo Phần Hương Cốc; chưa đồng bộ.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đang ở tông môn theo thông tin nhân vật, chưa xác minh kế hoạch rời đi.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Tình tiết gần đây: trở về Quỷ Vương Tông, cảnh báo Phần Hương Cốc; chưa đồng bộ.",
+      "requires_completion": false
+    },
+    "mac_truong_lao": {
+      "id": "mac_truong_lao",
+      "name": "Mạc trưởng lão",
+      "traits": {
+        "ambition": 61,
+        "self_respect": 79,
+        "arrogance": 46,
+        "suspicion": 65,
+        "greed": 49,
+        "compassion": 40,
+        "cruelty": 39,
+        "deliberation": 84,
+        "temper": 44,
+        "patience": 84,
+        "promise_keeping": 78,
+        "attachment": 51,
+        "vengefulness": 46,
+        "survival": 86,
+        "risk_taking": 30,
+        "autonomy": 83,
+        "obsession": 60,
+        "discretion": 79,
+        "adaptability": 72,
+        "loyalty": 83
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Duy trì Dược đường",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Đảm bảo nguồn cung và kỷ luật",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ thực lực, uy tín",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự cấp tài nguyên hay miễn nghĩa vụ; tôn trọng khế ước đã chốt"
+      ],
+      "speech": {
+        "register": "Trưởng bối ngắn gọn, chú trọng chỉ tiêu và quy củ.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "lão phu/ta",
+            "other": "ngươi/Ma Long",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "54-05-01 quota; 57-06-01 phê chuẩn ra ngoài vô hạn và đình chỉ nghĩa vụ cung cấp sau tháng 5.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Không mặc định biết Tiểu Bạch trước lần gặp mới.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "54-05-01 quota; 57-06-01 phê chuẩn ra ngoài vô hạn và đình chỉ nghĩa vụ cung cấp sau tháng 5.",
+      "requires_completion": false
+    },
+    "tan_phong": {
+      "id": "tan_phong",
+      "name": "Tần Phong",
+      "traits": {
+        "ambition": 52,
+        "self_respect": 65,
+        "arrogance": 23,
+        "suspicion": 56,
+        "greed": 40,
+        "compassion": 67,
+        "cruelty": 23,
+        "deliberation": 72,
+        "temper": 43,
+        "patience": 72,
+        "promise_keeping": 81,
+        "attachment": 87,
+        "vengefulness": 40,
+        "survival": 84,
+        "risk_taking": 39,
+        "autonomy": 73,
+        "obsession": 61,
+        "discretion": 62,
+        "adaptability": 79,
+        "loyalty": 80
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Bảo toàn gia đình",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tiến bộ tu luyện",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ quan hệ bằng hữu",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không lạm dụng sự giúp đỡ của Ma Long"
+      ],
+      "speech": {
+        "register": "Thân tình, nói việc cụ thể, có thể chủ động nhờ giúp.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "Ma Long/đệ",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "52-09-12 xin giúp gia đình, đã báo họ được chỗ ở tạm.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Hiện trạng chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "52-09-12 xin giúp gia đình, đã báo họ được chỗ ở tạm.",
+      "requires_completion": false
+    },
+    "lam_uyen_nhi": {
+      "id": "lam_uyen_nhi",
+      "name": "Lâm Uyển Nhi",
+      "traits": {
+        "ambition": 70,
+        "self_respect": 71,
+        "arrogance": 28,
+        "suspicion": 61,
+        "greed": 51,
+        "compassion": 54,
+        "cruelty": 25,
+        "deliberation": 78,
+        "temper": 39,
+        "patience": 69,
+        "promise_keeping": 73,
+        "attachment": 68,
+        "vengefulness": 37,
+        "survival": 83,
+        "risk_taking": 55,
+        "autonomy": 89,
+        "obsession": 51,
+        "discretion": 79,
+        "adaptability": 86,
+        "loyalty": 66
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tạo sinh kế độc lập",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Mở rộng kinh nghiệm thương hội",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn các quan hệ do mình chọn",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự quy tình cảm với Tần Phong"
+      ],
+      "speech": {
+        "register": "Có chủ kiến; ít mẫu thoại xác thực.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "49-06-13 tự rời Hoa Sơn cùng thương nhân.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Hiện trạng chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "49-06-13 tự rời Hoa Sơn cùng thương nhân.",
+      "requires_completion": false
+    },
+    "trieu_minh": {
+      "id": "trieu_minh",
+      "name": "Triệu Minh",
+      "traits": {
+        "ambition": 63,
+        "self_respect": 68,
+        "arrogance": 35,
+        "suspicion": 52,
+        "greed": 47,
+        "compassion": 48,
+        "cruelty": 33,
+        "deliberation": 67,
+        "temper": 55,
+        "patience": 67,
+        "promise_keeping": 70,
+        "attachment": 58,
+        "vengefulness": 42,
+        "survival": 78,
+        "risk_taking": 49,
+        "autonomy": 76,
+        "obsession": 49,
+        "discretion": 63,
+        "adaptability": 71,
+        "loyalty": 72
+      },
+      "confidence": "low",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tích lũy tài nguyên và kỹ năng Dược đường",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn cơ hội tu luyện",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự xác lập tranh chấp hay quan hệ mới"
+      ],
+      "speech": {
+        "register": "Chưa đủ mẫu thoại; lễ nghi theo vai vế.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Đệ tử học tập Dược đường; tham gia hội bằng hữu 49-01-01.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Hiện trạng chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Đệ tử học tập Dược đường; tham gia hội bằng hữu 49-01-01.",
+      "requires_completion": false
+    },
+    "hua_thanh": {
+      "id": "hua_thanh",
+      "name": "Hứa Thanh",
+      "traits": {
+        "ambition": 54,
+        "self_respect": 62,
+        "arrogance": 25,
+        "suspicion": 43,
+        "greed": 40,
+        "compassion": 64,
+        "cruelty": 24,
+        "deliberation": 65,
+        "temper": 54,
+        "patience": 59,
+        "promise_keeping": 73,
+        "attachment": 72,
+        "vengefulness": 35,
+        "survival": 76,
+        "risk_taking": 53,
+        "autonomy": 75,
+        "obsession": 42,
+        "discretion": 54,
+        "adaptability": 79,
+        "loyalty": 73
+      },
+      "confidence": "low",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tiến bộ tu luyện",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ quan hệ bằng hữu và cơ hội Dược đường",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không mặc định chỉ là người pha trò"
+      ],
+      "speech": {
+        "register": "Có thể đùa trong nhóm quen; nghiêm túc khi nguy hiểm.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "49-01-01 tham gia hội bằng hữu, báo tin quân đội.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Hiện trạng chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "49-01-01 tham gia hội bằng hữu, báo tin quân đội.",
+      "requires_completion": false
+    },
+    "chu_binh": {
+      "id": "chu_binh",
+      "name": "Chu Bình",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "unknown",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa đủ dữ liệu.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Mất tích, chưa xác nhận sống chết; giữ nguyên trạng thái.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Không tự xuất hiện.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Mất tích, chưa xác nhận sống chết; giữ nguyên trạng thái.",
+      "requires_completion": true
+    },
+    "luong_phat": {
+      "id": "luong_phat",
+      "name": "Lương Phát",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "unknown",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa đủ dữ liệu.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Có ID trong GameState.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Khởi tạo chi tiết trước khi xuất hiện.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Có ID trong GameState.",
+      "requires_completion": true
+    },
+    "han_vu": {
+      "id": "han_vu",
+      "name": "Hàn Vũ",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "unknown",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa đủ dữ liệu.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Có hồ sơ cảnh giới lịch sử; không đủ hành vi.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Khởi tạo chi tiết trước khi xuất hiện.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Có hồ sơ cảnh giới lịch sử; không đủ hành vi.",
+      "requires_completion": true
+    },
+    "trieu_khang": {
+      "id": "trieu_khang",
+      "name": "Triệu Khang",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "unknown",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa đủ dữ liệu.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Có hồ sơ lịch sử; không đủ hành vi.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Khởi tạo chi tiết trước khi xuất hiện.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Có hồ sơ lịch sử; không đủ hành vi.",
+      "requires_completion": true
+    },
+    "nhac_bat_quan": {
+      "id": "nhac_bat_quan",
+      "name": "Nhạc Bất Quần",
+      "traits": {
+        "ambition": 88,
+        "self_respect": 93,
+        "arrogance": 68,
+        "suspicion": 89,
+        "greed": 62,
+        "compassion": 30,
+        "cruelty": 74,
+        "deliberation": 94,
+        "temper": 29,
+        "patience": 92,
+        "promise_keeping": 49,
+        "attachment": 48,
+        "vengefulness": 79,
+        "survival": 84,
+        "risk_taking": 56,
+        "autonomy": 94,
+        "obsession": 92,
+        "discretion": 97,
+        "adaptability": 84,
+        "loyalty": 61
+      },
+      "confidence": "low",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Bảo toàn và nâng vị thế Hoa Sơn",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Giữ quyền tự quyết trước Tung Sơn",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn danh tiếng và bí mật cá nhân",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự áp đặt luyện tà công hay âm mưu nguyên tác"
+      ],
+      "speech": {
+        "register": "Trang trọng, đạo mạo, kiềm chế; lời công khai khác lời riêng nếu có lý do.",
+        "address_pairs": {
+          "ma_long": {
+            "self": "ta",
+            "other": "ngươi",
+            "context": "default; variants only by justified context"
+          },
+          "nhac_linh_san": {
+            "self": "cha",
+            "other": "con",
+            "context": "default; variants only by justified context"
+          },
+          "lenh_ho_xung": {
+            "self": "vi sư",
+            "other": "ngươi",
+            "context": "default; variants only by justified context"
+          }
+        },
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Nhân vật được nhắc trong canon; tham số dựa trên archetype, chưa xác lập biến cố mới.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Kế hoạch cụ thể chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Nhân vật được nhắc trong canon; tham số dựa trên archetype, chưa xác lập biến cố mới.",
+      "requires_completion": false
+    },
+    "ta_lanh_thien": {
+      "id": "ta_lanh_thien",
+      "name": "Tả Lãnh Thiền",
+      "traits": {
+        "ambition": 96,
+        "self_respect": 91,
+        "arrogance": 84,
+        "suspicion": 88,
+        "greed": 76,
+        "compassion": 17,
+        "cruelty": 89,
+        "deliberation": 89,
+        "temper": 48,
+        "patience": 84,
+        "promise_keeping": 38,
+        "attachment": 33,
+        "vengefulness": 88,
+        "survival": 86,
+        "risk_taking": 70,
+        "autonomy": 96,
+        "obsession": 93,
+        "discretion": 88,
+        "adaptability": 80,
+        "loyalty": 53
+      },
+      "confidence": "medium",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Tập trung quyền lực Ngũ Nhạc",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Loại bỏ trở ngại theo lợi ích và khả năng",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn Tung Sơn và vị thế cá nhân",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không tự biết bí mật người chơi; không tự động đối đầu nếu bất lợi"
+      ],
+      "speech": {
+        "register": "Uy áp, gọn, thương lượng có điều kiện; không tự thú âm mưu.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Tình tiết gần đây: đại hội 01/08/61; chưa đồng bộ.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Kế hoạch thực tế ngoài lời công khai chưa xác minh.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Tình tiết gần đây: đại hội 01/08/61; chưa đồng bộ.",
+      "requires_completion": false
+    },
+    "trinh_linh_to_mother": {
+      "id": "trinh_linh_to_mother",
+      "name": "Trình mẫu",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "unknown",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa đủ dữ liệu.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Xuất hiện trong tình tiết gần đây; chưa có tên, tuổi, hồ sơ độc lập.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Khởi tạo trước khi trực tiếp hành động.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Xuất hiện trong tình tiết gần đây; chưa có tên, tuổi, hồ sơ độc lập.",
+      "requires_completion": true
+    },
+    "road_station_officer_61_07_25": {
+      "id": "road_station_officer_61_07_25",
+      "name": "Viên quan quân dịch trạm",
+      "traits": {
+        "ambition": 44,
+        "self_respect": 66,
+        "arrogance": 27,
+        "suspicion": 74,
+        "greed": 28,
+        "compassion": 52,
+        "cruelty": 51,
+        "deliberation": 77,
+        "temper": 58,
+        "patience": 61,
+        "promise_keeping": 72,
+        "attachment": 47,
+        "vengefulness": 42,
+        "survival": 89,
+        "risk_taking": 43,
+        "autonomy": 67,
+        "obsession": 44,
+        "discretion": 61,
+        "adaptability": 72,
+        "loyalty": 80
+      },
+      "confidence": "low",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Giữ dịch trạm không thất thủ",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Ngăn thi hóa lan rộng",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo toàn quân số và thực hiện nhiệm vụ",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không mặc định giao quyền chỉ huy cho tu sĩ lạ"
+      ],
+      "speech": {
+        "register": "Mệnh lệnh ngắn; thực dụng, giữ lễ theo chênh lệch thực lực.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Tình tiết dịch trạm hiện tại, chưa đồng bộ.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Đang đối mặt nguy cơ 17 người mang tử khí.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Tình tiết dịch trạm hiện tại, chưa đồng bộ.",
+      "requires_completion": false
+    },
+    "road_station_guard_61_07_25": {
+      "id": "road_station_guard_61_07_25",
+      "name": "Hộ vệ cỗ xe",
+      "traits": {
+        "ambition": 33,
+        "self_respect": 63,
+        "arrogance": 34,
+        "suspicion": 68,
+        "greed": 43,
+        "compassion": 40,
+        "cruelty": 42,
+        "deliberation": 58,
+        "temper": 65,
+        "patience": 46,
+        "promise_keeping": 63,
+        "attachment": 48,
+        "vengefulness": 44,
+        "survival": 91,
+        "risk_taking": 41,
+        "autonomy": 68,
+        "obsession": 37,
+        "discretion": 54,
+        "adaptability": 63,
+        "loyalty": 67
+      },
+      "confidence": "low",
+      "initialization": "provisional simulation baseline; canon facts only in provenance; all trait numbers newly assigned, not measured historical facts",
+      "goals": [
+        {
+          "goal": "Sống sót",
+          "priority": 90,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Bảo vệ hàng hóa và hoàn thành chuyến đi nếu khả thi",
+          "priority": 75,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tránh chịu trách nhiệm thay chủ hàng",
+          "priority": 60,
+          "horizon": "ongoing",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "red_lines": [
+        "Không biết nguồn gốc thi độc nếu chưa có chứng cứ"
+      ],
+      "speech": {
+        "register": "Thô, phòng thủ, chuyển sang kính cẩn nếu nhận ra thực lực.",
+        "address_pairs": {},
+        "unmapped": "Use established role if known; otherwise neutral formal address, persist first attested form."
+      },
+      "relationships": {},
+      "knowledge": {
+        "verified_history": "Tình tiết hiện tại, đã khai đoàn xe từ Thanh Phong dịch.",
+        "beliefs": [],
+        "unknowns": "All unverified facts remain unknown; no omniscience."
+      },
+      "emotion": {
+        "state": null,
+        "cause": null,
+        "time": null
+      },
+      "obligations": [],
+      "independent_plan": "Chưa quyết định hành động tiếp.",
+      "last_update": "rule setup at 61-07-25 narrative anchor; no simulation time advanced",
+      "provenance": "Tình tiết hiện tại, đã khai đoàn xe từ Thanh Phong dịch.",
+      "requires_completion": false
+    },
+    "ma_long": {
+      "id": "ma_long",
+      "name": "Ma Long",
+      "control": "player exclusive; no autonomous dialogue, thought, goals, action or personality score generated",
+      "traits": null,
+      "requires_completion": false
+    }
+  }
+}
