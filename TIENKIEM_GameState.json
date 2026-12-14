@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:17:20",
-    "elapsed_seconds": 320,
+    "time": "07:33:20",
+    "elapsed_seconds": 1280,
     "day_hours": 24,
-    "phase": "charging_devices"
+    "phase": "water_storage_completed"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:bedroom",
+      "location": "building_A:1204:bathroom",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -211,9 +211,10 @@
           "backpack": 1,
           "smartphone": 1,
           "power_bank": 1,
-          "ordinary_clothing_sets": 5
+          "ordinary_clothing_sets": 5,
+          "tap_water_stored_l": 145
         },
-        "smartphone_battery_percent": 82.16666666666667,
+        "smartphone_battery_percent": 90.16666666666667,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -234,6 +235,44 @@
             "rate_percent_per_minute": 0.5,
             "rate_status": "provisional ordinary charger model; full, no additional charge"
           }
+        },
+        "water_storage": {
+          "vessels": [
+            {
+              "id": "bathtub",
+              "name": "Bồn tắm",
+              "capacity_l": 120,
+              "water_l": 120,
+              "water_quality": "tap water, unverified potable, open container"
+            },
+            {
+              "id": "household_bucket",
+              "name": "Xô nhựa",
+              "capacity_l": 15,
+              "water_l": 15,
+              "water_quality": "tap water, unverified potable"
+            },
+            {
+              "id": "cooking_pot",
+              "name": "Nồi lớn",
+              "capacity_l": 8,
+              "water_l": 8,
+              "water_quality": "tap water, unverified potable"
+            },
+            {
+              "id": "kettle",
+              "name": "Ấm nước",
+              "capacity_l": 2,
+              "water_l": 2,
+              "water_quality": "tap water, unverified potable"
+            }
+          ],
+          "total_l": 145,
+          "source": "mains",
+          "potability": "unverified; separate from existing 18 L drinking water",
+          "flow_l_min": 10,
+          "fixture_initialization": "ordinary household fixtures and vessels first specified on player inspection, not newly acquired",
+          "handling_seconds": 90
         }
       },
       "knowledge": {
@@ -310,7 +349,12 @@
         "entry": "locked inward-opening apartment door; lock checked and secured by resident",
         "occupants": [
           "ma_long"
-        ]
+        ],
+        "bathroom": {
+          "bathtub_capacity_l": 120,
+          "tap_flow_l_min": 10,
+          "tap_status": "closed after filling"
+        }
       },
       "floor_12": {
         "units": [
@@ -721,6 +765,31 @@
         }
       ],
       "elapsed_seconds": 60
+    },
+    {
+      "id": "day0_store_water",
+      "time": "07:33:20",
+      "player_actions": [
+        "enter bathroom",
+        "open tap",
+        "fill bathtub and all available suitable containers",
+        "close tap when full"
+      ],
+      "narrative": "Running tap water remains clear, pressure stable. Existing household bathtub, bucket, pot and kettle first enumerated and filled, 145 L total separate from 18 L existing drinking water. Tap closed once full. Phone continues charging. No new direct contact.",
+      "resource_changes": [
+        {
+          "item": "tap_water_stored_l",
+          "from": 0,
+          "to": 145
+        },
+        {
+          "item": "smartphone_battery_percent",
+          "from": 82.16666666666667,
+          "to": 90.16666666666667
+        }
+      ],
+      "elapsed_seconds": 960,
+      "assumptions": "fixed household vessel capacities and 10 L/min flow initialized at first use; 90 seconds handling"
     }
   ],
   "pending_events": [
