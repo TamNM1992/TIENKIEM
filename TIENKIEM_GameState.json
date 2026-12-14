@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:33:20",
-    "elapsed_seconds": 1280,
+    "time": "07:36:20",
+    "elapsed_seconds": 1460,
     "day_hours": 24,
-    "phase": "water_storage_completed"
+    "phase": "military_gear_inspection"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:bathroom",
+      "location": "building_A:1204:bedroom",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -214,7 +214,7 @@
           "ordinary_clothing_sets": 5,
           "tap_water_stored_l": 145
         },
-        "smartphone_battery_percent": 90.16666666666667,
+        "smartphone_battery_percent": 91.66666666666667,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -273,6 +273,92 @@
           "flow_l_min": 10,
           "fixture_initialization": "ordinary household fixtures and vessels first specified on player inspection, not newly acquired",
           "handling_seconds": 90
+        },
+        "hidden_military_gear": {
+          "location": "locked storage trunk in bedroom",
+          "ownership": "player established preexisting concealed military supplies; first inspection fixed contents; no acquisition or duplicate household stock",
+          "items": [
+            {
+              "id": "field_uniform",
+              "name": "Quân phục dã chiến",
+              "qty": 2,
+              "condition": "good"
+            },
+            {
+              "id": "combat_boots",
+              "name": "Giày tác chiến",
+              "qty": 1,
+              "unit": "pair",
+              "condition": "good"
+            },
+            {
+              "id": "tactical_gloves",
+              "name": "Găng tay chiến thuật",
+              "qty": 1,
+              "unit": "pair",
+              "condition": "good"
+            },
+            {
+              "id": "protective_helmet",
+              "name": "Mũ bảo hộ tác chiến",
+              "qty": 1,
+              "condition": "good"
+            },
+            {
+              "id": "body_armor",
+              "name": "Áo giáp bảo hộ có tấm giáp",
+              "qty": 1,
+              "condition": "good, two plates present"
+            },
+            {
+              "id": "field_pack",
+              "name": "Ba lô dã chiến",
+              "qty": 1,
+              "condition": "good"
+            },
+            {
+              "id": "field_knife",
+              "name": "Dao dã chiến",
+              "qty": 1,
+              "condition": "good, sheathed"
+            },
+            {
+              "id": "headlamp",
+              "name": "Đèn đeo đầu",
+              "qty": 1,
+              "condition": "working"
+            },
+            {
+              "id": "field_canteen",
+              "name": "Bình nước dã chiến",
+              "qty": 1,
+              "capacity_l": 1,
+              "water_l": 0,
+              "condition": "good"
+            },
+            {
+              "id": "field_medkit",
+              "name": "Túi sơ cứu dã chiến",
+              "qty": 1,
+              "condition": "sealed",
+              "contents": {
+                "sterile_dressings": 4,
+                "bandage_rolls": 2,
+                "antiseptic_wipes": 6,
+                "medical_glove_pairs": 2
+              }
+            },
+            {
+              "id": "rain_poncho",
+              "name": "Áo mưa dã chiến",
+              "qty": 1,
+              "condition": "good"
+            }
+          ],
+          "firearms": 0,
+          "ammunition": 0,
+          "equipped": false,
+          "combat_modifier_status": "not initialized; ordinary modern item parameters to be locked under applicable rules before equipment affects adjudication"
         }
       },
       "knowledge": {
@@ -790,6 +876,23 @@
       ],
       "elapsed_seconds": 960,
       "assumptions": "fixed household vessel capacities and 10 L/min flow initialized at first use; 90 seconds handling"
+    },
+    {
+      "id": "day0_military_gear_inspection",
+      "time": "07:36:20",
+      "player_actions": [
+        "inspect preexisting concealed military supplies"
+      ],
+      "narrative": "Ma Long opens his concealed military supply trunk in bedroom and checks the retained personal field equipment. Contents are fixed in hidden_military_gear. No firearm or ammunition is present. Equipment has not been donned. Power remains on; phone continues charging.",
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 90.16666666666667,
+          "to": 91.66666666666667
+        }
+      ],
+      "elapsed_seconds": 180,
+      "assumptions": "Player established existing concealed supplies; personal field gear list and condition initialized at first inspection, distinct from previously listed household items. Empty canteen does not increase water stock."
     }
   ],
   "pending_events": [
