@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "10:43:11",
-    "elapsed_seconds": 12671,
+    "time": "12:43:11",
+    "elapsed_seconds": 19871,
     "day_hours": 24,
-    "phase": "neighbor_departed"
+    "phase": "mobile_network_loss"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:inside_entry",
+      "location": "building_A:1204:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -215,7 +215,7 @@
           "tap_water_stored_l": 145,
           "television": 1
         },
-        "smartphone_battery_percent": 91,
+        "smartphone_battery_percent": 79,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -383,7 +383,8 @@
           "day0_monitor_until_power_outage",
           "day0_wait_until_neighbor_knock",
           "day0_answer_three_knocks",
-          "day0_neighbor_advised_stay_inside"
+          "day0_neighbor_advised_stay_inside",
+          "day0_wait_until_mobile_loss"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -429,7 +430,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:floor12:toward_1206",
+      "location": "building_A:1206",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -456,7 +457,7 @@
         "cultivation": false,
         "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors"
       },
-      "current_action": "withdraws toward own apartment after obtaining no new information; intends to stay with family and monitor building group",
+      "current_action": "returned to household and remains sheltered; monitoring own supplies and resident group",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -526,8 +527,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "10:42:20",
-            "description": "three light knocks on unit 1204 door; adult male voice claims to be from unit 1206 and asks whether anyone is inside; identity and health not verified; no visual inspection performed"
+            "at": "12:43:11",
+            "description": "occasional faint distant impacts, no distinct knock at 1204; corridor not visually checked"
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -542,7 +543,7 @@
       "utilities": {
         "electricity": "apartment mains still off",
         "water": "last confirmed on; not retested since outage",
-        "internet": "home Wi-Fi unavailable; mobile data weak and intermittent",
+        "internet": "home Wi-Fi unavailable; phone shows no mobile service at 12:43:11, wider scope unknown",
         "elevator_status": "unknown, not tested"
       },
       "environment": {
@@ -596,30 +597,30 @@
       }
     ],
     "online_reports": {
-      "as_of": "10:42:20",
+      "as_of": "12:43:11",
       "official_broadcast": {
-        "time": "10:02",
-        "source": "emergency notice received via mobile data",
+        "time": "11:24",
+        "source": "last emergency notice received via mobile data",
         "claims": [
-          "Local emergency telephone service overloaded; no evacuation point announced for this district."
+          "Remain sheltered where possible; rescue crews cannot respond to all districts; avoid unconfirmed evacuation rumors."
         ]
       },
       "unverified": [
-        "09:51 resident group report that a ground-floor shop has been broken into; no independent confirmation."
+        "11:52 resident reports smoke rising from a nearby street, exact source unknown."
       ],
       "resident_messages": [
         {
-          "time": "10:18",
-          "sender": "unit 1702",
-          "text": "Có ai gọi được người nhà ở bên ngoài không? Mạng lúc được lúc mất."
+          "time": "11:08",
+          "sender": "unit 1206",
+          "text": "Tôi đã về phòng. Tạm thời cứ đóng cửa, có tin gì báo nhau."
         },
         {
-          "time": "10:36",
-          "sender": "unit 1206",
-          "text": "Có ai tầng 12 còn sống không? Tôi cần nói chuyện."
+          "time": "12:16",
+          "sender": "unit 2104",
+          "text": "Có ai còn gọi điện được không? Tôi gọi không được nữa."
         }
       ],
-      "knowledge_limit": "No reliable discovery of stones or cultivation; resident reports unverified."
+      "knowledge_limit": "Reports unverified; no new cultivation knowledge; mobile connection lost at end of interval."
     },
     "online_reports_history": [
       {
@@ -711,6 +712,32 @@
           }
         ],
         "knowledge_limit": "All resident and social media reports unverified; no stone or cultivation knowledge."
+      },
+      {
+        "as_of": "10:42:20",
+        "official_broadcast": {
+          "time": "10:02",
+          "source": "emergency notice received via mobile data",
+          "claims": [
+            "Local emergency telephone service overloaded; no evacuation point announced for this district."
+          ]
+        },
+        "unverified": [
+          "09:51 resident group report that a ground-floor shop has been broken into; no independent confirmation."
+        ],
+        "resident_messages": [
+          {
+            "time": "10:18",
+            "sender": "unit 1702",
+            "text": "Có ai gọi được người nhà ở bên ngoài không? Mạng lúc được lúc mất."
+          },
+          {
+            "time": "10:36",
+            "sender": "unit 1206",
+            "text": "Có ai tầng 12 còn sống không? Tôi cần nói chuyện."
+          }
+        ],
+        "knowledge_limit": "No reliable discovery of stones or cultivation; resident reports unverified."
       }
     ]
   },
@@ -1186,6 +1213,29 @@
       "narrative": "The neighbor listens and glances toward elevator, answers that wife and child are in his apartment and asks Ma Long to post any news in the resident group. He then walks toward 1206 and leaves view. Door 1204 remains locked. No promise or reply beyond player's speech; no direct contact.",
       "elapsed_seconds": 35,
       "resource_changes": []
+    },
+    {
+      "id": "day0_wait_until_mobile_loss",
+      "time": "12:43:11",
+      "player_actions": [
+        "stay in apartment",
+        "continue following situation through phone and ambient sounds"
+      ],
+      "narrative": "Two hours pass. Last emergency notice at 11:24. Group messages indicate 1206 has returned home and communication failures elsewhere. Faint distant impacts occasionally audible; no one knocks at 1204. At 12:43:11 mobile service indicator disappears and news no longer loads. Apartment power still off. No action or thoughts beyond requested monitoring; no food or water consumed, no physical damage.",
+      "elapsed_seconds": 7200,
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 91,
+          "to": 79
+        },
+        {
+          "item": "mobile_data",
+          "from": "weak intermittent",
+          "to": "no service on phone"
+        }
+      ],
+      "assumptions": "Advance to next significant change after 2h; apply previously established 6 percentage points per hour browsing; no automatic food/water consumption; no numerical hunger penalty without confirmed rules."
     }
   ],
   "pending_events": [
