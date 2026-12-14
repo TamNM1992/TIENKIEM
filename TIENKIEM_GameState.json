@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:02:53",
-    "elapsed_seconds": 53453,
+    "time": "22:02:57",
+    "elapsed_seconds": 53457,
     "day_hours": 24,
-    "phase": "unit_1201_bedroom_threshold"
+    "phase": "unit_1201_bedroom_door_open"
   },
   "characters": {
     "ma_long": {
@@ -232,7 +232,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.67166666666668,
+        "smartphone_battery_percent": 69.67055555555557,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -360,11 +360,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 99.82777777777778,
+                "charge_percent": 99.81666666666668,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 62
+                "active_seconds": 66
               }
             },
             {
@@ -478,7 +478,8 @@
           "day0_first_night_shelter",
           "day0_first_corridor_exit",
           "day0_enter_1201",
-          "day0_secure_1201_approach_bedroom"
+          "day0_secure_1201_approach_bedroom",
+          "day0_open_1201_bedroom"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -615,7 +616,7 @@
           },
           "hallway_man": {
             "id": "hall12_man_01",
-            "observable_state": "not visible",
+            "observable_state": "matching appearance now observed within bedroom of 1201, identity not independently verified",
             "alerted_to_ma_long": false
           },
           "other_sound": "no footsteps audible during observation",
@@ -691,14 +692,15 @@
           "bathroom": 1
         },
         "observed": {
-          "time": "22:02:53",
+          "time": "22:02:57",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
           "food_on_dining_table": "partly eaten meal, uncollected, unsafe status unknown",
-          "bedroom_door": "closed; handle intact; intermittent scratching and hoarse breathing audible from behind; handle moves slightly once without opening",
-          "bedroom_occupant": "unknown; not visually identified",
-          "no_visible_moving_person": "living room and visible part of kitchen only"
+          "bedroom_door": "opened a narrow gap by Ma Long",
+          "bedroom_occupant": "one adult male in dark shirt, barefoot, blood around mouth, matching earlier hallway attacker; initially beside door, turns toward opening and presses against door; no direct contact yet",
+          "no_visible_moving_person": "living room and visible part of kitchen only",
+          "bedroom_visible": "side of bed and displaced bedside table visible through gap; remainder unexamined"
         },
         "provenance": "initial layout and visible condition established upon entry; no hidden occupants or loot disclosed; no quantified contents acquired"
       }
@@ -1482,6 +1484,28 @@
         }
       ],
       "assumptions": "18 seconds for latching and approaching; no stamina running cost, no numerical combat or infection check."
+    },
+    {
+      "id": "day0_open_1201_bedroom",
+      "time": "22:02:57",
+      "player_actions": [
+        "slowly open bedroom door"
+      ],
+      "narrative": "Ma Long slowly turns handle and opens door a narrow gap. A barefoot adult male in dark shirt, blood around mouth, matching earlier corridor attacker, turns sharply toward the light. He makes a low hoarse sound and moves against inner face of partly opened door. No physical contact with Ma Long, no damage, no numerical contested action resolved. Visible area limited to side of bed and displaced bedside table. Ma Long remains at threshold, knife sheathed.",
+      "elapsed_seconds": 4,
+      "resource_changes": [
+        {
+          "item": "headlamp charge",
+          "from": 99.82777777777778,
+          "to": 99.81666666666668
+        },
+        {
+          "item": "phone battery in 1204",
+          "from": 69.67166666666668,
+          "to": 69.67055555555557
+        }
+      ],
+      "assumptions": "4 seconds, door not fully opened; appearance and initial observable reaction fixed, identity and numerical species/realm stats not yet confirmed; stop prior to combat as required by inherited rules."
     }
   ],
   "pending_events": [
@@ -1506,7 +1530,7 @@
     {
       "id": "day0_1201_closed_bedroom",
       "time": "22:02:35",
-      "status": "Ma Long outside closed bedroom; audible scratching and hoarse breathing, handle moved slightly; no contact, no visual identification"
+      "status": "adult male visible through opening; reacting to light and door movement; contact not yet occurred; freeze before any contested movement or attack until required stats verified"
     }
   ],
   "initialization": {
