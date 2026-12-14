@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:02:35",
-    "elapsed_seconds": 53435,
+    "time": "22:02:53",
+    "elapsed_seconds": 53453,
     "day_hours": 24,
-    "phase": "unit_1201_initial_inspection"
+    "phase": "unit_1201_bedroom_threshold"
   },
   "characters": {
     "ma_long": {
@@ -187,7 +187,7 @@
           "drinking_water_l": 0.75
         }
       },
-      "location": "building_A:1201:living_room_entry",
+      "location": "building_A:1201:outside_closed_bedroom",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -232,7 +232,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.67666666666668,
+        "smartphone_battery_percent": 69.67166666666668,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -360,11 +360,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 99.87777777777778,
+                "charge_percent": 99.82777777777778,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 44
+                "active_seconds": 62
               }
             },
             {
@@ -477,7 +477,8 @@
           "day0_afternoon_shelter",
           "day0_first_night_shelter",
           "day0_first_corridor_exit",
-          "day0_enter_1201"
+          "day0_enter_1201",
+          "day0_secure_1201_approach_bedroom"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -606,7 +607,7 @@
         "emergency_stairwells": 2,
         "observations": {
           "at": "22:02:11",
-          "unit_1201_door": "ajar",
+          "unit_1201_door": "closed and latched",
           "hallway_woman": {
             "id": "hall12_woman_01",
             "distance_from_1204_m": 3,
@@ -683,20 +684,20 @@
       },
       "unit_1201": {
         "layout": {
-          "entry": "door ajar",
+          "entry": "closed and latched from inside by Ma Long",
           "living_room": "immediately inside",
           "kitchen": "opens from living room",
           "bedrooms": 2,
           "bathroom": 1
         },
         "observed": {
-          "time": "22:02:35",
+          "time": "22:02:53",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
           "food_on_dining_table": "partly eaten meal, uncollected, unsafe status unknown",
-          "bedroom_door": "closed, intermittent scratching from behind",
-          "bedroom_occupant": "unknown",
+          "bedroom_door": "closed; handle intact; intermittent scratching and hoarse breathing audible from behind; handle moves slightly once without opening",
+          "bedroom_occupant": "unknown; not visually identified",
           "no_visible_moving_person": "living room and visible part of kitchen only"
         },
         "provenance": "initial layout and visible condition established upon entry; no hidden occupants or loot disclosed; no quantified contents acquired"
@@ -1458,6 +1459,29 @@
         }
       ],
       "assumptions": "24 seconds for walking and initial visual inspection; fixed visible layout newly instantiated; no numerical evolution or infection adjudication without necessary verified parameters."
+    },
+    {
+      "id": "day0_secure_1201_approach_bedroom",
+      "time": "22:02:53",
+      "player_actions": [
+        "close and latch apartment 1201 main door",
+        "approach closed bedroom quietly"
+      ],
+      "narrative": "Ma Long closes and latches the main door of 1201, approaches closed bedroom quietly. Scratching and hoarse breathing audible from behind, handle intact and moves slightly once; door remains closed. No visual identification, no attack, no contact. Apartment 1204 remains ajar.",
+      "elapsed_seconds": 18,
+      "resource_changes": [
+        {
+          "item": "headlamp charge",
+          "from": 99.87777777777778,
+          "to": 99.82777777777778
+        },
+        {
+          "item": "phone battery in 1204",
+          "from": 69.67666666666668,
+          "to": 69.67166666666668
+        }
+      ],
+      "assumptions": "18 seconds for latching and approaching; no stamina running cost, no numerical combat or infection check."
     }
   ],
   "pending_events": [
@@ -1482,7 +1506,7 @@
     {
       "id": "day0_1201_closed_bedroom",
       "time": "22:02:35",
-      "status": "intermittent scratching behind closed bedroom door, no visual identification; no combat or exposure check"
+      "status": "Ma Long outside closed bedroom; audible scratching and hoarse breathing, handle moved slightly; no contact, no visual identification"
     }
   ],
   "initialization": {
