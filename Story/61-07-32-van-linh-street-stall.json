@@ -1,0 +1,46 @@
+{
+  "type": "player_stall_setup",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "after_inn_stall_intent",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-32-van-linh-inn-stall-intent.json",
+  "location": "Nam nhai — Vạn Lĩnh phủ",
+  "location_id": "van_linh_south_market",
+  "actors": [
+    "ma_long"
+  ],
+  "player_intent": "Tìm một khu phố, bày sạp và treo biển bán đan dược.",
+  "travel": {
+    "mode": "ordinary walking",
+    "distance_m": 1000,
+    "speed_m_s": 2,
+    "elapsed_seconds": 500,
+    "provenance": "New local distance estimate between inn and existing commercial street; exact city layout not established. No regional route progress.",
+    "stamina": "light walking; no running cost, exact recovery not booked against unresolved master ledger"
+  },
+  "stall": {
+    "status": "open",
+    "sign": "BÁN ĐAN DƯỢC",
+    "display": "Unspecified sample bottles; no stock quantity allocated or consumed; sign and stall abstracted as ordinary setup under explicit player action, no new owned equipment booked.",
+    "price_list": null,
+    "fee": null,
+    "permit_status": "not yet established",
+    "transactions": []
+  },
+  "setup_seconds": 300,
+  "elapsed_seconds": 800,
+  "narrative": "Ma Long rời khách viện, trở lại Nam nhai. Giữa những cửa hiệu đan dược và pháp khí, hắn chọn một khoảng trống bên mép đường, bày sạp và dựng biển BÁN ĐAN DƯỢC. Những bình đan được đặt trước mặt; chưa ghi giá. Sạp đã mở, chưa có khách hỏi mua.",
+  "ledger": {
+    "pills_sold": 0,
+    "linh_stone_delta": 0,
+    "linh_spent": 0,
+    "regional_distance_delta": 0,
+    "inn_fee": "unresolved from prior scene",
+    "time": "13m20s relative to prior scene; exact hour unresolved; local estimate only"
+  },
+  "notes": "No individualized NPC action or dialogue introduced. Other actors not advanced independently in this short local player action; no fee waiver inferred. Master GameState dated 61-07-20; scene delta only to avoid retroactive settlement."
+}
