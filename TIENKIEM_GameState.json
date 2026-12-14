@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "10:42:20",
-    "elapsed_seconds": 12620,
+    "time": "10:42:36",
+    "elapsed_seconds": 12636,
     "day_hours": 24,
-    "phase": "neighbor_knocks"
+    "phase": "neighbor_at_door"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:living_room",
+      "location": "building_A:1204:inside_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -381,7 +381,8 @@
           "day0_peephole_second",
           "day0_secure_windows_monitor_news",
           "day0_monitor_until_power_outage",
-          "day0_wait_until_neighbor_knock"
+          "day0_wait_until_neighbor_knock",
+          "day0_answer_three_knocks"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -419,6 +420,46 @@
           ]
         }
       }
+    },
+    "resident_1206_male_01": {
+      "id": "resident_1206_male_01",
+      "name": "Nguyễn Đức Hùng",
+      "age": 39,
+      "gender": "male",
+      "occupation": "building services technician at a different property",
+      "realm": "0.0",
+      "location": "building_A:floor12:outside_1204",
+      "household": "1206",
+      "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
+      "personality": {
+        "traits": [
+          "cautious",
+          "practical",
+          "protective of family",
+          "not trusting strangers automatically"
+        ],
+        "risk_tolerance": "low unless family threatened",
+        "speech": "polite, quiet, uses tôi/anh with adult neighbors"
+      },
+      "objectives": [
+        "secure immediate household safety",
+        "find reliable information on escape routes",
+        "contact neighbors without exposing family unnecessarily"
+      ],
+      "relationships": {
+        "family": "wife and daughter at unit 1206",
+        "ma_long": "neighbor, recognizes face from common areas but not close"
+      },
+      "knowledge": {
+        "observed": "heard disturbance near elevator earlier; does not know current location of aggressor; mobile group messages",
+        "cultivation": false
+      },
+      "current_action": "quiet conversation through closed door, not demanding entry",
+      "status": {
+        "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
+        "combat_stats_pending": true
+      },
+      "provenance": "first observed named NPC initialized and fixed at this turn; private information not disclosed unless spoken or observed"
     }
   },
   "world": {
@@ -468,16 +509,16 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "07:16:20",
+          "at": "10:42:36",
           "unit_1201_door": "ajar",
           "hallway_woman": {
             "id": "hall12_woman_01",
             "distance_from_1204_m": 3,
-            "observable_state": "motionless during observation; vital status unknown"
+            "observable_state": "not clearly visible behind caller; current condition unknown"
           },
           "hallway_man": {
             "id": "hall12_man_01",
-            "observable_state": "outside field of view; current location unknown",
+            "observable_state": "not visible in current limited field of view",
             "alerted_to_ma_long": false
           },
           "other_sound": "no footsteps audible during observation",
@@ -486,7 +527,14 @@
             "at": "10:42:20",
             "description": "three light knocks on unit 1204 door; adult male voice claims to be from unit 1206 and asks whether anyone is inside; identity and health not verified; no visual inspection performed"
           },
-          "blood_trace": "smear toward elevator end"
+          "blood_trace": "smear toward elevator end",
+          "caller": {
+            "id": "resident_1206_male_01",
+            "distance_m": 0.5,
+            "observable": "adult male familiar from building, gray polo, dark trousers, hands empty, no visible blood on front of clothing, glances toward elevator",
+            "claimed_unit": "1206",
+            "statement": "Anh ở 1204 phải không? Tôi ở 1206. Anh có biết dưới tầng một xảy ra chuyện gì không? Tôi không liên lạc được với bảo vệ."
+          }
         }
       },
       "utilities": {
@@ -1113,6 +1161,18 @@
         }
       ],
       "assumptions": "Advance 90 minutes to consequential event; net battery use initialized at 6 percentage points per hour of intermittent browsing on weak mobile signal, no power bank draw. No confirmed identity or health of caller."
+    },
+    {
+      "id": "day0_answer_three_knocks",
+      "time": "10:42:36",
+      "player_actions": [
+        "look through peephole",
+        "knock three times in response"
+      ],
+      "narrative": "Through peephole Ma Long sees familiar-looking male neighbor in gray polo, hands empty, no visible blood on front, frequently glancing toward elevators. Three return knocks. Neighbor lowers voice: 'Anh ở 1204 phải không? Tôi ở 1206. Anh có biết dưới tầng một xảy ra chuyện gì không? Tôi không liên lạc được với bảo vệ.' Door remains locked. Caller blocks part of view; no reliable update on earlier woman or attacker.",
+      "elapsed_seconds": 16,
+      "resource_changes": [],
+      "assumptions": "NPC personal profile initialized and locked; no combat or infection check, no phone actively used; no resource consumption."
     }
   ],
   "pending_events": [
@@ -1126,7 +1186,7 @@
     },
     {
       "id": "day0_1204_knock",
-      "status": "ongoing; caller claims resident of 1206; identity and condition not yet verified",
+      "status": "caller observed, recognized by face as neighbor; conversation ongoing through secured door",
       "time": "10:42:20"
     }
   ],
