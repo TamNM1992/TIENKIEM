@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "09:12:20",
-    "elapsed_seconds": 7220,
+    "time": "10:42:20",
+    "elapsed_seconds": 12620,
     "day_hours": 24,
-    "phase": "power_outage"
+    "phase": "neighbor_knocks"
   },
   "characters": {
     "ma_long": {
@@ -215,13 +215,13 @@
           "tap_water_stored_l": 145,
           "television": 1
         },
-        "smartphone_battery_percent": 100,
+        "smartphone_battery_percent": 91,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
           "smartphone": {
-            "connected": true,
+            "connected": false,
             "connected_at": "07:17:00",
             "charge_percent_at_connection": 82,
             "source": "mains",
@@ -380,7 +380,8 @@
           "day0_online_news",
           "day0_peephole_second",
           "day0_secure_windows_monitor_news",
-          "day0_monitor_until_power_outage"
+          "day0_monitor_until_power_outage",
+          "day0_wait_until_neighbor_knock"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -482,16 +483,16 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "09:12:20",
-            "description": "no direct corridor observation during monitoring; apartment television stopped at power outage"
+            "at": "10:42:20",
+            "description": "three light knocks on unit 1204 door; adult male voice claims to be from unit 1206 and asks whether anyone is inside; identity and health not verified; no visual inspection performed"
           },
           "blood_trace": "smear toward elevator end"
         }
       },
       "utilities": {
-        "electricity": "apartment mains off; extent beyond apartment unverified",
+        "electricity": "apartment mains still off",
         "water": "last confirmed on; not retested since outage",
-        "internet": "home connection lost at outage; mobile data not yet tested",
+        "internet": "home Wi-Fi unavailable; mobile data weak and intermittent",
         "elevator_status": "unknown, not tested"
       },
       "environment": {
@@ -545,37 +546,30 @@
       }
     ],
     "online_reports": {
-      "as_of": "09:12:20",
+      "as_of": "10:42:20",
       "official_broadcast": {
-        "time": "08:46",
-        "source": "national television emergency bulletin",
+        "time": "10:02",
+        "source": "emergency notice received via mobile data",
         "claims": [
-          "Emergency units are concentrating on maintaining essential infrastructure and protecting key facilities.",
-          "No mass evacuation schedule has been announced for this district.",
-          "Some local communications have been interrupted."
+          "Local emergency telephone service overloaded; no evacuation point announced for this district."
         ]
       },
       "unverified": [
-        "08:25 social media footage of crowds around a supermarket and fights over supplies; locations and outcomes uncertain."
+        "09:51 resident group report that a ground-floor shop has been broken into; no independent confirmation."
       ],
       "resident_messages": [
         {
-          "time": "08:19",
-          "sender": "unit 2303",
-          "text": "Có ai liên lạc được ban quản lý không? Tôi gọi mãi không được."
+          "time": "10:18",
+          "sender": "unit 1702",
+          "text": "Có ai gọi được người nhà ở bên ngoài không? Mạng lúc được lúc mất."
         },
         {
-          "time": "08:37",
+          "time": "10:36",
           "sender": "unit 1206",
-          "text": "Tôi nghe tiếng động phía thang máy. Mọi người đừng mở cửa."
-        },
-        {
-          "time": "09:05",
-          "sender": "unit 903",
-          "text": "Điện tầng tôi vừa chập chờn."
+          "text": "Có ai tầng 12 còn sống không? Tôi cần nói chuyện."
         }
       ],
-      "knowledge_limit": "All resident and social media reports unverified; no stone or cultivation knowledge."
+      "knowledge_limit": "No reliable discovery of stones or cultivation; resident reports unverified."
     },
     "online_reports_history": [
       {
@@ -634,6 +628,39 @@
           }
         ],
         "knowledge_limit": "Reports only, not independently verified except that broadcast received; no knowledge of stones or cultivation."
+      },
+      {
+        "as_of": "09:12:20",
+        "official_broadcast": {
+          "time": "08:46",
+          "source": "national television emergency bulletin",
+          "claims": [
+            "Emergency units are concentrating on maintaining essential infrastructure and protecting key facilities.",
+            "No mass evacuation schedule has been announced for this district.",
+            "Some local communications have been interrupted."
+          ]
+        },
+        "unverified": [
+          "08:25 social media footage of crowds around a supermarket and fights over supplies; locations and outcomes uncertain."
+        ],
+        "resident_messages": [
+          {
+            "time": "08:19",
+            "sender": "unit 2303",
+            "text": "Có ai liên lạc được ban quản lý không? Tôi gọi mãi không được."
+          },
+          {
+            "time": "08:37",
+            "sender": "unit 1206",
+            "text": "Tôi nghe tiếng động phía thang máy. Mọi người đừng mở cửa."
+          },
+          {
+            "time": "09:05",
+            "sender": "unit 903",
+            "text": "Điện tầng tôi vừa chập chờn."
+          }
+        ],
+        "knowledge_limit": "All resident and social media reports unverified; no stone or cultivation knowledge."
       }
     ]
   },
@@ -1068,6 +1095,24 @@
         }
       ],
       "assumptions": "75 minutes advanced to first new consequential event; phone remained on mains at full charge until interruption; outage scope not inferred."
+    },
+    {
+      "id": "day0_wait_until_neighbor_knock",
+      "time": "10:42:20",
+      "player_actions": [
+        "remain in apartment and monitor situation",
+        "use phone mobile data for news as implied by continued monitoring"
+      ],
+      "narrative": "Mobile data works intermittently. Receives 10:02 emergency notice and new resident messages. At 10:42:20 three light knocks at door 1204; male voice says 'Có ai trong nhà không? Tôi ở phòng 1206.' Ma Long has not answered or moved to door. No other direct observations. Power still off. No food/water consumed by player order.",
+      "elapsed_seconds": 5400,
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 100,
+          "to": 91
+        }
+      ],
+      "assumptions": "Advance 90 minutes to consequential event; net battery use initialized at 6 percentage points per hour of intermittent browsing on weak mobile signal, no power bank draw. No confirmed identity or health of caller."
     }
   ],
   "pending_events": [
@@ -1078,6 +1123,11 @@
         "hall12_woman_01",
         "hall12_man_01"
       ]
+    },
+    {
+      "id": "day0_1204_knock",
+      "status": "ongoing; caller claims resident of 1206; identity and condition not yet verified",
+      "time": "10:42:20"
     }
   ],
   "initialization": {
