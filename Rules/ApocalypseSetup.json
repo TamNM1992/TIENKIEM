@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "status": "setup_pending_not_started",
+  "campaign": "apocalypse",
+  "inheritance": {
+    "base_branch": "main",
+    "rules_preserved_except_explicit_setting_overrides": true,
+    "legacy_checkpoint_is_reference_only": true,
+    "legacy_story_and_inventory_not_active": true,
+    "do_not_load_legacy_game_state_as_active": true,
+    "physique_canon": "Rules/MaLongGrowthCanon.json"
+  },
+  "world": {
+    "setting": "modern global zombie pandemic",
+    "outbreak_day": 0,
+    "prior_incubation_and_spread_months": 1,
+    "day_hours": 24
+  },
+  "protagonist": {
+    "name": "Ma Long",
+    "age": 34,
+    "former_occupation": "world-class retired special forces",
+    "living_alone": true,
+    "apartment": "1204",
+    "floor": 12,
+    "building_floors": 35,
+    "realm": "mortal",
+    "cultivation_started": false,
+    "linh_current": 0,
+    "physical_stat_advantages": [
+      "vat",
+      "the",
+      "giap",
+      "toc",
+      "lien",
+      "chuan"
+    ],
+    "physique_growth_canon_retained": true,
+    "tri": 6500,
+    "starting_stats_pending": true
+  },
+  "zombies": {
+    "environmental_linh_absorption_required": true,
+    "evolution_requires_time": true,
+    "mean_evolution_time_ratio_to_reference_breakthrough": 0.1,
+    "reference": "existing realm breakthrough time documentation",
+    "potential_distribution_percent": "90 / 10^(A-1)",
+    "potential_is_not_current_realm": true,
+    "potential_assignment_semantics": "proposed mutually exclusive maximum major realm distribution; confirm if different",
+    "initial_realms_depend_on_actual_evolution_history": true
+  },
+  "stones": {
+    "generic_name": "thi thach",
+    "value_formula": "100*10^(A-1)*T",
+    "subrealm_reference": "T=1..10 per inherited realm mechanics",
+    "names": {
+      "1": "linh thach",
+      "2": "co thach",
+      "3": "kim thach",
+      "4": "nguyen thach"
+    },
+    "value_uses_actual_realm": true
+  },
+  "human_absorption": {
+    "environmental_linh_direct": false,
+    "only_zombie_transformed_stones": true,
+    "consumption_method": "swallow",
+    "absorption_rate_efficiency_and_initial_awakening_pending": true
+  },
+  "pending": [
+    "infection and resistance rules",
+    "human first awakening and absorption rate",
+    "availability of in-world system and origin of cultivation techniques",
+    "initial physical stats and inventory",
+    "zombie potential interpretation if not exclusive ceiling; initial evolution timeline",
+    "whether other organisms evolve"
+  ],
+  "notes": "No gameplay started. This setup overlay is the authoritative record of confirmed new campaign inputs; provisional assumptions are labelled. Old GameState inherited in branch is not an active apocalypse checkpoint."
+}
