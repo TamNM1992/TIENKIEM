@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "12:43:11",
-    "elapsed_seconds": 19871,
+    "time": "15:43:11",
+    "elapsed_seconds": 30671,
     "day_hours": 24,
-    "phase": "mobile_network_loss"
+    "phase": "distant_stairwell_disturbance"
   },
   "characters": {
     "ma_long": {
@@ -215,7 +215,7 @@
           "tap_water_stored_l": 145,
           "television": 1
         },
-        "smartphone_battery_percent": 79,
+        "smartphone_battery_percent": 76,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -384,7 +384,8 @@
           "day0_wait_until_neighbor_knock",
           "day0_answer_three_knocks",
           "day0_neighbor_advised_stay_inside",
-          "day0_wait_until_mobile_loss"
+          "day0_wait_until_mobile_loss",
+          "day0_afternoon_shelter"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -527,8 +528,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "12:43:11",
-            "description": "occasional faint distant impacts, no distinct knock at 1204; corridor not visually checked"
+            "at": "15:43:11",
+            "description": "At 15:43 a heavy metallic impact from the direction of one stairwell, several hurried footfalls and a distant male shout 'Đóng cửa lại!', then repeated impacts. Exact floor, individuals and cause unknown; no visual inspection."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -543,7 +544,7 @@
       "utilities": {
         "electricity": "apartment mains still off",
         "water": "last confirmed on; not retested since outage",
-        "internet": "home Wi-Fi unavailable; phone shows no mobile service at 12:43:11, wider scope unknown",
+        "internet": "home Wi-Fi unavailable; mobile network remains unavailable during periodic checks",
         "elevator_status": "unknown, not tested"
       },
       "environment": {
@@ -1236,6 +1237,24 @@
         }
       ],
       "assumptions": "Advance to next significant change after 2h; apply previously established 6 percentage points per hour browsing; no automatic food/water consumption; no numerical hunger penalty without confirmed rules."
+    },
+    {
+      "id": "day0_afternoon_shelter",
+      "time": "15:43:11",
+      "player_actions": [
+        "remain sheltered in apartment",
+        "monitor ambient sounds and periodically check phone signal"
+      ],
+      "narrative": "Three hours pass; no signal returns, no one knocks at 1204. At 15:43 heavy metallic impact from direction of stairwell, hurried footfalls and distant male shout 'Đóng cửa lại!', then repeated impacts. Exact floor, cause and people unknown. Ma Long remains in living room, no direct observation of corridor. Power still off.",
+      "elapsed_seconds": 10800,
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 79,
+          "to": 76
+        }
+      ],
+      "assumptions": "3 hours advance to next consequential audible event; phone mostly standby with occasional checks, provisional 1 percentage point per hour; no automatic consumption or unconfirmed hunger penalties."
     }
   ],
   "pending_events": [
@@ -1251,6 +1270,11 @@
       "id": "day0_1204_knock",
       "status": "conversation ended; caller walked toward own unit, outside field of view",
       "time": "10:42:20"
+    },
+    {
+      "id": "day0_stairwell_disturbance",
+      "time": "15:43:11",
+      "status": "audible disturbance, source and actual positions unknown"
     }
   ],
   "initialization": {
