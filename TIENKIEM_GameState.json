@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:56:20",
-    "elapsed_seconds": 2660,
+    "time": "07:57:20",
+    "elapsed_seconds": 2720,
     "day_hours": 24,
-    "phase": "monitoring_emergency_news"
+    "phase": "recalling_building_layout"
   },
   "characters": {
     "ma_long": {
@@ -378,7 +378,8 @@
           "day0_online_news",
           "day0_peephole_second",
           "day0_secure_windows_monitor_news"
-        ]
+        ],
+        "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
       "stat_audit": {
         "source": "Rules/04_Promt_chi_so(2).txt + Rules/ActiveMechanics.json + Rules/MaLongGrowthCanon.json",
@@ -494,7 +495,43 @@
         "local_phat_linh_s": 0.005,
         "selection": "initial local setting assumption; fixed, not human absorption"
       },
-      "occupancy": "individual NPCs and exact hidden enemy stats to initialize and lock before relevant interaction; no retroactive alterations to established observations"
+      "occupancy": "individual NPCs and exact hidden enemy stats to initialize and lock before relevant interaction; no retroactive alterations to established observations",
+      "public_layout": {
+        "source": "newly initialized pre-outbreak resident knowledge, consistent with established residential floors 2–35; not verified current conditions",
+        "floor_1": {
+          "uses": [
+            "residential lobby",
+            "security desk",
+            "convenience grocery store",
+            "small restaurant",
+            "coffee shop"
+          ],
+          "public_access": "street level",
+          "commercial_center": false,
+          "canteen": false
+        },
+        "floors_2_to_35": {
+          "use": "residential",
+          "units_per_floor": 6,
+          "commercial": false
+        },
+        "basement_B1": {
+          "use": "resident parking and technical rooms",
+          "commercial": false
+        },
+        "nearby": {
+          "shopping_center": {
+            "distance_m_approx": 200,
+            "location": "same street",
+            "pre_outbreak_uses": [
+              "supermarket",
+              "restaurants",
+              "retail shops"
+            ]
+          }
+        },
+        "current_stock_or_occupancy": "unknown"
+      }
     },
     "local_events": [
       {
@@ -951,6 +988,17 @@
       ],
       "elapsed_seconds": 1200,
       "assumptions": "4 minutes equipment recheck, 2 minutes windows, 14 minutes monitoring; television preexisting household appliance implied by player, enumerated at first use; fictional in-game reports"
+    },
+    {
+      "id": "day0_recall_building_layout",
+      "time": "07:57:20",
+      "player_actions": [
+        "recall familiar pre-outbreak building structure and food shops"
+      ],
+      "narrative": "Ma Long recalls that B1 is parking/technical space, ground floor has lobby/security, a convenience store, small restaurant and coffee shop, floors 2–35 all residential with six units each; no canteen or shopping center inside tower. A separate shopping center with supermarket and eateries lies approximately 200 m along the same street. Present stocks, accessibility and infection status unknown. Remains in apartment.",
+      "elapsed_seconds": 60,
+      "resource_changes": [],
+      "assumptions": "New layout details initialized on first recall without changing established residential floor range; no current resources credited."
     }
   ],
   "pending_events": [
