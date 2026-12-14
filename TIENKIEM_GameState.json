@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:12:12",
-    "elapsed_seconds": 12,
+    "time": "07:16:12",
+    "elapsed_seconds": 252,
     "day_hours": 24,
-    "phase": "observing_peephole"
+    "phase": "reading_online_news"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:inside_entry",
+      "location": "building_A:1204:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -213,7 +213,7 @@
           "power_bank": 1,
           "ordinary_clothing_sets": 5
         },
-        "smartphone_battery_percent": 83,
+        "smartphone_battery_percent": 82,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0
@@ -226,7 +226,8 @@
           "emergency alert",
           "street unrest",
           "hallway disturbance",
-          "day0_peephole"
+          "day0_peephole",
+          "day0_online_news"
         ]
       },
       "stat_audit": {
@@ -287,7 +288,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "locked inward-opening apartment door",
+        "entry": "locked inward-opening apartment door; lock checked and secured by resident",
         "occupants": [
           "ma_long"
         ]
@@ -318,7 +319,11 @@
             "alerted_to_ma_long": false
           },
           "other_sound": "metallic sound toward elevator end",
-          "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication"
+          "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
+          "last_audible_update": {
+            "at": "07:16:12",
+            "description": "brief scream and dragging footsteps during browsing, then quiet; current corridor visual status unknown"
+          }
         }
       },
       "utilities": {
@@ -340,7 +345,35 @@
         "observed": "pounding on door, woman's shout, then silence",
         "cause": "unresolved until local simulation, no specific individual revealed"
       }
-    ]
+    ],
+    "online_reports": {
+      "as_of": "07:16:12",
+      "official": "07:05 local emergency bulletin",
+      "unverified": [
+        "global clips of violent incidents",
+        "attacker gets up after injury",
+        "lobby chaos, abandoned security desk",
+        "elevator warning"
+      ],
+      "resident_messages": [
+        {
+          "time": "07:13",
+          "sender": "unidentified resident",
+          "text": "Sảnh loạn rồi, chỗ bảo vệ không còn ai."
+        },
+        {
+          "time": "07:14",
+          "sender": "1502",
+          "text": "Chồng tôi sốt cao, có ai giúp được không?"
+        },
+        {
+          "time": "07:15",
+          "sender": "unidentified resident",
+          "text": "Đừng đi thang máy!"
+        }
+      ],
+      "knowledge_limit": "reports not independently verified; no stone or cultivation knowledge"
+    }
   },
   "rules": {
     "combat_requires_all_stats_verified": true,
@@ -616,6 +649,24 @@
       "narrative": "Through peephole, opposite unit 1201 door is partly open. A woman lies on floor about 3 m away, moving weakly. A barefoot man in dark T-shirt crouches over her with blood around his mouth, jerking at her shoulder. Man pauses, raises head toward the elevator end after a metallic sound; no indication he sees Ma Long. Door 1204 stays locked.",
       "resource_changes": [],
       "elapsed_seconds": 12
+    },
+    {
+      "id": "day0_online_news",
+      "time": "07:16:12",
+      "player_actions": [
+        "frown",
+        "secure and check door lock",
+        "search news online on smartphone"
+      ],
+      "narrative": "Official local emergency bulletin 07:05 says hospitals overloaded, public transport partly suspended, residents stay indoors, avoid contact with aggressive patients; police emergency lines congested. News aggregators show similar violent incidents in multiple countries, several live streams cut out. An unverified clip shows an injured attacker getting up again. Resident group: 07:13 a resident says lobby chaotic and security desk abandoned; 07:14 unit 1502 asks for help for feverish husband; 07:15 resident warns not to use elevators, unverified. No reliable explanation, cure, or stone knowledge. During browsing a brief scream and dragging footsteps audible through door, then quiet; no knock at 1204. Internet intermittent.",
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 83,
+          "to": 82
+        }
+      ],
+      "elapsed_seconds": 240
     }
   ],
   "pending_events": [
