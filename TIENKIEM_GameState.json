@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:16:12",
-    "elapsed_seconds": 252,
+    "time": "07:16:20",
+    "elapsed_seconds": 260,
     "day_hours": 24,
-    "phase": "reading_online_news"
+    "phase": "observing_peephole"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:living_room",
+      "location": "building_A:1204:inside_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -227,7 +227,8 @@
           "street unrest",
           "hallway disturbance",
           "day0_peephole",
-          "day0_online_news"
+          "day0_online_news",
+          "day0_peephole_second"
         ]
       },
       "stat_audit": {
@@ -306,24 +307,25 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "07:12:12",
+          "at": "07:16:20",
           "unit_1201_door": "ajar",
           "hallway_woman": {
             "id": "hall12_woman_01",
             "distance_from_1204_m": 3,
-            "observable_state": "lying, weak movement"
+            "observable_state": "motionless during observation; vital status unknown"
           },
           "hallway_man": {
             "id": "hall12_man_01",
-            "observable_state": "barefoot, dark shirt, blood around mouth, crouched over woman; pauses at sound",
+            "observable_state": "outside field of view; current location unknown",
             "alerted_to_ma_long": false
           },
-          "other_sound": "metallic sound toward elevator end",
+          "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
             "at": "07:16:12",
             "description": "brief scream and dragging footsteps during browsing, then quiet; current corridor visual status unknown"
-          }
+          },
+          "blood_trace": "smear toward elevator end"
         }
       },
       "utilities": {
@@ -667,12 +669,23 @@
         }
       ],
       "elapsed_seconds": 240
+    },
+    {
+      "id": "day0_peephole_second",
+      "time": "07:16:20",
+      "player_actions": [
+        "approach door",
+        "look through peephole"
+      ],
+      "narrative": "Woman still lies approximately 3 m from 1204, motionless during observation, blood on floor. Barefoot man is no longer in field of view; smeared blood toward elevator end. Opposite unit 1201 remains ajar. No moving person visible, no audible footsteps during observation; blind areas beyond peephole remain unknown. Door 1204 stays secured.",
+      "resource_changes": [],
+      "elapsed_seconds": 8
     }
   ],
   "pending_events": [
     {
       "id": "opening_hallway_disturbance",
-      "status": "observed ongoing assault; identities and infection unverified",
+      "status": "woman motionless; attacker no longer visible; exact conditions not verified",
       "actors": [
         "hall12_woman_01",
         "hall12_man_01"
