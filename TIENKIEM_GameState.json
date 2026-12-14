@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "21:58:11",
-    "elapsed_seconds": 53171,
+    "time": "22:02:11",
+    "elapsed_seconds": 53411,
     "day_hours": 24,
-    "phase": "meal_finished"
+    "phase": "outside_apartment_first_time"
   },
   "characters": {
     "ma_long": {
@@ -187,7 +187,7 @@
           "drinking_water_l": 0.75
         }
       },
-      "location": "building_A:1204:living_room",
+      "location": "building_A:floor12:outside_1204",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -201,9 +201,17 @@
       },
       "inventory": {
         "worn": {
-          "casual_clothes": 1
+          "field_uniform": 1,
+          "combat_boots": 1,
+          "tactical_gloves": 1,
+          "protective_helmet": 1,
+          "body_armor": 1,
+          "field_pack": 1,
+          "headlamp": 1
         },
-        "carried": {},
+        "carried": {
+          "field_knife": 1
+        },
         "apartment": {
           "drinking_water_l": 17.25,
           "rice_dry_kg": 5,
@@ -221,9 +229,10 @@
           "power_bank": 1,
           "ordinary_clothing_sets": 5,
           "tap_water_stored_l": 145,
-          "television": 1
+          "television": 1,
+          "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.75,
+        "smartphone_battery_percent": 69.68333333333334,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -293,51 +302,70 @@
               "id": "field_uniform",
               "name": "Quân phục dã chiến",
               "qty": 2,
-              "condition": "good"
+              "condition": "good",
+              "location": "split",
+              "allocation": {
+                "worn": 1,
+                "storage_trunk": 1
+              }
             },
             {
               "id": "combat_boots",
               "name": "Giày tác chiến",
               "qty": 1,
               "unit": "pair",
-              "condition": "good"
+              "condition": "good",
+              "location": "worn"
             },
             {
               "id": "tactical_gloves",
               "name": "Găng tay chiến thuật",
               "qty": 1,
               "unit": "pair",
-              "condition": "good"
+              "condition": "good",
+              "location": "worn"
             },
             {
               "id": "protective_helmet",
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
-              "condition": "good"
+              "condition": "good",
+              "location": "worn"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
-              "condition": "good, two plates present"
+              "condition": "good, two plates present",
+              "location": "worn"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
-              "condition": "good"
+              "condition": "good",
+              "location": "worn"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, sheathed"
+              "condition": "good, sheathed",
+              "location": "carried"
             },
             {
               "id": "headlamp",
               "name": "Đèn đeo đầu",
               "qty": 1,
-              "condition": "working"
+              "condition": "working",
+              "location": "worn",
+              "power": {
+                "charge_percent": 99.94444444444444,
+                "active": true,
+                "initialized": "full at first use, ordinary gear assumption",
+                "runtime_model": "10%/hour active provisional",
+                "active_seconds": 20
+              }
             },
             {
               "id": "field_canteen",
@@ -345,7 +373,8 @@
               "qty": 1,
               "capacity_l": 1,
               "water_l": 0,
-              "condition": "good"
+              "condition": "good",
+              "location": "storage trunk"
             },
             {
               "id": "field_medkit",
@@ -357,22 +386,74 @@
                 "bandage_rolls": 2,
                 "antiseptic_wipes": 6,
                 "medical_glove_pairs": 2
-              }
+              },
+              "location": "storage trunk"
             },
             {
               "id": "rain_poncho",
               "name": "Áo mưa dã chiến",
               "qty": 1,
-              "condition": "good"
+              "condition": "good",
+              "location": "storage trunk"
             }
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": false,
-          "combat_modifier_status": "not initialized; ordinary modern item parameters to be locked under applicable rules before equipment affects adjudication",
+          "equipped": true,
+          "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
             "result": "straps, fasteners, plates and knife sheath visually checked; headlamp works; no defects observed; nothing equipped or consumed"
+          },
+          "item_modifiers": {
+            "body_armor": {
+              "giap_bonus": 40,
+              "coverage": "protected torso only",
+              "durability": {
+                "current": 100,
+                "max": 100
+              }
+            },
+            "protective_helmet": {
+              "giap_bonus": 20,
+              "coverage": "protected head only",
+              "durability": {
+                "current": 100,
+                "max": 100
+              }
+            },
+            "field_uniform": {
+              "giap_bonus": 3,
+              "coverage": "covered areas, not stacked with rigid armor",
+              "durability": {
+                "current": 100,
+                "max": 100
+              }
+            },
+            "tactical_gloves": {
+              "giap_bonus": 3,
+              "coverage": "hands",
+              "durability": {
+                "current": 100,
+                "max": 100
+              }
+            },
+            "combat_boots": {
+              "giap_bonus": 5,
+              "coverage": "feet",
+              "durability": {
+                "current": 100,
+                "max": 100
+              }
+            },
+            "field_knife": {
+              "vat_bonus": 30,
+              "durability": {
+                "current": 100,
+                "max": 100
+              },
+              "classification": "ordinary physical weapon; not spiritual equipment"
+            }
           }
         }
       },
@@ -394,7 +475,8 @@
           "day0_neighbor_advised_stay_inside",
           "day0_wait_until_mobile_loss",
           "day0_afternoon_shelter",
-          "day0_first_night_shelter"
+          "day0_first_night_shelter",
+          "day0_first_corridor_exit"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -497,7 +579,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "locked inward-opening apartment door; lock checked and secured by resident",
+        "entry": "unlocked and opened by Ma Long; remains ajar behind him; not assumed relocked",
         "occupants": [
           "ma_long"
         ],
@@ -522,23 +604,23 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "10:43:11",
+          "at": "22:02:11",
           "unit_1201_door": "ajar",
           "hallway_woman": {
             "id": "hall12_woman_01",
             "distance_from_1204_m": 3,
-            "observable_state": "not clearly visible behind caller; current condition unknown"
+            "observable_state": "lying at original location, motionless in headlamp light; vital status unverified"
           },
           "hallway_man": {
             "id": "hall12_man_01",
-            "observable_state": "not visible in current limited field of view",
+            "observable_state": "not visible",
             "alerted_to_ma_long": false
           },
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "21:43:11",
-            "description": "Earlier stairwell impacts faded within minutes. Sporadic noises elsewhere in building during evening; no further knocking at 1204. Corridor not visually checked."
+            "at": "22:02:11",
+            "description": "faint intermittent scraping from inside 1201, no visible moving person in illuminated corridor"
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -547,7 +629,8 @@
             "observable": "nodded, lowered voice, walked toward apartment 1206 and left peephole field of view; entry into own apartment not seen",
             "claimed_unit": "1206",
             "statement": "Vâng. Vợ con tôi cũng đang ở trong phòng. Nếu có tin gì thì anh nhắn lên nhóm cư dân nhé."
-          }
+          },
+          "lighting": "main corridor lights off; headlamp illuminates immediate area"
         }
       },
       "utilities": {
@@ -1308,6 +1391,30 @@
         }
       ],
       "assumptions": "Player delegated food selection and quantity; existing canned stock initialized as ready-to-eat for two units, no new supplies. 15-minute meal, existing standby drain 1 percentage point/hour. No numerical hunger or hydration penalties invented."
+    },
+    {
+      "id": "day0_first_corridor_exit",
+      "time": "22:02:11",
+      "player_actions": [
+        "put on field gear and armor",
+        "carry field knife",
+        "open apartment door and step outside"
+      ],
+      "narrative": "Ma Long equips one field uniform, boots, gloves, helmet, plate armor, empty field pack and headlamp, carries sheathed field knife. Turns on headlamp for dark corridor as incidental gear use. Steps outside 1204; apartment door remains ajar. Woman still lies motionless near original location, dried blood visible. 1201 door remains ajar; faint scraping from within. No moving person in immediate view, no attack. No assumed inspection of woman or entry into 1201.",
+      "elapsed_seconds": 240,
+      "resource_changes": [
+        {
+          "item": "phone battery",
+          "from": 69.75,
+          "to": 69.68333333333334
+        },
+        {
+          "item": "headlamp charge",
+          "from": 100,
+          "to": 99.94444444444444
+        }
+      ],
+      "assumptions": "4 min dressing and exit; gear modifiers are fixed initial fictional item values, not global formula; headlamp activated incidentally for visibility; no combat or infection roll; no new resources; phone stays inside."
     }
   ],
   "pending_events": [
