@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "setup_pending_not_started",
+  "status": "setup_confirmed_initialization_pending",
   "campaign": "apocalypse",
   "inheritance": {
     "base_branch": "main",
@@ -14,7 +14,18 @@
     "setting": "modern global zombie pandemic",
     "outbreak_day": 0,
     "prior_incubation_and_spread_months": 1,
-    "day_hours": 24
+    "day_hours": 24,
+    "initial_human_knowledge": {
+      "stone_utility": false,
+      "linh_khi": false,
+      "realms": false,
+      "discovery_required": true,
+      "protagonist_included": true
+    },
+    "other_organisms": {
+      "animals_and_plants_evolve_independently": true,
+      "environmental_linh_absorption": true
+    }
   },
   "protagonist": {
     "name": "Ma Long",
@@ -37,7 +48,12 @@
     ],
     "physique_growth_canon_retained": true,
     "tri": 6500,
-    "starting_stats_pending": true
+    "starting_stats_pending": true,
+    "system": {
+      "retained_previous_game_system": true,
+      "scope": "status, limited appraisal, learning/cultivation tracking and calculations; no free rewards",
+      "knowledge_boundary": "does not grant prior knowledge of stones, linh khi or realms; discover through play"
+    }
   },
   "zombies": {
     "environmental_linh_absorption_required": true,
@@ -46,8 +62,10 @@
     "reference": "existing realm breakthrough time documentation",
     "potential_distribution_percent": "90 / 10^(A-1)",
     "potential_is_not_current_realm": true,
-    "potential_assignment_semantics": "proposed mutually exclusive maximum major realm distribution; confirm if different",
-    "initial_realms_depend_on_actual_evolution_history": true
+    "potential_assignment_semantics": "mutually exclusive innate maximum major realm distribution, confirmed",
+    "initial_realms_depend_on_actual_evolution_history": true,
+    "high_level_cognition": "gradually recover intelligence; may form independent factions",
+    "species_rule_reference": "Rules/ThiNhan.json; retain inherited mechanics except explicitly changed environmental absorption, post-transformation evolution, and high-grade intelligence"
   },
   "stones": {
     "generic_name": "thi thach",
@@ -65,15 +83,27 @@
     "environmental_linh_direct": false,
     "only_zombie_transformed_stones": true,
     "consumption_method": "swallow",
-    "absorption_rate_efficiency_and_initial_awakening_pending": true
+    "absorption_rate_efficiency_and_initial_awakening_pending": false,
+    "first_awakening": "first swallowed thi thach initiates cultivation",
+    "efficiency": 1,
+    "rate": "depends on applicable stats and cultivation method"
   },
   "pending": [
-    "infection and resistance rules",
-    "human first awakening and absorption rate",
-    "availability of in-world system and origin of cultivation techniques",
+    "numeric infection formula using Khong (which actor's stat, comparison and probability)",
     "initial physical stats and inventory",
-    "zombie potential interpretation if not exclusive ceiling; initial evolution timeline",
-    "whether other organisms evolve"
+    "initial evolution timeline and verified reference breakthrough durations",
+    "numeric initial awakening/absorption details if not defined by inherited rules"
   ],
-  "notes": "No gameplay started. This setup overlay is the authoritative record of confirmed new campaign inputs; provisional assumptions are labelled. Old GameState inherited in branch is not an active apocalypse checkpoint."
+  "notes": "Confirmed campaign setup; no gameplay started. Inherited old GameState is not an active apocalypse checkpoint. Do not reveal undiscovered setting knowledge in character. No unverified numerical formulas.",
+  "infection": {
+    "basis_stat": "khong",
+    "transmission_context": "wound exposure to infectious material",
+    "resistance": "increases with realm and physique",
+    "status": "basis confirmed; exact numerical comparison, exposure parameters and probability not yet specified",
+    "no_unverified_formula": true
+  },
+  "cultivation_knowledge": {
+    "initially_unknown_to_humans": true,
+    "technique_origin": "human research, invention and transmission during evolution"
+  }
 }
