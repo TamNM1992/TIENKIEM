@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:02:11",
-    "elapsed_seconds": 53411,
+    "time": "22:02:35",
+    "elapsed_seconds": 53435,
     "day_hours": 24,
-    "phase": "outside_apartment_first_time"
+    "phase": "unit_1201_initial_inspection"
   },
   "characters": {
     "ma_long": {
@@ -187,7 +187,7 @@
           "drinking_water_l": 0.75
         }
       },
-      "location": "building_A:floor12:outside_1204",
+      "location": "building_A:1201:living_room_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -232,7 +232,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.68333333333334,
+        "smartphone_battery_percent": 69.67666666666668,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -360,11 +360,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 99.94444444444444,
+                "charge_percent": 99.87777777777778,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 20
+                "active_seconds": 44
               }
             },
             {
@@ -476,7 +476,8 @@
           "day0_wait_until_mobile_loss",
           "day0_afternoon_shelter",
           "day0_first_night_shelter",
-          "day0_first_corridor_exit"
+          "day0_first_corridor_exit",
+          "day0_enter_1201"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -619,8 +620,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "22:02:11",
-            "description": "faint intermittent scraping from inside 1201, no visible moving person in illuminated corridor"
+            "at": "22:02:35",
+            "description": "source of intermittent scraping localized to closed bedroom door inside 1201; cause unknown"
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -679,6 +680,26 @@
           }
         },
         "current_stock_or_occupancy": "unknown"
+      },
+      "unit_1201": {
+        "layout": {
+          "entry": "door ajar",
+          "living_room": "immediately inside",
+          "kitchen": "opens from living room",
+          "bedrooms": 2,
+          "bathroom": 1
+        },
+        "observed": {
+          "time": "22:02:35",
+          "overturned_chair": true,
+          "broken_glass_on_floor": true,
+          "dried_blood_marks": "entry to living room",
+          "food_on_dining_table": "partly eaten meal, uncollected, unsafe status unknown",
+          "bedroom_door": "closed, intermittent scratching from behind",
+          "bedroom_occupant": "unknown",
+          "no_visible_moving_person": "living room and visible part of kitchen only"
+        },
+        "provenance": "initial layout and visible condition established upon entry; no hidden occupants or loot disclosed; no quantified contents acquired"
       }
     },
     "local_events": [
@@ -1415,6 +1436,28 @@
         }
       ],
       "assumptions": "4 min dressing and exit; gear modifiers are fixed initial fictional item values, not global formula; headlamp activated incidentally for visibility; no combat or infection roll; no new resources; phone stays inside."
+    },
+    {
+      "id": "day0_enter_1201",
+      "time": "22:02:35",
+      "player_actions": [
+        "move into apartment 1201 and inspect visible area"
+      ],
+      "narrative": "Ma Long crosses corridor and enters through ajar door of 1201. Headlamp reveals overturned chair, broken glass and dried blood streaks, partly eaten meal on dining table. Living room and visible kitchen empty of moving people. Intermittent scraping comes from closed bedroom door; a dull bump from behind it as he approaches living room entry. No door opened beyond apartment entrance, no loot taken, no combat. Own apartment remains ajar.",
+      "elapsed_seconds": 24,
+      "resource_changes": [
+        {
+          "item": "headlamp charge",
+          "from": 99.94444444444444,
+          "to": 99.87777777777778
+        },
+        {
+          "item": "phone battery in 1204",
+          "from": 69.68333333333334,
+          "to": 69.67666666666668
+        }
+      ],
+      "assumptions": "24 seconds for walking and initial visual inspection; fixed visible layout newly instantiated; no numerical evolution or infection adjudication without necessary verified parameters."
     }
   ],
   "pending_events": [
@@ -1435,6 +1478,11 @@
       "id": "day0_stairwell_disturbance",
       "time": "15:43:11",
       "status": "audible disturbance ceased; outcome and participants unknown to player"
+    },
+    {
+      "id": "day0_1201_closed_bedroom",
+      "time": "22:02:35",
+      "status": "intermittent scratching behind closed bedroom door, no visual identification; no combat or exposure check"
     }
   ],
   "initialization": {
