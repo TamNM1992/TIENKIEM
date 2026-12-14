@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "21:43:11",
-    "elapsed_seconds": 52271,
+    "time": "21:58:11",
+    "elapsed_seconds": 53171,
     "day_hours": 24,
-    "phase": "first_night_sheltered"
+    "phase": "meal_finished"
   },
   "characters": {
     "ma_long": {
@@ -178,7 +178,14 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "noticeable hunger after prolonged time without recorded food consumption; no numerical penalty applied"
+        "hunger_observation": "relieved following meal",
+        "hydration_observation": "drank 0.75 L stored drinking water gradually during meal; no numerical hydration model",
+        "last_meal": {
+          "day": 0,
+          "time": "21:58:11",
+          "canned_food_units": 2,
+          "drinking_water_l": 0.75
+        }
       },
       "location": "building_A:1204:living_room",
       "skills": {
@@ -198,10 +205,10 @@
         },
         "carried": {},
         "apartment": {
-          "drinking_water_l": 18,
+          "drinking_water_l": 17.25,
           "rice_dry_kg": 5,
           "instant_noodle_packets": 8,
-          "canned_food_units": 6,
+          "canned_food_units": 4,
           "eggs": 6,
           "cooking_oil_l": 0.7,
           "kitchen_knife": 1,
@@ -216,7 +223,7 @@
           "tap_water_stored_l": 145,
           "television": 1
         },
-        "smartphone_battery_percent": 70,
+        "smartphone_battery_percent": 69.75,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -1274,6 +1281,33 @@
         }
       ],
       "assumptions": "Advance six hours through quiet period to night; previously established standby drain 1 percentage point per hour; no unconfirmed numeric hunger/thirst formula or automatic consumption. No inferred NPC fate."
+    },
+    {
+      "id": "day0_first_meal",
+      "time": "21:58:11",
+      "player_actions": [
+        "eat available food and drink stored drinking water to recover"
+      ],
+      "narrative": "Ma Long eats two cans of shelf-stable ready-to-eat food from existing stock without heating, drinks 0.75 L drinking water over the meal. Hunger relieved. HP, stamina and Vận already full and unchanged. No tap water, rice, eggs or other food consumed; electricity and network remain unavailable.",
+      "elapsed_seconds": 900,
+      "resource_changes": [
+        {
+          "item": "canned_food_units",
+          "from": 6,
+          "to": 4
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 18,
+          "to": 17.25
+        },
+        {
+          "item": "smartphone_battery_percent",
+          "from": 70,
+          "to": 69.75
+        }
+      ],
+      "assumptions": "Player delegated food selection and quantity; existing canned stock initialized as ready-to-eat for two units, no new supplies. 15-minute meal, existing standby drain 1 percentage point/hour. No numerical hunger or hydration penalties invented."
     }
   ],
   "pending_events": [
