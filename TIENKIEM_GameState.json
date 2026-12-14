@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:12:00",
-    "elapsed_seconds": 0,
+    "time": "07:12:12",
+    "elapsed_seconds": 12,
     "day_hours": 24,
-    "phase": "opening"
+    "phase": "observing_peephole"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204",
+      "location": "building_A:1204:inside_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -225,7 +225,8 @@
         "observations": [
           "emergency alert",
           "street unrest",
-          "hallway disturbance"
+          "hallway disturbance",
+          "day0_peephole"
         ]
       },
       "stat_audit": {
@@ -302,7 +303,23 @@
         ],
         "corridor": "central corridor",
         "elevators": 3,
-        "emergency_stairwells": 2
+        "emergency_stairwells": 2,
+        "observations": {
+          "at": "07:12:12",
+          "unit_1201_door": "ajar",
+          "hallway_woman": {
+            "id": "hall12_woman_01",
+            "distance_from_1204_m": 3,
+            "observable_state": "lying, weak movement"
+          },
+          "hallway_man": {
+            "id": "hall12_man_01",
+            "observable_state": "barefoot, dark shirt, blood around mouth, crouched over woman; pauses at sound",
+            "alerted_to_ma_long": false
+          },
+          "other_sound": "metallic sound toward elevator end",
+          "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication"
+        }
       },
       "utilities": {
         "electricity": "on",
@@ -587,12 +604,28 @@
       "player_actions": [],
       "resource_changes": [],
       "elapsed_seconds": 0
+    },
+    {
+      "id": "day0_peephole",
+      "time": "07:12:12",
+      "player_actions": [
+        "wake up",
+        "approach entry door",
+        "look through peephole without opening door"
+      ],
+      "narrative": "Through peephole, opposite unit 1201 door is partly open. A woman lies on floor about 3 m away, moving weakly. A barefoot man in dark T-shirt crouches over her with blood around his mouth, jerking at her shoulder. Man pauses, raises head toward the elevator end after a metallic sound; no indication he sees Ma Long. Door 1204 stays locked.",
+      "resource_changes": [],
+      "elapsed_seconds": 12
     }
   ],
   "pending_events": [
     {
       "id": "opening_hallway_disturbance",
-      "status": "observed only"
+      "status": "observed ongoing assault; identities and infection unverified",
+      "actors": [
+        "hall12_woman_01",
+        "hall12_man_01"
+      ]
     }
   ],
   "initialization": {
