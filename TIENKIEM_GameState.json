@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:36:20",
-    "elapsed_seconds": 1460,
+    "time": "07:56:20",
+    "elapsed_seconds": 2660,
     "day_hours": 24,
-    "phase": "military_gear_inspection"
+    "phase": "monitoring_emergency_news"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:bedroom",
+      "location": "building_A:1204:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -212,9 +212,10 @@
           "smartphone": 1,
           "power_bank": 1,
           "ordinary_clothing_sets": 5,
-          "tap_water_stored_l": 145
+          "tap_water_stored_l": 145,
+          "television": 1
         },
-        "smartphone_battery_percent": 91.66666666666667,
+        "smartphone_battery_percent": 100,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -358,7 +359,11 @@
           "firearms": 0,
           "ammunition": 0,
           "equipped": false,
-          "combat_modifier_status": "not initialized; ordinary modern item parameters to be locked under applicable rules before equipment affects adjudication"
+          "combat_modifier_status": "not initialized; ordinary modern item parameters to be locked under applicable rules before equipment affects adjudication",
+          "last_inspection": {
+            "time": "07:40:20",
+            "result": "straps, fasteners, plates and knife sheath visually checked; headlamp works; no defects observed; nothing equipped or consumed"
+          }
         }
       },
       "knowledge": {
@@ -371,7 +376,8 @@
           "hallway disturbance",
           "day0_peephole",
           "day0_online_news",
-          "day0_peephole_second"
+          "day0_peephole_second",
+          "day0_secure_windows_monitor_news"
         ]
       },
       "stat_audit": {
@@ -440,7 +446,9 @@
           "bathtub_capacity_l": 120,
           "tap_flow_l_min": 10,
           "tap_status": "closed after filling"
-        }
+        },
+        "windows": "all closed and latched",
+        "balcony_door": "closed and latched"
       },
       "floor_12": {
         "units": [
@@ -470,8 +478,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "07:16:12",
-            "description": "brief scream and dragging footsteps during browsing, then quiet; current corridor visual status unknown"
+            "at": "07:56:20",
+            "description": "no new distinct hallway sounds audible over quiet television; visual status not checked"
           },
           "blood_trace": "smear toward elevator end"
         }
@@ -497,33 +505,64 @@
       }
     ],
     "online_reports": {
-      "as_of": "07:16:12",
-      "official": "07:05 local emergency bulletin",
+      "as_of": "07:56:20",
+      "official_broadcast": {
+        "time": "07:48",
+        "source": "national television emergency bulletin",
+        "claims": [
+          "Emergency services overwhelmed in several major cities; local transport suspended.",
+          "Residents instructed to remain indoors and keep away from aggressive patients.",
+          "Military and emergency units deployed to protect key facilities; no evacuation schedule for this district announced.",
+          "No confirmed treatment or established explanation for unusual behavior."
+        ]
+      },
       "unverified": [
-        "global clips of violent incidents",
-        "attacker gets up after injury",
-        "lobby chaos, abandoned security desk",
-        "elevator warning"
+        "Social media clips of crowds fleeing stations and some emergency vehicles blocked by traffic; exact locations and outcomes uncertain."
       ],
       "resident_messages": [
         {
-          "time": "07:13",
-          "sender": "unidentified resident",
-          "text": "Sảnh loạn rồi, chỗ bảo vệ không còn ai."
+          "time": "07:43",
+          "sender": "unit 803",
+          "text": "Cửa cầu thang tầng 8 có người đập liên tục."
         },
         {
-          "time": "07:14",
-          "sender": "1502",
-          "text": "Chồng tôi sốt cao, có ai giúp được không?"
-        },
-        {
-          "time": "07:15",
-          "sender": "unidentified resident",
-          "text": "Đừng đi thang máy!"
+          "time": "07:51",
+          "sender": "unit 1206",
+          "text": "Tầng 12 còn ai không? Đừng ra hành lang."
         }
       ],
-      "knowledge_limit": "reports not independently verified; no stone or cultivation knowledge"
-    }
+      "knowledge_limit": "Reports only, not independently verified except that broadcast received; no knowledge of stones or cultivation."
+    },
+    "online_reports_history": [
+      {
+        "as_of": "07:16:12",
+        "official": "07:05 local emergency bulletin",
+        "unverified": [
+          "global clips of violent incidents",
+          "attacker gets up after injury",
+          "lobby chaos, abandoned security desk",
+          "elevator warning"
+        ],
+        "resident_messages": [
+          {
+            "time": "07:13",
+            "sender": "unidentified resident",
+            "text": "Sảnh loạn rồi, chỗ bảo vệ không còn ai."
+          },
+          {
+            "time": "07:14",
+            "sender": "1502",
+            "text": "Chồng tôi sốt cao, có ai giúp được không?"
+          },
+          {
+            "time": "07:15",
+            "sender": "unidentified resident",
+            "text": "Đừng đi thang máy!"
+          }
+        ],
+        "knowledge_limit": "reports not independently verified; no stone or cultivation knowledge"
+      }
+    ]
   },
   "rules": {
     "combat_requires_all_stats_verified": true,
@@ -893,6 +932,25 @@
       ],
       "elapsed_seconds": 180,
       "assumptions": "Player established existing concealed supplies; personal field gear list and condition initialized at first inspection, distinct from previously listed household items. Empty canteen does not increase water stock."
+    },
+    {
+      "id": "day0_secure_windows_monitor_news",
+      "time": "07:56:20",
+      "player_actions": [
+        "recheck existing field gear",
+        "close and latch windows and balcony door",
+        "monitor television and phone news"
+      ],
+      "narrative": "Gear inspection finds no visible defects, nothing equipped. Windows and balcony door secured. Ma Long watches national television and phone for the remainder of 20 minutes. Emergency bulletin at 07:48; building resident messages at 07:43 and 07:51. Internet intermittent, TV and mains available. No verified visual changes outside apartment. Phone reaches full charge under established net charging rate. No reply to resident messages.",
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 91.66666666666667,
+          "to": 100
+        }
+      ],
+      "elapsed_seconds": 1200,
+      "assumptions": "4 minutes equipment recheck, 2 minutes windows, 14 minutes monitoring; television preexisting household appliance implied by player, enumerated at first use; fictional in-game reports"
     }
   ],
   "pending_events": [
