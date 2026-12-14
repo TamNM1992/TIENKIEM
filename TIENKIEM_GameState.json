@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:57:20",
-    "elapsed_seconds": 2720,
+    "time": "09:12:20",
+    "elapsed_seconds": 7220,
     "day_hours": 24,
-    "phase": "recalling_building_layout"
+    "phase": "power_outage"
   },
   "characters": {
     "ma_long": {
@@ -226,7 +226,8 @@
             "charge_percent_at_connection": 82,
             "source": "mains",
             "rate_percent_per_minute": 0.5,
-            "rate_status": "provisional ordinary charger model, initialized for future time accounting"
+            "rate_status": "provisional ordinary charger model, initialized for future time accounting",
+            "power_available": false
           },
           "power_bank": {
             "connected": true,
@@ -234,7 +235,8 @@
             "charge_percent_at_connection": 100,
             "source": "mains",
             "rate_percent_per_minute": 0.5,
-            "rate_status": "provisional ordinary charger model; full, no additional charge"
+            "rate_status": "provisional ordinary charger model; full, no additional charge",
+            "power_available": false
           }
         },
         "water_storage": {
@@ -377,7 +379,8 @@
           "day0_peephole",
           "day0_online_news",
           "day0_peephole_second",
-          "day0_secure_windows_monitor_news"
+          "day0_secure_windows_monitor_news",
+          "day0_monitor_until_power_outage"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -479,17 +482,17 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "07:56:20",
-            "description": "no new distinct hallway sounds audible over quiet television; visual status not checked"
+            "at": "09:12:20",
+            "description": "no direct corridor observation during monitoring; apartment television stopped at power outage"
           },
           "blood_trace": "smear toward elevator end"
         }
       },
       "utilities": {
-        "electricity": "on",
-        "water": "on",
-        "internet": "intermittent",
-        "elevator_status": "not checked"
+        "electricity": "apartment mains off; extent beyond apartment unverified",
+        "water": "last confirmed on; not retested since outage",
+        "internet": "home connection lost at outage; mobile data not yet tested",
+        "elevator_status": "unknown, not tested"
       },
       "environment": {
         "local_phat_linh_s": 0.005,
@@ -542,33 +545,37 @@
       }
     ],
     "online_reports": {
-      "as_of": "07:56:20",
+      "as_of": "09:12:20",
       "official_broadcast": {
-        "time": "07:48",
+        "time": "08:46",
         "source": "national television emergency bulletin",
         "claims": [
-          "Emergency services overwhelmed in several major cities; local transport suspended.",
-          "Residents instructed to remain indoors and keep away from aggressive patients.",
-          "Military and emergency units deployed to protect key facilities; no evacuation schedule for this district announced.",
-          "No confirmed treatment or established explanation for unusual behavior."
+          "Emergency units are concentrating on maintaining essential infrastructure and protecting key facilities.",
+          "No mass evacuation schedule has been announced for this district.",
+          "Some local communications have been interrupted."
         ]
       },
       "unverified": [
-        "Social media clips of crowds fleeing stations and some emergency vehicles blocked by traffic; exact locations and outcomes uncertain."
+        "08:25 social media footage of crowds around a supermarket and fights over supplies; locations and outcomes uncertain."
       ],
       "resident_messages": [
         {
-          "time": "07:43",
-          "sender": "unit 803",
-          "text": "Cửa cầu thang tầng 8 có người đập liên tục."
+          "time": "08:19",
+          "sender": "unit 2303",
+          "text": "Có ai liên lạc được ban quản lý không? Tôi gọi mãi không được."
         },
         {
-          "time": "07:51",
+          "time": "08:37",
           "sender": "unit 1206",
-          "text": "Tầng 12 còn ai không? Đừng ra hành lang."
+          "text": "Tôi nghe tiếng động phía thang máy. Mọi người đừng mở cửa."
+        },
+        {
+          "time": "09:05",
+          "sender": "unit 903",
+          "text": "Điện tầng tôi vừa chập chờn."
         }
       ],
-      "knowledge_limit": "Reports only, not independently verified except that broadcast received; no knowledge of stones or cultivation."
+      "knowledge_limit": "All resident and social media reports unverified; no stone or cultivation knowledge."
     },
     "online_reports_history": [
       {
@@ -598,6 +605,35 @@
           }
         ],
         "knowledge_limit": "reports not independently verified; no stone or cultivation knowledge"
+      },
+      {
+        "as_of": "07:56:20",
+        "official_broadcast": {
+          "time": "07:48",
+          "source": "national television emergency bulletin",
+          "claims": [
+            "Emergency services overwhelmed in several major cities; local transport suspended.",
+            "Residents instructed to remain indoors and keep away from aggressive patients.",
+            "Military and emergency units deployed to protect key facilities; no evacuation schedule for this district announced.",
+            "No confirmed treatment or established explanation for unusual behavior."
+          ]
+        },
+        "unverified": [
+          "Social media clips of crowds fleeing stations and some emergency vehicles blocked by traffic; exact locations and outcomes uncertain."
+        ],
+        "resident_messages": [
+          {
+            "time": "07:43",
+            "sender": "unit 803",
+            "text": "Cửa cầu thang tầng 8 có người đập liên tục."
+          },
+          {
+            "time": "07:51",
+            "sender": "unit 1206",
+            "text": "Tầng 12 còn ai không? Đừng ra hành lang."
+          }
+        ],
+        "knowledge_limit": "Reports only, not independently verified except that broadcast received; no knowledge of stones or cultivation."
       }
     ]
   },
@@ -999,6 +1035,39 @@
       "elapsed_seconds": 60,
       "resource_changes": [],
       "assumptions": "New layout details initialized on first recall without changing established residential floor range; no current resources credited."
+    },
+    {
+      "id": "day0_monitor_until_power_outage",
+      "time": "09:12:20",
+      "player_actions": [
+        "remain inside apartment",
+        "continue monitoring television and phone until meaningful external event"
+      ],
+      "narrative": "Ma Long remains in apartment, sees unverified social media footage and resident messages, receives 08:46 official bulletin. At 09:12:20 lights and television in apartment simultaneously go out, charging ceases and home connection is lost. Mobile data, water and wider outage extent not tested. Door/windows remain locked. No food or water consumption ordered. Stop at power outage.",
+      "elapsed_seconds": 4500,
+      "resource_changes": [
+        {
+          "item": "apartment mains electricity",
+          "from": "on",
+          "to": "off"
+        },
+        {
+          "item": "home internet",
+          "from": "intermittent",
+          "to": "lost"
+        },
+        {
+          "item": "phone battery",
+          "from": 100,
+          "to": 100
+        },
+        {
+          "item": "power bank",
+          "from": 100,
+          "to": 100
+        }
+      ],
+      "assumptions": "75 minutes advanced to first new consequential event; phone remained on mains at full charge until interruption; outage scope not inferred."
     }
   ],
   "pending_events": [
