@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "07:16:20",
-    "elapsed_seconds": 260,
+    "time": "07:17:20",
+    "elapsed_seconds": 320,
     "day_hours": 24,
-    "phase": "observing_peephole"
+    "phase": "charging_devices"
   },
   "characters": {
     "ma_long": {
@@ -179,7 +179,7 @@
         "known_infection": false,
         "rested": true
       },
-      "location": "building_A:1204:inside_entry",
+      "location": "building_A:1204:bedroom",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -213,10 +213,28 @@
           "power_bank": 1,
           "ordinary_clothing_sets": 5
         },
-        "smartphone_battery_percent": 82,
+        "smartphone_battery_percent": 82.16666666666667,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
-        "firearms": 0
+        "firearms": 0,
+        "charging": {
+          "smartphone": {
+            "connected": true,
+            "connected_at": "07:17:00",
+            "charge_percent_at_connection": 82,
+            "source": "mains",
+            "rate_percent_per_minute": 0.5,
+            "rate_status": "provisional ordinary charger model, initialized for future time accounting"
+          },
+          "power_bank": {
+            "connected": true,
+            "connected_at": "07:17:20",
+            "charge_percent_at_connection": 100,
+            "source": "mains",
+            "rate_percent_per_minute": 0.5,
+            "rate_status": "provisional ordinary charger model; full, no additional charge"
+          }
+        }
       },
       "knowledge": {
         "spirit_energy": false,
@@ -680,6 +698,29 @@
       "narrative": "Woman still lies approximately 3 m from 1204, motionless during observation, blood on floor. Barefoot man is no longer in field of view; smeared blood toward elevator end. Opposite unit 1201 remains ajar. No moving person visible, no audible footsteps during observation; blind areas beyond peephole remain unknown. Door 1204 stays secured.",
       "resource_changes": [],
       "elapsed_seconds": 8
+    },
+    {
+      "id": "day0_charge_devices",
+      "time": "07:17:20",
+      "player_actions": [
+        "return to bedroom",
+        "plug phone into mains",
+        "search for power banks and plug existing one in"
+      ],
+      "narrative": "Ma Long returns to bedroom, plugs phone into live wall outlet and searches storage. Finds the one existing power bank, already full, and connects it to mains. No additional power banks found in current inventory. Door remains locked. No new disturbance heard during the minute.",
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 82,
+          "to": 82.16666666666667
+        },
+        {
+          "item": "power_bank_charge_percent",
+          "from": 100,
+          "to": 100
+        }
+      ],
+      "elapsed_seconds": 60
     }
   ],
   "pending_events": [
