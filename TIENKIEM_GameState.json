@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "15:43:11",
-    "elapsed_seconds": 30671,
+    "time": "21:43:11",
+    "elapsed_seconds": 52271,
     "day_hours": 24,
-    "phase": "distant_stairwell_disturbance"
+    "phase": "first_night_sheltered"
   },
   "characters": {
     "ma_long": {
@@ -177,7 +177,8 @@
       "status": {
         "wounds": [],
         "known_infection": false,
-        "rested": true
+        "rested": true,
+        "hunger_observation": "noticeable hunger after prolonged time without recorded food consumption; no numerical penalty applied"
       },
       "location": "building_A:1204:living_room",
       "skills": {
@@ -215,7 +216,7 @@
           "tap_water_stored_l": 145,
           "television": 1
         },
-        "smartphone_battery_percent": 76,
+        "smartphone_battery_percent": 70,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -385,7 +386,8 @@
           "day0_answer_three_knocks",
           "day0_neighbor_advised_stay_inside",
           "day0_wait_until_mobile_loss",
-          "day0_afternoon_shelter"
+          "day0_afternoon_shelter",
+          "day0_first_night_shelter"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -528,8 +530,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "15:43:11",
-            "description": "At 15:43 a heavy metallic impact from the direction of one stairwell, several hurried footfalls and a distant male shout 'Đóng cửa lại!', then repeated impacts. Exact floor, individuals and cause unknown; no visual inspection."
+            "at": "21:43:11",
+            "description": "Earlier stairwell impacts faded within minutes. Sporadic noises elsewhere in building during evening; no further knocking at 1204. Corridor not visually checked."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1255,6 +1257,23 @@
         }
       ],
       "assumptions": "3 hours advance to next consequential audible event; phone mostly standby with occasional checks, provisional 1 percentage point per hour; no automatic consumption or unconfirmed hunger penalties."
+    },
+    {
+      "id": "day0_first_night_shelter",
+      "time": "21:43:11",
+      "player_actions": [
+        "remain in apartment and monitor available sounds, daylight and intermittent phone checks"
+      ],
+      "narrative": "Stairwell disturbance fades after a few minutes. Six hours pass without any direct contact at 1204. Daylight fades, nearby visible building facades largely dark, occasional distant noises; no confirmed cause or casualty. Phone signal and electricity still unavailable. Physical hunger noticeable; no eating, drinking or sleeping ordered. No new wound or numerical status penalty.",
+      "elapsed_seconds": 21600,
+      "resource_changes": [
+        {
+          "item": "smartphone_battery_percent",
+          "from": 76,
+          "to": 70
+        }
+      ],
+      "assumptions": "Advance six hours through quiet period to night; previously established standby drain 1 percentage point per hour; no unconfirmed numeric hunger/thirst formula or automatic consumption. No inferred NPC fate."
     }
   ],
   "pending_events": [
@@ -1274,7 +1293,7 @@
     {
       "id": "day0_stairwell_disturbance",
       "time": "15:43:11",
-      "status": "audible disturbance, source and actual positions unknown"
+      "status": "audible disturbance ceased; outcome and participants unknown to player"
     }
   ],
   "initialization": {
