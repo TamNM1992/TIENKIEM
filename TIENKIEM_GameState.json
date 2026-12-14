@@ -118,10 +118,10 @@
   },
   "date": {
     "day": 0,
-    "time": "10:42:36",
-    "elapsed_seconds": 12636,
+    "time": "10:43:11",
+    "elapsed_seconds": 12671,
     "day_hours": 24,
-    "phase": "neighbor_at_door"
+    "phase": "neighbor_departed"
   },
   "characters": {
     "ma_long": {
@@ -382,7 +382,8 @@
           "day0_secure_windows_monitor_news",
           "day0_monitor_until_power_outage",
           "day0_wait_until_neighbor_knock",
-          "day0_answer_three_knocks"
+          "day0_answer_three_knocks",
+          "day0_neighbor_advised_stay_inside"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -428,7 +429,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:floor12:outside_1204",
+      "location": "building_A:floor12:toward_1206",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -452,9 +453,10 @@
       },
       "knowledge": {
         "observed": "heard disturbance near elevator earlier; does not know current location of aggressor; mobile group messages",
-        "cultivation": false
+        "cultivation": false,
+        "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors"
       },
-      "current_action": "quiet conversation through closed door, not demanding entry",
+      "current_action": "withdraws toward own apartment after obtaining no new information; intends to stay with family and monitor building group",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -509,7 +511,7 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "10:42:36",
+          "at": "10:43:11",
           "unit_1201_door": "ajar",
           "hallway_woman": {
             "id": "hall12_woman_01",
@@ -531,9 +533,9 @@
           "caller": {
             "id": "resident_1206_male_01",
             "distance_m": 0.5,
-            "observable": "adult male familiar from building, gray polo, dark trousers, hands empty, no visible blood on front of clothing, glances toward elevator",
+            "observable": "nodded, lowered voice, walked toward apartment 1206 and left peephole field of view; entry into own apartment not seen",
             "claimed_unit": "1206",
-            "statement": "Anh ở 1204 phải không? Tôi ở 1206. Anh có biết dưới tầng một xảy ra chuyện gì không? Tôi không liên lạc được với bảo vệ."
+            "statement": "Vâng. Vợ con tôi cũng đang ở trong phòng. Nếu có tin gì thì anh nhắn lên nhóm cư dân nhé."
           }
         }
       },
@@ -1173,6 +1175,17 @@
       "elapsed_seconds": 16,
       "resource_changes": [],
       "assumptions": "NPC personal profile initialized and locked; no combat or infection check, no phone actively used; no resource consumption."
+    },
+    {
+      "id": "day0_neighbor_advised_stay_inside",
+      "time": "10:43:11",
+      "player_actions": [
+        "quietly tell neighbor he does not know the situation downstairs",
+        "advise neighbor to return home, secure door and wait for chaos to subside"
+      ],
+      "narrative": "The neighbor listens and glances toward elevator, answers that wife and child are in his apartment and asks Ma Long to post any news in the resident group. He then walks toward 1206 and leaves view. Door 1204 remains locked. No promise or reply beyond player's speech; no direct contact.",
+      "elapsed_seconds": 35,
+      "resource_changes": []
     }
   ],
   "pending_events": [
@@ -1186,7 +1199,7 @@
     },
     {
       "id": "day0_1204_knock",
-      "status": "caller observed, recognized by face as neighbor; conversation ongoing through secured door",
+      "status": "conversation ended; caller walked toward own unit, outside field of view",
       "time": "10:42:20"
     }
   ],
