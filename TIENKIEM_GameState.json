@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "08:54:00",
-    "elapsed_seconds": 178920,
+    "time": "16:32:00",
+    "elapsed_seconds": 206400,
     "day_hours": 24,
-    "phase": "day2_balcony_observation"
+    "phase": "day2_neighbor_requests_information"
   },
   "characters": {
     "ma_long": {
@@ -180,11 +180,11 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "ate breakfast of existing canned food; no numerical hunger model",
-        "hydration_observation": "0.8 L potable water consumed between evening and morning",
+        "hunger_observation": "ate lunch from shelf-stable provisions; no numerical hunger model",
+        "hydration_observation": "1 L additional potable water consumed over interval",
         "last_meal": {
           "day": 2,
-          "time": "07:00:00",
+          "time": "12:10:00",
           "canned_food_units": 2,
           "drinking_water_l": 0.4
         },
@@ -240,10 +240,16 @@
             "time": "07:00:00",
             "canned_food_units": 2,
             "drinking_water_l": 0.4
+          },
+          {
+            "day": 2,
+            "time": "12:10:00",
+            "canned_food_units": 2,
+            "drinking_water_l": 0.4
           }
         ]
       },
-      "location": "building_A:1204:balcony",
+      "location": "building_A:1204:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -261,10 +267,10 @@
         },
         "carried": {},
         "apartment": {
-          "drinking_water_l": 23.25,
+          "drinking_water_l": 22.25,
           "rice_dry_kg": 12,
           "instant_noodle_packets": 22,
-          "canned_food_units": 4,
+          "canned_food_units": 2,
           "eggs": 6,
           "cooking_oil_l": 1.2,
           "kitchen_knife": 2,
@@ -288,7 +294,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 34.81972222222225,
+        "smartphone_battery_percent": 27.18638888888892,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -561,7 +567,8 @@
           "day1_shelter_until_notice",
           "day1_wait_until_local_evacuation_notice",
           "day2_shelter_until_reception_suspension",
-          "day2_open_balcony_observe"
+          "day2_open_balcony_observe",
+          "day2_shelter_until_neighbor_visit"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -607,7 +614,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:1206",
+      "location": "building_A:floor12:outside_1204",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -635,9 +642,10 @@
         "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors",
         "current_visitor": "recognizes 1204 neighbor through peephole, wearing military-style gear",
         "visitor_question": "asked household size and whether enough food remains",
-        "visitor_statement": "checking household situation; mentioned communicating if help needed"
+        "visitor_statement": "checking household situation; mentioned communicating if help needed",
+        "latest_report": "received suspension SMS in morning, unable to access mobile data"
       },
-      "current_action": "acknowledges neighbor, remains inside with door closed",
+      "current_action": "stands outside 1204 after knocking, asks whether neighbor received further emergency information",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -913,7 +921,7 @@
           "tap_status": "closed after filling"
         },
         "windows": "all closed and latched",
-        "balcony_door": "open",
+        "balcony_door": "closed and latched after returning inside",
         "balcony_view_geometry": {
           "facade": "1204,1205,1206 share same exterior facade; 1201–1203 opposite side of central corridor",
           "adjacent": "1205 adjacent to 1204, separated by solid partition; only outer edge of 1205 balcony visible from 1204; 1206 beyond 1205, interior not visible",
@@ -971,8 +979,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "08:52:00",
-            "description": "No clear knock or call at 1204 during shelter; no disturbance woke Ma Long; corridor not inspected."
+            "at": "16:32:00",
+            "description": "Three knocks at 1204 followed by familiar male voice claiming 1206 and asking about further notices; not visually confirmed"
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1631,6 +1639,12 @@
           "street": "several stationary vehicles, scattered litter; a few people moving unevenly near parked cars, too far to identify; no uniformed rescuers seen in immediate field of view",
           "limitations": "brief visual observation only, no call, no crossing, no verified occupancy or safe route"
         }
+      },
+      {
+        "id": "day2_1206_information_visit",
+        "day": 2,
+        "time": "16:32:00",
+        "observed": "knocks and familiar male voice at 1204 asking about latest evacuation information"
       }
     ],
     "online_reports": {
@@ -3733,6 +3747,36 @@
         }
       ],
       "assumptions": "Two minutes of observation; first exterior geometry fixed without changing known interior layout. Observations limited to visible signs, no hidden identities or motives disclosed. No equipment change, supplies, combat or additional player action."
+    },
+    {
+      "id": "day2_shelter_until_neighbor_visit",
+      "day": 2,
+      "time": "16:32:00",
+      "elapsed_seconds": 27480,
+      "player_actions": [
+        "stay inside apartment",
+        "eat and drink normally",
+        "wait for information"
+      ],
+      "narrative": "Ma Long returns inside from balcony, closes and latches balcony door, eats two canned food units at lunch and drinks one liter of stored potable water over interval. No further official notices received. At 16:32 three knocks and familiar male voice outside 1204: Anh ơi, tôi bên 1206 đây. Sáng nay họ báo hủy sơ tán. Điện thoại anh có nhận được tin gì mới không? Ma Long has not answered or opened door. Power and mobile data remain unavailable.",
+      "resource_changes": [
+        {
+          "item": "canned_food_units",
+          "from": 4,
+          "to": 2
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 23.25,
+          "to": 22.25
+        },
+        {
+          "item": "phone",
+          "from": 34.81972222222225,
+          "to": 27.18638888888892
+        }
+      ],
+      "assumptions": "7h38m advance to meaningful external interaction; routine closure of balcony after returning inside; two cans and one liter water, no cooking fuel assumed or automatic charging; neighbor acts independently based on earlier mutual information agreement; identity only claimed and voice familiar to player, no visual confirmation. No combat, sleep, extra resources or gear cleaning."
     }
   ],
   "pending_events": [
@@ -3793,6 +3837,11 @@
       "id": "day2_reception_suspended_notice",
       "time": "08:52:00",
       "status": "suspension notice received; new reception point and reopening time unknown"
+    },
+    {
+      "id": "day2_1206_information_visit",
+      "time": "16:32:00",
+      "status": "visitor outside closed 1204 door, claims 1206; no response or visual verification yet"
     }
   ],
   "initialization": {
