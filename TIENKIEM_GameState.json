@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "06:01:47",
-    "elapsed_seconds": 254987,
+    "time": "06:02:09",
+    "elapsed_seconds": 255009,
     "day_hours": 24,
-    "phase": "day3_1304_bedroom_voice"
+    "phase": "day3_1304_hung_questions_child"
   },
   "characters": {
     "ma_long": {
@@ -337,8 +337,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 44.415000000000035,
-        "power_bank_charge_percent": 84.63750000000002,
+        "smartphone_battery_percent": 44.592222222222254,
+        "power_bank_charge_percent": 84.54583333333335,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -470,11 +470,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 74.76388888888884,
+                "charge_percent": 74.70277777777773,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 9085
+                "active_seconds": 9107
               }
             },
             {
@@ -746,7 +746,8 @@
           "day3_breakfast_meet_1206",
           "day3_ascend_floor13",
           "day3_enter_1304_together",
-          "day3_1304_knock_bedroom"
+          "day3_1304_knock_bedroom",
+          "day3_1304_decline_rescue_gesture"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -792,7 +793,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:1304:living_room",
+      "location": "building_A:1304:outside_bedroom_1",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -824,9 +825,10 @@
         "latest_report": "no new rescue notice received since previous suspension; reports food for today and perhaps tomorrow morning; asks whether neighbor has heard anything and whether corridor is safe",
         "ma_long_latest_report": "Ma Long says few survivors remain and suspects zombies cannot climb stairs, thus lower floors may be more dangerous. Claim unverified, not a species rule.",
         "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration",
-        "ma_long_military_background": "Ma Long confirms prior military service"
+        "ma_long_military_background": "Ma Long confirms prior military service",
+        "ma_long_child_response": "Ma Long shakes head, appears unwilling or unable to take child with them; reasons not stated"
       },
-      "current_action": "stands nearby, listens to response, lowers hammer slightly but remains alert",
+      "current_action": "hesitates at Ma Long's gesture, unwilling to commit to another dependent while own family is short of food; nevertheless asks child whether alone and has food and water",
       "status": {
         "observable": "wearing thick jacket, trousers, shoes, backpack, holding ordinary flashlight; no obvious injury visible",
         "combat_stats_pending": true
@@ -1214,7 +1216,7 @@
         "visible": false,
         "aggressive": false
       },
-      "current_action": "responds timidly from behind closed door, does not open it",
+      "current_action": "remains behind closed door, replies that mother told her to wait and she has a little water left",
       "stats_initialization": "not resolved; no numerical adjudication"
     }
   },
@@ -2628,15 +2630,15 @@
         },
         "observed": {
           "day": 3,
-          "time": "06:01:47",
+          "time": "06:02:09",
           "entry": "open",
           "visible_condition": "overturned dining chair, scattered children's toys near sofa, dark reddish dried stains on living room floor; no visible moving occupant in immediate view",
           "kitchen": "partially visible, not searched",
-          "bedroom_1": "closed; after knock, small voice speaks coherently from inside",
+          "bedroom_1": "closed; child replies to Hùng, reports mother told her to wait, little water left",
           "bedroom_2": "door open, interior not searched",
           "bathroom": "not inspected",
-          "audible": "childlike voice asks who is there and whether mother has returned",
-          "occupancy": "at least one coherent childlike speaker behind closed bedroom door; not visually identified"
+          "audible": "Hùng asks whether child is alone and has food or water; child says mother told her to wait and only a little water remains",
+          "occupancy": "coherent childlike speaker behind closed bedroom door, no visual confirmation"
         },
         "provenance": "first interior observations fixed on entry; unidentified occupants and stocks not resolved"
       }
@@ -6026,6 +6028,34 @@
         }
       ],
       "assumptions": "24 seconds movement, knock and response; new NPC profile fixed privately, only voice observed. Existing charging and light rates continue; no other occupants or fate of mother established."
+    },
+    {
+      "id": "day3_1304_decline_rescue_gesture",
+      "day": 3,
+      "time": "06:02:09",
+      "elapsed_seconds": 22,
+      "player_actions": [
+        "shake head to signal inability to rescue"
+      ],
+      "narrative": "Ma Long shakes his head toward Hùng. Hùng hesitates and quietly asks through the door: Cháu ở một mình à? Trong phòng còn đồ ăn, nước uống không? Child replies: Mẹ bảo cháu chờ... Cháu còn một ít nước thôi ạ. Hùng looks toward Ma Long and says quietly: Nhà tôi cũng sắp hết đồ ăn. Nhưng ít nhất phải biết con bé còn trụ được bao lâu. Door remains closed. No resource transfer, rescue, departure or other player action.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 44.415000000000035,
+          "to": 44.592222222222254
+        },
+        {
+          "item": "power_bank",
+          "from": 84.63750000000002,
+          "to": 84.54583333333335
+        },
+        {
+          "item": "headlamp",
+          "from": 74.76388888888884,
+          "to": 74.70277777777773
+        }
+      ],
+      "assumptions": "22 seconds dialogue; gesture interpreted as directed to Hùng, no spoken explanation or player decision beyond gesture. NPC reacts independently to child and own household scarcity. Child report unverified; no exact inventory, no mother's fate established. Existing provisional charging and light rates continue."
     }
   ],
   "pending_events": [
@@ -6172,7 +6202,7 @@
     {
       "id": "day3_1304_child_contact",
       "time": "06:01:47",
-      "status": "childlike speaker asks who is there and about mother; no entry or contact",
+      "status": "Ma Long signals inability to rescue; Hùng independently asks about child's situation; child reports little water remaining, mother told her to wait; door closed",
       "actors": [
         "resident_1304_child_01"
       ]
