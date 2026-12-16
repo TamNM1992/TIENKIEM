@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:34:00",
-    "elapsed_seconds": 84120,
+    "time": "06:34:08",
+    "elapsed_seconds": 84128,
     "day_hours": 24,
-    "phase": "unit_1203_hostile_encounter"
+    "phase": "unit_1203_resident_dead"
   },
   "characters": {
     "ma_long": {
@@ -163,7 +163,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 702
+          "current": 606
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -264,7 +264,7 @@
           "soap_bars": 0.9,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 61.15305555555558,
+        "smartphone_battery_percent": 61.15083333333336,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -385,7 +385,7 @@
               "qty": 1,
               "condition": "good, drawn",
               "location": "carried",
-              "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
+              "contamination": "fresh biological residue, not cleaned"
             },
             {
               "id": "headlamp",
@@ -394,11 +394,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 95.25277777777775,
+                "charge_percent": 95.23055555555553,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 1709
+                "active_seconds": 1717
               }
             },
             {
@@ -524,7 +524,8 @@
           "day1_approach_1202",
           "day1_approach_1203",
           "day1_enter_1203",
-          "day1_1203_attack_resident"
+          "day1_1203_attack_resident",
+          "day1_1203_finish_encounter"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -706,7 +707,7 @@
       "occupation": "accountant",
       "realm": "0.0",
       "household": "1203",
-      "location": "building_A:1203:living_room",
+      "location": "building_A:1203:living_room_floor",
       "personality": {
         "traits": [
           "guarded",
@@ -723,14 +724,16 @@
         "retain control of home and supplies"
       ],
       "status": {
-        "conscious": true,
+        "conscious": false,
         "ankle_swelling": "right, visible",
         "mobility": "limited",
         "known_infection": null,
         "combat_stats_pending": false,
-        "alerted": true
+        "alerted": true,
+        "alive": false,
+        "dead_at": "06:34:08"
       },
-      "current_action": "resists attack, cries for help, keeps wooden fragment in hand",
+      "current_action": "deceased",
       "knowledge": {
         "cultivation": false
       },
@@ -738,7 +741,7 @@
       "stats": {
         "hp": {
           "max": 651,
-          "current": 651
+          "current": 0
         },
         "linh": {
           "max": 0,
@@ -761,7 +764,7 @@
         "giap": 26,
         "the": {
           "max": 312,
-          "current": 306
+          "current": 276
         },
         "lien": {
           "base_per_second": 0.68,
@@ -771,10 +774,10 @@
         },
         "tri": 118
       },
-      "van_percent": 100,
+      "van_percent": 0,
       "inventory": {
         "carried": {
-          "wooden_fragment": 1
+          "wooden_fragment": 0
         },
         "item_modifiers": {
           "wooden_fragment": {
@@ -863,8 +866,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:34:00",
-            "description": "Resident in 1203 shouted for help; audible within apartment, propagation outside not established."
+            "at": "06:34:08",
+            "description": "Noise of confrontation in 1203 ceased; no response heard yet; other areas not inspected."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1168,12 +1171,13 @@
       },
       "unit_1203": {
         "observed": {
-          "time": "06:34:00",
+          "time": "06:34:08",
           "entry": "opened enough to enter, not latched",
           "visible_condition": "overturned shoe rack, disordered living room, chair lying sideways, daylight through curtains",
           "audible": "irregular thud from resident trying to shift a fallen wooden cabinet near his legs",
-          "occupancy": "one conscious adult male observed; remaining rooms not inspected",
-          "survivor": "conscious resident resisting attack, calls for help; remains beside fallen cabinet"
+          "occupancy": "one deceased resident observed; other rooms unexamined",
+          "survivor": "resident collapsed, motionless after attack; deceased",
+          "wooden_fragment": "on floor, not collected"
         },
         "provenance": "entry and immediate observable conditions initialized on first approach; interior inhabitants and supplies not yet observed",
         "layout": {
@@ -2598,6 +2602,268 @@
           "to": 61.15305555555558
         }
       ]
+    },
+    {
+      "id": "day1_1203_finish_encounter",
+      "day": 1,
+      "time": "06:34:08",
+      "elapsed_seconds": 8,
+      "player_actions": [
+        "continue previous attack on resident"
+      ],
+      "narrative": "Ma Long continues the confrontation. The resident resists and calls for help, then collapses and dies. Ma Long suffers no HP loss. The apartment entrance remains open; other rooms and belongings not examined. No confirmed response outside.",
+      "combat": {
+        "before": {
+          "hp": 700,
+          "the": 702,
+          "npc_hp": 651,
+          "npc_the": 306
+        },
+        "records": [
+          {
+            "t": 0.8571428571428577,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.08284886949695647,
+            "hit": true,
+            "raw": 135,
+            "armor": 26,
+            "damage": 109,
+            "npc_hp": 542,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 1.4117647058823524,
+            "actor": "resident_1203_male_01",
+            "action": "improvised defensive counterattack",
+            "probability": 0.3749333333333334,
+            "roll": 0.25056739430874586,
+            "hit": true,
+            "raw": 45,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "player_hp": 700,
+            "defense": "same abstract armored contact assumption as previous exchange; no active block/dodge",
+            "van_percent": 100
+          },
+          {
+            "t": 1.8095238095238102,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.9280797380488366,
+            "hit": false,
+            "raw": 135,
+            "armor": 26,
+            "damage": 0,
+            "npc_hp": 542,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 2.7619047619047628,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.16204371256753802,
+            "hit": true,
+            "raw": 135,
+            "armor": 26,
+            "damage": 109,
+            "npc_hp": 433,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 2.88235294117647,
+            "actor": "resident_1203_male_01",
+            "action": "improvised defensive counterattack",
+            "probability": 0.3749333333333334,
+            "roll": 0.04672945407219231,
+            "hit": true,
+            "raw": 40.5,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "player_hp": 700,
+            "defense": "same abstract armored contact assumption as previous exchange; no active block/dodge",
+            "van_percent": 90
+          },
+          {
+            "t": 3.7142857142857153,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.5806074887514114,
+            "hit": true,
+            "raw": 135,
+            "armor": 26,
+            "damage": 109,
+            "npc_hp": 324,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 4.352941176470588,
+            "actor": "resident_1203_male_01",
+            "action": "improvised defensive counterattack",
+            "probability": 0.3749333333333334,
+            "roll": 0.916281915968284,
+            "hit": false,
+            "raw": 33.75,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "player_hp": 700,
+            "defense": "same abstract armored contact assumption as previous exchange; no active block/dodge",
+            "van_percent": 75
+          },
+          {
+            "t": 4.666666666666668,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.3922450807876885,
+            "hit": true,
+            "raw": 135,
+            "armor": 26,
+            "damage": 109,
+            "npc_hp": 215,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 5.61904761904762,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.9791661000344902,
+            "hit": false,
+            "raw": 135,
+            "armor": 26,
+            "damage": 0,
+            "npc_hp": 215,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 5.823529411764706,
+            "actor": "resident_1203_male_01",
+            "action": "improvised defensive counterattack",
+            "probability": 0.3749333333333334,
+            "roll": 0.6887278826907277,
+            "hit": false,
+            "raw": 33.75,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "player_hp": 700,
+            "defense": "same abstract armored contact assumption as previous exchange; no active block/dodge",
+            "van_percent": 75
+          },
+          {
+            "t": 6.571428571428573,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.015003756387159228,
+            "hit": true,
+            "raw": 135,
+            "armor": 26,
+            "damage": 109,
+            "npc_hp": 106,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 7.294117647058823,
+            "actor": "resident_1203_male_01",
+            "action": "improvised defensive counterattack",
+            "probability": 0.3749333333333334,
+            "roll": 0.36366830905899405,
+            "hit": true,
+            "raw": 22.5,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "player_hp": 700,
+            "defense": "same abstract armored contact assumption as previous exchange; no active block/dodge",
+            "van_percent": 50
+          },
+          {
+            "t": 7.5238095238095255,
+            "actor": "ma_long",
+            "action": "basic weapon attack",
+            "probability": 0.74,
+            "roll": 0.22820439492352307,
+            "hit": true,
+            "raw": 135,
+            "armor": 26,
+            "damage": 106,
+            "npc_hp": 0,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          }
+        ],
+        "exact_elapsed_seconds": 7.5238095238095255,
+        "after": {
+          "hp": 700,
+          "the": 606,
+          "npc_hp": 0,
+          "npc_the": 276
+        },
+        "formula": "Same previously used Chuẩn probability and basic physical damage formulas, no instant kill or new combat ability.",
+        "assumptions": "Interpret player's follow-up as continuation of previous attack; existing cadence and RNG continued, no new techniques, clock rounded up; missed scheduled NPC attack at prior checkpoint not retroactively resolved; no wear rule."
+      },
+      "resource_changes": [
+        {
+          "item": "hp",
+          "from": 700,
+          "to": 700
+        },
+        {
+          "item": "the",
+          "from": 702,
+          "to": 606
+        },
+        {
+          "item": "headlamp",
+          "from": 95.25277777777775,
+          "to": 95.23055555555553
+        },
+        {
+          "item": "phone",
+          "from": 61.15305555555558,
+          "to": 61.15083333333336
+        }
+      ]
     }
   ],
   "pending_events": [
@@ -2632,7 +2898,7 @@
     {
       "id": "day1_1203_entry",
       "time": "06:33:35",
-      "status": "resident resisting Ma Long, calls for help; main door remains open; other rooms unknown"
+      "status": "resident killed; main door still open; other rooms unexamined; external response to earlier cries unknown"
     }
   ],
   "initialization": {
