@@ -4,7 +4,7 @@
   "status": "active",
   "setup_source": {
     "path": "Rules/ApocalypseSetup.json",
-    "blob": "dc9e4340f4e923c54f1c929551d1110bd4c1016d",
+    "blob": "572fe3196c72f8a9f26deacb6e98fa40d7112757",
     "confirmed_config": {
       "schema_version": 1,
       "status": "setup_confirmed_initialization_pending",
@@ -72,7 +72,8 @@
         "potential_assignment_semantics": "mutually exclusive innate maximum major realm distribution, confirmed",
         "initial_realms_depend_on_actual_evolution_history": true,
         "high_level_cognition": "gradually recover intelligence; may form independent factions",
-        "species_rule_reference": "Rules/ThiNhan.json; retain inherited mechanics except explicitly changed environmental absorption, post-transformation evolution, and high-grade intelligence"
+        "species_rule_reference": "Rules/ThiNhan.json (apocalypse branch): human-equivalent stats except Chuẩn and Liên ×0.5, ordinary realm growth",
+        "transformation_stat_policy": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs."
       },
       "stones": {
         "generic_name": "thi thach",
@@ -115,7 +116,7 @@
       }
     },
     "initialization_completed_for_protagonist": true,
-    "latest_setup_blob_sha": "9f3a0b7db9bee3f5f4df6b7db6900b4ce3247ebc"
+    "latest_setup_blob_sha": "572fe3196c72f8a9f26deacb6e98fa40d7112757"
   },
   "date": {
     "day": 0,
@@ -589,7 +590,7 @@
           "B": 20,
           "muscle_m_s": 5
         },
-        "chuan": 84,
+        "chuan": 42,
         "vat": 40,
         "giap": 22,
         "the": {
@@ -597,10 +598,13 @@
           "current": 329
         },
         "lien": {
-          "base_per_second": 0.61,
+          "base_per_second": 0.305,
           "points": 0,
-          "per_second": 0.61,
-          "interval_seconds": 1.639344262295082
+          "per_second": 0.305,
+          "interval_seconds": 3.278688524590164,
+          "human_equivalent_base_per_second": 0.61,
+          "human_equivalent_per_second": 0.61,
+          "species_multiplier": 0.5
         },
         "tri": 93
       },
@@ -627,7 +631,11 @@
         "species_multiplier": 1,
         "potential_roll": 0.8926650965586305,
         "source": "Rules/ThiNhan.json; Rules/04_Promt_chi_so(2).txt",
-        "no_special_growth_or_skill_assumed": true
+        "no_special_growth_or_skill_assumed": true,
+        "species_multiplier_exceptions": {
+          "chuan": 0.5,
+          "lien": 0.5
+        }
       }
     }
   },
@@ -1124,7 +1132,8 @@
         "potential_assignment_semantics": "mutually exclusive innate maximum major realm distribution, confirmed",
         "initial_realms_depend_on_actual_evolution_history": true,
         "high_level_cognition": "gradually recover intelligence; may form independent factions",
-        "species_rule_reference": "Rules/ThiNhan.json; retain inherited mechanics except explicitly changed environmental absorption, post-transformation evolution, and high-grade intelligence"
+        "species_rule_reference": "Rules/ThiNhan.json (apocalypse branch): human-equivalent stats except Chuẩn and Liên ×0.5, ordinary realm growth",
+        "transformation_stat_policy": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs."
       },
       "stones": {
         "generic_name": "thi thach",
@@ -1165,7 +1174,7 @@
         "initially_unknown_to_humans": true,
         "technique_origin": "human research, invention and transmission during evolution"
       },
-      "thi_nhan_stat_policy": "retain human baseline and realm stats, no transformation multipliers, normal realm growth"
+      "thi_nhan_stat_policy": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs."
     },
     "legacy_calendar_and_sect_payroll_disabled": true,
     "legacy_story_not_active": true,
@@ -1183,7 +1192,7 @@
     "infection_numeric_pending": true,
     "awakening_numeric_pending": true,
     "reference_evolution_timing_pending": "realm document gives average attainment ages, not complete stage durations; do not fabricate individual actual age/realm before locking needed parameters",
-    "thi_nhan_stat_policy": "Rules/ThiNhan.json, human-equivalent baseline, all species multipliers 1"
+    "thi_nhan_stat_policy": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs."
   },
   "events": [
     {
@@ -1646,6 +1655,29 @@
         }
       ],
       "rule_update": "Player confirmed human-equivalent thi nhân stats; rule and setup saved on apocalypse branch only."
+    },
+    {
+      "id": "day0_rule_thi_nhan_chuan_lien_half",
+      "time": "22:02:59",
+      "elapsed_seconds": 0,
+      "rule_update": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs.",
+      "stat_changes": [
+        {
+          "actor": "hallway_man_01",
+          "before": {
+            "chuan": 84,
+            "lien": 0.61,
+            "interval": 1.639344262295082
+          },
+          "after": {
+            "chuan": 42,
+            "lien": 0.305,
+            "interval": 3.278688524590164
+          }
+        }
+      ],
+      "resource_changes": [],
+      "assumption": "Apply immediately at current checkpoint; retain completed exchange, no replay or elapsed time; no new player action."
     }
   ],
   "pending_events": [
