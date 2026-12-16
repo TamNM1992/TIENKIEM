@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "05:03:09",
-    "elapsed_seconds": 251469,
+    "time": "05:03:18",
+    "elapsed_seconds": 251478,
     "day_hours": 24,
-    "phase": "day3_1206_joint_search_proposed"
+    "phase": "day3_1206_rendezvous_agreed"
   },
   "characters": {
     "ma_long": {
@@ -318,8 +318,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 16.075555555555592,
-        "power_bank_charge_percent": 99.29583333333333,
+        "smartphone_battery_percent": 16.14805555555559,
+        "power_bank_charge_percent": 99.25833333333334,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -451,11 +451,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 78.41944444444441,
+                "charge_percent": 78.3944444444444,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 7769
+                "active_seconds": 7778
               }
             },
             {
@@ -722,7 +722,8 @@
           "day3_charge_phone_visit_1206",
           "day3_1206_reply_about_conditions",
           "day3_1206_discuss_stairs",
-          "day3_invite_1206_upper_floor_search"
+          "day3_invite_1206_upper_floor_search",
+          "day3_accept_1206_rendezvous"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -799,9 +800,9 @@
         "visitor_statement": "checking household situation; mentioned communicating if help needed",
         "latest_report": "no new rescue notice received since previous suspension; reports food for today and perhaps tomorrow morning; asks whether neighbor has heard anything and whether corridor is safe",
         "ma_long_latest_report": "Ma Long says few survivors remain and suspects zombies cannot climb stairs, thus lower floors may be more dangerous. Claim unverified, not a species rule.",
-        "ma_long_search_plan": "Ma Long intends to explore upper floors and invites Hùng to accompany him"
+        "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration"
       },
-      "current_action": "agrees in principle to accompany neighbor, proposes meeting at 06:00 outside 1206 after informing family and preparing; stays inside pending reply",
+      "current_action": "ends conversation, retreats from entry inside own apartment to inform family and prepare for agreed meeting",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -1807,9 +1808,9 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "05:03:09",
+          "time": "05:03:18",
           "entry": "closed, not opened",
-          "audible": "man agrees to go together, asks for time to prepare and proposes 06:00 meeting outside 1206",
+          "audible": "man says see you at six, then footsteps retreat inside",
           "occupancy": "resident verbally reports three household members; not visually verified",
           "food_report": "resident self-reports sufficient food for today and possibly tomorrow morning; quantities unverified",
           "day": 3
@@ -5731,6 +5732,34 @@
         }
       ],
       "assumptions": "28 seconds conversation, proposed 06:00 meeting based on NPC's stated preference for daylight and family obligations, not a player commitment. Existing provisional charge and light models continue. No automatic equipment or NPC inventory changes."
+    },
+    {
+      "id": "day3_accept_1206_rendezvous",
+      "day": 3,
+      "time": "05:03:18",
+      "elapsed_seconds": 9,
+      "player_actions": [
+        "agree to 06:00 rendezvous"
+      ],
+      "narrative": "Ma Long agrees. Hùng replies: Vâng, sáu giờ gặp anh. Footsteps retreat inside 1206. Door remains closed. Ma Long still outside 1206, no further action or automatic time skip.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 16.075555555555592,
+          "to": 16.14805555555559
+        },
+        {
+          "item": "power_bank",
+          "from": 99.29583333333333,
+          "to": 99.25833333333334
+        },
+        {
+          "item": "headlamp",
+          "from": 78.41944444444441,
+          "to": 78.3944444444444
+        }
+      ],
+      "assumptions": "Nine seconds of dialogue. Acceptance establishes a future in-game rendezvous only; no automatic preparation, meal, departure or skip to 06:00. Existing provisional charge and lamp models continue."
     }
   ],
   "pending_events": [
@@ -5848,10 +5877,21 @@
     {
       "id": "day3_1206_morning_contact",
       "time": "05:01:30",
-      "status": "resident accepts invitation in principle, proposes 06:00 rendezvous; awaiting player agreement, no departure yet",
+      "status": "conversation ended; agreed meeting outside 1206 at 06:00 day 3; departure and preparations not yet observed",
       "actors": [
         "resident_1206_male_01"
       ]
+    },
+    {
+      "id": "day3_1206_rendezvous",
+      "day": 3,
+      "time": "06:00:00",
+      "status": "agreed future rendezvous; not yet occurred",
+      "actors": [
+        "ma_long",
+        "resident_1206_male_01"
+      ],
+      "location": "building_A:floor12:outside_1206"
     }
   ],
   "initialization": {
