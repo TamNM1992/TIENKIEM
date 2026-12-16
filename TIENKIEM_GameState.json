@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:12:33",
-    "elapsed_seconds": 216033,
+    "time": "19:14:05",
+    "elapsed_seconds": 216125,
     "day_hours": 24,
-    "phase": "day2_entered_1104"
+    "phase": "day2_1104_rooms_observed"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:1104:living_room_entry",
+      "location": "building_A:1104:kitchen",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.51055555555559,
+        "smartphone_battery_percent": 24.485000000000035,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 91.76944444444443,
+                "charge_percent": 91.51388888888887,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2963
+                "active_seconds": 3055
               }
             },
             {
@@ -636,7 +636,8 @@
           "day2_wait_dark_descend_floor11",
           "day2_floor11_corridor_check",
           "day2_enter_1102",
-          "day2_collect_1102_enter_1104"
+          "day2_collect_1102_enter_1104",
+          "day2_inspect_1104_rooms"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1850,15 +1851,15 @@
       "unit_1104": {
         "observed": {
           "day": 2,
-          "time": "19:12:33",
+          "time": "19:14:05",
           "entry": "fully open, unchanged",
-          "audible": "no clear sound at entry",
+          "audible": "no distinct sound during inspection",
           "visible_condition": "broken picture frame and overturned chair, dried blood trail from living room toward bathroom",
-          "occupancy": "no moving person in immediate view; interior rooms not examined",
-          "bathroom": "door half open, interior not visible from entrance",
-          "bedroom_1": "closed",
-          "bedroom_2": "open, interior unsearched",
-          "kitchen": "partially visible, contents not checked"
+          "occupancy": "one apparently deceased adult in bathroom; no other person visible during room inspection",
+          "bathroom": "door opened during inspection; adult deceased person lying on bathroom floor, no movement during observation, no direct examination; dried blood trail terminates here",
+          "bedroom_1": "door opened normally; room empty of visible occupants, bedding disturbed",
+          "bedroom_2": "empty of visible occupants; scattered clothing",
+          "kitchen": "no visible occupant; cupboards not inventoried"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
         "layout": {
@@ -4270,6 +4271,29 @@
         }
       ],
       "assumptions": "Five minutes search and collection, 30 seconds move and enter next apartment; ordinary stocks fixed at discovery; approximate manageable load without confirmed carrying-capacity rules; home inventory unchanged, no cooking, consumption, forced entry, combat, or unobserved occupant identification."
+    },
+    {
+      "id": "day2_inspect_1104_rooms",
+      "day": 2,
+      "time": "19:14:05",
+      "elapsed_seconds": 92,
+      "player_actions": [
+        "inspect rooms in 1104"
+      ],
+      "narrative": "Ma Long examines bathroom, two bedrooms and kitchen. An adult lies motionless in bathroom at end of dried blood trail; no direct body examination or confirmed infection status. Bedroom doors open normally and no other visible occupants found. Kitchen not inventoried. Main door remains open, carried 1102 supplies unchanged.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 91.76944444444443,
+          "to": 91.51388888888887
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.51055555555559,
+          "to": 24.485000000000035
+        }
+      ],
+      "assumptions": "92 seconds of light movement and visual room checks; no body examination or food search implied; no combat, items acquired or hidden facts disclosed."
     }
   ],
   "pending_events": [
@@ -4354,7 +4378,7 @@
     {
       "id": "day2_1104_entry",
       "time": "19:12:33",
-      "status": "entered threshold of 1104, dried blood trail toward bathroom, no moving person visible; rooms unexamined"
+      "status": "all rooms visually checked; apparently deceased adult in bathroom, not examined; no other occupants seen; supplies not inventoried"
     }
   ],
   "initialization": {
