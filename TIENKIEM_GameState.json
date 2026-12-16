@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:10:05",
-    "elapsed_seconds": 53885,
+    "time": "22:11:05",
+    "elapsed_seconds": 53945,
     "day_hours": 24,
-    "phase": "unit_1201_torso_examined"
+    "phase": "unit_1201_cranial_examination_attempt"
   },
   "characters": {
     "ma_long": {
@@ -244,7 +244,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.55166666666669,
+        "smartphone_battery_percent": 69.53500000000003,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -374,11 +374,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 98.62777777777778,
+                "charge_percent": 98.46111111111111,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 494
+                "active_seconds": 554
               }
             },
             {
@@ -497,7 +497,8 @@
           "day0_first_combat_1201",
           "day0_continuous_knife_1201",
           "day0_search_1201_supplies",
-          "day0_examine_thi_nhan_torso"
+          "day0_examine_thi_nhan_torso",
+          "day0_attempt_cranial_examination"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -662,7 +663,13 @@
           "No spontaneous movement after death during inspection."
         ],
         "limitations": "No laboratory analysis, no microscopic or spiritual examination; head and other areas not examined; presence, absence or location of thi thach not established.",
-        "provenance": "Encounter-specific fictional observations initialized once; not a global anatomical rule."
+        "provenance": "Encounter-specific fictional observations initialized once; not a global anatomical rule.",
+        "cranial_attempt": {
+          "time": "22:11:05",
+          "result": "Attempted inspection using carried field knife; skull remains unopened because available instrument is unsuitable. No internal cranial findings, no stone discovered or collected.",
+          "scope": "external observation only",
+          "assumptions": "No invented tool, no numerical durability or stone yield rule for realm 0.0."
+        }
       }
     }
   },
@@ -798,7 +805,7 @@
           "bathroom": 1
         },
         "observed": {
-          "time": "22:10:05",
+          "time": "22:11:05",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
@@ -2019,6 +2026,28 @@
         }
       ],
       "assumptions": "3 minutes, light-activity stamina recovery per Rules/04; encounter-specific observations only, no general new anatomy or stone location assumed, no unconfirmed infection probability or wear applied."
+    },
+    {
+      "id": "day0_attempt_cranial_examination",
+      "time": "22:11:05",
+      "elapsed_seconds": 60,
+      "player_actions": [
+        "attempt to open skull of defeated thi nhân for inspection"
+      ],
+      "narrative": "Ma Long attempts to examine the interior of the skull using his existing field knife, but the instrument is unsuitable and the skull remains unopened. No new internal findings or specimen. No new observed wound or wound exposure.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 98.62777777777778,
+          "to": 98.46111111111111
+        },
+        {
+          "item": "phone",
+          "from": 69.55166666666669,
+          "to": 69.53500000000003
+        }
+      ],
+      "assumptions": "One minute for unsuccessful attempt; no new equipment or stone generated; no numerical wear or separate noncombat exertion cost without established rule."
     }
   ],
   "pending_events": [
@@ -2043,7 +2072,7 @@
     {
       "id": "day0_1201_closed_bedroom",
       "time": "22:02:35",
-      "status": "hostile dead; chest and abdomen visually examined, head not examined; no loot or stone discovered"
+      "status": "hostile dead; chest and abdomen examined; attempted cranial examination unsuccessful; no stone or loot discovered"
     }
   ],
   "initialization": {
