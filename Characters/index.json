@@ -2,11 +2,11 @@
   "campaign_id": "apocalypse-restart-2026-12-16",
   "checkpoint": {
     "day": 3,
-    "time": "09:38:00",
-    "precision": "minute",
+    "time": "09:38:15",
+    "precision": "second (simulated offset from minute anchor)",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7440
+    "elapsed_since_restart_seconds": 7455
   },
   "characters": [
     {

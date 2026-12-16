@@ -178,6 +178,17 @@
       "time": "09:38",
       "source": "user-authored canon",
       "narrative": "Dép ướt, trà còn ấm, bút mở nắp. Một đàn ông nặng ký trong bóng tối cửa phòng ngủ chính, sau lưng trái Ma Long khoảng 4–5m, nói: 'Tôi thấy anh nhảy qua đấy, hàng xóm. Đẹp lắm.' và 'Đặt con dao lên bàn. Chậm thôi. Tôi không muốn làm bẩn sàn thêm lần nữa.' Vũ khí chưa xác minh tại mốc này. Rìu để lại 1204; pin 34%; 6 viên thuốc hạ sốt còn túi ngực."
+    },
+    {
+      "id": "restart_d3_0938_1205_exchange",
+      "day": 3,
+      "time": "09:38",
+      "elapsed_seconds": 15,
+      "player_actions": [
+        "Ma Long cười, nói: Bằng khẩu súng đó sao, anh bạn? Anh sẽ ở trong góc đó đến bao giờ? Đồ ăn đang ở ngoài này."
+      ],
+      "narrative": "Người đàn ông im lặng vài giây rồi bước ra khỏi bóng tối đủ để thấy người đậm, áo sơ mi xám xắn tay và khẩu súng ngắn trong tay; loại, tình trạng và đạn chưa rõ. Hắn nhìn Ma Long rồi liếc bàn ăn, đáp: 'Đồ ăn của tôi. Anh tự ý vào nhà tôi, giờ còn lo tôi bị đói à?' Hắn không tiến lại bàn, nói tiếp: 'Anh sang đây lấy gì? Nếu chỉ muốn tờ giấy ngoài ban công thì cứ lấy rồi đi.' Không khai hỏa, không giao chiến, không chuyển tài nguyên.",
+      "resource_changes": []
     }
   ]
 }

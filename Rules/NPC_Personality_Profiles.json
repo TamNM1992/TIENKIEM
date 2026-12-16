@@ -2808,17 +2808,17 @@
           "fear": null,
           "resentment": null,
           "obligation": null,
-          "last_contact": "day 3 09:38",
-          "evidence": "Đã thấy nhảy sang, đang mang dao; sổ có ghi phòng 1204."
+          "last_contact": "day 3 09:38:15",
+          "evidence": "Đã thấy nhảy sang, đang mang dao; sổ có ghi phòng 1204. Ma Long cười và đáp lại, chưa đặt dao xuống."
         }
       },
       "knowledge": {
-        "known": "Ma Long từ ban công vào, có dao, căn hộ là nơi đang kiểm soát; biết vị trí tài nguyên và tình hình trong nhà của mình; chưa biết tên/khả năng thực tế của Ma Long."
+        "known": "Ma Long từ ban công vào, có dao, căn hộ là nơi đang kiểm soát; biết vị trí tài nguyên và tình hình trong nhà của mình; chưa biết tên/khả năng thực tế của Ma Long. Ma Long nói về khẩu súng, nhắc đồ ăn ở ngoài; mục đích thật chưa rõ."
       },
       "current_emotional_state": "cảnh giác, cố giữ bình tĩnh",
       "obligations": [],
-      "current_independent_plan": "Yêu cầu người xâm nhập bỏ dao, giữ khoảng cách và quan sát phản ứng; không mặc nhiên hợp tác.",
-      "last_update": "day 3 09:38",
+      "current_independent_plan": "Xác định mục đích, giữ quyền kiểm soát tài nguyên; cho phép rời đi với truyền đơn nếu không tranh đồ; chưa khai hỏa.",
+      "last_update": "day 3 09:38:15",
       "provenance": "User-authored chapter 5; provisional traits only, no invented history."
     },
     "resident_1205_locked_person": {
