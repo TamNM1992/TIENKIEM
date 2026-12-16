@@ -114,14 +114,15 @@
         "technique_origin": "human research, invention and transmission during evolution"
       }
     },
-    "initialization_completed_for_protagonist": true
+    "initialization_completed_for_protagonist": true,
+    "latest_setup_blob_sha": "9f3a0b7db9bee3f5f4df6b7db6900b4ce3247ebc"
   },
   "date": {
     "day": 0,
-    "time": "22:02:57",
-    "elapsed_seconds": 53457,
+    "time": "22:02:59",
+    "elapsed_seconds": 53459,
     "day_hours": 24,
-    "phase": "unit_1201_bedroom_door_open"
+    "phase": "unit_1201_combat_active"
   },
   "characters": {
     "ma_long": {
@@ -161,7 +162,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 720
+          "current": 700
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -187,7 +188,7 @@
           "drinking_water_l": 0.75
         }
       },
-      "location": "building_A:1201:outside_closed_bedroom",
+      "location": "building_A:1201:bedroom_threshold",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -232,7 +233,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.67055555555557,
+        "smartphone_battery_percent": 69.67000000000002,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -350,7 +351,7 @@
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, sheathed",
+              "condition": "good, drawn",
               "location": "carried"
             },
             {
@@ -360,11 +361,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 99.81666666666668,
+                "charge_percent": 99.81111111111112,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 66
+                "active_seconds": 68
               }
             },
             {
@@ -479,7 +480,8 @@
           "day0_first_corridor_exit",
           "day0_enter_1201",
           "day0_secure_1201_approach_bedroom",
-          "day0_open_1201_bedroom"
+          "day0_open_1201_bedroom",
+          "day0_first_combat_1201"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -558,6 +560,75 @@
         "combat_stats_pending": true
       },
       "provenance": "first observed named NPC initialized and fixed at this turn; private information not disclosed unless spoken or observed"
+    },
+    "hallway_man_01": {
+      "id": "hallway_man_01",
+      "species": "thi_nhan",
+      "realm": "0.0",
+      "realm_initialization": "Encounter-specific starting mortal realm, initialized before the first roll; exact evolution chronology and first breakthrough duration remain unresolved, no automatic progression credited.",
+      "evolution_potential_major": 1,
+      "physique": "ordinary human baseline",
+      "stats": {
+        "hp": {
+          "max": 686,
+          "current": 603
+        },
+        "linh": {
+          "max": 0,
+          "current": 0
+        },
+        "suc": 0,
+        "phat": 0,
+        "cong_percent": 0,
+        "thu": 0,
+        "khong": 0,
+        "an": 0,
+        "toc": {
+          "base_points": 0,
+          "points": 0,
+          "B": 20,
+          "muscle_m_s": 5
+        },
+        "chuan": 84,
+        "vat": 40,
+        "giap": 22,
+        "the": {
+          "max": 335,
+          "current": 329
+        },
+        "lien": {
+          "base_per_second": 0.61,
+          "points": 0,
+          "per_second": 0.61,
+          "interval_seconds": 1.639344262295082
+        },
+        "tri": 93
+      },
+      "van_percent": 100,
+      "location": "building_A:1201:bedroom_threshold_inside",
+      "status": {
+        "alive": true,
+        "aggressive": true,
+        "visible": true
+      },
+      "initialization_audit": {
+        "seed": 53457,
+        "algorithm": "LCG32",
+        "baseline": [
+          686,
+          40,
+          22,
+          335,
+          84,
+          5,
+          0.61,
+          93
+        ],
+        "species_multiplier": 1,
+        "potential_roll": 0.8926650965586305,
+        "source": "Rules/ThiNhan.json; Rules/04_Promt_chi_so(2).txt",
+        "no_special_growth_or_skill_assumed": true
+      }
     }
   },
   "world": {
@@ -616,8 +687,8 @@
           },
           "hallway_man": {
             "id": "hall12_man_01",
-            "observable_state": "matching appearance now observed within bedroom of 1201, identity not independently verified",
-            "alerted_to_ma_long": false
+            "observable_state": "identified as matching male in 1201, active hostile encounter",
+            "alerted_to_ma_long": true
           },
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
@@ -692,13 +763,13 @@
           "bathroom": 1
         },
         "observed": {
-          "time": "22:02:57",
+          "time": "22:02:59",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
           "food_on_dining_table": "partly eaten meal, uncollected, unsafe status unknown",
-          "bedroom_door": "opened a narrow gap by Ma Long",
-          "bedroom_occupant": "one adult male in dark shirt, barefoot, blood around mouth, matching earlier hallway attacker; initially beside door, turns toward opening and presses against door; no direct contact yet",
+          "bedroom_door": "fully opened",
+          "bedroom_occupant": "same adult male, active and aggressive after one successful physical hit; remains within immediate melee distance",
           "no_visible_moving_person": "living room and visible part of kitchen only",
           "bedroom_visible": "side of bed and displaced bedside table visible through gap; remainder unexamined"
         },
@@ -1093,7 +1164,8 @@
       "cultivation_knowledge": {
         "initially_unknown_to_humans": true,
         "technique_origin": "human research, invention and transmission during evolution"
-      }
+      },
+      "thi_nhan_stat_policy": "retain human baseline and realm stats, no transformation multipliers, normal realm growth"
     },
     "legacy_calendar_and_sect_payroll_disabled": true,
     "legacy_story_not_active": true,
@@ -1110,7 +1182,8 @@
     "override_source": "Rules/ApocalypseSetup.json",
     "infection_numeric_pending": true,
     "awakening_numeric_pending": true,
-    "reference_evolution_timing_pending": "realm document gives average attainment ages, not complete stage durations; do not fabricate individual actual age/realm before locking needed parameters"
+    "reference_evolution_timing_pending": "realm document gives average attainment ages, not complete stage durations; do not fabricate individual actual age/realm before locking needed parameters",
+    "thi_nhan_stat_policy": "Rules/ThiNhan.json, human-equivalent baseline, all species multipliers 1"
   },
   "events": [
     {
@@ -1506,6 +1579,73 @@
         }
       ],
       "assumptions": "4 seconds, door not fully opened; appearance and initial observable reaction fixed, identity and numerical species/realm stats not yet confirmed; stop prior to combat as required by inherited rules."
+    },
+    {
+      "id": "day0_first_combat_1201",
+      "time": "22:02:59",
+      "player_actions": [
+        "open door",
+        "kick opponent",
+        "draw field knife and attempt finishing strike"
+      ],
+      "narrative": "Ma Long opens door and kicks the approaching thi nhân; it recoils but stays active. It attempts a counterattack which misses without any active dodge. Ma Long's following knife strike misses as the opponent moves. Both remain within melee range. No wound, no infection exposure, no kill or loot.",
+      "elapsed_seconds": 2,
+      "combat": {
+        "actor": "hallway_man_01",
+        "seed": 53457,
+        "rolls": [
+          {
+            "t": 0.9523809524,
+            "actor": "ma_long",
+            "action": "kick",
+            "hit_probability": 0.66,
+            "roll": 0.6059172272216529,
+            "hit": true,
+            "raw_physical": 105,
+            "armor": 22,
+            "damage": 83,
+            "stamina_cost": 8
+          },
+          {
+            "t": 1.639344262295082,
+            "actor": "hallway_man_01",
+            "action": "basic counterattack",
+            "hit_probability": 0.3696,
+            "roll": 0.6087090945802629,
+            "hit": false,
+            "stamina_cost": 6
+          },
+          {
+            "t": 1.9047619048,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "hit_probability": 0.66,
+            "roll": 0.7417241849470884,
+            "hit": false,
+            "stamina_cost": 12
+          }
+        ],
+        "formula": "Existing Chuẩn difference rule, physical damage max(0,Vật*Vận-Giáp), basic skill factor 100%, no special instant kill mechanic. Liên intervals start at opening action. No active dodge/block, no combat stamina recovery assumed.",
+        "provisional_assumptions": "One unmodified mortal thi nhân initialized before combat; exact breakthrough timing remains unconfirmed; 2-second exchange including opening/drawing under basic attack cadence; ordinary counter treated as unarmed strike."
+      },
+      "resource_changes": [
+        {
+          "item": "ma_long_the",
+          "from": 720,
+          "to": 700
+        },
+        {
+          "item": "headlamp charge",
+          "from": 99.81666666666668,
+          "to": 99.81111111111112
+        },
+        {
+          "item": "phone battery in 1204",
+          "from": 69.67055555555557,
+          "to": 69.67000000000002
+        }
+      ],
+      "rule_update": "Player confirmed human-equivalent thi nhân stats; rule and setup saved on apocalypse branch only."
     }
   ],
   "pending_events": [
@@ -1530,7 +1670,7 @@
     {
       "id": "day0_1201_closed_bedroom",
       "time": "22:02:35",
-      "status": "adult male visible through opening; reacting to light and door movement; contact not yet occurred; freeze before any contested movement or attack until required stats verified"
+      "status": "active melee; opponent remains alive; first kick landed, counter missed, knife attack missed; await player action"
     }
   ],
   "initialization": {
