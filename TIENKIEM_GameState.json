@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:03:05",
-    "elapsed_seconds": 53465,
+    "time": "22:07:05",
+    "elapsed_seconds": 53705,
     "day_hours": 24,
-    "phase": "unit_1201_first_thi_nhan_defeated"
+    "phase": "unit_1201_supplies_located"
   },
   "characters": {
     "ma_long": {
@@ -163,7 +163,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 628
+          "current": 714.4
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -189,7 +189,7 @@
           "drinking_water_l": 0.75
         }
       },
-      "location": "building_A:1201:bedroom_threshold",
+      "location": "building_A:1201:kitchen",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -234,7 +234,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.66833333333335,
+        "smartphone_battery_percent": 69.60166666666669,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -362,11 +362,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 99.79444444444445,
+                "charge_percent": 99.12777777777778,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 74
+                "active_seconds": 314
               }
             },
             {
@@ -483,7 +483,8 @@
           "day0_secure_1201_approach_bedroom",
           "day0_open_1201_bedroom",
           "day0_first_combat_1201",
-          "day0_continuous_knife_1201"
+          "day0_continuous_knife_1201",
+          "day0_search_1201_supplies"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -773,17 +774,115 @@
           "bathroom": 1
         },
         "observed": {
-          "time": "22:03:05",
+          "time": "22:07:05",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
           "food_on_dining_table": "partly eaten meal, uncollected, unsafe status unknown",
           "bedroom_door": "fully opened",
           "bedroom_occupant": "adult male collapsed motionless after sustained knife attacks; no further movement observed",
-          "no_visible_moving_person": "living room and visible part of kitchen only",
-          "bedroom_visible": "side of bed and displaced bedside table visible through gap; remainder unexamined"
+          "no_visible_moving_person": "all rooms visually inspected, no other moving person seen",
+          "bedroom_visible": "bedroom checked; no other moving occupant observed; corpse left unexamined",
+          "other_bedroom": "empty of occupants, checked",
+          "bathroom": "no occupant seen",
+          "refrigerator": "unpowered; perishable contents not considered safe after prolonged outage; not collected"
         },
-        "provenance": "initial layout and visible condition established upon entry; no hidden occupants or loot disclosed; no quantified contents acquired"
+        "provenance": "initial layout and visible condition established upon entry; no hidden occupants or loot disclosed; no quantified contents acquired",
+        "supplies": {
+          "initialized_at": "22:07:05",
+          "provenance": "ordinary household inventory fixed at first search, not acquired by player; no refill or reroll",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo khô",
+              "qty": 3,
+              "unit": "kg",
+              "condition": "dry sealed bag",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 5,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 3,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "crackers",
+              "name": "Bánh quy",
+              "qty": 2,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống đóng chai",
+              "qty": 6,
+              "unit": "chai 500 ml",
+              "condition": "sealed",
+              "location": "kitchen floor"
+            },
+            {
+              "id": "lighter",
+              "name": "Bật lửa",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "visually intact; untested",
+              "location": "kitchen drawer"
+            },
+            {
+              "id": "kitchen_knife",
+              "name": "Dao nhà bếp",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "kitchen drawer"
+            },
+            {
+              "id": "large_pot",
+              "name": "Nồi inox",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "toilet_paper",
+              "name": "Giấy vệ sinh",
+              "qty": 3,
+              "unit": "cuộn",
+              "condition": "dry",
+              "location": "bathroom shelf"
+            },
+            {
+              "id": "soap",
+              "name": "Xà phòng",
+              "qty": 1,
+              "unit": "bánh",
+              "condition": "wrapped",
+              "location": "bathroom shelf"
+            },
+            {
+              "id": "backpack",
+              "name": "Ba lô thông thường",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "second bedroom"
+            }
+          ],
+          "collected": []
+        }
       }
     },
     "local_events": [
@@ -1842,6 +1941,33 @@
           "to": 69.66833333333335
         }
       ]
+    },
+    {
+      "id": "day0_search_1201_supplies",
+      "time": "22:07:05",
+      "elapsed_seconds": 240,
+      "player_actions": [
+        "inspect apartment 1201 for edible food and useful supplies"
+      ],
+      "narrative": "Ma Long visually checks bedroom, second bedroom, bathroom, living room and kitchen. No other moving occupants observed. Finds fixed ordinary household stocks as recorded under unit_1201.supplies. Refrigerator off; perishable and abandoned meal excluded from usable food. No goods taken, corpse unexamined, doors unchanged. Light movement recovery applies.",
+      "resource_changes": [
+        {
+          "item": "the",
+          "from": 628,
+          "to": 714.4
+        },
+        {
+          "item": "headlamp",
+          "from": 99.79444444444445,
+          "to": 99.12777777777778
+        },
+        {
+          "item": "phone",
+          "from": 69.66833333333335,
+          "to": 69.60166666666669
+        }
+      ],
+      "assumptions": "4 minutes for inspection of apartment, ordinary household stocks initialized once; recovery during light movement 0.05% maximum stamina/second per Rules/04_Promt_chi_so(2).txt; no automatic looting or consumption."
     }
   ],
   "pending_events": [
