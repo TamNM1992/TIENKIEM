@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "07:34:00",
+    "time": "07:51:00",
     "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 0
+    "elapsed_since_restart_seconds": 1020
   },
   "characters": {
     "ma_long": {
@@ -285,9 +285,9 @@
           {
             "name": "Điện thoại",
             "quantity": 1,
-            "last_known_battery_percent": 41,
-            "battery_observation_time": "06:47",
-            "current_battery_percent": null
+            "last_known_battery_percent": 37,
+            "battery_observation_time": "07:51",
+            "current_battery_percent": 37
           }
         ],
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
@@ -307,31 +307,47 @@
     "hallway_man": {
       "id": "hallway_man",
       "name": "Người đàn ông chưa rõ danh tính",
-      "location": "Lần cuối nghe tại cửa 1206",
-      "status": "chưa xác minh sống/chết/biến đổi",
-      "known_history": "Chạy lên từ cầu thang, cầu cứu, nhắc con gái ở trường; tiếng thét và vật nặng đổ sau cửa 1206 mở."
+      "location": "trước cửa 1204",
+      "status": "thi nhân đã chuyển hóa",
+      "known_history": "Chạy lên từ cầu thang, cầu cứu, nhắc con gái ở trường; tiếng thét và vật nặng đổ sau cửa 1206 mở.",
+      "observed_behavior": "đập cửa bằng hai tay, di chuyển nhanh hơn nhóm khác; nguyên nhân chưa xác minh"
     },
     "opposite_woman": {
       "id": "opposite_woman",
-      "name": "Người phụ nữ tòa đối diện",
-      "location": "Ban công tầng 9, tòa đối diện",
-      "status": "còn sống tại lần nhìn thấy cuối",
-      "known_history": "Báo hết nước, con ốm; dùng gương, bảng TÔI THẤY ANH. LÀM ƠN."
+      "name": "Lâm Thanh Vy",
+      "location": "Nguyệt Hoa 905",
+      "status": "còn sống",
+      "known_history": "Tin nhắn từ Lâm Thanh Vy, tòa Nguyệt Hoa phòng 905: sống cùng Bông 5 tuổi, sốt từ tối hôm kia, nóng hơn, không ăn, ngủ li bì; hết thuốc hạ sốt từ hôm qua, hết nước tối qua, còn nửa chai sữa. Chồng đi tìm thức ăn chiều ngày 1 chưa về. Cửa khóa và chặn tủ lạnh. Hành lang ít nhất 2 thi nhân, đêm qua đập 907. Vy khẳng định cả hai không bị cắn; chưa kiểm chứng. Đài hôm qua nói điểm sơ tán Đấu trường Kim Ô và Quân y viện Thanh Long số 3, tin cũ chưa xác minh.",
+      "contact": "K7 – 412 – 386",
+      "resources": {
+        "water": 0,
+        "milk": "nửa chai",
+        "antipyretic": 0
+      }
     },
     "opposite_child": {
       "id": "opposite_child",
-      "name": "Đứa trẻ tòa đối diện",
-      "location": "Tầng 9 tòa đối diện",
-      "status": "được mẹ báo ốm; tình trạng hiện tại chưa rõ",
-      "known_history": "Thấy bóng đứa trẻ lúc 06:47."
+      "name": "Bông",
+      "location": "Nguyệt Hoa 905",
+      "status": "sốt cao, ngủ li bì theo mẹ; nguyên nhân chưa rõ",
+      "known_history": "Thấy bóng đứa trẻ lúc 06:47.",
+      "age": 5
+    },
+    "vy_husband": {
+      "id": "vy_husband",
+      "name": "Chồng Vy, chưa rõ tên",
+      "status": "mất tích từ chiều ngày 1",
+      "location": null
     }
   },
   "world": {
     "city": {
-      "name": null,
+      "name": "Vân Kinh",
       "population_approx": 10000000,
       "weather": "Âm u, sương mù dày, gió lạnh Bắc",
-      "country": null
+      "country": "Đại Khánh",
+      "district": "Lưu Ly",
+      "capital": true
     },
     "outbreak": {
       "day": 3,
@@ -368,20 +384,37 @@
         "estimate_max": 5,
         "count_basis": "nghe bước chân từ cầu thang, không xác nhận tổng số",
         "concentration": "gần 1206",
-        "exact_count": null
+        "exact_count": null,
+        "at_1204": "hallway_man"
       },
       "courtyard_hostiles": {
         "observed_min": 20,
         "observation_time": "06:47",
-        "exact_count": null
+        "exact_count": null,
+        "last_observed": "hai con bỏ chú ý, một con tiến đến sảnh Nguyệt Hoa"
       },
       "opposite_building": {
         "distance_approx_m": 100,
-        "signal_floor": 9
+        "signal_floor": 9,
+        "name": "Nguyệt Hoa",
+        "apartment": "905",
+        "street": "Tử Đằng",
+        "lobby_glass": "vỡ từ ngày 1",
+        "hallway_hostiles_min_reported": 2,
+        "apartment_door": "khóa và chặn tủ lạnh theo Vy"
       }
     },
     "local_events": [],
-    "online_reports": [],
+    "online_reports": [
+      {
+        "source": "Lâm Thanh Vy, nghe đài hôm qua",
+        "sites": [
+          "Đấu trường Kim Ô",
+          "Quân y viện Thanh Long số 3"
+        ],
+        "verified": false
+      }
+    ],
     "online_reports_history": []
   },
   "rules": {
@@ -561,20 +594,46 @@
       "day": 3,
       "time": "07:34",
       "narrative": "Ma Long di chuyển sát sàn, hé rèm. Người phụ nữ ban công tầng 9 tòa đối diện dùng gương phản chiếu qua sương và bảng TÔI THẤY ANH. LÀM ƠN. Con xác sống dưới sân vốn ngửa mặt xoay đầu về phía tòa đối diện. Chưa phân định diễn biến tiếp theo."
+    },
+    {
+      "id": "restart_d3_0736",
+      "day": 3,
+      "time": "07:36",
+      "narrative": "Canon người chơi cung cấp: Ma Long ra hiệu dừng gương, chỉ xuống sân, yêu cầu im lặng và trao đổi điện thoại qua ký hiệu. Vy thấy ba thi nhân ngẩng lên, cất gương, cúi sau lan can, ghi mã liên lạc K7 – 412 – 386. Ma Long gửi tin yêu cầu không dùng gương, hỏi số người, thương tích, cửa và hành lang. Sóng chập chờn nhưng tin gửi đi."
+    },
+    {
+      "id": "restart_d3_0744",
+      "day": 3,
+      "time": "07:44",
+      "narrative": "Tin nhắn từ Lâm Thanh Vy, tòa Nguyệt Hoa phòng 905: sống cùng Bông 5 tuổi, sốt từ tối hôm kia, nóng hơn, không ăn, ngủ li bì; hết thuốc hạ sốt từ hôm qua, hết nước tối qua, còn nửa chai sữa. Chồng đi tìm thức ăn chiều ngày 1 chưa về. Cửa khóa và chặn tủ lạnh. Hành lang ít nhất 2 thi nhân, đêm qua đập 907. Vy khẳng định cả hai không bị cắn; chưa kiểm chứng. Đài hôm qua nói điểm sơ tán Đấu trường Kim Ô và Quân y viện Thanh Long số 3, tin cũ chưa xác minh."
+    },
+    {
+      "id": "restart_d3_0751",
+      "day": 3,
+      "time": "07:51",
+      "narrative": "Hai trong ba thi nhân dưới sân mất hứng thú; con thứ ba qua đại lộ Tử Đằng tới sảnh Nguyệt Hoa, cửa kính đã vỡ. Người đàn ông đã chuyển hóa, đi nhanh và mạnh hơn các con khác, từ 1206 qua 1205 rồi đập hai tay vào 1204. Cửa và tủ vẫn vững tại mốc này. 4–5 thi nhân quanh 1206, tổng số chưa xác minh. Điện thoại Ma Long còn 37%. Địa danh: Vân Kinh, thủ phủ Đại Khánh, quận Lưu Ly, đại lộ Tử Đằng. 1205 có khả năng trống, chưa xác minh."
     }
   ],
   "pending_events": [
     {
-      "id": "1206_occupants",
-      "status": "chưa rõ tình trạng bà Lưu và người đàn ông; số thi nhân chưa xác minh"
+      "id": "1204_hostile",
+      "status": "thi nhân đập cửa, cửa nguyên vẹn tại 07:51"
     },
     {
-      "id": "opposite_signal",
-      "status": "người phụ nữ gửi tín hiệu; một thi nhân dưới sân xoay đầu về hướng tòa đó; chưa xác minh tiếp"
+      "id": "1206_occupants",
+      "status": "4–5 thi nhân ước lượng; bà Lưu chưa xác minh trực tiếp"
+    },
+    {
+      "id": "opposite_905",
+      "status": "Bông sốt, thiếu nước, hành lang có thi nhân; nguyên nhân bệnh chưa rõ"
+    },
+    {
+      "id": "evacuation",
+      "status": "tin cũ, chưa kiểm chứng"
     },
     {
       "id": "initial_stats",
-      "status": "cần xác lập theo luật trước khi phân định có sử dụng chỉ số"
+      "status": "chưa xác lập đầy đủ"
     }
   ],
   "initialization": {

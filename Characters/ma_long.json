@@ -157,9 +157,9 @@
       {
         "name": "Điện thoại",
         "quantity": 1,
-        "last_known_battery_percent": 41,
-        "battery_observation_time": "06:47",
-        "current_battery_percent": null
+        "last_known_battery_percent": 37,
+        "battery_observation_time": "07:51",
+        "current_battery_percent": 37
       }
     ],
     "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."

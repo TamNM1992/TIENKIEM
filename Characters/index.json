@@ -2,11 +2,11 @@
   "campaign_id": "apocalypse-restart-2026-12-16",
   "checkpoint": {
     "day": 3,
-    "time": "07:34:00",
+    "time": "07:51:00",
     "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 0
+    "elapsed_since_restart_seconds": 1020
   },
   "characters": [
     {
@@ -18,25 +18,31 @@
       "id": "resident_1206_liu",
       "path": "TIENKIEM_GameState.json#characters/resident_1206_liu",
       "verified": false,
-      "reason": "observations only; full runtime profile pending"
+      "reason": "observable facts; provisional profile where relevant"
     },
     {
       "id": "hallway_man",
       "path": "TIENKIEM_GameState.json#characters/hallway_man",
       "verified": false,
-      "reason": "observations only; full runtime profile pending"
+      "reason": "observable facts; provisional profile where relevant"
     },
     {
       "id": "opposite_woman",
       "path": "TIENKIEM_GameState.json#characters/opposite_woman",
       "verified": false,
-      "reason": "observations only; full runtime profile pending"
+      "reason": "observable facts; provisional profile where relevant"
     },
     {
       "id": "opposite_child",
       "path": "TIENKIEM_GameState.json#characters/opposite_child",
       "verified": false,
-      "reason": "observations only; full runtime profile pending"
+      "reason": "observable facts; provisional profile where relevant"
+    },
+    {
+      "id": "vy_husband",
+      "path": "TIENKIEM_GameState.json#characters/vy_husband",
+      "verified": false,
+      "reason": "observable facts; provisional profile where relevant"
     }
   ]
 }

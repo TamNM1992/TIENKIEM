@@ -2503,6 +2503,239 @@
       "last_update": "61-07-32; Story/61-07-32-van-linh-pill-purchase-quote.json",
       "provenance": "New procurement role initialized under world faction rules; no earlier acquaintance.",
       "requires_completion": false
+    },
+    "opposite_woman": {
+      "id": "opposite_woman",
+      "name": "Lâm Thanh Vy",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": 45,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": 65,
+        "temper": null,
+        "patience": 45,
+        "promise_keeping": null,
+        "attachment": 95,
+        "vengefulness": null,
+        "survival": 85,
+        "risk_taking": 35,
+        "autonomy": 65,
+        "obsession": null,
+        "discretion": 55,
+        "adaptability": 70,
+        "loyalty": null
+      },
+      "confidence": "provisional; sparse observations, unknown traits null",
+      "goals": [
+        {
+          "goal": "Bảo toàn con gái",
+          "priority": 100,
+          "horizon": "immediate",
+          "progress": null
+        },
+        {
+          "goal": "Tìm nước, thuốc và sự hỗ trợ",
+          "priority": 96,
+          "horizon": "immediate",
+          "progress": null
+        },
+        {
+          "goal": "Giữ an toàn căn hộ",
+          "priority": 85,
+          "horizon": "immediate",
+          "progress": null
+        }
+      ],
+      "values": [
+        "Không bỏ con"
+      ],
+      "red_lines": [
+        "Không bỏ con"
+      ],
+      "speech": {
+        "register": "Tin nhắn ngắn, khẩn thiết, tôi/anh",
+        "address_pairs": {
+          "ma_long": {
+            "self": "tôi",
+            "other": "anh"
+          }
+        }
+      },
+      "relationships": {
+        "ma_long": {
+          "role": "người lạ liên lạc",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "day 3 07:51",
+          "evidence": "Anh cảnh báo ngừng dùng gương và hỏi tình hình."
+        }
+      },
+      "knowledge": {
+        "known": "Con sốt, thiếu nước, chồng mất tích; đã thấy Ma Long ra hiệu, thấy thi nhân chú ý đến gương; không biết tên anh.",
+        "uncertain": "Điểm sơ tán còn hoạt động hay không; nguyên nhân sốt."
+      },
+      "current_emotional_state": "lo lắng cao",
+      "obligations": [
+        "Chăm sóc Bông"
+      ],
+      "current_independent_plan": "Tạm ẩn khỏi ban công, giữ liên lạc và tìm trợ giúp thực tế.",
+      "last_update": "day 3 07:51",
+      "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
+    },
+    "hallway_man": {
+      "id": "hallway_man",
+      "name": "Thi nhân người đàn ông",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "provisional; sparse observations, unknown traits null",
+      "goals": [
+        {
+          "goal": "Phản ứng với kích thích cảm giác",
+          "priority": 95,
+          "horizon": "immediate",
+          "progress": null
+        }
+      ],
+      "values": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Không có lời nói có nghĩa đã quan sát sau chuyển hóa",
+        "address_pairs": {}
+      },
+      "relationships": {},
+      "knowledge": {
+        "known": "Vị trí 1204 theo hành vi quan sát; nhận thức thực tế chưa rõ."
+      },
+      "current_emotional_state": "không xác minh được",
+      "obligations": [],
+      "current_independent_plan": "Tiếp tục hành vi hiện tại tại cửa 1204; phản ứng theo kích thích.",
+      "last_update": "day 3 07:51",
+      "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
+    },
+    "opposite_child": {
+      "id": "opposite_child",
+      "name": "Bông",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "provisional; sparse observations, unknown traits null",
+      "goals": [
+        {
+          "goal": "Nghỉ ngơi",
+          "priority": 90,
+          "horizon": "immediate",
+          "progress": null
+        }
+      ],
+      "values": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa nghe trực tiếp",
+        "address_pairs": {}
+      },
+      "relationships": {},
+      "knowledge": {
+        "known": "không rõ"
+      },
+      "current_emotional_state": "chưa xác minh",
+      "obligations": [],
+      "current_independent_plan": "Nằm nghỉ theo lời mẹ; chưa có hành động mới.",
+      "last_update": "day 3 07:51",
+      "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
+    },
+    "resident_1206_liu": {
+      "id": "resident_1206_liu",
+      "name": "Bà cụ Lưu",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "provisional; sparse observations, unknown traits null",
+      "goals": [],
+      "values": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Chưa nghe nói kể từ khi có tiếng cào",
+        "address_pairs": {}
+      },
+      "relationships": {},
+      "knowledge": {
+        "known": "không rõ"
+      },
+      "current_emotional_state": "không rõ",
+      "obligations": [],
+      "current_independent_plan": "Không phát sinh hành động riêng khi trạng thái chưa xác minh.",
+      "last_update": "day 3 07:51",
+      "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
     }
   }
 }
