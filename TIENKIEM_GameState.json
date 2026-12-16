@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "06:00:48",
-    "elapsed_seconds": 254928,
+    "time": "06:01:23",
+    "elapsed_seconds": 254963,
     "day_hours": 24,
-    "phase": "day3_floor13_arrival"
+    "phase": "day3_enter_1304"
   },
   "characters": {
     "ma_long": {
@@ -272,7 +272,7 @@
           }
         ]
       },
-      "location": "building_A:floor13:stairwell_entrance",
+      "location": "building_A:1304:living_room_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -337,8 +337,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 43.93972222222226,
-        "power_bank_charge_percent": 84.88333333333334,
+        "smartphone_battery_percent": 44.2216666666667,
+        "power_bank_charge_percent": 84.73750000000001,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -470,11 +470,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 74.92777777777773,
+                "charge_percent": 74.8305555555555,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 9026
+                "active_seconds": 9061
               }
             },
             {
@@ -744,7 +744,8 @@
           "day3_invite_1206_upper_floor_search",
           "day3_accept_1206_rendezvous",
           "day3_breakfast_meet_1206",
-          "day3_ascend_floor13"
+          "day3_ascend_floor13",
+          "day3_enter_1304_together"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -790,7 +791,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:floor13:stairwell_entrance",
+      "location": "building_A:1304:entry",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -824,7 +825,7 @@
         "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration",
         "ma_long_military_background": "Ma Long confirms prior military service"
       },
-      "current_action": "accompanies Ma Long to floor 13, observes corridor and speaks quietly",
+      "current_action": "follows Ma Long into 1304, watches immediate surroundings; calls quietly toward crying-like sound",
       "status": {
         "observable": "wearing thick jacket, trousers, shoes, backpack, holding ordinary flashlight; no obvious injury visible",
         "combat_stats_pending": true
@@ -2581,9 +2582,34 @@
           "lighting": "mains lighting off; faint daylight at corridor end and Ma Long's headlamp",
           "visible": "small wheeled suitcase on its side near elevator lobby; door of 1304 visibly ajar; other entrance details not yet checked; no body or moving person visible in immediate corridor",
           "audible": "faint intermittent sound resembling a child crying from farther along corridor, source and nature uncertain",
-          "occupancy": "unknown, no apartment inspected"
+          "occupancy": "unknown, no apartment inspected",
+          "last_audible_update": {
+            "at": "06:01:23",
+            "description": "Crying-like sound localized to closed bedroom in 1304; no other source identified."
+          }
         },
         "provenance": "layout inherited from established building; first observed conditions fixed on arrival"
+      },
+      "unit_1304": {
+        "layout": {
+          "entry": "previously ajar; open after entry",
+          "living_room": "connected to kitchen",
+          "bedrooms": 2,
+          "bathroom": 1
+        },
+        "observed": {
+          "day": 3,
+          "time": "06:01:23",
+          "entry": "open",
+          "visible_condition": "overturned dining chair, scattered children's toys near sofa, dark reddish dried stains on living room floor; no visible moving occupant in immediate view",
+          "kitchen": "partially visible, not searched",
+          "bedroom_1": "door closed, faint sobbing appears to originate from behind it",
+          "bedroom_2": "door open, interior not searched",
+          "bathroom": "not inspected",
+          "audible": "brief sobbing from closed bedroom, then silence after Hùng calls out; no verbal answer",
+          "occupancy": "unknown; source of sound not visually identified"
+        },
+        "provenance": "first interior observations fixed on entry; unidentified occupants and stocks not resolved"
       }
     },
     "local_events": [
@@ -5915,6 +5941,34 @@
         }
       ],
       "assumptions": "48 seconds dialogue and walking one floor; full stamina unchanged under light movement recovery. First floor observations fixed; sound not identified or attributed to specific apartment. No combat, collection or entry; NPC flashlight not visibly active and capacity unknown. Existing provisional charging and lamp rates continue."
+    },
+    {
+      "id": "day3_enter_1304_together",
+      "day": 3,
+      "time": "06:01:23",
+      "elapsed_seconds": 35,
+      "player_actions": [
+        "enter 1304 together with Hùng"
+      ],
+      "narrative": "Both enter through ajar main door of 1304. An overturned chair, scattered children's toys and dried reddish stains visible. Crying-like sound appears to come from closed bedroom. Hùng quietly asks: Có ai trong đó không? Sound ceases, no answer. Both remain near living room entry; no additional room entered, no contact or collection.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 43.93972222222226,
+          "to": 44.2216666666667
+        },
+        {
+          "item": "power_bank",
+          "from": 84.88333333333334,
+          "to": 84.73750000000001
+        },
+        {
+          "item": "headlamp",
+          "from": 74.92777777777773,
+          "to": 74.8305555555555
+        }
+      ],
+      "assumptions": "35 seconds light movement and initial observations; Hùng acts independently according to established cautious personality. No confirmed identity, no automatic combat or search, no hidden source revealed. Existing provisional charging and lamp rates continue."
     }
   ],
   "pending_events": [
@@ -6051,7 +6105,12 @@
     {
       "id": "day3_floor13_faint_cry",
       "time": "06:00:48",
-      "status": "faint intermittent crying-like sound in corridor, origin unidentified; no contact or entry"
+      "status": "sound localized to closed bedroom of 1304, ceased after Hùng called softly; source unidentified"
+    },
+    {
+      "id": "day3_1304_entry",
+      "time": "06:01:23",
+      "status": "both entered, closed bedroom with crying-like sound, no verbal answer, rooms and supplies unsearched"
     }
   ],
   "initialization": {
