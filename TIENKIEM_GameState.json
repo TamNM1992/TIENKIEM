@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:44:24",
-    "elapsed_seconds": 84744,
+    "time": "06:44:36",
+    "elapsed_seconds": 84756,
     "day_hours": 24,
-    "phase": "unit_1206_threshold"
+    "phase": "unit_1206_door_conversation"
   },
   "characters": {
     "ma_long": {
@@ -268,7 +268,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 60.97972222222224,
+        "smartphone_battery_percent": 60.97638888888891,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -398,11 +398,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 93.51944444444443,
+                "charge_percent": 93.4861111111111,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2333
+                "active_seconds": 2345
               }
             },
             {
@@ -534,7 +534,8 @@
           "day1_transfer_1203_approach_1205",
           "day1_1205_food_request",
           "day1_1205_reply_about_corridor",
-          "day1_leave_1205_approach_1206"
+          "day1_leave_1205_approach_1206",
+          "day1_knock_1206"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -605,9 +606,10 @@
       "knowledge": {
         "observed": "heard disturbance near elevator earlier; does not know current location of aggressor; mobile group messages",
         "cultivation": false,
-        "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors"
+        "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors",
+        "current_visitor": "recognizes 1204 neighbor through peephole, wearing military-style gear"
       },
-      "current_action": "returned to household and remains sheltered; monitoring own supplies and resident group",
+      "current_action": "approaches closed entry, observes armored visitor through peephole, recognizes neighbor, asks what happened without opening",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -913,8 +915,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:44:24",
-            "description": "Faint indistinct voices within 1206; no conversation initiated."
+            "at": "06:44:36",
+            "description": "Male resident answers knock through closed door 1206."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1458,9 +1460,9 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "06:44:24",
-          "entry": "closed, intact; locking not tested",
-          "audible": "faint indistinct conversation inside, stops during brief observation",
+          "time": "06:44:36",
+          "entry": "closed; no opening",
+          "audible": "male voice familiar from previous day: Anh bên 1204 phải không? Có chuyện gì vậy anh?",
           "occupancy": "not visually verified; previously male resident reported wife and daughter inside"
         },
         "provenance": "first direct observation of 1206 entrance; interior not examined"
@@ -3336,6 +3338,29 @@
         }
       ],
       "assumptions": "18 seconds of speech and short walk; first observation of 1206 exterior; no inference of verified occupants or lock status, no additional player speech."
+    },
+    {
+      "id": "day1_knock_1206",
+      "day": 1,
+      "time": "06:44:36",
+      "elapsed_seconds": 12,
+      "player_actions": [
+        "knock on door 1206"
+      ],
+      "narrative": "Ma Long knocks. After a brief pause, footsteps approach inside. The familiar male voice from yesterday asks through the closed door: Anh bên 1204 phải không? Có chuyện gì vậy anh? Door remains closed.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.51944444444443,
+          "to": 93.4861111111111
+        },
+        {
+          "item": "phone in 1204",
+          "from": 60.97972222222224,
+          "to": 60.97638888888891
+        }
+      ],
+      "assumptions": "12 seconds for knock, resident response and brief observation; resident recognition consistent with established relationship; no additional player speech, entry or resource transfer."
     }
   ],
   "pending_events": [
@@ -3380,7 +3405,7 @@
     {
       "id": "day1_1206_entry",
       "time": "06:44:24",
-      "status": "Ma Long outside closed door, has not knocked; faint voices inside"
+      "status": "resident answers knock through closed door; recognizes Ma Long; no entry"
     }
   ],
   "initialization": {
