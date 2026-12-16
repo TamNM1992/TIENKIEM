@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:33:29",
-    "elapsed_seconds": 217289,
+    "time": "19:40:44",
+    "elapsed_seconds": 217724,
     "day_hours": 24,
-    "phase": "day2_1101_resident_reply"
+    "phase": "day2_1103_door_opened"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:1101:outside_bedroom_1",
+      "location": "building_A:floor11:outside_1103",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -274,7 +274,8 @@
           "tactical_gloves": 1,
           "protective_helmet": 1,
           "body_armor": 1,
-          "headlamp": 1
+          "headlamp": 1,
+          "field_pack": 1
         },
         "carried": {
           "field_knife": 1,
@@ -313,7 +314,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 24.161666666666704,
+        "smartphone_battery_percent": 24.04083333333337,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -426,7 +427,7 @@
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "building_A:1101:outside_bedroom_1:floor"
+              "location": "worn"
             },
             {
               "id": "field_knife",
@@ -443,11 +444,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 88.28055555555552,
+                "charge_percent": 87.0722222222222,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 4219
+                "active_seconds": 4654
               }
             },
             {
@@ -540,9 +541,46 @@
           }
         },
         "field_pack_contents": {
-          "source": null,
-          "items": [],
-          "status": "empty pack placed on floor outside bedroom 1 in 1101",
+          "source": "1101",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 2,
+              "unit": "kg",
+              "condition": "dry",
+              "source": "1101",
+              "location": "field_pack"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 4,
+              "unit": "gói",
+              "condition": "sealed",
+              "source": "1101",
+              "location": "field_pack"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 2,
+              "unit": "hộp",
+              "condition": "intact",
+              "source": "1101",
+              "location": "field_pack"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 2,
+              "unit": "chai 1.5 L",
+              "condition": "sealed",
+              "source": "1101",
+              "location": "field_pack"
+            }
+          ],
+          "status": "carried, not yet deposited at 1204",
           "last_deposit": {
             "time": "19:27:48",
             "items": [
@@ -772,7 +810,8 @@
           "day2_collect_1106_return_1204",
           "day2_attempt_1101_lock",
           "day2_inspect_1101_rooms",
-          "day2_1101_explain_entry"
+          "day2_1101_explain_entry",
+          "day2_1101_damage_collect_attempt_1103"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1194,7 +1233,7 @@
         "visible": false,
         "aggressive": false
       },
-      "current_action": "remains behind closed bedroom door, skeptical of explanation, asks visitor to leave",
+      "current_action": "protests loudly and attempts to open jammed bedroom door; remains inside at last observation",
       "stats_initialization": "not resolved; lock ordinary human stats before numerical adjudication"
     }
   },
@@ -1931,22 +1970,90 @@
       "unit_1101": {
         "observed": {
           "day": 2,
-          "time": "19:33:29",
-          "entry": "open, not latched",
-          "audible": "woman replies coherently that she locked the door herself and asks visitor to leave",
+          "time": "19:37:09",
+          "entry": "closed on departure, not locked",
+          "audible": "woman protests loudly on hearing disturbance and collection",
           "visible_condition": "living room relatively orderly, curtains drawn, drinking glass on table, no obvious blood in inspected areas",
-          "occupancy": "at least one coherent speaker behind closed bedroom door, no visual identification",
-          "kitchen": "no visible person; supplies not inventoried",
+          "occupancy": "resident behind bedroom door at last observation; subsequent status unknown",
+          "kitchen": "listed shelf-stable supplies taken; other supplies not inspected",
           "bedroom_2": "open, no visible person",
           "bathroom": "empty of visible occupants",
-          "bedroom_1": "closed, woman speaking from inside"
+          "bedroom_1": "lock damaged, door jammed at last observation; resident heard trying handle unsuccessfully"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
         "layout": {
-          "entry": "open, not latched",
+          "entry": "closed on departure, not locked",
           "living_room": "connected to kitchen",
           "bedrooms": 2,
           "bathroom": 1
+        },
+        "supplies": {
+          "initialized_at": "19:36:29",
+          "provenance": "visible kitchen shelf-stable supplies fixed at first inventory; private bedroom contents unknown",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 0,
+              "unit": "kg",
+              "condition": "dry"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 0,
+              "unit": "gói",
+              "condition": "sealed"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 0,
+              "unit": "hộp",
+              "condition": "intact"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 0,
+              "unit": "chai 1.5 L",
+              "condition": "sealed"
+            }
+          ],
+          "collected": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 2,
+              "unit": "kg",
+              "condition": "dry",
+              "transferred_to": "ma_long:field_pack"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 4,
+              "unit": "gói",
+              "condition": "sealed",
+              "transferred_to": "ma_long:field_pack"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 2,
+              "unit": "hộp",
+              "condition": "intact",
+              "transferred_to": "ma_long:field_pack"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 2,
+              "unit": "chai 1.5 L",
+              "condition": "sealed",
+              "transferred_to": "ma_long:field_pack"
+            }
+          ]
         }
       },
       "unit_1102": {
@@ -2095,11 +2202,11 @@
       "unit_1103": {
         "observed": {
           "day": 2,
-          "time": "19:06:25",
-          "entry": "closed, handle test does not open",
-          "audible": "no clear sound",
-          "visible_condition": "dried blood on threshold",
-          "occupancy": "unknown; no interior inspection"
+          "time": "19:40:44",
+          "entry": "opened slightly after abstract skill check",
+          "audible": "no clear sound from within during attempt",
+          "visible_condition": "dried blood on threshold, dark interior, no moving person visible in narrow view",
+          "occupancy": "unknown, no room entry"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
       },
@@ -5191,6 +5298,74 @@
         }
       ],
       "assumptions": "18 seconds for putting down empty pack and short exchange; resident responds based on own recollection and cautious personality, not knowledge of actual lock opening; knife and screwdriver remain carried."
+    },
+    {
+      "id": "day2_1101_damage_collect_attempt_1103",
+      "day": 2,
+      "time": "19:40:44",
+      "elapsed_seconds": 435,
+      "player_actions": [
+        "attempt to damage bedroom lock to prevent exit",
+        "collect accessible supplies",
+        "retrieve pack and depart for 1103",
+        "attempt opening 1103"
+      ],
+      "narrative": "Abstract lock damage adjudicated without procedural detail. Bedroom door jammed at last observation; woman protests and tries handle. Ma Long takes listed kitchen supplies, retrieves pack, closes apartment door and proceeds to 1103. 1103 opens slightly. No combat or room entry at 1103.",
+      "skill_checks": [
+        {
+          "type": "abstract lock damage",
+          "roll": 0.4469473110511899,
+          "probability": 0.45,
+          "success": true
+        },
+        {
+          "type": "abstract opening",
+          "roll": 0.20899545471183956,
+          "probability": 0.45,
+          "success": true
+        }
+      ],
+      "resource_changes": [
+        {
+          "item": "rice",
+          "qty": 2,
+          "unit": "kg",
+          "from": "1101",
+          "to": "field_pack"
+        },
+        {
+          "item": "instant_noodles",
+          "qty": 4,
+          "unit": "gói",
+          "from": "1101",
+          "to": "field_pack"
+        },
+        {
+          "item": "canned_food",
+          "qty": 2,
+          "unit": "hộp",
+          "from": "1101",
+          "to": "field_pack"
+        },
+        {
+          "item": "bottled_water",
+          "qty": 2,
+          "unit": "chai 1.5 L",
+          "from": "1101",
+          "to": "field_pack"
+        },
+        {
+          "item": "headlamp",
+          "from": 88.28055555555552,
+          "to": 87.0722222222222
+        },
+        {
+          "item": "phone",
+          "from": 24.161666666666704,
+          "to": 24.04083333333337
+        }
+      ],
+      "assumptions": "Bedroom lock interpreted as target since resident is behind it; abstract encounter-specific 45% checks as earlier, no global rule. Kitchen stock fixed once; resident's private room not searched. 7 min 15 sec total, no forced entry at 1103 or other unrequested actions. No capacity formula."
     }
   ],
   "pending_events": [
@@ -5285,10 +5460,15 @@
     {
       "id": "day2_1101_survivor_contact",
       "time": "19:33:11",
-      "status": "player claims lock broken; woman skeptical, asks visitor to leave; bedroom remains closed",
+      "status": "resident protests after bedroom lock damaged and kitchen supplies taken; door jammed at last observation; player departed",
       "actors": [
         "resident_1101_female_01"
       ]
+    },
+    {
+      "id": "day2_1103_lock_attempt",
+      "time": "19:40:44",
+      "status": "opened slightly, interior unknown"
     }
   ],
   "initialization": {
