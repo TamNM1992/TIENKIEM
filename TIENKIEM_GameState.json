@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "14:18:00",
-    "elapsed_seconds": 111960,
+    "time": "19:40:00",
+    "elapsed_seconds": 131280,
     "day_hours": 24,
-    "phase": "day1_emergency_notice_received"
+    "phase": "day1_local_evacuation_announcement"
   },
   "characters": {
     "ma_long": {
@@ -180,13 +180,13 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "two ordinary shelf-stable meals eaten during shelter; no numerical model",
-        "hydration_observation": "1.2 L potable water consumed gradually including 0.3 L between meals",
+        "hunger_observation": "ate evening shelf-stable meal; no numerical hunger model",
+        "hydration_observation": "0.7 L additional potable water consumed during afternoon and evening",
         "last_meal": {
           "day": 1,
-          "time": "12:05:00",
+          "time": "18:30:00",
           "canned_food_units": 2,
-          "drinking_water_l": 0.5
+          "drinking_water_l": 0.4
         },
         "biological_contact": {
           "time": "22:10:05",
@@ -226,6 +226,12 @@
             "time": "12:05:00",
             "canned_food_units": 2,
             "drinking_water_l": 0.5
+          },
+          {
+            "day": 1,
+            "time": "18:30:00",
+            "canned_food_units": 2,
+            "drinking_water_l": 0.4
           }
         ]
       },
@@ -255,10 +261,10 @@
           "field_knife": 1
         },
         "apartment": {
-          "drinking_water_l": 24.75,
+          "drinking_water_l": 24.05,
           "rice_dry_kg": 12,
           "instant_noodle_packets": 22,
-          "canned_food_units": 8,
+          "canned_food_units": 6,
           "eggs": 6,
           "cooking_oil_l": 1.2,
           "kitchen_knife": 2,
@@ -283,7 +289,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 53.41972222222225,
+        "smartphone_battery_percent": 48.05305555555558,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -553,7 +559,8 @@
           "day1_knock_1206",
           "day1_1206_household_food_question",
           "day1_return_1204_after_1206",
-          "day1_shelter_until_notice"
+          "day1_shelter_until_notice",
+          "day1_wait_until_local_evacuation_notice"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -935,8 +942,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "14:18:00",
-            "description": "No clear knock or call heard at 1204 during shelter; no corridor inspection."
+            "at": "19:40:00",
+            "description": "No knock or distinct call at 1204 during the afternoon shelter interval; corridor not inspected."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -956,7 +963,7 @@
       "utilities": {
         "electricity": "apartment mains still off",
         "water": "last confirmed on; not retested since outage",
-        "internet": "home Wi-Fi unavailable; brief mobile signal sufficient for one SMS at 14:18, mobile data unavailable",
+        "internet": "home Wi-Fi unavailable; intermittent SMS reception, no working mobile data",
         "elevator_status": "unknown, not tested"
       },
       "environment": {
@@ -1512,25 +1519,42 @@
           ],
           "verification": "message received on phone; claimed source emergency authority, no independent confirmation of implementation"
         }
+      },
+      {
+        "id": "day1_local_evacuation_announcement",
+        "day": 1,
+        "time": "19:40:00",
+        "observed": "received SMS announcing a reception site at eastern district municipal sports complex and next-morning window",
+        "source": {
+          "day": 1,
+          "time": "19:40:00",
+          "source": "emergency SMS received during intermittent cellular signal",
+          "claims": [
+            "A civilian reception point is announced at the municipal sports complex in the eastern district.",
+            "Day 2, 08:00–11:00: receiving civilians who arrive on their own.",
+            "No guaranteed collection from residential buildings; schedule may be suspended if local security deteriorates."
+          ],
+          "verification": "SMS claims emergency-authority origin, implementation and safe access not independently verified"
+        }
       }
     ],
     "online_reports": {
-      "as_of": "14:18:00",
+      "as_of": "19:40:00",
       "day": 1,
       "official_broadcast": {
         "day": 1,
-        "time": "14:18:00",
-        "source": "one emergency SMS received during brief mobile signal recovery",
+        "time": "19:40:00",
+        "source": "emergency SMS received during intermittent cellular signal",
         "claims": [
-          "Emergency units are securing several temporary reception sites.",
-          "Residents should remain sheltered until a specific local evacuation notice is received.",
-          "No reception site or departure time for this district is provided in the message."
+          "A civilian reception point is announced at the municipal sports complex in the eastern district.",
+          "Day 2, 08:00–11:00: receiving civilians who arrive on their own.",
+          "No guaranteed collection from residential buildings; schedule may be suspended if local security deteriorates."
         ],
-        "verification": "message received on phone; claimed source emergency authority, no independent confirmation of implementation"
+        "verification": "SMS claims emergency-authority origin, implementation and safe access not independently verified"
       },
       "unverified": [],
       "resident_messages": [],
-      "knowledge_limit": "brief signal only, mobile data still unavailable; no additional confirmation or cultivation knowledge"
+      "knowledge_limit": "SMS received; mobile data unavailable; route conditions and actual operations unknown"
     },
     "online_reports_history": [
       {
@@ -1674,6 +1698,24 @@
           }
         ],
         "knowledge_limit": "Reports unverified; no new cultivation knowledge; mobile connection lost at end of interval."
+      },
+      {
+        "as_of": "14:18:00",
+        "day": 1,
+        "official_broadcast": {
+          "day": 1,
+          "time": "14:18:00",
+          "source": "one emergency SMS received during brief mobile signal recovery",
+          "claims": [
+            "Emergency units are securing several temporary reception sites.",
+            "Residents should remain sheltered until a specific local evacuation notice is received.",
+            "No reception site or departure time for this district is provided in the message."
+          ],
+          "verification": "message received on phone; claimed source emergency authority, no independent confirmation of implementation"
+        },
+        "unverified": [],
+        "resident_messages": [],
+        "knowledge_limit": "brief signal only, mobile data still unavailable; no additional confirmation or cultivation knowledge"
       }
     ]
   },
@@ -3499,6 +3541,36 @@
         }
       ],
       "assumptions": "Advance until first meaningful information; two meals totaling three cans and one cracker packet, 1.2 L drinking water; no cooking fuel assumed, no extra cleaning, no unobserved NPC facts asserted, phone standby 1 percentage point/hour. Fictional emergency notice established as new world event, not independently verified. No sleep or stat changes."
+    },
+    {
+      "id": "day1_wait_until_local_evacuation_notice",
+      "day": 1,
+      "time": "19:40:00",
+      "elapsed_seconds": 19320,
+      "player_actions": [
+        "remain inside apartment 1204",
+        "eat and drink normally",
+        "wait for information"
+      ],
+      "narrative": "Ma Long remains in the secured apartment through evening, eats two canned food units and drinks 0.7 L water over interval. At 19:40 receives SMS announcing eastern district municipal sports complex reception site for Day 2 08:00–11:00, self-arrival only, conditional on security. Power and mobile data remain unavailable. No confirmed safe route or rescue operations observed. Stops at meaningful new information.",
+      "resource_changes": [
+        {
+          "item": "canned_food_units",
+          "from": 8,
+          "to": 6
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 24.75,
+          "to": 24.05
+        },
+        {
+          "item": "phone",
+          "from": 53.41972222222225,
+          "to": 48.05305555555558
+        }
+      ],
+      "assumptions": "5h22m advance until new actionable notice. Evening meal consists of two cans, 0.4 L water with meal and 0.3 L between meals. Fictional district sports complex initialized by notice only; distance and route not established. No automatic departure, cooking, sleep, cleaning or unobserved NPC facts. Existing battery drain."
     }
   ],
   "pending_events": [
@@ -3548,7 +3620,12 @@
     {
       "id": "day1_emergency_notice",
       "time": "14:18:00",
-      "status": "received notice; local reception site and schedule not announced; further developments unknown"
+      "status": "superseded in part by day1 19:40 notice announcing district reception site and window; implementation unverified"
+    },
+    {
+      "id": "day1_local_evacuation_announcement",
+      "time": "19:40:00",
+      "status": "reception announced for day2 08:00–11:00; no residential pickup promised; attendance not chosen, conditions unknown"
     }
   ],
   "initialization": {
