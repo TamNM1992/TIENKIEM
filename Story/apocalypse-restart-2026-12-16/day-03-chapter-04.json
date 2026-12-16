@@ -1,0 +1,54 @@
+{
+  "campaign_id": "apocalypse-restart-2026-12-16",
+  "events": [
+    {
+      "id": "restart_d3_0801_0820",
+      "day": 3,
+      "time": "08:01–08:20",
+      "source": "user-authored canon",
+      "narrative": "Ma Long tắt điện thoại, ngồi cạnh cửa, đặt rìu ngang đùi, chờ. Ba thi nhân thay phiên đập cửa; tủ giày dịch khoảng một ngón tay, được Ma Long đẩy lại. Tiếng nhỏ trong phòng làm nhịp đập dồn dập hơn."
+    },
+    {
+      "id": "restart_d3_0820_0852",
+      "day": 3,
+      "time": "08:20–08:52",
+      "source": "user-authored canon",
+      "narrative": "Nhịp đập thưa dần; nghe hai thi nhân rời về phía cầu thang. Sau khoảng 25 phút im lặng chúng bắt đầu mất chú ý, là quan sát cục bộ không phải công thức toàn loài. 08:52 chỉ còn tiếng cộc chậm tại cửa, được quy cho người đàn ông mới chuyển hóa; ký ức/ý chí chưa xác minh."
+    },
+    {
+      "id": "restart_d3_0907",
+      "day": 3,
+      "time": "09:07",
+      "source": "user-authored canon",
+      "narrative": "Vy nhắn Bông uống vài ngụm sữa, vẫn sốt nhưng dễ thở hơn; có tiếng động chậm ở cầu thang dưới, cô không dám nhìn mắt thần. Ma Long đọc, không trả lời."
+    },
+    {
+      "id": "restart_d3_0931_0933",
+      "day": 3,
+      "time": "09:31–09:33",
+      "source": "user-authored canon",
+      "narrative": "Trực thăng vận tải xám chì của Quân đoàn Phòng vệ Đại Khánh (huy hiệu đầu rồng đen vòng vàng) từ Nam bay thấp về Đông Bắc, xạ thủ ở khoang, rải truyền đơn. Một tờ mắc lan can ban công 1205, chưa đọc. Bầy dưới sân đuổi theo, còn khoảng 5–6 con chậm chạp sau hai phút. Tiếng đập cửa 1204 ngừng, vị trí gã đàn ông chưa rõ. Hành lang ước tính 2–4 thi nhân, chưa xác minh. Pin 34%, thuốc hạ sốt 6 viên trong túi ngực."
+    },
+    {
+      "id": "restart_d3_0934_balcony1205",
+      "day": 3,
+      "time": "09:34",
+      "player_actions": [
+        "Mở cửa ban công 1204, cầm theo dao găm, nhảy sang ban công 1205."
+      ],
+      "narrative": "Ma Long sang được ban công 1205, không ghi nhận ngã hay thương tích mới. Lan can rung nhẹ và giày chạm nền gạch. Tờ truyền đơn mắc lan can vẫn còn đó, chưa đọc hoặc lấy. Cửa kính trượt vào căn hộ khép kín; rèm bên trong kéo một phần, chỉ thấy một góc phòng khách tối, chưa xác nhận có người hoặc khóa cửa. Không tự gán hành động tiếp theo.",
+      "resolution": "Qualitative noncombat movement adjudication based on established elite physical background and approximate 2.5 m gap; no confirmed jump-specific success formula or numerical initial physical stats available. No fabricated numeric roll. Stamina debit unresolved, must settle when baseline and applicable cost verified.",
+      "resource_changes": [
+        {
+          "item": "Dao chiến đấu Ka-Bar",
+          "change": "mang theo; không tiêu hao"
+        }
+      ],
+      "uncertainties": [
+        "Tình trạng cửa kính và người trong 1205 chưa xác minh.",
+        "Chi phí Thể của cú nhảy chưa chốt; không giả định bằng 0.",
+        "Thời điểm 09:34 là mốc phân xử ước lượng."
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "age": 34,
   "occupation": "Cựu quân nhân đẳng cấp thế giới",
   "military_service_years": 12,
-  "location": "Chung cư Thiên Hà, tầng 12, phòng 1204",
+  "location": "Chung cư Thiên Hà, tầng 12, ban công 1205",
   "realm": "mortal",
   "cultivation_started": false,
   "linh_current": 0,
@@ -40,7 +40,8 @@
     "weapons": [
       {
         "name": "Dao chiến đấu Ka-Bar",
-        "quantity": 1
+        "quantity": 1,
+        "location": "mang theo Ma Long"
       },
       {
         "name": "Gậy bóng chày kim loại",
@@ -170,15 +171,20 @@
       {
         "name": "Điện thoại",
         "quantity": 1,
-        "last_known_battery_percent": 35,
-        "battery_observation_time": "07:58",
+        "last_known_battery_percent": 34,
+        "battery_observation_time": "09:33",
         "current_battery_percent": null
       }
     ],
     "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
   },
   "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-  "last_position": "Góc tường cạnh cửa 1204",
+  "last_position": "Ban công 1205",
   "held_weapon_at_0720": "Rìu chữa cháy",
-  "held_weapon_at_checkpoint": null
+  "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar",
+  "pending_stamina_settlement": {
+    "action": "restart_d3_0934_balcony1205",
+    "amount": null,
+    "reason": "initial Thể and applicable jump calculation not confirmed"
+  }
 }

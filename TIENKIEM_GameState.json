@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "08:00:00",
+    "time": "09:34:00",
     "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 1560
+    "elapsed_since_restart_seconds": 7200
   },
   "characters": {
     "ma_long": {
@@ -133,7 +133,7 @@
       "age": 34,
       "occupation": "Cựu quân nhân đẳng cấp thế giới",
       "military_service_years": 12,
-      "location": "Chung cư Thiên Hà, tầng 12, phòng 1204",
+      "location": "Chung cư Thiên Hà, tầng 12, ban công 1205",
       "realm": "mortal",
       "cultivation_started": false,
       "linh_current": 0,
@@ -168,7 +168,8 @@
         "weapons": [
           {
             "name": "Dao chiến đấu Ka-Bar",
-            "quantity": 1
+            "quantity": 1,
+            "location": "mang theo Ma Long"
           },
           {
             "name": "Gậy bóng chày kim loại",
@@ -298,17 +299,22 @@
           {
             "name": "Điện thoại",
             "quantity": 1,
-            "last_known_battery_percent": 35,
-            "battery_observation_time": "07:58",
+            "last_known_battery_percent": 34,
+            "battery_observation_time": "09:33",
             "current_battery_percent": null
           }
         ],
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Góc tường cạnh cửa 1204",
+      "last_position": "Ban công 1205",
       "held_weapon_at_0720": "Rìu chữa cháy",
-      "held_weapon_at_checkpoint": null
+      "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar",
+      "pending_stamina_settlement": {
+        "action": "restart_d3_0934_balcony1205",
+        "amount": null,
+        "reason": "initial Thể and applicable jump calculation not confirmed"
+      }
     },
     "resident_1206_liu": {
       "id": "resident_1206_liu",
@@ -320,10 +326,10 @@
     "hallway_man": {
       "id": "hallway_man",
       "name": "Người đàn ông chưa rõ danh tính",
-      "location": "trước cửa 1204",
+      "location": "chưa rõ, lần cuối trước 1204",
       "status": "thi nhân đã chuyển hóa",
       "known_history": "Chạy lên từ cầu thang, cầu cứu, nhắc con gái ở trường; tiếng thét và vật nặng đổ sau cửa 1206 mở.",
-      "observed_behavior": "Cùng ít nhất hai thi nhân khác dồn ép cửa 1204, va đập ngắt quãng."
+      "observed_behavior": "Tiếng đập ngừng lúc 09:31; chưa xác nhận rời đi."
     },
     "opposite_woman": {
       "id": "opposite_woman",
@@ -338,15 +344,15 @@
         "antipyretic": 0
       },
       "last_contact": {
-        "time": "08:00",
-        "message": "Vâng. Anh có thể mang thêm chút nước được không? Nhà tôi chẳng còn giọt nào. Tôi sẽ để điện thoại bên cạnh."
+        "time": "09:07",
+        "message": "Bông uống được vài ngụm sữa. Vẫn sốt nhưng có vẻ dễ thở hơn. Có tiếng động ở cầu thang bộ tầng dưới. Như ai đó đang đi lên. Rất chậm. Tôi không dám nhìn ra mắt thần."
       }
     },
     "opposite_child": {
       "id": "opposite_child",
       "name": "Bông",
       "location": "Nguyệt Hoa 905",
-      "status": "Theo Vy: sốt cao, hơi mở mắt gọi mẹ rồi lại ngủ; không thấy vết cắn, vết xước đóng vảy ở mu bàn tay trái được mẹ cho là do mèo cào tuần trước. Chưa xác minh.",
+      "status": "Theo Vy 09:07 uống vài ngụm sữa, vẫn sốt, dễ thở hơn",
       "known_history": "Thấy bóng đứa trẻ lúc 06:47.",
       "age": 5
     },
@@ -386,7 +392,7 @@
         "1206",
         "hallway_end"
       ],
-      "door_1204": "còn vững, tủ giày rung nhẹ khi chịu va đập, bản lề từng kêu; chưa bật mở",
+      "door_1204": "Cửa chính vẫn đóng, tủ giày được đẩy lại; tiếng đập đã ngừng, chưa kiểm tra hư hại.",
       "door_1206": "mở tại lần nghe cuối",
       "power": "mất từ chiều ngày 2",
       "water_supply": "còn chảy yếu lúc 06:47, chưa tái kiểm tra",
@@ -394,22 +400,30 @@
       "balcony": {
         "below": "1104",
         "adjacent": "1205",
-        "approx_horizontal_distance_m": 2.5
+        "approx_horizontal_distance_m": 2.5,
+        "door_1204": "đã mở theo hành động người chơi",
+        "apartment_1205": {
+          "door": "cửa kính trượt khép, khóa chưa biết",
+          "curtain": "kéo một phần",
+          "occupants": "chưa xác minh",
+          "leaflet": "mắc lan can, chưa thu hoặc đọc"
+        }
       },
       "hallway_hostiles": {
-        "estimate_min": 5,
-        "estimate_max": 6,
-        "count_basis": "ước lượng người chơi cung cấp",
-        "concentration": "cửa 1204",
+        "estimate_min": 2,
+        "estimate_max": 4,
         "exact_count": null,
-        "at_1204": "hallway_man",
-        "at_1204_min": 3
+        "count_basis": "ước lượng người chơi, sau 09:31",
+        "at_1204": "chưa rõ vị trí người đàn ông",
+        "at_1204_min": null
       },
       "courtyard_hostiles": {
         "observed_min": 20,
         "observation_time": "06:47",
         "exact_count": null,
-        "last_observed": "hai con bỏ chú ý, một con tiến đến sảnh Nguyệt Hoa"
+        "last_observed": "09:33 còn khoảng 5–6 thi nhân chậm, đa số đi Đông Bắc",
+        "current_estimate_min": 5,
+        "current_estimate_max": 6
       },
       "opposite_building": {
         "distance_approx_m": 100,
@@ -423,7 +437,13 @@
         "lobby_hostiles_min": 1
       }
     },
-    "local_events": [],
+    "local_events": [
+      {
+        "time": "09:31",
+        "type": "military_helicopter",
+        "description": "Trực thăng vận tải xám chì của Quân đoàn Phòng vệ Đại Khánh (huy hiệu đầu rồng đen vòng vàng) từ Nam bay thấp về Đông Bắc, xạ thủ ở khoang, rải truyền đơn. Một tờ mắc lan can ban công 1205, chưa đọc. Bầy dưới sân đuổi theo, còn khoảng 5–6 con chậm chạp sau hai phút. Tiếng đập cửa 1204 ngừng, vị trí gã đàn ông chưa rõ. Hành lang ước tính 2–4 thi nhân, chưa xác minh. Pin 34%, thuốc hạ sốt 6 viên trong túi ngực."
+      }
+    ],
     "online_reports": [
       {
         "source": "Lâm Thanh Vy, nghe đài hôm qua",
@@ -678,12 +698,61 @@
         "Thuốc chưa xác định hoạt chất/hàm lượng; không xác nhận có thể dùng cho trẻ.",
         "Tổng số thi nhân chỉ là ước lượng."
       ]
+    },
+    {
+      "id": "restart_d3_0801_0820",
+      "day": 3,
+      "time": "08:01–08:20",
+      "source": "user-authored canon",
+      "narrative": "Ma Long tắt điện thoại, ngồi cạnh cửa, đặt rìu ngang đùi, chờ. Ba thi nhân thay phiên đập cửa; tủ giày dịch khoảng một ngón tay, được Ma Long đẩy lại. Tiếng nhỏ trong phòng làm nhịp đập dồn dập hơn."
+    },
+    {
+      "id": "restart_d3_0820_0852",
+      "day": 3,
+      "time": "08:20–08:52",
+      "source": "user-authored canon",
+      "narrative": "Nhịp đập thưa dần; nghe hai thi nhân rời về phía cầu thang. Sau khoảng 25 phút im lặng chúng bắt đầu mất chú ý, là quan sát cục bộ không phải công thức toàn loài. 08:52 chỉ còn tiếng cộc chậm tại cửa, được quy cho người đàn ông mới chuyển hóa; ký ức/ý chí chưa xác minh."
+    },
+    {
+      "id": "restart_d3_0907",
+      "day": 3,
+      "time": "09:07",
+      "source": "user-authored canon",
+      "narrative": "Vy nhắn Bông uống vài ngụm sữa, vẫn sốt nhưng dễ thở hơn; có tiếng động chậm ở cầu thang dưới, cô không dám nhìn mắt thần. Ma Long đọc, không trả lời."
+    },
+    {
+      "id": "restart_d3_0931_0933",
+      "day": 3,
+      "time": "09:31–09:33",
+      "source": "user-authored canon",
+      "narrative": "Trực thăng vận tải xám chì của Quân đoàn Phòng vệ Đại Khánh (huy hiệu đầu rồng đen vòng vàng) từ Nam bay thấp về Đông Bắc, xạ thủ ở khoang, rải truyền đơn. Một tờ mắc lan can ban công 1205, chưa đọc. Bầy dưới sân đuổi theo, còn khoảng 5–6 con chậm chạp sau hai phút. Tiếng đập cửa 1204 ngừng, vị trí gã đàn ông chưa rõ. Hành lang ước tính 2–4 thi nhân, chưa xác minh. Pin 34%, thuốc hạ sốt 6 viên trong túi ngực."
+    },
+    {
+      "id": "restart_d3_0934_balcony1205",
+      "day": 3,
+      "time": "09:34",
+      "player_actions": [
+        "Mở cửa ban công 1204, cầm theo dao găm, nhảy sang ban công 1205."
+      ],
+      "narrative": "Ma Long sang được ban công 1205, không ghi nhận ngã hay thương tích mới. Lan can rung nhẹ và giày chạm nền gạch. Tờ truyền đơn mắc lan can vẫn còn đó, chưa đọc hoặc lấy. Cửa kính trượt vào căn hộ khép kín; rèm bên trong kéo một phần, chỉ thấy một góc phòng khách tối, chưa xác nhận có người hoặc khóa cửa. Không tự gán hành động tiếp theo.",
+      "resolution": "Qualitative noncombat movement adjudication based on established elite physical background and approximate 2.5 m gap; no confirmed jump-specific success formula or numerical initial physical stats available. No fabricated numeric roll. Stamina debit unresolved, must settle when baseline and applicable cost verified.",
+      "resource_changes": [
+        {
+          "item": "Dao chiến đấu Ka-Bar",
+          "change": "mang theo; không tiêu hao"
+        }
+      ],
+      "uncertainties": [
+        "Tình trạng cửa kính và người trong 1205 chưa xác minh.",
+        "Chi phí Thể của cú nhảy chưa chốt; không giả định bằng 0.",
+        "Thời điểm 09:34 là mốc phân xử ước lượng."
+      ]
     }
   ],
   "pending_events": [
     {
       "id": "1204_hostile",
-      "status": "Ít nhất 3 thi nhân dồn cửa, chưa bật mở"
+      "status": "Tiếng đập ngừng, vị trí chưa rõ"
     },
     {
       "id": "1206_occupants",
@@ -691,7 +760,7 @@
     },
     {
       "id": "opposite_905",
-      "status": "Vy yêu cầu thuốc và nước; Ma Long nói sẽ nghĩ cách, chưa chuyển vật tư; Bông có vết xước theo báo cáo mẹ"
+      "status": "Bông uống chút sữa; nghe tiếng cầu thang tầng dưới, nguồn chưa rõ."
     },
     {
       "id": "evacuation",
@@ -700,6 +769,18 @@
     {
       "id": "initial_stats",
       "status": "chưa xác lập đầy đủ"
+    },
+    {
+      "id": "1205_leaflet",
+      "status": "Truyền đơn còn mắc lan can, chưa lấy/đọc"
+    },
+    {
+      "id": "1205_interior",
+      "status": "Cửa kính khép, rèm kéo một phần; chưa xác minh người bên trong"
+    },
+    {
+      "id": "jump_stamina",
+      "status": "Chờ xác lập chi phí và Thể ban đầu, không tự đặt số."
     }
   ],
   "initialization": {

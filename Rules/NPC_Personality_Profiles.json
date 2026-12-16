@@ -2580,7 +2580,7 @@
         }
       },
       "knowledge": {
-        "known": "Con sốt, thiếu nước, chồng mất tích; đã thấy Ma Long ra hiệu, thấy thi nhân chú ý đến gương; không biết tên anh. Ma Long khuyên ở yên; chưa biết anh có thuốc hay không. Ma Long nói có thuốc người lớn, số lượng chưa biết, nói sẽ nghĩ cách mang qua; Vy báo vết xước và yêu cầu thêm nước.",
+        "known": "Con sốt, thiếu nước, chồng mất tích; đã thấy Ma Long ra hiệu, thấy thi nhân chú ý đến gương; không biết tên anh. Ma Long khuyên ở yên; chưa biết anh có thuốc hay không. Ma Long nói có thuốc người lớn, số lượng chưa biết, nói sẽ nghĩ cách mang qua; Vy báo vết xước và yêu cầu thêm nước. 09:07 nghe tiếng động cầu thang dưới, báo Bông uống chút sữa.",
         "uncertain": "Điểm sơ tán còn hoạt động hay không; nguyên nhân sốt."
       },
       "current_emotional_state": "lo lắng cao",
@@ -2588,7 +2588,7 @@
         "Chăm sóc Bông"
       ],
       "current_independent_plan": "Giữ con trong nhà, yêu cầu thêm nước, giữ điện thoại cạnh mình và chờ tin, không coi việc cứu trợ chắc chắn.",
-      "last_update": "day 3 08:00",
+      "last_update": "day 3 09:07",
       "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
     },
     "hallway_man": {
@@ -2638,8 +2638,8 @@
       },
       "current_emotional_state": "không xác minh được",
       "obligations": [],
-      "current_independent_plan": "Tiếp tục phản ứng với kích thích ở cửa 1204; không có hành động chiến đấu phân xử bằng chỉ số.",
-      "last_update": "day 3 08:00",
+      "current_independent_plan": "Vị trí và hành động sau tiếng trực thăng chưa xác minh; không phát sinh hành động mới.",
+      "last_update": "day 3 09:31",
       "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
     },
     "opposite_child": {
