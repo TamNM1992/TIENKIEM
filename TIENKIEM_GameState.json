@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:29:05",
-    "elapsed_seconds": 83825,
+    "time": "06:33:20",
+    "elapsed_seconds": 84080,
     "day_hours": 24,
-    "phase": "first_morning_after_sleep"
+    "phase": "unit_1202_entry_locked"
   },
   "characters": {
     "ma_long": {
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:1204:bedroom",
+      "location": "building_A:floor12:outside_1202",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -228,9 +228,17 @@
       },
       "inventory": {
         "worn": {
-          "casual_clothes": 1
+          "field_uniform": 1,
+          "combat_boots": 1,
+          "tactical_gloves": 1,
+          "protective_helmet": 1,
+          "body_armor": 1,
+          "field_pack": 1,
+          "headlamp": 1
         },
-        "carried": {},
+        "carried": {
+          "field_knife": 1
+        },
         "apartment": {
           "drinking_water_l": 19.95,
           "rice_dry_kg": 8,
@@ -253,9 +261,10 @@
           "lighter": 1,
           "large_pot": 1,
           "toilet_paper_rolls": 3,
-          "soap_bars": 0.9
+          "soap_bars": 0.9,
+          "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 61.23500000000003,
+        "smartphone_battery_percent": 61.164166666666695,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -328,7 +337,7 @@
               "condition": "good",
               "location": "split",
               "allocation": {
-                "gear_set_aside": 1,
+                "worn": 1,
                 "storage_trunk": 1
               }
             },
@@ -338,7 +347,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "tactical_gloves",
@@ -346,7 +355,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "1204:gear_set_aside",
+              "location": "worn",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
@@ -354,28 +363,28 @@
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
               "condition": "good, two plates present",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
               "condition": "good, sheathed after cleaning",
-              "location": "1204:gear_set_aside",
+              "location": "carried",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
@@ -383,13 +392,13 @@
               "name": "Đèn đeo đầu",
               "qty": 1,
               "condition": "working",
-              "location": "1204:gear_set_aside",
+              "location": "worn",
               "power": {
-                "charge_percent": 95.46111111111111,
-                "active": false,
+                "charge_percent": 95.36388888888888,
+                "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 1634
+                "active_seconds": 1669
               }
             },
             {
@@ -424,7 +433,7 @@
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": false,
+          "equipped": true,
           "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
@@ -511,7 +520,8 @@
           "day0_examine_thi_nhan_torso",
           "day0_attempt_cranial_examination",
           "day0_return_with_1201_supplies",
-          "day1_clean_eat_sleep"
+          "day1_clean_eat_sleep",
+          "day1_approach_1202"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -708,7 +718,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "closed and locked from inside on return",
+        "entry": "closed on departure; external locking not established",
         "occupants": [
           "ma_long"
         ],
@@ -733,12 +743,12 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "22:14:05",
+          "at": "06:33:20",
           "unit_1201_door": "closed on departure",
           "hallway_woman": {
             "id": "hall12_woman_01",
             "distance_from_1204_m": 3,
-            "observable_state": "still motionless at original location during return; not examined"
+            "observable_state": "no longer visible at original position; whereabouts and fate unknown"
           },
           "hallway_man": {
             "id": "hall12_man_01",
@@ -748,8 +758,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:29:05",
-            "description": "No disturbance sufficiently loud to wake Ma Long during sleep; corridor conditions not checked."
+            "at": "06:33:20",
+            "description": "No clear movement in immediate corridor or inside 1202 during brief observation."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -759,7 +769,8 @@
             "claimed_unit": "1206",
             "statement": "Vâng. Vợ con tôi cũng đang ở trong phòng. Nếu có tin gì thì anh nhắn lên nhóm cư dân nhé."
           },
-          "lighting": "main corridor lights off; headlamp illuminates immediate area"
+          "lighting": "main corridor lights off; headlamp illuminates immediate area",
+          "unit_1202_door": "closed; did not open on gentle handle test"
         }
       },
       "utilities": {
@@ -1038,6 +1049,16 @@
             }
           ]
         }
+      },
+      "unit_1202": {
+        "observed": {
+          "time": "06:33:20",
+          "entry": "closed; handle tested gently, door does not open",
+          "visible_condition": "intact, no apparent forced damage; no visible blood immediately outside",
+          "audible": "no clear sound from within during brief observation",
+          "occupancy": "unknown"
+        },
+        "provenance": "entry condition initialized at first inspection; interior, inhabitants and supplies not yet observed"
       }
     },
     "local_events": [
@@ -2306,12 +2327,36 @@
         }
       ],
       "assumptions": "15 min preparation and 8h uninterrupted sleep, existing phone standby 1 percentage point/hour, headlamp off during sleep. No automatic further food/water consumption, no sterilization or unconfirmed infection roll. No observation while asleep."
+    },
+    {
+      "id": "day1_approach_1202",
+      "day": 1,
+      "time": "06:33:20",
+      "elapsed_seconds": 255,
+      "player_actions": [
+        "equip previously used military gear",
+        "leave own apartment and proceed to 1202"
+      ],
+      "narrative": "Ma Long dons the same military gear, carries sheathed field knife, activates headlamp in dark corridor, closes his apartment door behind him and approaches 1202. The motionless woman previously seen in corridor is absent from her previous position; no immediate moving person visible. 1202 entrance intact, closed and does not open on gentle handle test; no clear sound inside. No forced entry, knock, combat or loot. No new wound exposure.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 95.46111111111111,
+          "to": 95.36388888888888
+        },
+        {
+          "item": "phone in 1204",
+          "from": 61.23500000000003,
+          "to": 61.164166666666695
+        }
+      ],
+      "assumptions": "4 min 15 s to equip and approach; same gear as previous sortie, headlamp active 35 s, brief handle test treated as incidental inspection; own door closed but external locking not assumed; no new resources or interior facts disclosed."
     }
   ],
   "pending_events": [
     {
       "id": "opening_hallway_disturbance",
-      "status": "woman motionless; attacker no longer visible; exact conditions not verified",
+      "status": "woman no longer visible at original position on morning of day 1; whereabouts and condition unknown",
       "actors": [
         "hall12_woman_01",
         "hall12_man_01"
@@ -2331,6 +2376,11 @@
       "id": "day0_1201_closed_bedroom",
       "time": "22:02:35",
       "status": "hostile dead; chest and abdomen examined; attempted cranial examination unsuccessful; no stone or loot discovered"
+    },
+    {
+      "id": "day1_1202_entry",
+      "time": "06:33:20",
+      "status": "closed entry, did not open on gentle handle test; no forced entry, no occupant identified"
     }
   ],
   "initialization": {
