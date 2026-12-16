@@ -119,11 +119,11 @@
     "latest_setup_blob_sha": "572fe3196c72f8a9f26deacb6e98fa40d7112757"
   },
   "date": {
-    "day": 1,
-    "time": "19:40:00",
-    "elapsed_seconds": 131280,
+    "day": 2,
+    "time": "08:52:00",
+    "elapsed_seconds": 178800,
     "day_hours": 24,
-    "phase": "day1_local_evacuation_announcement"
+    "phase": "day2_reception_suspended_notice"
   },
   "characters": {
     "ma_long": {
@@ -180,11 +180,11 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "ate evening shelf-stable meal; no numerical hunger model",
-        "hydration_observation": "0.7 L additional potable water consumed during afternoon and evening",
+        "hunger_observation": "ate breakfast of existing canned food; no numerical hunger model",
+        "hydration_observation": "0.8 L potable water consumed between evening and morning",
         "last_meal": {
-          "day": 1,
-          "time": "18:30:00",
+          "day": 2,
+          "time": "07:00:00",
           "canned_food_units": 2,
           "drinking_water_l": 0.4
         },
@@ -203,12 +203,12 @@
         },
         "last_sleep": {
           "start": {
-            "day": 0,
-            "time": "22:29:05"
+            "day": 1,
+            "time": "22:30:00"
           },
           "end": {
-            "day": 1,
-            "time": "06:29:05"
+            "day": 2,
+            "time": "06:30:00"
           },
           "duration_seconds": 28800,
           "interruptions": 0
@@ -233,6 +233,14 @@
             "canned_food_units": 2,
             "drinking_water_l": 0.4
           }
+        ],
+        "meals_day2": [
+          {
+            "day": 2,
+            "time": "07:00:00",
+            "canned_food_units": 2,
+            "drinking_water_l": 0.4
+          }
         ]
       },
       "location": "building_A:1204:living_room",
@@ -249,22 +257,14 @@
       },
       "inventory": {
         "worn": {
-          "field_uniform": 1,
-          "combat_boots": 1,
-          "tactical_gloves": 1,
-          "protective_helmet": 1,
-          "body_armor": 1,
-          "field_pack": 1,
-          "headlamp": 1
+          "casual_clothes": 1
         },
-        "carried": {
-          "field_knife": 1
-        },
+        "carried": {},
         "apartment": {
-          "drinking_water_l": 24.05,
+          "drinking_water_l": 23.25,
           "rice_dry_kg": 12,
           "instant_noodle_packets": 22,
-          "canned_food_units": 6,
+          "canned_food_units": 4,
           "eggs": 6,
           "cooking_oil_l": 1.2,
           "kitchen_knife": 2,
@@ -283,13 +283,12 @@
           "large_pot": 1,
           "toilet_paper_rolls": 3,
           "soap_bars": 0.9,
-          "casual_clothes_removed": 1,
           "dry_vermicelli_kg": 1,
           "hammer": 1,
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 48.05305555555558,
+        "smartphone_battery_percent": 34.853055555555585,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -362,7 +361,7 @@
               "condition": "good",
               "location": "split",
               "allocation": {
-                "worn": 1,
+                "gear_set_aside": 1,
                 "storage_trunk": 1
               }
             },
@@ -372,7 +371,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "tactical_gloves",
@@ -380,7 +379,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "worn",
+              "location": "1204:gear_set_aside",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
@@ -388,28 +387,28 @@
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
               "condition": "good, two plates present",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, drawn",
-              "location": "carried",
+              "condition": "good, set aside; residue not cleaned",
+              "location": "1204:gear_set_aside",
               "contamination": "fresh biological residue, not cleaned"
             },
             {
@@ -417,7 +416,7 @@
               "name": "Đèn đeo đầu",
               "qty": 1,
               "condition": "working",
-              "location": "worn",
+              "location": "1204:gear_set_aside",
               "power": {
                 "charge_percent": 93.3611111111111,
                 "active": false,
@@ -458,7 +457,7 @@
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": true,
+          "equipped": false,
           "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
@@ -560,7 +559,8 @@
           "day1_1206_household_food_question",
           "day1_return_1204_after_1206",
           "day1_shelter_until_notice",
-          "day1_wait_until_local_evacuation_notice"
+          "day1_wait_until_local_evacuation_notice",
+          "day2_shelter_until_reception_suspension"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -942,8 +942,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "19:40:00",
-            "description": "No knock or distinct call at 1204 during the afternoon shelter interval; corridor not inspected."
+            "at": "08:52:00",
+            "description": "No clear knock or call at 1204 during shelter; no disturbance woke Ma Long; corridor not inspected."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1536,25 +1536,42 @@
           ],
           "verification": "SMS claims emergency-authority origin, implementation and safe access not independently verified"
         }
+      },
+      {
+        "id": "day2_reception_suspended_notice",
+        "day": 2,
+        "time": "08:52:00",
+        "observed": "phone received notice temporarily suspending eastern district reception",
+        "source": {
+          "day": 2,
+          "time": "08:52:00",
+          "source": "emergency SMS during intermittent mobile reception",
+          "claims": [
+            "Civilian reception at the eastern district sports complex is temporarily suspended due to disorder and a deteriorating security situation in the surrounding area.",
+            "Residents who have not departed should remain sheltered.",
+            "A replacement reception location or reopening time has not yet been announced."
+          ],
+          "verification": "message received; authority origin claimed; actual local events and conditions not independently observed"
+        }
       }
     ],
     "online_reports": {
-      "as_of": "19:40:00",
-      "day": 1,
+      "as_of": "08:52:00",
+      "day": 2,
       "official_broadcast": {
-        "day": 1,
-        "time": "19:40:00",
-        "source": "emergency SMS received during intermittent cellular signal",
+        "day": 2,
+        "time": "08:52:00",
+        "source": "emergency SMS during intermittent mobile reception",
         "claims": [
-          "A civilian reception point is announced at the municipal sports complex in the eastern district.",
-          "Day 2, 08:00–11:00: receiving civilians who arrive on their own.",
-          "No guaranteed collection from residential buildings; schedule may be suspended if local security deteriorates."
+          "Civilian reception at the eastern district sports complex is temporarily suspended due to disorder and a deteriorating security situation in the surrounding area.",
+          "Residents who have not departed should remain sheltered.",
+          "A replacement reception location or reopening time has not yet been announced."
         ],
-        "verification": "SMS claims emergency-authority origin, implementation and safe access not independently verified"
+        "verification": "message received; authority origin claimed; actual local events and conditions not independently observed"
       },
       "unverified": [],
       "resident_messages": [],
-      "knowledge_limit": "SMS received; mobile data unavailable; route conditions and actual operations unknown"
+      "knowledge_limit": "SMS only; no working mobile data, no independently confirmed reception outcome or cultivation knowledge"
     },
     "online_reports_history": [
       {
@@ -1716,6 +1733,24 @@
         "unverified": [],
         "resident_messages": [],
         "knowledge_limit": "brief signal only, mobile data still unavailable; no additional confirmation or cultivation knowledge"
+      },
+      {
+        "as_of": "19:40:00",
+        "day": 1,
+        "official_broadcast": {
+          "day": 1,
+          "time": "19:40:00",
+          "source": "emergency SMS received during intermittent cellular signal",
+          "claims": [
+            "A civilian reception point is announced at the municipal sports complex in the eastern district.",
+            "Day 2, 08:00–11:00: receiving civilians who arrive on their own.",
+            "No guaranteed collection from residential buildings; schedule may be suspended if local security deteriorates."
+          ],
+          "verification": "SMS claims emergency-authority origin, implementation and safe access not independently verified"
+        },
+        "unverified": [],
+        "resident_messages": [],
+        "knowledge_limit": "SMS received; mobile data unavailable; route conditions and actual operations unknown"
       }
     ]
   },
@@ -3571,6 +3606,36 @@
         }
       ],
       "assumptions": "5h22m advance until new actionable notice. Evening meal consists of two cans, 0.4 L water with meal and 0.3 L between meals. Fictional district sports complex initialized by notice only; distance and route not established. No automatic departure, cooking, sleep, cleaning or unobserved NPC facts. Existing battery drain."
+    },
+    {
+      "id": "day2_shelter_until_reception_suspension",
+      "day": 2,
+      "time": "08:52:00",
+      "elapsed_seconds": 47520,
+      "player_actions": [
+        "stay in 1204",
+        "eat and drink normally",
+        "wait for information"
+      ],
+      "narrative": "Ma Long remains inside secured apartment, sets aside military gear for ordinary overnight rest, sleeps from 22:30 to 06:30 without being awakened, eats breakfast from existing canned food and drinks stored potable water. At 08:52 a new SMS claims eastern district civilian reception temporarily suspended due to worsening security and disorder. No replacement point or schedule. Power still off, mobile data unavailable. No departure, no gear cleaning, no new items or wounds.",
+      "resource_changes": [
+        {
+          "item": "canned_food_units",
+          "from": 6,
+          "to": 4
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 24.05,
+          "to": 23.25
+        },
+        {
+          "item": "phone",
+          "from": 48.05305555555558,
+          "to": 34.853055555555585
+        }
+      ],
+      "assumptions": "13h12m advance to meaningful information; normal overnight routine interpreted as eight hours sleep and gear set aside, no cleaning. Breakfast two cans, total 0.8 L water including between meals. Existing standby drain; no cooking fuel, no automatic charging or unverified NPC developments; fictional SMS claims not independently established."
     }
   ],
   "pending_events": [
@@ -3625,7 +3690,12 @@
     {
       "id": "day1_local_evacuation_announcement",
       "time": "19:40:00",
-      "status": "reception announced for day2 08:00–11:00; no residential pickup promised; attendance not chosen, conditions unknown"
+      "status": "superseded by day2 08:52 notice claiming temporary suspension; actual situation unverified"
+    },
+    {
+      "id": "day2_reception_suspended_notice",
+      "time": "08:52:00",
+      "status": "suspension notice received; new reception point and reopening time unknown"
     }
   ],
   "initialization": {
