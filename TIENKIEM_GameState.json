@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "07:53:00",
+    "time": "08:00:00",
     "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 1140
+    "elapsed_since_restart_seconds": 1560
   },
   "characters": {
     "ma_long": {
@@ -225,16 +225,29 @@
         "medical": [
           {
             "name": "Hộp sơ cứu cơ bản",
-            "quantity": 1
+            "quantity": 1,
+            "contents": [
+              "băng gạc",
+              "cồn sát trùng",
+              "kéo y tế",
+              "băng dính vải"
+            ],
+            "location": "tủ quần áo phòng ngủ"
           },
           {
             "name": "Thuốc hạ sốt",
-            "quantity": null
+            "quantity": 6,
+            "unit": "viên",
+            "location": "túi ngực áo",
+            "label": "Dành cho người lớn và trẻ trên 12 tuổi",
+            "active_ingredient": null,
+            "strength": null
           },
           {
             "name": "Kháng sinh",
-            "quantity": 1,
-            "unit": "vỉ"
+            "quantity": 10,
+            "unit": "viên",
+            "packaging": "1 vỉ nguyên"
           }
         ],
         "tools": [
@@ -285,15 +298,15 @@
           {
             "name": "Điện thoại",
             "quantity": 1,
-            "last_known_battery_percent": 37,
-            "battery_observation_time": "07:51",
+            "last_known_battery_percent": 35,
+            "battery_observation_time": "07:58",
             "current_battery_percent": null
           }
         ],
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Trong phòng 1204, cạnh cửa sổ ban công, rèm hé",
+      "last_position": "Góc tường cạnh cửa 1204",
       "held_weapon_at_0720": "Rìu chữa cháy",
       "held_weapon_at_checkpoint": null
     },
@@ -302,7 +315,7 @@
       "name": "Bà cụ Lưu",
       "location": "1206/khu vực hành lang gần 1206",
       "status": "nghi đã biến đổi; diễn biến sau cửa mở chưa được nhìn trực tiếp",
-      "known_history": "Sống một mình; đêm đầu xin thuốc hạ sốt, từ sáng hôm sau chỉ nghe cào cửa."
+      "known_history": "Sống một mình; đêm đầu xin thuốc hạ sốt, từ sáng hôm sau chỉ nghe cào cửa. Đêm đầu Ma Long đưa 4 viên thuốc hạ sốt (đã phản ánh trong tồn kho 6 viên)."
     },
     "hallway_man": {
       "id": "hallway_man",
@@ -310,7 +323,7 @@
       "location": "trước cửa 1204",
       "status": "thi nhân đã chuyển hóa",
       "known_history": "Chạy lên từ cầu thang, cầu cứu, nhắc con gái ở trường; tiếng thét và vật nặng đổ sau cửa 1206 mở.",
-      "observed_behavior": "Đập cửa 1204 ngắt quãng; cửa chưa mở"
+      "observed_behavior": "Cùng ít nhất hai thi nhân khác dồn ép cửa 1204, va đập ngắt quãng."
     },
     "opposite_woman": {
       "id": "opposite_woman",
@@ -325,15 +338,15 @@
         "antipyretic": 0
       },
       "last_contact": {
-        "time": "07:53",
-        "message": "Tôi không định đưa con bé ra ngoài. Nhưng nó nóng lắm, gọi cũng khó tỉnh. Anh có thuốc hạ sốt không?"
+        "time": "08:00",
+        "message": "Vâng. Anh có thể mang thêm chút nước được không? Nhà tôi chẳng còn giọt nào. Tôi sẽ để điện thoại bên cạnh."
       }
     },
     "opposite_child": {
       "id": "opposite_child",
       "name": "Bông",
       "location": "Nguyệt Hoa 905",
-      "status": "Theo mẹ, sốt cao và khó đánh thức; nguyên nhân chưa xác minh",
+      "status": "Theo Vy: sốt cao, hơi mở mắt gọi mẹ rồi lại ngủ; không thấy vết cắn, vết xước đóng vảy ở mu bàn tay trái được mẹ cho là do mèo cào tuần trước. Chưa xác minh.",
       "known_history": "Thấy bóng đứa trẻ lúc 06:47.",
       "age": 5
     },
@@ -373,7 +386,7 @@
         "1206",
         "hallway_end"
       ],
-      "door_1204": "khóa hai lớp, chèn tủ giày gỗ sồi, mắt thần dán băng đen",
+      "door_1204": "còn vững, tủ giày rung nhẹ khi chịu va đập, bản lề từng kêu; chưa bật mở",
       "door_1206": "mở tại lần nghe cuối",
       "power": "mất từ chiều ngày 2",
       "water_supply": "còn chảy yếu lúc 06:47, chưa tái kiểm tra",
@@ -384,12 +397,13 @@
         "approx_horizontal_distance_m": 2.5
       },
       "hallway_hostiles": {
-        "estimate_min": 4,
-        "estimate_max": 5,
-        "count_basis": "nghe bước chân từ cầu thang, không xác nhận tổng số",
-        "concentration": "gần 1206",
+        "estimate_min": 5,
+        "estimate_max": 6,
+        "count_basis": "ước lượng người chơi cung cấp",
+        "concentration": "cửa 1204",
         "exact_count": null,
-        "at_1204": "hallway_man"
+        "at_1204": "hallway_man",
+        "at_1204_min": 3
       },
       "courtyard_hostiles": {
         "observed_min": 20,
@@ -405,7 +419,8 @@
         "street": "Tử Đằng",
         "lobby_glass": "vỡ từ ngày 1",
         "hallway_hostiles_min_reported": 2,
-        "apartment_door": "khóa và chặn tủ lạnh theo Vy"
+        "apartment_door": "khóa và chặn tủ lạnh theo Vy",
+        "lobby_hostiles_min": 1
       }
     },
     "local_events": [],
@@ -631,12 +646,44 @@
         "Mức pin sau trao đổi chưa đo, lần cuối 37%.",
         "Tình trạng Bông theo lời Vy; không xác minh trực tiếp."
       ]
+    },
+    {
+      "id": "restart_d3_0754",
+      "day": 3,
+      "time": "07:54",
+      "source": "user-authored canon",
+      "narrative": "Ma Long kiểm kê hộp sơ cứu trong phòng ngủ: băng gạc, cồn sát trùng, kéo y tế, băng dính vải; 10 viên kháng sinh nguyên vỉ; 6 viên thuốc hạ sốt ghi dành cho người lớn và trẻ trên 12 tuổi, chưa biết hoạt chất/hàm lượng. Đêm đầu đã đưa bà Lưu 4 viên, không trừ lần nữa. Để vỉ 6 viên trong túi ngực áo, về góc tường cạnh cửa, gửi tin cho Vy về thuốc, chăm sóc và kiểm tra vết thương. Các lời khuyên trong đoạn là lời nhân vật, không xác nhận liều dùng an toàn. Nghe thêm ít nhất hai thi nhân tiến từ cuối hành lang."
+    },
+    {
+      "id": "restart_d3_0758",
+      "day": 3,
+      "time": "07:58",
+      "source": "user-authored canon",
+      "narrative": "Ít nhất 3 thi nhân dồn ép cửa 1204, tủ giày rung nhẹ, bản lề kêu, cửa và khung còn vững; tổng hành lang ước lượng 5–6. Vy báo Bông hơi mở mắt gọi mẹ rồi lại ngủ, không thấy vết cắn khi kiểm tra, có vết xước đóng vảy ở mu bàn tay trái do mèo hàng xóm cào tuần trước theo lời mẹ; chưa xác minh nguyên nhân sốt. Một thi nhân đã vào sảnh Nguyệt Hoa. Điện thoại 35% pin."
+    },
+    {
+      "id": "restart_d3_0800",
+      "day": 3,
+      "time": "08:00",
+      "player_actions": [
+        {
+          "time": "07:58",
+          "action": "Nhắn lại cho Vy: Tạm thời hãy cố gắng tự lo liệu. Tôi sẽ nghĩ cách mang thuốc qua."
+        }
+      ],
+      "narrative": "Sau khoảng hai phút, Vy trả lời: 'Vâng. Anh có thể mang thêm chút nước được không? Nhà tôi chẳng còn giọt nào. Tôi sẽ để điện thoại bên cạnh.' Ngoài cửa 1204, tiếng va đập nặng nề vẫn tiếp diễn ngắt quãng, tủ giày rung nhẹ, chưa có dấu hiệu cửa bật mở. Không xác nhận hao hụt vật tư hoặc hư hỏng định lượng. Không tự gán hành động Ma Long.",
+      "resource_changes": [],
+      "uncertainties": [
+        "Pin sau nhắn tin chưa đo; lần cuối 35%.",
+        "Thuốc chưa xác định hoạt chất/hàm lượng; không xác nhận có thể dùng cho trẻ.",
+        "Tổng số thi nhân chỉ là ước lượng."
+      ]
     }
   ],
   "pending_events": [
     {
       "id": "1204_hostile",
-      "status": "Tiếp tục đập ngắt quãng; cửa chưa mở tại 07:53"
+      "status": "Ít nhất 3 thi nhân dồn cửa, chưa bật mở"
     },
     {
       "id": "1206_occupants",
@@ -644,7 +691,7 @@
     },
     {
       "id": "opposite_905",
-      "status": "Vy hỏi thuốc hạ sốt; báo Bông khó tỉnh; chưa có trao đổi tài nguyên"
+      "status": "Vy yêu cầu thuốc và nước; Ma Long nói sẽ nghĩ cách, chưa chuyển vật tư; Bông có vết xước theo báo cáo mẹ"
     },
     {
       "id": "evacuation",

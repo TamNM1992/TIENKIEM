@@ -1,0 +1,37 @@
+{
+  "campaign_id": "apocalypse-restart-2026-12-16",
+  "events": [
+    {
+      "id": "restart_d3_0754",
+      "day": 3,
+      "time": "07:54",
+      "source": "user-authored canon",
+      "narrative": "Ma Long kiểm kê hộp sơ cứu trong phòng ngủ: băng gạc, cồn sát trùng, kéo y tế, băng dính vải; 10 viên kháng sinh nguyên vỉ; 6 viên thuốc hạ sốt ghi dành cho người lớn và trẻ trên 12 tuổi, chưa biết hoạt chất/hàm lượng. Đêm đầu đã đưa bà Lưu 4 viên, không trừ lần nữa. Để vỉ 6 viên trong túi ngực áo, về góc tường cạnh cửa, gửi tin cho Vy về thuốc, chăm sóc và kiểm tra vết thương. Các lời khuyên trong đoạn là lời nhân vật, không xác nhận liều dùng an toàn. Nghe thêm ít nhất hai thi nhân tiến từ cuối hành lang."
+    },
+    {
+      "id": "restart_d3_0758",
+      "day": 3,
+      "time": "07:58",
+      "source": "user-authored canon",
+      "narrative": "Ít nhất 3 thi nhân dồn ép cửa 1204, tủ giày rung nhẹ, bản lề kêu, cửa và khung còn vững; tổng hành lang ước lượng 5–6. Vy báo Bông hơi mở mắt gọi mẹ rồi lại ngủ, không thấy vết cắn khi kiểm tra, có vết xước đóng vảy ở mu bàn tay trái do mèo hàng xóm cào tuần trước theo lời mẹ; chưa xác minh nguyên nhân sốt. Một thi nhân đã vào sảnh Nguyệt Hoa. Điện thoại 35% pin."
+    },
+    {
+      "id": "restart_d3_0800",
+      "day": 3,
+      "time": "08:00",
+      "player_actions": [
+        {
+          "time": "07:58",
+          "action": "Nhắn lại cho Vy: Tạm thời hãy cố gắng tự lo liệu. Tôi sẽ nghĩ cách mang thuốc qua."
+        }
+      ],
+      "narrative": "Sau khoảng hai phút, Vy trả lời: 'Vâng. Anh có thể mang thêm chút nước được không? Nhà tôi chẳng còn giọt nào. Tôi sẽ để điện thoại bên cạnh.' Ngoài cửa 1204, tiếng va đập nặng nề vẫn tiếp diễn ngắt quãng, tủ giày rung nhẹ, chưa có dấu hiệu cửa bật mở. Không xác nhận hao hụt vật tư hoặc hư hỏng định lượng. Không tự gán hành động Ma Long.",
+      "resource_changes": [],
+      "uncertainties": [
+        "Pin sau nhắn tin chưa đo; lần cuối 35%.",
+        "Thuốc chưa xác định hoạt chất/hàm lượng; không xác nhận có thể dùng cho trẻ.",
+        "Tổng số thi nhân chỉ là ước lượng."
+      ]
+    }
+  ]
+}

@@ -97,16 +97,29 @@
     "medical": [
       {
         "name": "Hộp sơ cứu cơ bản",
-        "quantity": 1
+        "quantity": 1,
+        "contents": [
+          "băng gạc",
+          "cồn sát trùng",
+          "kéo y tế",
+          "băng dính vải"
+        ],
+        "location": "tủ quần áo phòng ngủ"
       },
       {
         "name": "Thuốc hạ sốt",
-        "quantity": null
+        "quantity": 6,
+        "unit": "viên",
+        "location": "túi ngực áo",
+        "label": "Dành cho người lớn và trẻ trên 12 tuổi",
+        "active_ingredient": null,
+        "strength": null
       },
       {
         "name": "Kháng sinh",
-        "quantity": 1,
-        "unit": "vỉ"
+        "quantity": 10,
+        "unit": "viên",
+        "packaging": "1 vỉ nguyên"
       }
     ],
     "tools": [
@@ -157,15 +170,15 @@
       {
         "name": "Điện thoại",
         "quantity": 1,
-        "last_known_battery_percent": 37,
-        "battery_observation_time": "07:51",
+        "last_known_battery_percent": 35,
+        "battery_observation_time": "07:58",
         "current_battery_percent": null
       }
     ],
     "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
   },
   "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-  "last_position": "Trong phòng 1204, cạnh cửa sổ ban công, rèm hé",
+  "last_position": "Góc tường cạnh cửa 1204",
   "held_weapon_at_0720": "Rìu chữa cháy",
   "held_weapon_at_checkpoint": null
 }
