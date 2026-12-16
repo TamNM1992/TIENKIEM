@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "06:02:09",
-    "elapsed_seconds": 255009,
+    "time": "06:02:35",
+    "elapsed_seconds": 255035,
     "day_hours": 24,
-    "phase": "day3_1304_hung_questions_child"
+    "phase": "day3_at_1305_separated"
   },
   "characters": {
     "ma_long": {
@@ -272,7 +272,7 @@
           }
         ]
       },
-      "location": "building_A:1304:outside_bedroom_1",
+      "location": "building_A:floor13:outside_1305",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -337,8 +337,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 44.592222222222254,
-        "power_bank_charge_percent": 84.54583333333335,
+        "smartphone_battery_percent": 44.8016666666667,
+        "power_bank_charge_percent": 84.43750000000001,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -470,11 +470,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 74.70277777777773,
+                "charge_percent": 74.6305555555555,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 9107
+                "active_seconds": 9133
               }
             },
             {
@@ -747,7 +747,8 @@
           "day3_ascend_floor13",
           "day3_enter_1304_together",
           "day3_1304_knock_bedroom",
-          "day3_1304_decline_rescue_gesture"
+          "day3_1304_decline_rescue_gesture",
+          "day3_leave_hung_move_1305"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -828,7 +829,7 @@
         "ma_long_military_background": "Ma Long confirms prior military service",
         "ma_long_child_response": "Ma Long shakes head, appears unwilling or unable to take child with them; reasons not stated"
       },
-      "current_action": "hesitates at Ma Long's gesture, unwilling to commit to another dependent while own family is short of food; nevertheless asks child whether alone and has food and water",
+      "current_action": "remains in 1304 speaking to child, notices Ma Long departing and calls after him briefly; subsequent actions not observed by player",
       "status": {
         "observable": "wearing thick jacket, trousers, shoes, backpack, holding ordinary flashlight; no obvious injury visible",
         "combat_stats_pending": true
@@ -2615,8 +2616,8 @@
           "audible": "faint intermittent sound resembling a child crying from farther along corridor, source and nature uncertain",
           "occupancy": "unknown, no apartment inspected",
           "last_audible_update": {
-            "at": "06:01:23",
-            "description": "Crying-like sound localized to closed bedroom in 1304; no other source identified."
+            "at": "06:02:35",
+            "description": "Ma Long leaves 1304; Hùng remains there at last observation; no other movement seen on way to 1305"
           }
         },
         "provenance": "layout inherited from established building; first observed conditions fixed on arrival"
@@ -2641,6 +2642,17 @@
           "occupancy": "coherent childlike speaker behind closed bedroom door, no visual confirmation"
         },
         "provenance": "first interior observations fixed on entry; unidentified occupants and stocks not resolved"
+      },
+      "unit_1305": {
+        "observed": {
+          "day": 3,
+          "time": "06:02:35",
+          "entry": "closed, handle not tested",
+          "visible_condition": "intact door, small handwritten paper taped at eye level reading 'Nhà còn người. Xin đừng phá cửa.'",
+          "audible": "no distinct sound during brief arrival",
+          "occupancy": "unknown; handwritten message not independently verified"
+        },
+        "provenance": "first exterior observation, fixed condition; no identified occupants or stock"
       }
     },
     "local_events": [
@@ -6056,6 +6068,35 @@
         }
       ],
       "assumptions": "22 seconds dialogue; gesture interpreted as directed to Hùng, no spoken explanation or player decision beyond gesture. NPC reacts independently to child and own household scarcity. Child report unverified; no exact inventory, no mother's fate established. Existing provisional charging and light rates continue."
+    },
+    {
+      "id": "day3_leave_hung_move_1305",
+      "day": 3,
+      "time": "06:02:35",
+      "elapsed_seconds": 26,
+      "player_actions": [
+        "leave Hùng in 1304",
+        "proceed to next apartment"
+      ],
+      "narrative": "Ma Long leaves 1304. Hùng calls after him quietly: Anh đi trước à? He remains near bedroom at last observation. Ma Long reaches adjacent 1305; door closed, handwritten notice says Nhà còn người. Xin đừng phá cửa. No distinct sound, no handle test or knock.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 44.592222222222254,
+          "to": 44.8016666666667
+        },
+        {
+          "item": "power_bank",
+          "from": 84.54583333333335,
+          "to": 84.43750000000001
+        },
+        {
+          "item": "headlamp",
+          "from": 74.70277777777773,
+          "to": 74.6305555555555
+        }
+      ],
+      "assumptions": "Next apartment interpreted as 1305 in numerical order; 26 seconds light movement. No automatic entry or further action; Hùng and child subsequent actions not observed; notice not proof of occupancy. Existing provisional charge and light rates continue."
     }
   ],
   "pending_events": [
@@ -6202,10 +6243,15 @@
     {
       "id": "day3_1304_child_contact",
       "time": "06:01:47",
-      "status": "Ma Long signals inability to rescue; Hùng independently asks about child's situation; child reports little water remaining, mother told her to wait; door closed",
+      "status": "Ma Long departs; Hùng remains at bedroom door at last observation; subsequent developments not observed",
       "actors": [
         "resident_1304_child_01"
       ]
+    },
+    {
+      "id": "day3_1305_arrival",
+      "time": "06:02:35",
+      "status": "closed door with handwritten occupancy notice; no entry or contact yet"
     }
   ],
   "initialization": {
