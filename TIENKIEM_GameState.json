@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:44:56",
-    "elapsed_seconds": 84776,
+    "time": "06:45:26",
+    "elapsed_seconds": 84806,
     "day_hours": 24,
-    "phase": "unit_1206_door_conversation"
+    "phase": "returned_to_1204_after_floor12_check"
   },
   "characters": {
     "ma_long": {
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:floor12:outside_1206",
+      "location": "building_A:1204:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -268,7 +268,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 60.97083333333336,
+        "smartphone_battery_percent": 60.96250000000003,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -398,11 +398,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 93.43055555555554,
-                "active": true,
+                "charge_percent": 93.3611111111111,
+                "active": false,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2365
+                "active_seconds": 2390
               }
             },
             {
@@ -536,7 +536,8 @@
           "day1_1205_reply_about_corridor",
           "day1_leave_1205_approach_1206",
           "day1_knock_1206",
-          "day1_1206_household_food_question"
+          "day1_1206_household_food_question",
+          "day1_return_1204_after_1206"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -609,9 +610,10 @@
         "cultivation": false,
         "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors",
         "current_visitor": "recognizes 1204 neighbor through peephole, wearing military-style gear",
-        "visitor_question": "asked household size and whether enough food remains"
+        "visitor_question": "asked household size and whether enough food remains",
+        "visitor_statement": "checking household situation; mentioned communicating if help needed"
       },
-      "current_action": "answers neighbor through closed door, asks whether food shortage prompted visit",
+      "current_action": "acknowledges neighbor, remains inside with door closed",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -877,7 +879,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "closed on departure; external locking not established",
+        "entry": "closed and locked from inside on return",
         "occupants": [
           "ma_long"
         ],
@@ -902,7 +904,7 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "06:44:24",
+          "at": "06:45:26",
           "unit_1201_door": "closed on departure",
           "hallway_woman": {
             "id": "hall12_woman_01",
@@ -917,8 +919,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:44:56",
-            "description": "Quiet conversation at closed door 1206."
+            "at": "06:45:26",
+            "description": "No additional movement observed during return to 1204; corridor not continuously monitored."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1462,9 +1464,9 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "06:44:56",
+          "time": "06:45:11",
           "entry": "closed; no opening",
-          "audible": "Vẫn ba người, tôi, vợ tôi và con gái. Đồ ăn thì tạm thời vẫn đủ, chắc được vài ngày nữa. Anh hỏi vậy là bên anh hết đồ ăn rồi à?",
+          "audible": "Vâng, cảm ơn anh. Có gì chúng ta báo nhau.",
           "occupancy": "resident verbally reports three household members; not visually verified",
           "food_report": "resident says enough for a few more days; exact quantities not disclosed"
         },
@@ -3387,6 +3389,30 @@
         }
       ],
       "assumptions": "20 seconds conversation; qualitative self-report only; no quantified household inventory or visual confirmation, no food transfer."
+    },
+    {
+      "id": "day1_return_1204_after_1206",
+      "day": 1,
+      "time": "06:45:26",
+      "elapsed_seconds": 30,
+      "player_actions": [
+        "clarify that he is checking the situation and mention communicating if help is needed",
+        "return to apartment 1204"
+      ],
+      "narrative": "Neighbor acknowledges through closed door: 'Vâng, cảm ơn anh. Có gì chúng ta báo nhau.' Ma Long returns to 1204, closes and locks door from inside, switches off headlamp. Military equipment remains worn; knife remains drawn with residue from earlier confrontation, not cleaned. No new items, wounds, or encounters.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.43055555555554,
+          "to": 93.3611111111111
+        },
+        {
+          "item": "phone in 1204",
+          "from": 60.97083333333336,
+          "to": 60.96250000000003
+        }
+      ],
+      "assumptions": "30 seconds for conversation and return; routine securing of own door and switching off lamp on entering daylight apartment; no food transfer, no additional promises or actions."
     }
   ],
   "pending_events": [
@@ -3431,7 +3457,7 @@
     {
       "id": "day1_1206_entry",
       "time": "06:44:24",
-      "status": "male resident reports household of three and food for a few more days; asks about neighbor's shortage; door closed"
+      "status": "conversation ended, resident remained sheltered; no resources transferred"
     }
   ],
   "initialization": {
