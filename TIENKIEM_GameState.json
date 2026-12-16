@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:07:03",
-    "elapsed_seconds": 215703,
+    "time": "19:12:33",
+    "elapsed_seconds": 216033,
     "day_hours": 24,
-    "phase": "day2_entered_1102"
+    "phase": "day2_entered_1104"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:1102:living_room",
+      "location": "building_A:1104:living_room_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.602222222222256,
+        "smartphone_battery_percent": 24.51055555555559,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 92.6861111111111,
+                "charge_percent": 91.76944444444443,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2633
+                "active_seconds": 2963
               }
             },
             {
@@ -528,6 +528,60 @@
               "classification": "ordinary physical weapon; not spiritual equipment"
             }
           }
+        },
+        "field_pack_contents": {
+          "source": "1102",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 3,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "field_pack"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 6,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "field_pack"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 3,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "field_pack"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 2,
+              "unit": "chai 1.5 L",
+              "condition": "sealed",
+              "location": "field_pack"
+            },
+            {
+              "id": "crackers",
+              "name": "Bánh quy",
+              "qty": 2,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "field_pack"
+            },
+            {
+              "id": "salt",
+              "name": "Muối",
+              "qty": 0.5,
+              "unit": "kg",
+              "condition": "sealed",
+              "location": "field_pack"
+            }
+          ],
+          "status": "carried, not yet deposited at 1204"
         }
       },
       "knowledge": {
@@ -581,7 +635,8 @@
           "day2_reply_to_neighbor",
           "day2_wait_dark_descend_floor11",
           "day2_floor11_corridor_check",
-          "day2_enter_1102"
+          "day2_enter_1102",
+          "day2_collect_1102_enter_1104"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1627,8 +1682,8 @@
             }
           ],
           "last_audible_update": {
-            "at": "19:07:03",
-            "description": "intermittent scraping still audible near 1106 while returning past corridor; no new movement of bodies observed"
+            "at": "19:12:33",
+            "description": "No new movement observed in corridor while moving from 1102 to 1104; 1106 not rechecked"
           }
         },
         "provenance": "floor layout inherited from established building; immediate observed conditions fixed on first visit, unknown identities and stats not resolved"
@@ -1647,22 +1702,138 @@
       "unit_1102": {
         "observed": {
           "day": 2,
-          "time": "19:07:03",
-          "entry": "open enough to enter, not latched",
-          "audible": "no distinct sound inside during entry",
+          "time": "19:12:03",
+          "entry": "closed on departure, not locked",
+          "audible": "no distinct sound during search",
           "visible_condition": "overturned footwear near entrance, open suitcase with clothes on living room floor, dining table with abandoned meal; no obvious blood in visible living room",
-          "occupancy": "no person visible in living room or immediate kitchen view; other rooms not cleared",
-          "kitchen": "visible from living room, cupboard doors partly open; contents not checked",
-          "bedroom_1": "door open, interior not searched",
-          "bedroom_2": "door closed, interior unknown",
-          "bathroom": "not inspected"
+          "occupancy": "no occupants found during visual inspection",
+          "kitchen": "shelf-stable supplies collected; perishable food left",
+          "bedroom_1": "empty, clothes removed from some drawers",
+          "bedroom_2": "opened during inspection; empty, unmade bed",
+          "bathroom": "empty"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
         "layout": {
-          "entry": "open enough for entry",
+          "entry": "closed on departure, not locked",
           "living_room": "connected to kitchen",
           "bedrooms": 2,
           "bathroom": 1
+        },
+        "supplies": {
+          "initialized_at": "19:12:03",
+          "provenance": "ordinary household stocks fixed at first search, no reroll; reduced stock consistent with departure signs",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 0,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "kitchen"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 0,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 0,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 0,
+              "unit": "chai 1.5 L",
+              "condition": "sealed",
+              "location": "kitchen"
+            },
+            {
+              "id": "crackers",
+              "name": "Bánh quy",
+              "qty": 0,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "salt",
+              "name": "Muối",
+              "qty": 0,
+              "unit": "kg",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            }
+          ],
+          "collected": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 3,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "kitchen",
+              "transferred_to": "ma_long:field_pack",
+              "time": "19:12:03"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 6,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:field_pack",
+              "time": "19:12:03"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 3,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:field_pack",
+              "time": "19:12:03"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 2,
+              "unit": "chai 1.5 L",
+              "condition": "sealed",
+              "location": "kitchen",
+              "transferred_to": "ma_long:field_pack",
+              "time": "19:12:03"
+            },
+            {
+              "id": "crackers",
+              "name": "Bánh quy",
+              "qty": 2,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:field_pack",
+              "time": "19:12:03"
+            },
+            {
+              "id": "salt",
+              "name": "Muối",
+              "qty": 0.5,
+              "unit": "kg",
+              "condition": "sealed",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:field_pack",
+              "time": "19:12:03"
+            }
+          ]
         }
       },
       "unit_1103": {
@@ -1679,13 +1850,23 @@
       "unit_1104": {
         "observed": {
           "day": 2,
-          "time": "19:06:25",
-          "entry": "fully open",
-          "audible": "no clear sound",
-          "visible_condition": "living room partially visible; furniture disturbed, no moving person visible from corridor",
-          "occupancy": "unknown; no interior inspection"
+          "time": "19:12:33",
+          "entry": "fully open, unchanged",
+          "audible": "no clear sound at entry",
+          "visible_condition": "broken picture frame and overturned chair, dried blood trail from living room toward bathroom",
+          "occupancy": "no moving person in immediate view; interior rooms not examined",
+          "bathroom": "door half open, interior not visible from entrance",
+          "bedroom_1": "closed",
+          "bedroom_2": "open, interior unsearched",
+          "kitchen": "partially visible, contents not checked"
         },
-        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
+        "layout": {
+          "entry": "fully open",
+          "living_room": "immediately inside, kitchen visible to side",
+          "bedrooms": 2,
+          "bathroom": 1
+        }
       },
       "unit_1105": {
         "observed": {
@@ -4022,6 +4203,73 @@
         }
       ],
       "assumptions": "38 seconds light walking and entry; first interior observations and layout fixed; no comprehensive search, no hidden occupant or resource identification, no door secured or additional action."
+    },
+    {
+      "id": "day2_collect_1102_enter_1104",
+      "day": 2,
+      "time": "19:12:33",
+      "elapsed_seconds": 330,
+      "player_actions": [
+        "inspect supplies and rooms of 1102",
+        "collect identified supplies",
+        "proceed into 1104"
+      ],
+      "narrative": "Ma Long searches 1102, finds no occupants and collects the recorded shelf-stable supplies into his field pack. No transfer to home. Closes 1102 on departure and proceeds through the open door of 1104. Sees disturbed furniture and dried blood leading toward half-open bathroom door; no moving occupant immediately visible. Other rooms and supplies not inspected.",
+      "resource_changes": [
+        {
+          "item": "rice",
+          "qty": 3,
+          "unit": "kg",
+          "from": "1102",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "instant_noodles",
+          "qty": 6,
+          "unit": "gói",
+          "from": "1102",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "canned_food",
+          "qty": 3,
+          "unit": "hộp",
+          "from": "1102",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "bottled_water",
+          "qty": 2,
+          "unit": "chai 1.5 L",
+          "from": "1102",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "crackers",
+          "qty": 2,
+          "unit": "gói",
+          "from": "1102",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "salt",
+          "qty": 0.5,
+          "unit": "kg",
+          "from": "1102",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "headlamp",
+          "from": 92.6861111111111,
+          "to": 91.76944444444443
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.602222222222256,
+          "to": 24.51055555555559
+        }
+      ],
+      "assumptions": "Five minutes search and collection, 30 seconds move and enter next apartment; ordinary stocks fixed at discovery; approximate manageable load without confirmed carrying-capacity rules; home inventory unchanged, no cooking, consumption, forced entry, combat, or unobserved occupant identification."
     }
   ],
   "pending_events": [
@@ -4101,7 +4349,12 @@
     {
       "id": "day2_1102_entry",
       "time": "19:07:03",
-      "status": "entered living room, no visible person; two bedrooms and bathroom not searched; supplies not examined"
+      "status": "visual search completed, no occupants found, listed supplies carried by Ma Long, entrance closed"
+    },
+    {
+      "id": "day2_1104_entry",
+      "time": "19:12:33",
+      "status": "entered threshold of 1104, dried blood trail toward bathroom, no moving person visible; rooms unexamined"
     }
   ],
   "initialization": {
