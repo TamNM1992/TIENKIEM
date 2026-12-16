@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:49:04",
-    "elapsed_seconds": 218224,
+    "time": "19:54:24",
+    "elapsed_seconds": 218544,
     "day_hours": 24,
-    "phase": "day2_1105_lock_attempt_failed"
+    "phase": "day2_1202_lock_attempt_failed"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:floor11:outside_1105",
+      "location": "building_A:floor12:outside_1202",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -282,12 +282,12 @@
           "screwdriver": 1
         },
         "apartment": {
-          "drinking_water_l": 28.75,
-          "rice_dry_kg": 19,
-          "instant_noodle_packets": 41,
-          "canned_food_units": 11,
+          "drinking_water_l": 32.75,
+          "rice_dry_kg": 22,
+          "instant_noodle_packets": 48,
+          "canned_food_units": 15,
           "eggs": 6,
-          "cooking_oil_l": 1.2,
+          "cooking_oil_l": 1.7,
           "kitchen_knife": 2,
           "utility_knife": 1,
           "flashlight": 2,
@@ -314,7 +314,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 23.90194444444448,
+        "smartphone_battery_percent": 23.813055555555593,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -444,11 +444,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 85.68333333333331,
+                "charge_percent": 84.79444444444442,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 5154
+                "active_seconds": 5474
               }
             },
             {
@@ -541,120 +541,38 @@
           }
         },
         "field_pack_contents": {
-          "source": "1101 and 1103",
-          "items": [
-            {
-              "id": "rice",
-              "name": "Gạo",
-              "qty": 2,
-              "unit": "kg",
-              "condition": "dry",
-              "source": "1101",
-              "location": "field_pack"
-            },
-            {
-              "id": "instant_noodles",
-              "name": "Mì ăn liền",
-              "qty": 4,
-              "unit": "gói",
-              "condition": "sealed",
-              "source": "1101",
-              "location": "field_pack"
-            },
-            {
-              "id": "canned_food",
-              "name": "Thực phẩm đóng hộp",
-              "qty": 2,
-              "unit": "hộp",
-              "condition": "intact",
-              "source": "1101",
-              "location": "field_pack"
-            },
-            {
-              "id": "bottled_water",
-              "name": "Nước uống",
-              "qty": 2,
-              "unit": "chai 1.5 L",
-              "condition": "sealed",
-              "source": "1101",
-              "location": "field_pack"
-            },
-            {
-              "id": "rice",
-              "name": "Gạo",
-              "qty": 1,
-              "unit": "kg",
-              "condition": "dry",
-              "source": "1103",
-              "location": "field_pack"
-            },
-            {
-              "id": "instant_noodles",
-              "name": "Mì ăn liền",
-              "qty": 3,
-              "unit": "gói",
-              "condition": "sealed",
-              "source": "1103",
-              "location": "field_pack"
-            },
-            {
-              "id": "canned_food",
-              "name": "Thực phẩm đóng hộp",
-              "qty": 2,
-              "unit": "hộp",
-              "condition": "intact",
-              "source": "1103",
-              "location": "field_pack"
-            },
-            {
-              "id": "bottled_water",
-              "name": "Nước uống",
-              "qty": 2,
-              "unit": "chai 500 ml",
-              "condition": "sealed",
-              "source": "1103",
-              "location": "field_pack"
-            },
-            {
-              "id": "cooking_oil",
-              "name": "Dầu ăn",
-              "qty": 0.5,
-              "unit": "lít",
-              "condition": "sealed",
-              "source": "1103",
-              "location": "field_pack"
-            }
-          ],
-          "status": "carried, not yet deposited at 1204",
+          "source": null,
+          "items": [],
+          "status": "empty pack worn; all 1101 and 1103 supplies deposited",
           "last_deposit": {
-            "time": "19:27:48",
+            "time": "19:51:04",
             "items": [
               {
                 "id": "rice",
                 "name": "Gạo",
-                "qty": 3,
+                "qty": 2,
                 "unit": "kg",
                 "condition": "dry",
-                "location": "1204",
-                "source": "1102"
+                "source": "1101",
+                "location": "1204"
               },
               {
                 "id": "instant_noodles",
                 "name": "Mì ăn liền",
-                "qty": 6,
+                "qty": 4,
                 "unit": "gói",
                 "condition": "sealed",
-                "location": "1204",
-                "source": "1102"
+                "source": "1101",
+                "location": "1204"
               },
               {
                 "id": "canned_food",
                 "name": "Thực phẩm đóng hộp",
-                "qty": 3,
+                "qty": 2,
                 "unit": "hộp",
                 "condition": "intact",
-                "location": "1204",
-                "source": "1102"
+                "source": "1101",
+                "location": "1204"
               },
               {
                 "id": "bottled_water",
@@ -662,134 +580,53 @@
                 "qty": 2,
                 "unit": "chai 1.5 L",
                 "condition": "sealed",
-                "location": "1204",
-                "source": "1102"
-              },
-              {
-                "id": "crackers",
-                "name": "Bánh quy",
-                "qty": 2,
-                "unit": "gói",
-                "condition": "sealed",
-                "location": "1204",
-                "source": "1102"
-              },
-              {
-                "id": "salt",
-                "name": "Muối",
-                "qty": 0.5,
-                "unit": "kg",
-                "condition": "sealed",
-                "location": "1204",
-                "source": "1102"
+                "source": "1101",
+                "location": "1204"
               },
               {
                 "id": "rice",
                 "name": "Gạo",
-                "qty": 2,
+                "qty": 1,
                 "unit": "kg",
                 "condition": "dry",
-                "location": "1204",
-                "source": "1104"
+                "source": "1103",
+                "location": "1204"
               },
               {
                 "id": "instant_noodles",
                 "name": "Mì ăn liền",
-                "qty": 5,
-                "unit": "gói",
-                "condition": "sealed",
-                "location": "1204",
-                "source": "1104"
-              },
-              {
-                "id": "canned_food",
-                "name": "Thực phẩm đóng hộp",
-                "qty": 2,
-                "unit": "hộp",
-                "condition": "intact",
-                "location": "1204",
-                "source": "1104"
-              },
-              {
-                "id": "bottled_water",
-                "name": "Nước uống",
                 "qty": 3,
-                "unit": "chai 500 ml",
-                "condition": "sealed",
-                "location": "1204",
-                "source": "1104"
-              },
-              {
-                "id": "portable_gas_stove",
-                "name": "Bếp gas mini",
-                "qty": 1,
-                "unit": "cái",
-                "condition": "visually intact, not tested",
-                "location": "1204",
-                "source": "1104"
-              },
-              {
-                "id": "butane_canister",
-                "name": "Bình gas mini",
-                "qty": 2,
-                "unit": "bình",
-                "condition": "unused sealed, not tested",
-                "location": "1204",
-                "source": "1104"
-              },
-              {
-                "id": "rice",
-                "name": "Gạo",
-                "qty": 2,
-                "unit": "kg",
-                "condition": "dry",
-                "location": "1204",
-                "source": "1106"
-              },
-              {
-                "id": "instant_noodles",
-                "name": "Mì ăn liền",
-                "qty": 8,
                 "unit": "gói",
                 "condition": "sealed",
-                "location": "1204",
-                "source": "1106"
+                "source": "1103",
+                "location": "1204"
               },
               {
                 "id": "canned_food",
                 "name": "Thực phẩm đóng hộp",
-                "qty": 4,
+                "qty": 2,
                 "unit": "hộp",
                 "condition": "intact",
-                "location": "1204",
-                "source": "1106"
+                "source": "1103",
+                "location": "1204"
               },
               {
                 "id": "bottled_water",
                 "name": "Nước uống",
-                "qty": 4,
+                "qty": 2,
                 "unit": "chai 500 ml",
                 "condition": "sealed",
-                "location": "1204",
-                "source": "1106"
+                "source": "1103",
+                "location": "1204"
               },
               {
-                "id": "butane_canister",
-                "name": "Bình gas mini",
-                "qty": 1,
-                "unit": "bình",
-                "condition": "sealed, untested",
-                "location": "1204",
-                "source": "1106"
-              },
-              {
-                "id": "sugar",
-                "name": "Đường",
+                "id": "cooking_oil",
+                "name": "Dầu ăn",
                 "qty": 0.5,
-                "unit": "kg",
+                "unit": "lít",
                 "condition": "sealed",
-                "location": "1204",
-                "source": "1106"
+                "source": "1103",
+                "location": "1204"
               }
             ]
           }
@@ -859,7 +696,8 @@
           "day2_1101_damage_collect_attempt_1103",
           "day2_inspect_1103_rooms",
           "day2_collect_1103_move_1105",
-          "day2_attempt_1105_lock"
+          "day2_attempt_1105_lock",
+          "day2_deposit_and_attempt_1202"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1375,8 +1213,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "19:03:00",
-            "description": "No clear new disturbance during waiting and departure; no continuous corridor monitoring."
+            "at": "19:54:24",
+            "description": "No new movement or distinct voice observed during return and first lock attempt."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1694,11 +1532,12 @@
       },
       "unit_1202": {
         "observed": {
-          "time": "06:33:20",
-          "entry": "closed; handle tested gently, door does not open",
-          "visible_condition": "intact, no apparent forced damage; no visible blood immediately outside",
-          "audible": "no clear sound from within during brief observation",
-          "occupancy": "unknown"
+          "time": "19:54:24",
+          "entry": "closed after unsuccessful abstract lock-opening attempt",
+          "visible_condition": "door intact and closed",
+          "audible": "no distinct sound during attempt",
+          "occupancy": "unknown, interior not inspected",
+          "day": 2
         },
         "provenance": "entry condition initialized at first inspection; interior, inhabitants and supplies not yet observed"
       },
@@ -2075,7 +1914,8 @@
               "qty": 2,
               "unit": "kg",
               "condition": "dry",
-              "transferred_to": "ma_long:field_pack"
+              "transferred_to": "1204",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "instant_noodles",
@@ -2083,7 +1923,8 @@
               "qty": 4,
               "unit": "gói",
               "condition": "sealed",
-              "transferred_to": "ma_long:field_pack"
+              "transferred_to": "1204",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "canned_food",
@@ -2091,7 +1932,8 @@
               "qty": 2,
               "unit": "hộp",
               "condition": "intact",
-              "transferred_to": "ma_long:field_pack"
+              "transferred_to": "1204",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "bottled_water",
@@ -2099,7 +1941,8 @@
               "qty": 2,
               "unit": "chai 1.5 L",
               "condition": "sealed",
-              "transferred_to": "ma_long:field_pack"
+              "transferred_to": "1204",
+              "deposited_at": "19:51:04"
             }
           ]
         }
@@ -2315,8 +2158,9 @@
               "qty": 1,
               "unit": "kg",
               "condition": "dry",
-              "transferred_to": "ma_long:field_pack",
-              "time": "19:45:19"
+              "transferred_to": "1204",
+              "time": "19:45:19",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "instant_noodles",
@@ -2324,8 +2168,9 @@
               "qty": 3,
               "unit": "gói",
               "condition": "sealed",
-              "transferred_to": "ma_long:field_pack",
-              "time": "19:45:19"
+              "transferred_to": "1204",
+              "time": "19:45:19",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "canned_food",
@@ -2333,8 +2178,9 @@
               "qty": 2,
               "unit": "hộp",
               "condition": "intact",
-              "transferred_to": "ma_long:field_pack",
-              "time": "19:45:19"
+              "transferred_to": "1204",
+              "time": "19:45:19",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "bottled_water",
@@ -2342,8 +2188,9 @@
               "qty": 2,
               "unit": "chai 500 ml",
               "condition": "sealed",
-              "transferred_to": "ma_long:field_pack",
-              "time": "19:45:19"
+              "transferred_to": "1204",
+              "time": "19:45:19",
+              "deposited_at": "19:51:04"
             },
             {
               "id": "cooking_oil",
@@ -2351,8 +2198,9 @@
               "qty": 0.5,
               "unit": "lít",
               "condition": "sealed",
-              "transferred_to": "ma_long:field_pack",
-              "time": "19:45:19"
+              "transferred_to": "1204",
+              "time": "19:45:19",
+              "deposited_at": "19:51:04"
             }
           ]
         }
@@ -5625,6 +5473,63 @@
         }
       ],
       "assumptions": "Three minutes for one abstract attempt, provisional 45% encounter check consistent with prior attempts; no global skill formula, no equipment consumption, forced entry, room inspection, or collection."
+    },
+    {
+      "id": "day2_deposit_and_attempt_1202",
+      "day": 2,
+      "time": "19:54:24",
+      "elapsed_seconds": 320,
+      "player_actions": [
+        "abandon 1105",
+        "return to 1204 and deposit carried supplies",
+        "resume opening locked apartments on floor 12"
+      ],
+      "narrative": "Ma Long deposits all supplies from 1101 and 1103 at 1204, then begins with 1202. Abstract skill check fails; door remains closed. Stops at first attempt result; 1205 and 1206 not approached yet.",
+      "skill_check": {
+        "seed": 218364,
+        "roll": 0.863566170213744,
+        "probability": 0.45,
+        "success": false,
+        "method": "abstract fictional adjudication only"
+      },
+      "resource_changes": [
+        {
+          "item": "rice_dry_kg",
+          "from": 19,
+          "to": 22
+        },
+        {
+          "item": "instant_noodle_packets",
+          "from": 41,
+          "to": 48
+        },
+        {
+          "item": "canned_food_units",
+          "from": 11,
+          "to": 15
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 28.75,
+          "to": 32.75
+        },
+        {
+          "item": "cooking_oil_l",
+          "from": 1.2,
+          "to": 1.7
+        },
+        {
+          "item": "headlamp",
+          "from": 85.68333333333331,
+          "to": 84.79444444444442
+        },
+        {
+          "item": "phone",
+          "from": 23.90194444444448,
+          "to": 23.813055555555593
+        }
+      ],
+      "assumptions": "120 seconds return and deposit, 20 seconds move to first unchecked locked unit, 180 seconds one abstract attempt. First target 1202 by unit order; stop at result before additional occupied units. No new items, no consumption or entry."
     }
   ],
   "pending_events": [
@@ -5733,6 +5638,11 @@
       "id": "day2_1105_arrival",
       "time": "19:46:04",
       "status": "attempt failed; door remains closed"
+    },
+    {
+      "id": "day2_1202_lock_attempt",
+      "time": "19:54:24",
+      "status": "attempt failed; door still closed"
     }
   ],
   "initialization": {
