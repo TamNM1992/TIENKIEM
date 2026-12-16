@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:18:05",
-    "elapsed_seconds": 216365,
+    "time": "19:18:40",
+    "elapsed_seconds": 216400,
     "day_hours": 24,
-    "phase": "day2_1104_supplies_collected"
+    "phase": "day2_1106_knock_response"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:1104:kitchen",
+      "location": "building_A:floor11:outside_1106",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.41833333333337,
+        "smartphone_battery_percent": 24.408611111111146,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 90.8472222222222,
+                "charge_percent": 90.74999999999997,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 3295
+                "active_seconds": 3330
               }
             },
             {
@@ -698,7 +698,8 @@
           "day2_enter_1102",
           "day2_collect_1102_enter_1104",
           "day2_inspect_1104_rooms",
-          "day2_collect_1104_supplies"
+          "day2_collect_1104_supplies",
+          "day2_approach_knock_1106"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1744,8 +1745,8 @@
             }
           ],
           "last_audible_update": {
-            "at": "19:12:33",
-            "description": "No new movement observed in corridor while moving from 1102 to 1104; 1106 not rechecked"
+            "at": "19:18:40",
+            "description": "Knock on 1106 followed by hoarse groan and impacts from inside; no new movement observed in corridor."
           }
         },
         "provenance": "floor layout inherited from established building; immediate observed conditions fixed on first visit, unknown identities and stats not resolved"
@@ -1913,7 +1914,7 @@
         "observed": {
           "day": 2,
           "time": "19:18:05",
-          "entry": "fully open, unchanged",
+          "entry": "closed on departure, not locked",
           "audible": "no distinct new sound during collection",
           "visible_condition": "broken picture frame and overturned chair, dried blood trail from living room toward bathroom",
           "occupancy": "one apparently deceased adult in bathroom; no other person visible during room inspection",
@@ -1924,7 +1925,7 @@
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
         "layout": {
-          "entry": "fully open",
+          "entry": "closed on departure, not locked",
           "living_room": "immediately inside, kitchen visible to side",
           "bedrooms": 2,
           "bathroom": 1
@@ -2060,11 +2061,11 @@
       "unit_1106": {
         "observed": {
           "day": 2,
-          "time": "19:06:25",
-          "entry": "closed, handle test not performed after sound localized",
-          "audible": "intermittent scraping and dull impacts from inside against door",
-          "visible_condition": "door intact, handle intermittently moves slightly",
-          "occupancy": "unknown; no interior inspection"
+          "time": "19:18:40",
+          "entry": "closed, not opened; handle not tested",
+          "audible": "after knock, brief silence followed by hoarse groan and repeated impacts against inner side of door; no intelligible speech",
+          "visible_condition": "door remains intact; vibrates slightly under impacts; handle moves intermittently",
+          "occupancy": "source of sounds not visually identified; number and condition unknown"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
       }
@@ -4536,6 +4537,31 @@
         }
       ],
       "assumptions": "Four minutes search and collection. Household stocks and equipment initialized once at inspection; no carrying-capacity formula, no automatic use, no deposit at home, no additional action or combat."
+    },
+    {
+      "id": "day2_approach_knock_1106",
+      "day": 2,
+      "time": "19:18:40",
+      "elapsed_seconds": 35,
+      "player_actions": [
+        "retain all previously collected supplies",
+        "walk to 1106",
+        "knock on door"
+      ],
+      "narrative": "Ma Long leaves 1104 with existing supplies, closes its door, approaches 1106 and knocks. Scraping stops briefly, then a hoarse groan and repeated dull impacts sound from behind door. No intelligible answer. Door stays closed; no contact or visual identification. All carried supplies unchanged.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 90.8472222222222,
+          "to": 90.74999999999997
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.41833333333337,
+          "to": 24.408611111111146
+        }
+      ],
+      "assumptions": "35 seconds walking, knocking and brief observation; closing 1104 treated as routine departure; no duplicate collection, no forced entry or combat; no numeric door damage inferred."
     }
   ],
   "pending_events": [
@@ -4610,7 +4636,7 @@
     {
       "id": "day2_floor11_1106_noise",
       "time": "19:06:25",
-      "status": "intermittent scraping and dull impact behind closed 1106, handle moves slightly; no contact or identified occupant"
+      "status": "knock elicited groan and repeated impacts from inside; door still closed, source unidentified"
     },
     {
       "id": "day2_1102_entry",
@@ -4620,7 +4646,7 @@
     {
       "id": "day2_1104_entry",
       "time": "19:12:33",
-      "status": "rooms visually checked, supplies collected and carried; bathroom body remains unexamined; main door open"
+      "status": "supplies collected and carried, bathroom body unexamined, door closed on departure"
     }
   ],
   "initialization": {
