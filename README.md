@@ -1,11 +1,5 @@
-# TIENKIEM
+# TIENKIEM — Apocalypse
 
-Nguồn chính: TIENKIEM_GameState.json trên nhánh main.
+Nguồn trạng thái hiện hành trên nhánh apocalypse: `TIENKIEM_GameState.json`.
 
-Rules/ lưu tài liệu thiết kế gốc; ActiveMechanics.json trích từ checkpoint hiện tại. Tài liệu cũ có thể thuộc nhánh trò chơi khác; không áp dụng hồi tố hoặc tự giải quyết xung đột.
-
-Story/Events.json là lịch sử sự kiện có trong checkpoint, không phải bản chép toàn bộ hội thoại. Từ lượt tiếp theo, lưu thêm diễn biến thực tế vào Story/ theo ngày trong game, đồng thời cập nhật Game State. Khi có quy tắc mới được người chơi chốt, cập nhật Rules/ và Game State tương ứng.
-
-Mỗi lượt: đọc trạng thái và quy tắc liên quan, xử lý, lưu diễn biến và trạng thái, kiểm tra lại commit. Nếu lỗi lưu, thông báo và không tiếp tục từ checkpoint chưa xác minh.
-
-Checkpoint khởi tạo: cuối 35/11/48. Không tự phục hồi diễn biến sau mốc này nếu chưa có dữ liệu xác thực.
+Campaign hiện hành: apocalypse-restart-2026-12-16; checkpoint khởi động lại ngày 3, 07:34. Story/Events.json và Story/apocalypse-restart-2026-12-16/ là lịch sử hoạt động duy nhất; Characters/index.json là danh mục nhân vật hoạt động. Các hồ sơ, bản đồ, thế lực và nhật ký cũ còn trong Git chỉ là lịch sử, không phải canon phiên này. Không tải dữ liệu cũ làm trạng thái hiện hành. Rules/ giữ công thức đã chốt; Rules/ApocalypseSetup.json ưu tiên các ngoại lệ tận thế. Mỗi lượt đọc trạng thái/rules liên quan, phân xử, ghi Story và GameState, đồng bộ hồ sơ thay đổi, xác minh commit. Không tiếp tục khi lưu thất bại. Nhánh main không thay đổi.

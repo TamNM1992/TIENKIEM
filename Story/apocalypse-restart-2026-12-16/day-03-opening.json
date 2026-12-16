@@ -1,0 +1,183 @@
+{
+  "campaign_id": "apocalypse-restart-2026-12-16",
+  "source": "user-provided opening",
+  "from": {
+    "day": 3,
+    "time": "06:47"
+  },
+  "to": {
+    "day": 3,
+    "time": "07:34:00",
+    "precision": "minute",
+    "day_hours": 24,
+    "elapsed_seconds": null,
+    "elapsed_since_restart_seconds": 0
+  },
+  "events": [
+    {
+      "id": "restart_d3_0647",
+      "day": 3,
+      "time": "06:47",
+      "narrative": "Ma Long tỉnh dậy tại 1204, chung cư Thiên Hà, thành phố khoảng mười triệu dân. Âm u, sương mù dày, gió lạnh Bắc. Điện mất chiều hôm qua; nước yếu, đã dự trữ nước từ đêm qua. Điện thoại 41%, tin khẩn cuối gửi 19 giờ trước: ở yên trong nhà, chờ thông báo sơ tán. Cửa khóa hai lớp, chèn tủ giày gỗ sồi, mắt thần dán băng đen. Rèm phòng khách kéo kín. Đại lộ xe bỏ lại, xe buýt lật, khói đen từ trạm xăng. Nghe tiếng cào 1206 suốt hai đêm; bà Lưu xin thuốc đêm đầu. Ít nhất 20 bóng xác sống dưới sân, một con đứng ngửa mặt. Tòa đối diện gần 100 m, tầng 9: phụ nữ vẫy khăn, có bóng trẻ, bảng CỨU — HẾT NƯỚC — CON TÔI ỐM. Người đàn ông ở cầu thang cầu cứu, nói chúng lên tầng 10."
+    },
+    {
+      "id": "restart_d3_0648",
+      "day": 3,
+      "time": "06:48",
+      "narrative": "Theo đoạn canon do người chơi cung cấp, Ma Long không mở cửa, thả rèm, cầm rìu chữa cháy, di chuyển đến góc tường cạnh cửa và chờ."
+    },
+    {
+      "id": "restart_d3_0649",
+      "day": 3,
+      "time": "06:49",
+      "narrative": "Cửa thoát hiểm tầng 12 bật mở, người đàn ông chạy tới, đập cửa 1201, 1202, 1204, nói có con gái ở trường. Nghe nhiều tiếng rên từ cầu thang, ông bỏ 1204 và gõ 1206. Tiếng cào ngừng, chốt cửa mở, nghe tiếng thét và vật nặng đổ. Ma Long không mở cửa."
+    },
+    {
+      "id": "restart_d3_0651",
+      "day": 3,
+      "time": "06:51",
+      "narrative": "Nghe khoảng 4–5 xác sống từ cầu thang lên tầng 12 và tụ về phía 1206; một con đi ngang 1204, khịt mũi, cào nhẹ cửa rồi đi tiếp. Cửa và tủ giày nguyên vẹn."
+    },
+    {
+      "id": "restart_d3_0720",
+      "day": 3,
+      "time": "07:20",
+      "narrative": "Hành lang còn tiếng chân lê thê lẻ tẻ. Ma Long ghi sơ đồ: cầu thang – 1201 – 1202 – 1203 – 1204 – 1205 – 1206 mở – cuối hành lang. Số lượng 4–5 con là ước lượng bằng tai, không chắc có bao gồm bà Lưu/người đàn ông; không cộng thành số chính xác."
+    },
+    {
+      "id": "restart_d3_0734",
+      "day": 3,
+      "time": "07:34",
+      "narrative": "Ma Long di chuyển sát sàn, hé rèm. Người phụ nữ ban công tầng 9 tòa đối diện dùng gương phản chiếu qua sương và bảng TÔI THẤY ANH. LÀM ƠN. Con xác sống dưới sân vốn ngửa mặt xoay đầu về phía tòa đối diện. Chưa phân định diễn biến tiếp theo."
+    }
+  ],
+  "starting_inventory": {
+    "weapons": [
+      {
+        "name": "Dao chiến đấu Ka-Bar",
+        "quantity": 1
+      },
+      {
+        "name": "Gậy bóng chày kim loại",
+        "quantity": 1
+      },
+      {
+        "name": "Rìu chữa cháy",
+        "quantity": 1,
+        "origin": "Hộp cứu hỏa hành lang ngày 2"
+      },
+      {
+        "name": "Nỏ thể thao",
+        "quantity": 1
+      },
+      {
+        "name": "Mũi tên nỏ",
+        "quantity": 6
+      }
+    ],
+    "food": [
+      {
+        "name": "Mì gói",
+        "quantity": 14
+      },
+      {
+        "name": "Cá hộp",
+        "quantity": 6
+      },
+      {
+        "name": "Gạo",
+        "quantity": 2,
+        "unit": "kg"
+      },
+      {
+        "name": "Bánh quy",
+        "quantity": 1,
+        "unit": "túi"
+      }
+    ],
+    "water": [
+      {
+        "name": "Nước dự trữ bồn tắm và xô chậu",
+        "quantity": 80,
+        "unit": "lít",
+        "approximate": true
+      },
+      {
+        "name": "Nước đóng chai",
+        "quantity": 12,
+        "unit": "chai",
+        "volume_per_bottle": null
+      }
+    ],
+    "medical": [
+      {
+        "name": "Hộp sơ cứu cơ bản",
+        "quantity": 1
+      },
+      {
+        "name": "Thuốc hạ sốt",
+        "quantity": null
+      },
+      {
+        "name": "Kháng sinh",
+        "quantity": 1,
+        "unit": "vỉ"
+      }
+    ],
+    "tools": [
+      {
+        "name": "Đèn pin chiến thuật",
+        "quantity": 1
+      },
+      {
+        "name": "Pin dự phòng đèn pin",
+        "quantity": 2,
+        "unit": "bộ"
+      },
+      {
+        "name": "Ống nhòm quân dụng",
+        "quantity": 1
+      },
+      {
+        "name": "Dây dù",
+        "quantity": 30,
+        "unit": "m"
+      },
+      {
+        "name": "Hộp đồ nghề",
+        "quantity": 1
+      },
+      {
+        "name": "Băng keo",
+        "quantity": null
+      },
+      {
+        "name": "Bếp gas mini",
+        "quantity": 1
+      },
+      {
+        "name": "Bình gas",
+        "quantity": 3
+      },
+      {
+        "name": "Ba lô chiến thuật",
+        "quantity": 1,
+        "capacity_liters": 45
+      },
+      {
+        "name": "Radio chạy pin",
+        "quantity": 1,
+        "status": "chưa bắt được tần số"
+      },
+      {
+        "name": "Điện thoại",
+        "quantity": 1,
+        "last_known_battery_percent": 41,
+        "battery_observation_time": "06:47",
+        "current_battery_percent": null
+      }
+    ],
+    "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
+  },
+  "canonical_status": "active; all prior campaign events excluded"
+}

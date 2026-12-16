@@ -1,3 +1,9 @@
+# Phạm vi áp dụng riêng của nhánh apocalypse
+
+Campaign hoạt động: apocalypse-restart-2026-12-16. Mọi tham chiếu Git main trong quy tắc vận hành bên dưới hoặc runtime NPC phải đọc trên nhánh apocalypse cho phiên này; không tải checkpoint main. Các chỉ dẫn lịch sử về lịch tu tiên, môn phái, địa lý cũ, nhân vật và diễn biến cũ không phải canon mới. Danh mục hoạt động: Characters/index.json, Story/Events.json, Story/apocalypse-restart-2026-12-16/, TIENKIEM_GameState.json. Giữ công thức hệ thống còn áp dụng; Rules/ApocalypseSetup.json ưu tiên thiết lập tận thế. NPC chỉ có dữ liệu quan sát của phiên mới; không sử dụng hồ sơ tính cách cũ; khởi tạo hồ sơ mới theo runtime trước khi phát sinh hành động mới. Đoạn mở đầu do người chơi cung cấp là canon nhập trực tiếp, không phải NPC do hệ thống mô phỏng. Không tự quyết định hành động/lời nói/nội tâm Ma Long từ checkpoint mới. Luôn ghi và xác minh sau phân xử.
+
+---
+
 # TIENKIEM — Quy tắc vận hành bắt buộc
 
 ## Tự động quyết toán cuối tháng (người chơi xác nhận 09/12/2026)
