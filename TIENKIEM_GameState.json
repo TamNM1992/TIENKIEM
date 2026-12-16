@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:33:57",
-    "elapsed_seconds": 84117,
+    "time": "06:34:00",
+    "elapsed_seconds": 84120,
     "day_hours": 24,
-    "phase": "unit_1203_survivor_contact"
+    "phase": "unit_1203_hostile_encounter"
   },
   "characters": {
     "ma_long": {
@@ -163,7 +163,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 720
+          "current": 702
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:1203:living_room_entry",
+      "location": "building_A:1203:living_room_near_resident",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -264,7 +264,7 @@
           "soap_bars": 0.9,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 61.153888888888915,
+        "smartphone_battery_percent": 61.15305555555558,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -383,7 +383,7 @@
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, sheathed after cleaning",
+              "condition": "good, drawn",
               "location": "carried",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
@@ -394,11 +394,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 95.26111111111109,
+                "charge_percent": 95.25277777777775,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 1706
+                "active_seconds": 1709
               }
             },
             {
@@ -523,7 +523,8 @@
           "day1_clean_eat_sleep",
           "day1_approach_1202",
           "day1_approach_1203",
-          "day1_enter_1203"
+          "day1_enter_1203",
+          "day1_1203_attack_resident"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -726,13 +727,78 @@
         "ankle_swelling": "right, visible",
         "mobility": "limited",
         "known_infection": null,
-        "combat_stats_pending": true
+        "combat_stats_pending": false,
+        "alerted": true
       },
-      "current_action": "attempts to shift fallen cabinet; stops on noticing armed visitor, grips wooden fragment and asks him to stop",
+      "current_action": "resists attack, cries for help, keeps wooden fragment in hand",
       "knowledge": {
         "cultivation": false
       },
-      "provenance": "first contact NPC initialized; private motives not revealed to player; numerical stats not used"
+      "provenance": "first contact NPC initialized; private motives not revealed to player; numerical stats not used",
+      "stats": {
+        "hp": {
+          "max": 651,
+          "current": 651
+        },
+        "linh": {
+          "max": 0,
+          "current": 0
+        },
+        "suc": 0,
+        "phat": 0,
+        "cong_percent": 0,
+        "thu": 0,
+        "khong": 0,
+        "an": 0,
+        "toc": {
+          "base_points": 0,
+          "points": 0,
+          "B": 11.11111111111111,
+          "muscle_m_s": 9
+        },
+        "chuan": 76,
+        "vat": 40,
+        "giap": 26,
+        "the": {
+          "max": 312,
+          "current": 306
+        },
+        "lien": {
+          "base_per_second": 0.68,
+          "points": 0,
+          "per_second": 0.68,
+          "interval_seconds": 1.4705882352941175
+        },
+        "tri": 118
+      },
+      "van_percent": 100,
+      "inventory": {
+        "carried": {
+          "wooden_fragment": 1
+        },
+        "item_modifiers": {
+          "wooden_fragment": {
+            "vat_bonus": 5,
+            "classification": "improvised ordinary item, encounter-specific provisional value"
+          }
+        }
+      },
+      "initialization_audit": {
+        "seed": 84117,
+        "algorithm": "LCG32",
+        "baseline": {
+          "hp": 651,
+          "vat": 40,
+          "giap": 26,
+          "the": 312,
+          "chuan": 76,
+          "speed": 9,
+          "lien": 0.68,
+          "tri": 118
+        },
+        "source": "Rules/04_Promt_chi_so(2).txt and ActiveMechanics base Liên",
+        "notes": "Ankle injury limits movement as observed; no unsupported numerical damage modifier."
+      }
     }
   },
   "world": {
@@ -797,8 +863,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:33:57",
-            "description": "Thud localized to resident moving fallen cabinet in 1203."
+            "at": "06:34:00",
+            "description": "Resident in 1203 shouted for help; audible within apartment, propagation outside not established."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1102,12 +1168,12 @@
       },
       "unit_1203": {
         "observed": {
-          "time": "06:33:57",
+          "time": "06:34:00",
           "entry": "opened enough to enter, not latched",
           "visible_condition": "overturned shoe rack, disordered living room, chair lying sideways, daylight through curtains",
           "audible": "irregular thud from resident trying to shift a fallen wooden cabinet near his legs",
           "occupancy": "one conscious adult male observed; remaining rooms not inspected",
-          "survivor": "adult male approximately 50, seated on floor beside fallen cabinet, gripping short wooden furniture fragment; speaks coherently, right ankle visibly swollen; no blood seen on exposed skin, infection status unknown"
+          "survivor": "conscious resident resisting attack, calls for help; remains beside fallen cabinet"
         },
         "provenance": "entry and immediate observable conditions initialized on first approach; interior inhabitants and supplies not yet observed",
         "layout": {
@@ -2455,6 +2521,83 @@
         }
       ],
       "assumptions": "22 seconds of light movement and observation; initial NPC and visible room details fixed; no contested action or stat roll, no loot."
+    },
+    {
+      "id": "day1_1203_attack_resident",
+      "day": 1,
+      "time": "06:34:00",
+      "elapsed_seconds": 3,
+      "player_actions": [
+        "approach resident",
+        "attempt to silence him physically",
+        "attempt knife attack"
+      ],
+      "narrative": "Resident sees Ma Long approaching, cries for help and swings wooden fragment. It strikes armor but causes no HP loss. Ma Long's attempted restraint fails and knife strike misses. Resident remains conscious, resisting. No confirmed infection or other occupant reaction. No kill or loot.",
+      "combat": {
+        "seed": 84117,
+        "records": [
+          {
+            "actor": "resident_1203_male_01",
+            "t": 1.4705882352941175,
+            "action": "improvised counterattack",
+            "hit_probability": 0.3749333333333334,
+            "roll": 0.09865561686456203,
+            "hit": true,
+            "raw_physical": 45,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6
+          },
+          {
+            "actor": "ma_long",
+            "t": 1.9523809523809526,
+            "action": "attempted restraint",
+            "hit_probability": 0.74,
+            "roll": 0.9767294579651207,
+            "success": false,
+            "stamina_cost": 6
+          },
+          {
+            "actor": "ma_long",
+            "t": 2.904761904761905,
+            "action": "knife strike",
+            "hit_probability": 0.74,
+            "roll": 0.8370873653329909,
+            "hit": false,
+            "damage": 0,
+            "raw_physical": 135,
+            "armor": 26,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          }
+        ],
+        "assumptions": "Existing Chuẩn difference formula as provisional proxy for physical restraint, ordinary unarmed action cost 6 Thể, no automatic instant kill, ordinary weapon strike costs 12 Thể. NPC reacts independently during approach. Improvised item +5 Vật provisional; torso armor contact, no wear formula. Three seconds including approach."
+      },
+      "resource_changes": [
+        {
+          "item": "ma_long_hp",
+          "from": 700,
+          "to": 700
+        },
+        {
+          "item": "ma_long_the",
+          "from": 720,
+          "to": 702
+        },
+        {
+          "item": "headlamp",
+          "from": 95.26111111111109,
+          "to": 95.25277777777775
+        },
+        {
+          "item": "phone",
+          "from": 61.153888888888915,
+          "to": 61.15305555555558
+        }
+      ]
     }
   ],
   "pending_events": [
@@ -2489,7 +2632,7 @@
     {
       "id": "day1_1203_entry",
       "time": "06:33:35",
-      "status": "conscious male resident encountered, asks Ma Long to stop; no combat, other rooms unknown"
+      "status": "resident resisting Ma Long, calls for help; main door remains open; other rooms unknown"
     }
   ],
   "initialization": {
