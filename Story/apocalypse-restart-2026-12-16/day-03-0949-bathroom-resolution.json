@@ -1,0 +1,132 @@
+{
+  "campaign_id": "apocalypse-restart-2026-12-16",
+  "event": {
+    "id": "restart_d3_0949_bathroom_resolution",
+    "day": 3,
+    "time": "09:49",
+    "player_actions": [
+      "Liên tục dùng dao tấn công thi nhân nữ tới khi gục.",
+      "Nếu đã xử lý được thi nhân: lấy chìa khóa của Khải, mở khóa phòng ngủ phụ (lệnh lượt trước)."
+    ],
+    "resolution": {
+      "parameters": "Mortal baseline locked before event; ordinary Vật–Giáp; no unconfirmed critical multiplier or weapon bonus; Chuẩn difference; 12 Thể per attempt as ordinary bladed weapon proxy; Liên 0.7/s; target tethered and no confirmed counterattack contact.",
+      "roll_method": "deterministic pseudorandom seeded from pre-event commit, no rerolls",
+      "chance": 0.66,
+      "damage_per_hit": 48,
+      "rounds": [
+        {
+          "attempt": 1,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 422,
+          "player_the": 388
+        },
+        {
+          "attempt": 2,
+          "hit": false,
+          "damage": 0,
+          "target_hp": 422,
+          "player_the": 376
+        },
+        {
+          "attempt": 3,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 374,
+          "player_the": 364
+        },
+        {
+          "attempt": 4,
+          "hit": false,
+          "damage": 0,
+          "target_hp": 374,
+          "player_the": 352
+        },
+        {
+          "attempt": 5,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 326,
+          "player_the": 340
+        },
+        {
+          "attempt": 6,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 278,
+          "player_the": 328
+        },
+        {
+          "attempt": 7,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 230,
+          "player_the": 316
+        },
+        {
+          "attempt": 8,
+          "hit": false,
+          "damage": 0,
+          "target_hp": 230,
+          "player_the": 304
+        },
+        {
+          "attempt": 9,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 182,
+          "player_the": 292
+        },
+        {
+          "attempt": 10,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 134,
+          "player_the": 280
+        },
+        {
+          "attempt": 11,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 86,
+          "player_the": 268
+        },
+        {
+          "attempt": 12,
+          "hit": false,
+          "damage": 0,
+          "target_hp": 86,
+          "player_the": 256
+        },
+        {
+          "attempt": 13,
+          "hit": true,
+          "damage": 48,
+          "target_hp": 38,
+          "player_the": 244
+        },
+        {
+          "attempt": 14,
+          "hit": true,
+          "damage": 38,
+          "target_hp": 0,
+          "player_the": 232
+        }
+      ],
+      "duration_seconds": 20,
+      "player_hp": 650,
+      "player_stamina_before": 400,
+      "player_stamina_after": 232,
+      "target_hp_after": 0
+    },
+    "narrative": "Thi nhân nữ giãy yếu dần rồi gục trong bồn tắm. Ma Long lấy chìa khóa từ túi quần trái Khải, mở khóa và tháo xích phòng ngủ phụ theo lệnh trước. Uyển đứng nép góc phòng, nhìn cửa mở, nói: 'Tôi tự đi được. Anh đừng chạm vào tôi.' Ngoài cửa chính còn tiếng va đập, chưa vỡ hẳn; không cấp vật tư cho Uyển.",
+    "resource_changes": [
+      {
+        "item": "chìa khóa ổ xích",
+        "quantity": 1,
+        "from": "túi quần trái Khải",
+        "to": "Ma Long"
+      }
+    ]
+  }
+}

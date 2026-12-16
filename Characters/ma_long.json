@@ -5,7 +5,7 @@
   "age": 34,
   "occupation": "Cựu quân nhân đẳng cấp thế giới",
   "military_service_years": 12,
-  "location": "Ngưỡng cửa phòng tắm 1205",
+  "location": "Hành lang trong 1205, trước phòng ngủ phụ",
   "realm": "mortal",
   "cultivation_started": false,
   "linh_current": 0,
@@ -22,7 +22,7 @@
     "chuan": 100,
     "vat": 70,
     "giap": 40,
-    "the": 400,
+    "the": 232,
     "lien": 0.7,
     "tri": 6500
   },
@@ -231,14 +231,19 @@
         "quantity": 2,
         "location": "ban công 1204",
         "condition": "một túi đứt quai; xác nhận hai túi được ném, tình trạng chi tiết chưa kiểm"
+      },
+      {
+        "name": "Chìa khóa ổ xích phòng ngủ phụ",
+        "quantity": 1,
+        "location": "Ma Long"
       }
     ],
     "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
   },
   "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-  "last_position": "Ngưỡng cửa phòng tắm 1205",
+  "last_position": "Hành lang trong 1205, trước phòng ngủ phụ",
   "held_weapon_at_0720": "Rìu chữa cháy",
-  "held_weapon_at_checkpoint": "Súng ngắn; dao găm mang theo",
+  "held_weapon_at_checkpoint": "Dao găm; súng ngắn mang theo, không khai hỏa",
   "pending_stamina_settlement": {
     "action": "restart_d3_0934_balcony1205",
     "amount": null,

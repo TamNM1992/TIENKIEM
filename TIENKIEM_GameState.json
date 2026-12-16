@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "09:49:00",
-    "precision": "minute",
+    "time": "09:49:32",
+    "precision": "second (simulated offset from minute anchor)",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 8100
+    "elapsed_since_restart_seconds": 8132
   },
   "characters": {
     "ma_long": {
@@ -133,7 +133,7 @@
       "age": 34,
       "occupation": "Cựu quân nhân đẳng cấp thế giới",
       "military_service_years": 12,
-      "location": "Ngưỡng cửa phòng tắm 1205",
+      "location": "Hành lang trong 1205, trước phòng ngủ phụ",
       "realm": "mortal",
       "cultivation_started": false,
       "linh_current": 0,
@@ -150,7 +150,7 @@
         "chuan": 100,
         "vat": 70,
         "giap": 40,
-        "the": 400,
+        "the": 232,
         "lien": 0.7,
         "tri": 6500
       },
@@ -359,14 +359,19 @@
             "quantity": 2,
             "location": "ban công 1204",
             "condition": "một túi đứt quai; xác nhận hai túi được ném, tình trạng chi tiết chưa kiểm"
+          },
+          {
+            "name": "Chìa khóa ổ xích phòng ngủ phụ",
+            "quantity": 1,
+            "location": "Ma Long"
           }
         ],
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Ngưỡng cửa phòng tắm 1205",
+      "last_position": "Hành lang trong 1205, trước phòng ngủ phụ",
       "held_weapon_at_0720": "Rìu chữa cháy",
-      "held_weapon_at_checkpoint": "Súng ngắn; dao găm mang theo",
+      "held_weapon_at_checkpoint": "Dao găm; súng ngắn mang theo, không khai hỏa",
       "pending_stamina_settlement": {
         "action": "restart_d3_0934_balcony1205",
         "amount": null,
@@ -450,21 +455,21 @@
     "resident_1205_locked_person": {
       "id": "resident_1205_locked_person",
       "name": "Hà Thục Uyển",
-      "status": "còn sống, bị khóa trong phòng ngủ phụ",
+      "status": "còn sống, đã mở khóa phòng, chưa rời phòng",
       "location": "phòng ngủ phụ 1205, khóa ngoài",
       "capability": "chưa biết",
-      "observations": "Phản đối lời đề nghị cưỡng ép, lùi về góc phòng; còn bị khóa."
+      "observations": "Nói tự đi được, yêu cầu Ma Long không chạm vào mình."
     },
     "resident_1205_wife": {
       "id": "resident_1205_wife",
       "name": "Vợ người đàn ông 1205, chưa rõ tên",
-      "status": "thi nhân đã chuyển hóa, đang bị trói nhưng giãy giụa",
+      "status": "bất động, đã bị tiêu diệt",
       "location": "bồn tắm 1205",
       "source": "lời khai chưa kiểm chứng",
       "observations": "Phát âm Anh... Khải..., lao về cửa, dây trói còn giữ, vòi sen lỏng; cảnh giới/chỉ số chưa xác minh.",
       "realm": "0.0",
       "stats": {
-        "mau": 470,
+        "mau": 0,
         "linh": 0,
         "suc": 0,
         "phat": 0,
@@ -485,7 +490,7 @@
         "linh": 0,
         "the": 325
       },
-      "van": 100,
+      "van": 0,
       "stats_status": "Locked individual ordinary mortal-equivalent baseline; recent conversion and no evidence of cultivation, provisional realm 0.0 under runtime missing parameters. Human-equivalent Chuẩn 68 and Liên 0.6, halved once. No species-specific bonus. Prior injuries not quantified, no invented HP damage."
     }
   },
@@ -566,8 +571,8 @@
       "apartment_1205": {
         "entry": "Tủ lạnh mini đã rơi; cửa chính hé một gang, ngón tay thi nhân thò vào; chưa bị phá hẳn",
         "living_room": "mùi javel và tanh, bàn ăn có đồ, sổ ghi chép",
-        "bathroom": "cửa đã mở khoảng 30cm; thi nhân nữ bị trói đang lao tới, vòi sen lỏng",
-        "secondary_bedroom": "khóa ngoài; Hà Thục Uyển tự xưng đang bên trong",
+        "bathroom": "Thi nhân nữ đã bị tiêu diệt, còn trong bồn tắm",
+        "secondary_bedroom": "Đã mở khóa, tháo xích, cửa có thể mở; Uyển nép góc phòng",
         "master_bedroom": "người đàn ông chết trên sàn gần cửa",
         "supplies": {
           "water_bottles_remaining": 0,
@@ -583,9 +588,9 @@
           "looted": true
         },
         "key": {
-          "claimed_location": "túi quần trái người chết",
-          "verified": false,
-          "looted": false
+          "claimed_location": "túi quần trái Khải",
+          "verified": true,
+          "looted": true
         },
         "technical_hatch": {
           "location": "trần phía trên bồn tắm",
@@ -1046,6 +1051,135 @@
       "time": "09:49",
       "source": "user-authored canon",
       "narrative": "Thấy ô trần kỹ thuật đủ một người chui và ghế đẩu lệch bên dưới; lối kỹ thuật chưa kiểm tra kết nối. Ngoài phòng khách, tủ lạnh mini rơi, cửa chính hé một gang, ngón tay thi nhân thò vào. Không xác nhận đường thoát hoặc thời gian cửa trụ."
+    },
+    {
+      "id": "restart_d3_0949_bathroom_resolution",
+      "day": 3,
+      "time": "09:49",
+      "player_actions": [
+        "Liên tục dùng dao tấn công thi nhân nữ tới khi gục.",
+        "Nếu đã xử lý được thi nhân: lấy chìa khóa của Khải, mở khóa phòng ngủ phụ (lệnh lượt trước)."
+      ],
+      "resolution": {
+        "parameters": "Mortal baseline locked before event; ordinary Vật–Giáp; no unconfirmed critical multiplier or weapon bonus; Chuẩn difference; 12 Thể per attempt as ordinary bladed weapon proxy; Liên 0.7/s; target tethered and no confirmed counterattack contact.",
+        "roll_method": "deterministic pseudorandom seeded from pre-event commit, no rerolls",
+        "chance": 0.66,
+        "damage_per_hit": 48,
+        "rounds": [
+          {
+            "attempt": 1,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 422,
+            "player_the": 388
+          },
+          {
+            "attempt": 2,
+            "hit": false,
+            "damage": 0,
+            "target_hp": 422,
+            "player_the": 376
+          },
+          {
+            "attempt": 3,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 374,
+            "player_the": 364
+          },
+          {
+            "attempt": 4,
+            "hit": false,
+            "damage": 0,
+            "target_hp": 374,
+            "player_the": 352
+          },
+          {
+            "attempt": 5,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 326,
+            "player_the": 340
+          },
+          {
+            "attempt": 6,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 278,
+            "player_the": 328
+          },
+          {
+            "attempt": 7,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 230,
+            "player_the": 316
+          },
+          {
+            "attempt": 8,
+            "hit": false,
+            "damage": 0,
+            "target_hp": 230,
+            "player_the": 304
+          },
+          {
+            "attempt": 9,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 182,
+            "player_the": 292
+          },
+          {
+            "attempt": 10,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 134,
+            "player_the": 280
+          },
+          {
+            "attempt": 11,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 86,
+            "player_the": 268
+          },
+          {
+            "attempt": 12,
+            "hit": false,
+            "damage": 0,
+            "target_hp": 86,
+            "player_the": 256
+          },
+          {
+            "attempt": 13,
+            "hit": true,
+            "damage": 48,
+            "target_hp": 38,
+            "player_the": 244
+          },
+          {
+            "attempt": 14,
+            "hit": true,
+            "damage": 38,
+            "target_hp": 0,
+            "player_the": 232
+          }
+        ],
+        "duration_seconds": 20,
+        "player_hp": 650,
+        "player_stamina_before": 400,
+        "player_stamina_after": 232,
+        "target_hp_after": 0
+      },
+      "narrative": "Thi nhân nữ giãy yếu dần rồi gục trong bồn tắm. Ma Long lấy chìa khóa từ túi quần trái Khải, mở khóa và tháo xích phòng ngủ phụ theo lệnh trước. Uyển đứng nép góc phòng, nhìn cửa mở, nói: 'Tôi tự đi được. Anh đừng chạm vào tôi.' Ngoài cửa chính còn tiếng va đập, chưa vỡ hẳn; không cấp vật tư cho Uyển.",
+      "resource_changes": [
+        {
+          "item": "chìa khóa ổ xích",
+          "quantity": 1,
+          "from": "túi quần trái Khải",
+          "to": "Ma Long"
+        }
+      ]
     }
   ],
   "pending_events": [
@@ -1087,11 +1221,11 @@
     },
     {
       "id": "1205_locked_person",
-      "status": "Hà Thục Uyển đề nghị mở khóa, chưa giải cứu"
+      "status": "đã mở khóa; Uyển chưa rời phòng"
     },
     {
       "id": "1205_door_pressure",
-      "status": "cửa hé một gang, thi nhân thò ngón tay; chưa phá hẳn"
+      "status": "tiếng đập vẫn tiếp diễn, cửa chưa phá hẳn"
     },
     {
       "id": "1205_escape_claim",
@@ -1111,7 +1245,7 @@
     },
     {
       "id": "1205_bathroom",
-      "status": "thi nhân nữ bị trói, đang giãy; chưa phân xử"
+      "status": "thi nhân đã bị tiêu diệt, chưa khám xét"
     }
   ],
   "initialization": {
@@ -1128,13 +1262,5 @@
       "Prior unquantified combat/exertion not retroactively recalculated; current Thể is explicitly estimated at 400/500."
     ]
   },
-  "pending_player_action": {
-    "at": "day 3 09:49",
-    "ordered": [
-      "Liên tục dùng dao tấn công thi nhân nữ đến khi gục hoặc bị gián đoạn",
-      "Quay ra lấy chìa khóa trong túi người đàn ông và mở khóa phòng ngủ phụ"
-    ],
-    "status": "stats locked; ready for resolution",
-    "blocker": null
-  }
+  "pending_player_action": null
 }

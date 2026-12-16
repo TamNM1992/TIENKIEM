@@ -2892,12 +2892,12 @@
         }
       },
       "knowledge": {
-        "known": "Biết bản thân bị khóa, vị trí chìa theo lời mình, nghe đối thoại và tiếng đập cửa; Ma Long hỏi lý do cứu; không nhìn thấy hành động nhặt súng. Nghe lời đề nghị có hàm ý cưỡng ép; chưa được thả."
+        "known": "Biết bản thân bị khóa, vị trí chìa theo lời mình, nghe đối thoại và tiếng đập cửa; Ma Long hỏi lý do cứu; không nhìn thấy hành động nhặt súng. Nghe lời đề nghị có hàm ý cưỡng ép; chưa được thả. Nghe ổ khóa mở; biết có thể rời phòng."
       },
-      "current_emotional_state": "sợ hãi, mất lòng tin",
+      "current_emotional_state": "sợ hãi, cảnh giác, chưa tin tưởng",
       "obligations": [],
-      "current_independent_plan": "Giữ khoảng cách khỏi cửa, không đồng ý bị cưỡng ép, chưa biết có thể thoát không.",
-      "last_update": "day 3 09:46",
+      "current_independent_plan": "Tự tìm đường thoát, giữ khoảng cách với Ma Long, không đồng ý tiếp xúc.",
+      "last_update": "day 3 09:49:32",
       "provenance": "User-authored chapter 5; provisional traits only, no invented history."
     },
     "resident_1205_wife": {
@@ -2947,9 +2947,10 @@
       },
       "current_emotional_state": "không xác minh",
       "obligations": [],
-      "current_independent_plan": "Đang giãy trong dây trói; hành vi tiếp theo chưa phân xử.",
-      "last_update": "day 3 09:49",
-      "provenance": "User-authored chapter 8, no inferred stats or past history."
+      "current_independent_plan": null,
+      "last_update": "day 3 09:49:32",
+      "provenance": "User-authored chapter 8, no inferred stats or past history.",
+      "life_status": "destroyed"
     }
   }
 }
