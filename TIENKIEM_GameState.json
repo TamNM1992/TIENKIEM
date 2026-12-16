@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "06:01:23",
-    "elapsed_seconds": 254963,
+    "time": "06:01:47",
+    "elapsed_seconds": 254987,
     "day_hours": 24,
-    "phase": "day3_enter_1304"
+    "phase": "day3_1304_bedroom_voice"
   },
   "characters": {
     "ma_long": {
@@ -272,7 +272,7 @@
           }
         ]
       },
-      "location": "building_A:1304:living_room_entry",
+      "location": "building_A:1304:outside_bedroom_1",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -337,8 +337,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 44.2216666666667,
-        "power_bank_charge_percent": 84.73750000000001,
+        "smartphone_battery_percent": 44.415000000000035,
+        "power_bank_charge_percent": 84.63750000000002,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -470,11 +470,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 74.8305555555555,
+                "charge_percent": 74.76388888888884,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 9061
+                "active_seconds": 9085
               }
             },
             {
@@ -745,7 +745,8 @@
           "day3_accept_1206_rendezvous",
           "day3_breakfast_meet_1206",
           "day3_ascend_floor13",
-          "day3_enter_1304_together"
+          "day3_enter_1304_together",
+          "day3_1304_knock_bedroom"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -791,7 +792,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:1304:entry",
+      "location": "building_A:1304:living_room",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -825,7 +826,7 @@
         "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration",
         "ma_long_military_background": "Ma Long confirms prior military service"
       },
-      "current_action": "follows Ma Long into 1304, watches immediate surroundings; calls quietly toward crying-like sound",
+      "current_action": "stands nearby, listens to response, lowers hammer slightly but remains alert",
       "status": {
         "observable": "wearing thick jacket, trousers, shoes, backpack, holding ordinary flashlight; no obvious injury visible",
         "combat_stats_pending": true
@@ -1187,6 +1188,34 @@
       },
       "current_action": "protests loudly and attempts to open jammed bedroom door; remains inside at last observation",
       "stats_initialization": "not resolved; lock ordinary human stats before numerical adjudication"
+    },
+    "resident_1304_child_01": {
+      "id": "resident_1304_child_01",
+      "species": "human",
+      "realm": "0.0",
+      "age": 8,
+      "gender": "female",
+      "location": "building_A:1304:bedroom_1",
+      "personality": {
+        "traits": [
+          "frightened",
+          "withdrawn",
+          "attached to mother"
+        ],
+        "goals": [
+          "remain where mother told her to wait",
+          "seek familiar adult"
+        ],
+        "speech": "cháu/chú",
+        "risk_tolerance": "very low"
+      },
+      "status": {
+        "alive": true,
+        "visible": false,
+        "aggressive": false
+      },
+      "current_action": "responds timidly from behind closed door, does not open it",
+      "stats_initialization": "not resolved; no numerical adjudication"
     }
   },
   "world": {
@@ -2599,15 +2628,15 @@
         },
         "observed": {
           "day": 3,
-          "time": "06:01:23",
+          "time": "06:01:47",
           "entry": "open",
           "visible_condition": "overturned dining chair, scattered children's toys near sofa, dark reddish dried stains on living room floor; no visible moving occupant in immediate view",
           "kitchen": "partially visible, not searched",
-          "bedroom_1": "door closed, faint sobbing appears to originate from behind it",
+          "bedroom_1": "closed; after knock, small voice speaks coherently from inside",
           "bedroom_2": "door open, interior not searched",
           "bathroom": "not inspected",
-          "audible": "brief sobbing from closed bedroom, then silence after Hùng calls out; no verbal answer",
-          "occupancy": "unknown; source of sound not visually identified"
+          "audible": "childlike voice asks who is there and whether mother has returned",
+          "occupancy": "at least one coherent childlike speaker behind closed bedroom door; not visually identified"
         },
         "provenance": "first interior observations fixed on entry; unidentified occupants and stocks not resolved"
       }
@@ -5969,6 +5998,34 @@
         }
       ],
       "assumptions": "35 seconds light movement and initial observations; Hùng acts independently according to established cautious personality. No confirmed identity, no automatic combat or search, no hidden source revealed. Existing provisional charging and lamp rates continue."
+    },
+    {
+      "id": "day3_1304_knock_bedroom",
+      "day": 3,
+      "time": "06:01:47",
+      "elapsed_seconds": 24,
+      "player_actions": [
+        "approach and knock on closed bedroom door"
+      ],
+      "narrative": "Ma Long knocks. After a pause a trembling childlike voice asks: Ai đấy ạ? Mẹ cháu về chưa ạ? Hùng lowers his hammer slightly, looks toward Ma Long, remains nearby. Door remains closed. No further player action, no entry or supplies collected.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 44.2216666666667,
+          "to": 44.415000000000035
+        },
+        {
+          "item": "power_bank",
+          "from": 84.73750000000001,
+          "to": 84.63750000000002
+        },
+        {
+          "item": "headlamp",
+          "from": 74.8305555555555,
+          "to": 74.76388888888884
+        }
+      ],
+      "assumptions": "24 seconds movement, knock and response; new NPC profile fixed privately, only voice observed. Existing charging and light rates continue; no other occupants or fate of mother established."
     }
   ],
   "pending_events": [
@@ -6105,12 +6162,20 @@
     {
       "id": "day3_floor13_faint_cry",
       "time": "06:00:48",
-      "status": "sound localized to closed bedroom of 1304, ceased after Hùng called softly; source unidentified"
+      "status": "coherent childlike voice heard from closed bedroom; identity and condition not visually verified"
     },
     {
       "id": "day3_1304_entry",
       "time": "06:01:23",
-      "status": "both entered, closed bedroom with crying-like sound, no verbal answer, rooms and supplies unsearched"
+      "status": "player knocked on bedroom door; childlike voice replies, door remains closed"
+    },
+    {
+      "id": "day3_1304_child_contact",
+      "time": "06:01:47",
+      "status": "childlike speaker asks who is there and about mother; no entry or contact",
+      "actors": [
+        "resident_1304_child_01"
+      ]
     }
   ],
   "initialization": {
