@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:46:04",
-    "elapsed_seconds": 218044,
+    "time": "19:49:04",
+    "elapsed_seconds": 218224,
     "day_hours": 24,
-    "phase": "day2_at_1105"
+    "phase": "day2_1105_lock_attempt_failed"
   },
   "characters": {
     "ma_long": {
@@ -314,7 +314,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 23.951944444444482,
+        "smartphone_battery_percent": 23.90194444444448,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -444,11 +444,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 86.18333333333331,
+                "charge_percent": 85.68333333333331,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 4974
+                "active_seconds": 5154
               }
             },
             {
@@ -858,7 +858,8 @@
           "day2_1101_explain_entry",
           "day2_1101_damage_collect_attempt_1103",
           "day2_inspect_1103_rooms",
-          "day2_collect_1103_move_1105"
+          "day2_collect_1103_move_1105",
+          "day2_attempt_1105_lock"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -2502,11 +2503,11 @@
       "unit_1105": {
         "observed": {
           "day": 2,
-          "time": "19:46:04",
-          "entry": "closed, previously did not open on handle test; not opened this turn",
-          "audible": "no distinct sound at arrival",
-          "visible_condition": "door intact, no new visible damage",
-          "occupancy": "unknown, no interior inspection"
+          "time": "19:49:04",
+          "entry": "closed after unsuccessful abstract lock-opening attempt",
+          "audible": "no distinct sound during attempt",
+          "visible_condition": "door remains intact and closed",
+          "occupancy": "unknown; no interior inspection"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
       },
@@ -5594,6 +5595,36 @@
         }
       ],
       "assumptions": "Three minutes collection, 45 seconds movement and observation; 1105 selected as remaining unchecked apartment; no explicit request to open this door yet. Stock initialized once, no capacity formula, no deposit or consumption."
+    },
+    {
+      "id": "day2_attempt_1105_lock",
+      "day": 2,
+      "time": "19:49:04",
+      "elapsed_seconds": 180,
+      "player_actions": [
+        "attempt opening 1105 using established lock-opening skill"
+      ],
+      "narrative": "Abstract skill check fails, door stays closed. Ma Long remains outside.",
+      "skill_check": {
+        "seed": 218044,
+        "roll": 0.7395493935327977,
+        "probability": 0.45,
+        "success": false,
+        "method": "abstract fictional adjudication only"
+      },
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 86.18333333333331,
+          "to": 85.68333333333331
+        },
+        {
+          "item": "phone in 1204",
+          "from": 23.951944444444482,
+          "to": 23.90194444444448
+        }
+      ],
+      "assumptions": "Three minutes for one abstract attempt, provisional 45% encounter check consistent with prior attempts; no global skill formula, no equipment consumption, forced entry, room inspection, or collection."
     }
   ],
   "pending_events": [
@@ -5701,7 +5732,7 @@
     {
       "id": "day2_1105_arrival",
       "time": "19:46:04",
-      "status": "player outside closed 1105; no new attempt or interior entry"
+      "status": "attempt failed; door remains closed"
     }
   ],
   "initialization": {
