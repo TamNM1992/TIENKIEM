@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:44:06",
-    "elapsed_seconds": 84726,
+    "time": "06:44:24",
+    "elapsed_seconds": 84744,
     "day_hours": 24,
-    "phase": "unit_1205_door_conversation"
+    "phase": "unit_1206_threshold"
   },
   "characters": {
     "ma_long": {
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:floor12:outside_1205",
+      "location": "building_A:floor12:outside_1206",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -268,7 +268,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 60.984722222222246,
+        "smartphone_battery_percent": 60.97972222222224,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -398,11 +398,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 93.56944444444443,
+                "charge_percent": 93.51944444444443,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2315
+                "active_seconds": 2333
               }
             },
             {
@@ -533,7 +533,8 @@
           "day1_search_1203_supplies",
           "day1_transfer_1203_approach_1205",
           "day1_1205_food_request",
-          "day1_1205_reply_about_corridor"
+          "day1_1205_reply_about_corridor",
+          "day1_leave_1205_approach_1206"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -843,9 +844,10 @@
       "knowledge": {
         "cultivation": false,
         "heard_disturbance_earlier": "heard indistinct shouting from corridor direction; cannot identify source or actors",
-        "visitor_claim": "does not know source of shouting; suggests an infected creature attacked; reports no creatures currently seen in floor corridor"
+        "visitor_claim": "does not know source of shouting; suggests an infected creature attacked; reports no creatures currently seen in floor corridor",
+        "visitor_claimed_unit": "1204, unverified"
       },
-      "current_action": "keeps door closed, asks again which apartment visitor lives in, declines to open until identity established",
+      "current_action": "remains behind closed door; conversation ended",
       "provenance": "first interaction NPC initialized; private profile not revealed; no visual identification or numeric combat roll"
     }
   },
@@ -896,7 +898,7 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "06:43:23",
+          "at": "06:44:24",
           "unit_1201_door": "closed on departure",
           "hallway_woman": {
             "id": "hall12_woman_01",
@@ -911,8 +913,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:44:06",
-            "description": "quiet conversation through closed 1205 door continues; no new movement observed"
+            "at": "06:44:24",
+            "description": "Faint indistinct voices within 1206; no conversation initiated."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -925,7 +927,8 @@
           "lighting": "main corridor lights off; headlamp illuminates immediate area",
           "unit_1202_door": "closed; did not open on gentle handle test",
           "unit_1203_door": "closed on departure",
-          "unit_1205_door": "closed, intact"
+          "unit_1205_door": "closed, intact",
+          "unit_1206_door": "closed, intact"
         }
       },
       "utilities": {
@@ -1445,13 +1448,22 @@
       },
       "unit_1205": {
         "observed": {
-          "time": "06:44:06",
+          "time": "06:44:14",
           "entry": "closed; no opening",
           "visible_condition": "a plastic bag of groceries sits beside the entrance, contents not examined",
-          "audible": "female replies: Thế à... Nhưng anh ở căn nào? Tôi chưa nhận ra giọng anh. Anh thông cảm, tôi không dám mở cửa lúc này.",
+          "audible": "female replies quietly 'Vâng.' after visitor identifies himself as 1204 and says opening unnecessary",
           "occupancy": "at least one female speaker; identity and other occupants not confirmed"
         },
         "provenance": "immediate conditions fixed upon first approach; contents, identities and interior not examined"
+      },
+      "unit_1206": {
+        "observed": {
+          "time": "06:44:24",
+          "entry": "closed, intact; locking not tested",
+          "audible": "faint indistinct conversation inside, stops during brief observation",
+          "occupancy": "not visually verified; previously male resident reported wife and daughter inside"
+        },
+        "provenance": "first direct observation of 1206 entrance; interior not examined"
       }
     },
     "local_events": [
@@ -3300,6 +3312,30 @@
         }
       ],
       "assumptions": "19 seconds of quiet conversation; NPC does not know actual prior confrontation; retains cautious profile and repeats unanswered identity question."
+    },
+    {
+      "id": "day1_leave_1205_approach_1206",
+      "day": 1,
+      "time": "06:44:24",
+      "elapsed_seconds": 18,
+      "player_actions": [
+        "knock on 1205 door and say '1204, cô không cần mở nữa'",
+        "proceed to 1206"
+      ],
+      "narrative": "Female resident acknowledges quietly without opening. Ma Long walks to 1206, finds door closed and intact, hears faint voices inside that fall silent. No knock at 1206, no entry or new inventory.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.56944444444443,
+          "to": 93.51944444444443
+        },
+        {
+          "item": "phone in 1204",
+          "from": 60.984722222222246,
+          "to": 60.97972222222224
+        }
+      ],
+      "assumptions": "18 seconds of speech and short walk; first observation of 1206 exterior; no inference of verified occupants or lock status, no additional player speech."
     }
   ],
   "pending_events": [
@@ -3339,7 +3375,12 @@
     {
       "id": "day1_1205_entry",
       "time": "06:43:23",
-      "status": "resident still cautious, repeats unanswered question about apartment; door closed, no resources transferred"
+      "status": "conversation ended; visitor stated 1204; resident did not open; no transfer"
+    },
+    {
+      "id": "day1_1206_entry",
+      "time": "06:44:24",
+      "status": "Ma Long outside closed door, has not knocked; faint voices inside"
     }
   ],
   "initialization": {
