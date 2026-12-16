@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "05:03:18",
-    "elapsed_seconds": 251478,
+    "time": "06:00:00",
+    "elapsed_seconds": 254880,
     "day_hours": 24,
-    "phase": "day3_1206_rendezvous_agreed"
+    "phase": "day3_1206_rendezvous_arrived"
   },
   "characters": {
     "ma_long": {
@@ -180,15 +180,15 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "ate cooked noodles and canned food for dinner; no numerical hunger model",
-        "hydration_observation": "0.8 L potable water used in meal, 0.3 L consumed separately",
+        "hunger_observation": "ate breakfast, no numerical hunger model",
+        "hydration_observation": "0.4 L water used in meal, 0.3 L drunk separately",
         "last_meal": {
-          "day": 2,
-          "time": "20:20:00",
-          "instant_noodle_packets": 2,
+          "day": 3,
+          "time": "05:20:00",
+          "instant_noodle_packets": 1,
           "canned_food_units": 1,
-          "drinking_water_l": 1.1,
-          "water_for_cooking_l": 0.8,
+          "drinking_water_l": 0.7,
+          "water_for_cooking_l": 0.4,
           "water_drunk_separately_l": 0.3
         },
         "biological_contact": {
@@ -259,6 +259,17 @@
             "water_for_cooking_l": 0.8,
             "water_drunk_separately_l": 0.3
           }
+        ],
+        "meals_day3": [
+          {
+            "day": 3,
+            "time": "05:20:00",
+            "instant_noodle_packets": 1,
+            "canned_food_units": 1,
+            "drinking_water_l": 0.7,
+            "water_for_cooking_l": 0.4,
+            "water_drunk_separately_l": 0.3
+          }
         ]
       },
       "location": "building_A:floor12:outside_1206",
@@ -281,15 +292,23 @@
       },
       "inventory": {
         "worn": {
-          "casual_clothes": 1,
+          "field_uniform": 1,
+          "combat_boots": 1,
+          "tactical_gloves": 1,
+          "protective_helmet": 1,
+          "body_armor": 1,
+          "field_pack": 1,
           "headlamp": 1
         },
-        "carried": {},
+        "carried": {
+          "field_knife": 1,
+          "screwdriver": 1
+        },
         "apartment": {
-          "drinking_water_l": 31.65,
+          "drinking_water_l": 30.95,
           "rice_dry_kg": 22,
-          "instant_noodle_packets": 46,
-          "canned_food_units": 14,
+          "instant_noodle_packets": 45,
+          "canned_food_units": 13,
           "eggs": 6,
           "cooking_oil_l": 1.7,
           "kitchen_knife": 2,
@@ -301,16 +320,16 @@
           "smartphone": 1,
           "power_bank": 1,
           "ordinary_clothing_sets": 5,
-          "tap_water_stored_l": 141,
+          "tap_water_stored_l": 140.5,
           "television": 1,
           "cracker_packets": 2,
           "lighter": 1,
           "large_pot": 1,
           "toilet_paper_rolls": 3,
-          "soap_bars": 0.88,
+          "soap_bars": 0.87,
           "dry_vermicelli_kg": 1,
           "hammer": 1,
-          "screwdriver": 2,
+          "screwdriver": 1,
           "clean_towels": 2,
           "casual_clothes_removed": 1,
           "salt_kg": 0.5,
@@ -318,8 +337,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 16.14805555555559,
-        "power_bank_charge_percent": 99.25833333333334,
+        "smartphone_battery_percent": 43.553055555555595,
+        "power_bank_charge_percent": 85.08333333333334,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -351,7 +370,7 @@
               "id": "bathtub",
               "name": "Bồn tắm",
               "capacity_l": 120,
-              "water_l": 119,
+              "water_l": 118.5,
               "water_quality": "tap water, unverified potable, open container"
             },
             {
@@ -376,7 +395,7 @@
               "water_quality": "tap water, unverified potable"
             }
           ],
-          "total_l": 141,
+          "total_l": 140.5,
           "source": "mains",
           "potability": "unverified; separate from existing 18 L drinking water",
           "flow_l_min": 10,
@@ -394,7 +413,7 @@
               "condition": "good",
               "location": "split",
               "allocation": {
-                "gear_set_aside": 1,
+                "worn": 1,
                 "storage_trunk": 1
               }
             },
@@ -404,7 +423,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "tactical_gloves",
@@ -412,7 +431,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "1204:gear_set_aside",
+              "location": "worn",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
@@ -420,28 +439,28 @@
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
               "condition": "good, two plates present",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, set aside; residue not cleaned",
-              "location": "1204:gear_set_aside",
+              "condition": "good, sheathed; residue not cleaned",
+              "location": "carried",
               "contamination": "fresh biological residue, not cleaned"
             },
             {
@@ -451,11 +470,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 78.3944444444444,
+                "charge_percent": 75.06111111111107,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 7778
+                "active_seconds": 8978
               }
             },
             {
@@ -490,7 +509,7 @@
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": false,
+          "equipped": true,
           "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
@@ -550,7 +569,7 @@
         "field_pack_contents": {
           "source": null,
           "items": [],
-          "status": "empty pack set aside at 1204",
+          "status": "empty pack worn",
           "last_deposit": {
             "time": "19:51:04",
             "items": [
@@ -646,8 +665,8 @@
             "sealed_canisters": 2,
             "opened_canisters": 1,
             "nominal_net_g_per_canister": 220,
-            "opened_remaining_g": 205,
-            "total_remaining_g": 645,
+            "opened_remaining_g": 195,
+            "total_remaining_g": 635,
             "provenance": "provisional ordinary mini-canister size 220 g, estimated 15 g for this meal; no confirmed fuel-consumption model"
           }
         }
@@ -723,7 +742,8 @@
           "day3_1206_reply_about_conditions",
           "day3_1206_discuss_stairs",
           "day3_invite_1206_upper_floor_search",
-          "day3_accept_1206_rendezvous"
+          "day3_accept_1206_rendezvous",
+          "day3_breakfast_meet_1206"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -769,7 +789,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:1206:entry_inside",
+      "location": "building_A:floor12:outside_1206",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -802,12 +822,27 @@
         "ma_long_latest_report": "Ma Long says few survivors remain and suspects zombies cannot climb stairs, thus lower floors may be more dangerous. Claim unverified, not a species rule.",
         "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration"
       },
-      "current_action": "ends conversation, retreats from entry inside own apartment to inform family and prepare for agreed meeting",
+      "current_action": "arrived for agreed rendezvous, asks where to start, waits for reply",
       "status": {
-        "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
+        "observable": "wearing thick jacket, trousers, shoes, backpack, holding ordinary flashlight; no obvious injury visible",
         "combat_stats_pending": true
       },
-      "provenance": "first observed named NPC initialized and fixed at this turn; private information not disclosed unless spoken or observed"
+      "provenance": "first observed named NPC initialized and fixed at this turn; private information not disclosed unless spoken or observed",
+      "inventory": {
+        "provenance": "ordinary personal possessions fixed on first observed outing, no assumed military gear",
+        "worn": {
+          "thick_jacket": 1,
+          "trousers": 1,
+          "shoes": 1,
+          "backpack": 1
+        },
+        "carried": {
+          "flashlight": 1,
+          "household_hammer": 1
+        },
+        "other_contents": "not inspected; no quantified supplies established",
+        "item_modifiers": "not initialized; lock before combat"
+      }
     },
     "hallway_man_01": {
       "id": "hallway_man_01",
@@ -1808,10 +1843,10 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "05:03:18",
-          "entry": "closed, not opened",
-          "audible": "man says see you at six, then footsteps retreat inside",
-          "occupancy": "resident verbally reports three household members; not visually verified",
+          "time": "06:00:00",
+          "entry": "closed after male resident exits; external locking not visually verified",
+          "audible": "resident speaks to Ma Long at agreed rendezvous",
+          "occupancy": "male resident outside; wife and daughter reportedly inside, not visually verified",
           "food_report": "resident self-reports sufficient food for today and possibly tomorrow morning; quantities unverified",
           "day": 3
         },
@@ -5760,6 +5795,71 @@
         }
       ],
       "assumptions": "Nine seconds of dialogue. Acceptance establishes a future in-game rendezvous only; no automatic preparation, meal, departure or skip to 06:00. Existing provisional charge and lamp models continue."
+    },
+    {
+      "id": "day3_breakfast_meet_1206",
+      "day": 3,
+      "time": "06:00:00",
+      "elapsed_seconds": 3402,
+      "player_actions": [
+        "return home",
+        "eat breakfast",
+        "attend agreed 06:00 meeting"
+      ],
+      "narrative": "Ma Long returns home, washes hands, cooks one packet of noodles and eats with one canned food serving; waits and equips usual field gear and existing screwdriver as routine preparation for agreed exploration. Phone stays connected to power bank in apartment. At 06:00 he reaches 1206, where Hùng appears with thick jacket, backpack, flashlight and household hammer, closes his door, asks: Anh định bắt đầu từ tầng 13 chứ? Neither ascends yet.",
+      "resource_changes": [
+        {
+          "item": "instant_noodle_packets",
+          "from": 46,
+          "to": 45
+        },
+        {
+          "item": "canned_food_units",
+          "from": 14,
+          "to": 13
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 31.65,
+          "to": 30.95
+        },
+        {
+          "item": "tap_water_stored_l",
+          "from": 141,
+          "to": 140.5
+        },
+        {
+          "item": "soap_bars",
+          "from": 0.88,
+          "to": 0.87
+        },
+        {
+          "item": "gas fuel (g, provisional)",
+          "from": 645,
+          "to": 635
+        },
+        {
+          "item": "screwdriver",
+          "from": "1204",
+          "to": "carried"
+        },
+        {
+          "item": "phone",
+          "from": 16.14805555555559,
+          "to": 43.553055555555595
+        },
+        {
+          "item": "power_bank",
+          "from": 99.25833333333334,
+          "to": 85.08333333333334
+        },
+        {
+          "item": "headlamp",
+          "from": 78.3944444444444,
+          "to": 75.06111111111107
+        }
+      ],
+      "assumptions": "Breakfast and handwashing quantities chosen as routine; fuel estimate provisional 10 g, lamp active total 20 minutes. Prior exploration gear and one existing screwdriver equipped as routine preparation, knife not cleaned. Phone continues charging at 1204. NPC observed gear initialized once; unknown contents and combat stats not invented. No automatic ascent, no new rescue information asserted."
     }
   ],
   "pending_events": [
@@ -5877,7 +5977,7 @@
     {
       "id": "day3_1206_morning_contact",
       "time": "05:01:30",
-      "status": "conversation ended; agreed meeting outside 1206 at 06:00 day 3; departure and preparations not yet observed",
+      "status": "rendezvous fulfilled",
       "actors": [
         "resident_1206_male_01"
       ]
@@ -5886,7 +5986,7 @@
       "id": "day3_1206_rendezvous",
       "day": 3,
       "time": "06:00:00",
-      "status": "agreed future rendezvous; not yet occurred",
+      "status": "both arrived at 06:00; exploration not begun",
       "actors": [
         "ma_long",
         "resident_1206_male_01"
