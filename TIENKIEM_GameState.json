@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:04:40",
-    "elapsed_seconds": 215560,
+    "time": "19:06:25",
+    "elapsed_seconds": 215665,
     "day_hours": 24,
-    "phase": "day2_floor11_arrival"
+    "phase": "day2_floor11_corridor_checked"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:floor11:stairwell_entrance",
+      "location": "building_A:floor11:outside_1106",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.641944444444476,
+        "smartphone_battery_percent": 24.61277777777781,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 93.08333333333333,
+                "charge_percent": 92.79166666666666,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2490
+                "active_seconds": 2595
               }
             },
             {
@@ -579,7 +579,8 @@
           "day2_open_balcony_observe",
           "day2_shelter_until_neighbor_visit",
           "day2_reply_to_neighbor",
-          "day2_wait_dark_descend_floor11"
+          "day2_wait_dark_descend_floor11",
+          "day2_floor11_corridor_check"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1580,14 +1581,118 @@
         "emergency_stairwells": 2,
         "observations": {
           "day": 2,
-          "time": "19:04:40",
+          "time": "19:06:25",
           "stairwell_door": "closed but opens normally on arrival; no visible damage",
           "lighting": "mains lights off; headlamp illuminates limited corridor",
-          "visible": "overturned plastic bucket near elevator lobby, dried blood marks on tiles, two motionless bodies visible near elevator doors approximately 8 m away",
-          "audible": "intermittent faint scraping from beyond elevator lobby; source unknown",
-          "occupancy": "unverified; no clearly moving person in immediate field of view; apartment doors not yet individually inspected"
+          "visible": "two previously observed bodies remain motionless during passage; one adult male and one adult female, no direct examination; dried blood and overturned bucket near elevator lobby",
+          "audible": "scraping localized to interior side of closed 1106 door; source not visually identified",
+          "occupancy": "all six entrances inspected from corridor, no moving person seen in corridor; interiors not cleared",
+          "unit_checks": [
+            {
+              "id": "1101",
+              "entry": "closed, handle test does not open",
+              "audible": "no clear sound",
+              "visible_condition": "intact"
+            },
+            {
+              "id": "1102",
+              "entry": "ajar about 15 cm",
+              "audible": "no clear sound",
+              "visible_condition": "dark entrance, overturned footwear visible"
+            },
+            {
+              "id": "1103",
+              "entry": "closed, handle test does not open",
+              "audible": "no clear sound",
+              "visible_condition": "dried blood on threshold"
+            },
+            {
+              "id": "1104",
+              "entry": "fully open",
+              "audible": "no clear sound",
+              "visible_condition": "living room partially visible; furniture disturbed, no moving person visible from corridor"
+            },
+            {
+              "id": "1105",
+              "entry": "closed, handle test does not open",
+              "audible": "no clear sound",
+              "visible_condition": "intact"
+            },
+            {
+              "id": "1106",
+              "entry": "closed, handle test not performed after sound localized",
+              "audible": "intermittent scraping and dull impacts from inside against door",
+              "visible_condition": "door intact, handle intermittently moves slightly"
+            }
+          ]
         },
         "provenance": "floor layout inherited from established building; immediate observed conditions fixed on first visit, unknown identities and stats not resolved"
+      },
+      "unit_1101": {
+        "observed": {
+          "day": 2,
+          "time": "19:06:25",
+          "entry": "closed, handle test does not open",
+          "audible": "no clear sound",
+          "visible_condition": "intact",
+          "occupancy": "unknown; no interior inspection"
+        },
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+      },
+      "unit_1102": {
+        "observed": {
+          "day": 2,
+          "time": "19:06:25",
+          "entry": "ajar about 15 cm",
+          "audible": "no clear sound",
+          "visible_condition": "dark entrance, overturned footwear visible",
+          "occupancy": "unknown; no interior inspection"
+        },
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+      },
+      "unit_1103": {
+        "observed": {
+          "day": 2,
+          "time": "19:06:25",
+          "entry": "closed, handle test does not open",
+          "audible": "no clear sound",
+          "visible_condition": "dried blood on threshold",
+          "occupancy": "unknown; no interior inspection"
+        },
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+      },
+      "unit_1104": {
+        "observed": {
+          "day": 2,
+          "time": "19:06:25",
+          "entry": "fully open",
+          "audible": "no clear sound",
+          "visible_condition": "living room partially visible; furniture disturbed, no moving person visible from corridor",
+          "occupancy": "unknown; no interior inspection"
+        },
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+      },
+      "unit_1105": {
+        "observed": {
+          "day": 2,
+          "time": "19:06:25",
+          "entry": "closed, handle test does not open",
+          "audible": "no clear sound",
+          "visible_condition": "intact",
+          "occupancy": "unknown; no interior inspection"
+        },
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+      },
+      "unit_1106": {
+        "observed": {
+          "day": 2,
+          "time": "19:06:25",
+          "entry": "closed, handle test not performed after sound localized",
+          "audible": "intermittent scraping and dull impacts from inside against door",
+          "visible_condition": "door intact, handle intermittently moves slightly",
+          "occupancy": "unknown; no interior inspection"
+        },
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
       }
     },
     "local_events": [
@@ -3854,6 +3959,30 @@
         }
       ],
       "assumptions": "Darkness set at 19:00 in fictional city; 4 min 40 sec for routine gear and descent, lamp active final 100 sec. Same gear as prior outings assumed as incidental preparation; no automatic meal, cleaning, charging, or external locking; no hidden occupant identification or combat."
+    },
+    {
+      "id": "day2_floor11_corridor_check",
+      "day": 2,
+      "time": "19:06:25",
+      "elapsed_seconds": 105,
+      "player_actions": [
+        "walk along entire floor 11 corridor",
+        "inspect apartment entrances"
+      ],
+      "narrative": "Ma Long traverses corridor, inspects all six entrances. 1101, 1103, 1105 closed and do not open on light handle check; 1102 ajar, 1104 fully open. Two motionless bodies near elevators remain still during passage. Scraping localized behind closed 1106, with intermittent dull impacts and slight handle motion. Stops outside 1106; no direct examination of bodies, no room entry, no combat or acquisition.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.08333333333333,
+          "to": 92.79166666666666
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.641944444444476,
+          "to": 24.61277777777781
+        }
+      ],
+      "assumptions": "105 seconds light walking and exterior inspection; no force or interior entry implied by corridor check; first entrance conditions fixed, no hidden occupants identified, no combat. Stamina already full."
     }
   ],
   "pending_events": [
@@ -3923,7 +4052,12 @@
     {
       "id": "day2_floor11_bodies",
       "time": "19:04:40",
-      "status": "two motionless bodies near elevator lobby observed at distance; faint scraping beyond, source unidentified; no examination or combat"
+      "status": "two bodies remain motionless, not examined; scraping localized to closed 1106 door, source unidentified"
+    },
+    {
+      "id": "day2_floor11_1106_noise",
+      "time": "19:06:25",
+      "status": "intermittent scraping and dull impact behind closed 1106, handle moves slightly; no contact or identified occupant"
     }
   ],
   "initialization": {
