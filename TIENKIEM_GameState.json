@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:34:08",
-    "elapsed_seconds": 84128,
+    "time": "06:39:08",
+    "elapsed_seconds": 84428,
     "day_hours": 24,
-    "phase": "unit_1203_resident_dead"
+    "phase": "unit_1203_supplies_located"
   },
   "characters": {
     "ma_long": {
@@ -163,7 +163,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 606
+          "current": 714
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:1203:living_room_near_resident",
+      "location": "building_A:1203:kitchen",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -264,7 +264,7 @@
           "soap_bars": 0.9,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 61.15083333333336,
+        "smartphone_battery_percent": 61.067500000000024,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -394,11 +394,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 95.23055555555553,
+                "charge_percent": 94.3972222222222,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 1717
+                "active_seconds": 2017
               }
             },
             {
@@ -525,7 +525,8 @@
           "day1_approach_1203",
           "day1_enter_1203",
           "day1_1203_attack_resident",
-          "day1_1203_finish_encounter"
+          "day1_1203_finish_encounter",
+          "day1_search_1203_supplies"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1171,13 +1172,17 @@
       },
       "unit_1203": {
         "observed": {
-          "time": "06:34:08",
+          "time": "06:39:08",
           "entry": "opened enough to enter, not latched",
           "visible_condition": "overturned shoe rack, disordered living room, chair lying sideways, daylight through curtains",
-          "audible": "irregular thud from resident trying to shift a fallen wooden cabinet near his legs",
-          "occupancy": "one deceased resident observed; other rooms unexamined",
+          "audible": "no further voices inside during inspection; no confirmed response from corridor",
+          "occupancy": "one deceased resident in living room; no other occupants found during visual inspection",
           "survivor": "resident collapsed, motionless after attack; deceased",
-          "wooden_fragment": "on floor, not collected"
+          "wooden_fragment": "on floor, not collected",
+          "bedroom_1": "unoccupied; personal belongings and family photographs",
+          "bedroom_2": "unoccupied; bedding and personal belongings",
+          "bathroom": "unoccupied",
+          "kitchen": "unoccupied; shelf-stable provisions identified; refrigerator unpowered, perishables not assessed as usable"
         },
         "provenance": "entry and immediate observable conditions initialized on first approach; interior inhabitants and supplies not yet observed",
         "layout": {
@@ -1185,6 +1190,101 @@
           "living_room": "visible from entrance",
           "kitchen": "partly visible",
           "bedroom_doors": "two visible doors, not inspected"
+        },
+        "supplies": {
+          "initialized_at": "06:39:08",
+          "provenance": "ordinary household stocks fixed on first search; no automatic acquisition or later reroll",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo khô",
+              "qty": 4,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "kitchen"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 9,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 4,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống đóng chai",
+              "qty": 4,
+              "unit": "chai 1.5 L",
+              "condition": "sealed",
+              "location": "kitchen"
+            },
+            {
+              "id": "dry_vermicelli",
+              "name": "Bún khô",
+              "qty": 1,
+              "unit": "kg",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "cooking_oil",
+              "name": "Dầu ăn",
+              "qty": 0.5,
+              "unit": "lít",
+              "condition": "bottle",
+              "location": "kitchen"
+            },
+            {
+              "id": "flashlight",
+              "name": "Đèn pin",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "untested",
+              "location": "bedroom 1"
+            },
+            {
+              "id": "AA_batteries",
+              "name": "Pin AA",
+              "qty": 4,
+              "unit": "viên",
+              "condition": "sealed",
+              "location": "bedroom 1 drawer"
+            },
+            {
+              "id": "hammer",
+              "name": "Búa gia dụng",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "household toolbox"
+            },
+            {
+              "id": "screwdriver",
+              "name": "Tua vít",
+              "qty": 2,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "household toolbox"
+            },
+            {
+              "id": "towel",
+              "name": "Khăn sạch",
+              "qty": 2,
+              "unit": "cái",
+              "condition": "dry",
+              "location": "bedroom cupboard"
+            }
+          ],
+          "collected": []
         }
       }
     },
@@ -2864,6 +2964,34 @@
           "to": 61.15083333333336
         }
       ]
+    },
+    {
+      "id": "day1_search_1203_supplies",
+      "day": 1,
+      "time": "06:39:08",
+      "elapsed_seconds": 300,
+      "player_actions": [
+        "inspect apartment 1203"
+      ],
+      "narrative": "Ma Long checks both bedrooms, bathroom and kitchen. No other occupants found. Ordinary household provisions and tools recorded at first inspection; nothing acquired, consumed or examined on the deceased. Entrance remains open; no confirmed external reaction to earlier shouting.",
+      "resource_changes": [
+        {
+          "item": "the",
+          "from": 606,
+          "to": 714
+        },
+        {
+          "item": "headlamp",
+          "from": 95.23055555555553,
+          "to": 94.3972222222222
+        },
+        {
+          "item": "phone",
+          "from": 61.15083333333336,
+          "to": 61.067500000000024
+        }
+      ],
+      "assumptions": "Five-minute inspection, light activity recovery 0.05% max stamina/sec per existing rule; household inventory initialized once; no extra player action, no forced entry elsewhere, no new combat or wear parameters."
     }
   ],
   "pending_events": [
@@ -2898,7 +3026,7 @@
     {
       "id": "day1_1203_entry",
       "time": "06:33:35",
-      "status": "resident killed; main door still open; other rooms unexamined; external response to earlier cries unknown"
+      "status": "apartment visually inspected, no other occupants found, supplies identified but not acquired; entry remains open"
     }
   ],
   "initialization": {
