@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "05:01:30",
-    "elapsed_seconds": 251370,
+    "time": "05:02:09",
+    "elapsed_seconds": 251409,
     "day_hours": 24,
-    "phase": "day3_1206_morning_contact"
+    "phase": "day3_1206_discuss_food_search"
   },
   "characters": {
     "ma_long": {
@@ -318,8 +318,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 15.278055555555593,
-        "power_bank_charge_percent": 99.70833333333333,
+        "smartphone_battery_percent": 15.592222222222258,
+        "power_bank_charge_percent": 99.54583333333333,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -451,11 +451,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 78.69444444444441,
+                "charge_percent": 78.58611111111108,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 7670
+                "active_seconds": 7709
               }
             },
             {
@@ -719,7 +719,8 @@
           "day2_attempt_1105_lock",
           "day2_deposit_and_attempt_1202",
           "day2_cook_dinner_rest_day3",
-          "day3_charge_phone_visit_1206"
+          "day3_charge_phone_visit_1206",
+          "day3_1206_reply_about_conditions"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -795,9 +796,9 @@
         "visitor_question": "asked household size and whether enough food remains",
         "visitor_statement": "checking household situation; mentioned communicating if help needed",
         "latest_report": "no new rescue notice received since previous suspension; reports food for today and perhaps tomorrow morning; asks whether neighbor has heard anything and whether corridor is safe",
-        "ma_long_latest_report": "same suspension SMS, claims no infected on this floor for now, advises waiting"
+        "ma_long_latest_report": "Ma Long says conditions unchanged, individual small floors relatively quiet, street still chaotic; unverified as general report"
       },
-      "current_action": "speaks through closed door, concerned about dwindling food, considering going out after daylight",
+      "current_action": "speaks through closed door; considers searching within building first, asks about lower floors",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -1803,9 +1804,9 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "05:01:30",
+          "time": "05:02:09",
           "entry": "closed, not opened",
-          "audible": "familiar male voice reports no new information, food enough for today and perhaps tomorrow morning, asks about corridor",
+          "audible": "man says he may search within building before going to street, asks whether Ma Long has been downstairs and whether infected are numerous",
           "occupancy": "resident verbally reports three household members; not visually verified",
           "food_report": "resident self-reports sufficient food for today and possibly tomorrow morning; quantities unverified",
           "day": 3
@@ -5642,6 +5643,34 @@
         }
       ],
       "assumptions": "Interpreted charging as connecting then visiting, not waiting until full; 20 seconds connection, 70 seconds subsequent charging, 60 seconds lamp on. Power bank effective capacity provisionally two full phone charges because actual model unspecified; continuing charging until disconnected or full, cap at available energy. Resident's report is subjective, not verified inventory or confirmed outside safety. No armor or knife equipped, no food consumed."
+    },
+    {
+      "id": "day3_1206_reply_about_conditions",
+      "day": 3,
+      "time": "05:02:09",
+      "elapsed_seconds": 39,
+      "player_actions": [
+        "tell neighbor situation unchanged, floors relatively quiet, street chaotic"
+      ],
+      "narrative": "Ma Long gives his assessment through closed door. Hùng replies: Vậy chắc tôi tìm quanh trong tòa nhà trước, chứ xuống đường lúc này nguy hiểm quá. Anh đã xuống mấy tầng dưới chưa? Có nhiều người bị nhiễm không? Door remains closed; no further player action, transfer or promise of cooperation.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 15.278055555555593,
+          "to": 15.592222222222258
+        },
+        {
+          "item": "power_bank",
+          "from": 99.70833333333333,
+          "to": 99.54583333333333
+        },
+        {
+          "item": "headlamp",
+          "from": 78.69444444444441,
+          "to": 78.58611111111108
+        }
+      ],
+      "assumptions": "39 seconds conversation; NPC treats player statement as report, not verified building-wide or fresh street observation. Charging and lamp use continue at existing provisional rates."
     }
   ],
   "pending_events": [
@@ -5759,7 +5788,7 @@
     {
       "id": "day3_1206_morning_contact",
       "time": "05:01:30",
-      "status": "conversation ongoing through closed door; resident asks about situation and possible search for food",
+      "status": "ongoing conversation; resident considers searching building first and asks about lower floors",
       "actors": [
         "resident_1206_male_01"
       ]
