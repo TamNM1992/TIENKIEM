@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "08:52:00",
-    "elapsed_seconds": 178800,
+    "time": "08:54:00",
+    "elapsed_seconds": 178920,
     "day_hours": 24,
-    "phase": "day2_reception_suspended_notice"
+    "phase": "day2_balcony_observation"
   },
   "characters": {
     "ma_long": {
@@ -243,7 +243,7 @@
           }
         ]
       },
-      "location": "building_A:1204:living_room",
+      "location": "building_A:1204:balcony",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -288,7 +288,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 34.853055555555585,
+        "smartphone_battery_percent": 34.81972222222225,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -560,7 +560,8 @@
           "day1_return_1204_after_1206",
           "day1_shelter_until_notice",
           "day1_wait_until_local_evacuation_notice",
-          "day2_shelter_until_reception_suspension"
+          "day2_shelter_until_reception_suspension",
+          "day2_open_balcony_observe"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -912,7 +913,35 @@
           "tap_status": "closed after filling"
         },
         "windows": "all closed and latched",
-        "balcony_door": "closed and latched"
+        "balcony_door": "open",
+        "balcony_view_geometry": {
+          "facade": "1204,1205,1206 share same exterior facade; 1201–1203 opposite side of central corridor",
+          "adjacent": "1205 adjacent to 1204, separated by solid partition; only outer edge of 1205 balcony visible from 1204; 1206 beyond 1205, interior not visible",
+          "vertical": "partial views of projecting balconies above and below and their occupants only if near railing",
+          "provenance": "fixed exterior layout established on first balcony inspection, consistent with existing central corridor and 1201 opposite 1204"
+        },
+        "last_balcony_observation": {
+          "day": 2,
+          "time": "08:54:00",
+          "from": "1204 balcony",
+          "same_floor": {
+            "1205": "balcony glazing closed, curtain drawn; no person visible",
+            "1206": "outer railing partially visible; cannot see inside",
+            "1201–1203": "opposite facade, not visible"
+          },
+          "other_floors": [
+            {
+              "unit": "one balcony several floors below",
+              "observation": "white cloth hanging over rail; purpose unknown"
+            },
+            {
+              "unit": "balcony above and to the side",
+              "observation": "one adult briefly visible near railing then retreats indoors; identity unknown"
+            }
+          ],
+          "street": "several stationary vehicles, scattered litter; a few people moving unevenly near parked cars, too far to identify; no uniformed rescuers seen in immediate field of view",
+          "limitations": "brief visual observation only, no call, no crossing, no verified occupancy or safe route"
+        }
       },
       "floor_12": {
         "units": [
@@ -957,7 +986,29 @@
           "unit_1202_door": "closed; did not open on gentle handle test",
           "unit_1203_door": "closed on departure",
           "unit_1205_door": "closed, intact",
-          "unit_1206_door": "closed, intact"
+          "unit_1206_door": "closed, intact",
+          "last_balcony_observation": {
+            "day": 2,
+            "time": "08:54:00",
+            "from": "1204 balcony",
+            "same_floor": {
+              "1205": "balcony glazing closed, curtain drawn; no person visible",
+              "1206": "outer railing partially visible; cannot see inside",
+              "1201–1203": "opposite facade, not visible"
+            },
+            "other_floors": [
+              {
+                "unit": "one balcony several floors below",
+                "observation": "white cloth hanging over rail; purpose unknown"
+              },
+              {
+                "unit": "balcony above and to the side",
+                "observation": "one adult briefly visible near railing then retreats indoors; identity unknown"
+              }
+            ],
+            "street": "several stationary vehicles, scattered litter; a few people moving unevenly near parked cars, too far to identify; no uniformed rescuers seen in immediate field of view",
+            "limitations": "brief visual observation only, no call, no crossing, no verified occupancy or safe route"
+          }
         }
       },
       "utilities": {
@@ -1552,6 +1603,33 @@
             "A replacement reception location or reopening time has not yet been announced."
           ],
           "verification": "message received; authority origin claimed; actual local events and conditions not independently observed"
+        }
+      },
+      {
+        "id": "day2_balcony_observation",
+        "day": 2,
+        "time": "08:54:00",
+        "observed": {
+          "day": 2,
+          "time": "08:54:00",
+          "from": "1204 balcony",
+          "same_floor": {
+            "1205": "balcony glazing closed, curtain drawn; no person visible",
+            "1206": "outer railing partially visible; cannot see inside",
+            "1201–1203": "opposite facade, not visible"
+          },
+          "other_floors": [
+            {
+              "unit": "one balcony several floors below",
+              "observation": "white cloth hanging over rail; purpose unknown"
+            },
+            {
+              "unit": "balcony above and to the side",
+              "observation": "one adult briefly visible near railing then retreats indoors; identity unknown"
+            }
+          ],
+          "street": "several stationary vehicles, scattered litter; a few people moving unevenly near parked cars, too far to identify; no uniformed rescuers seen in immediate field of view",
+          "limitations": "brief visual observation only, no call, no crossing, no verified occupancy or safe route"
         }
       }
     ],
@@ -3636,6 +3714,25 @@
         }
       ],
       "assumptions": "13h12m advance to meaningful information; normal overnight routine interpreted as eight hours sleep and gear set aside, no cleaning. Breakfast two cans, total 0.8 L water including between meals. Existing standby drain; no cooking fuel, no automatic charging or unverified NPC developments; fictional SMS claims not independently established."
+    },
+    {
+      "id": "day2_open_balcony_observe",
+      "day": 2,
+      "time": "08:54:00",
+      "elapsed_seconds": 120,
+      "player_actions": [
+        "open balcony door",
+        "look toward other apartments"
+      ],
+      "narrative": "Ma Long opens his balcony door and observes neighboring balconies and street. 1205 curtains closed, 1206 only partially visible, opposite apartments cannot be seen from this facade. A white cloth hangs from a lower balcony, one adult briefly appears above and to the side, distant figures near parked cars not identifiable. No communication or contact. Apartment main door remains locked.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 34.853055555555585,
+          "to": 34.81972222222225
+        }
+      ],
+      "assumptions": "Two minutes of observation; first exterior geometry fixed without changing known interior layout. Observations limited to visible signs, no hidden identities or motives disclosed. No equipment change, supplies, combat or additional player action."
     }
   ],
   "pending_events": [
