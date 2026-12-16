@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "06:00:00",
-    "elapsed_seconds": 254880,
+    "time": "06:00:48",
+    "elapsed_seconds": 254928,
     "day_hours": 24,
-    "phase": "day3_1206_rendezvous_arrived"
+    "phase": "day3_floor13_arrival"
   },
   "characters": {
     "ma_long": {
@@ -272,7 +272,7 @@
           }
         ]
       },
-      "location": "building_A:floor12:outside_1206",
+      "location": "building_A:floor13:stairwell_entrance",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -337,8 +337,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 43.553055555555595,
-        "power_bank_charge_percent": 85.08333333333334,
+        "smartphone_battery_percent": 43.93972222222226,
+        "power_bank_charge_percent": 84.88333333333334,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -470,11 +470,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 75.06111111111107,
+                "charge_percent": 74.92777777777773,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 8978
+                "active_seconds": 9026
               }
             },
             {
@@ -743,7 +743,8 @@
           "day3_1206_discuss_stairs",
           "day3_invite_1206_upper_floor_search",
           "day3_accept_1206_rendezvous",
-          "day3_breakfast_meet_1206"
+          "day3_breakfast_meet_1206",
+          "day3_ascend_floor13"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -789,7 +790,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:floor12:outside_1206",
+      "location": "building_A:floor13:stairwell_entrance",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -820,9 +821,10 @@
         "visitor_statement": "checking household situation; mentioned communicating if help needed",
         "latest_report": "no new rescue notice received since previous suspension; reports food for today and perhaps tomorrow morning; asks whether neighbor has heard anything and whether corridor is safe",
         "ma_long_latest_report": "Ma Long says few survivors remain and suspects zombies cannot climb stairs, thus lower floors may be more dangerous. Claim unverified, not a species rule.",
-        "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration"
+        "ma_long_search_plan": "Ma Long and Hùng agreed to meet outside 1206 at 06:00 day 3 for upper-floor exploration",
+        "ma_long_military_background": "Ma Long confirms prior military service"
       },
-      "current_action": "arrived for agreed rendezvous, asks where to start, waits for reply",
+      "current_action": "accompanies Ma Long to floor 13, observes corridor and speaks quietly",
       "status": {
         "observable": "wearing thick jacket, trousers, shoes, backpack, holding ordinary flashlight; no obvious injury visible",
         "combat_stats_pending": true
@@ -841,7 +843,8 @@
           "household_hammer": 1
         },
         "other_contents": "not inspected; no quantified supplies established",
-        "item_modifiers": "not initialized; lock before combat"
+        "item_modifiers": "not initialized; lock before combat",
+        "flashlight_observed_state": "held, not visibly switched on during ascent; battery unknown"
       }
     },
     "hallway_man_01": {
@@ -2558,6 +2561,29 @@
             }
           ]
         }
+      },
+      "floor_13": {
+        "units": [
+          "1301",
+          "1302",
+          "1303",
+          "1304",
+          "1305",
+          "1306"
+        ],
+        "corridor": "central corridor",
+        "elevators": 3,
+        "emergency_stairwells": 2,
+        "observations": {
+          "day": 3,
+          "time": "06:00:48",
+          "stairwell_door": "opens normally, no obstruction",
+          "lighting": "mains lighting off; faint daylight at corridor end and Ma Long's headlamp",
+          "visible": "small wheeled suitcase on its side near elevator lobby; door of 1304 visibly ajar; other entrance details not yet checked; no body or moving person visible in immediate corridor",
+          "audible": "faint intermittent sound resembling a child crying from farther along corridor, source and nature uncertain",
+          "occupancy": "unknown, no apartment inspected"
+        },
+        "provenance": "layout inherited from established building; first observed conditions fixed on arrival"
       }
     },
     "local_events": [
@@ -5860,6 +5886,35 @@
         }
       ],
       "assumptions": "Breakfast and handwashing quantities chosen as routine; fuel estimate provisional 10 g, lamp active total 20 minutes. Prior exploration gear and one existing screwdriver equipped as routine preparation, knife not cleaned. Phone continues charging at 1204. NPC observed gear initialized once; unknown contents and combat stats not invented. No automatic ascent, no new rescue information asserted."
+    },
+    {
+      "id": "day3_ascend_floor13",
+      "day": 3,
+      "time": "06:00:48",
+      "elapsed_seconds": 48,
+      "player_actions": [
+        "confirm military background",
+        "ascend to floor 13 with neighbor"
+      ],
+      "narrative": "Ma Long confirms his military background and both ascend one floor. Stairwell unobstructed. On floor 13 a small suitcase lies near elevator lobby, 1304 is visibly ajar, no moving person seen in immediate corridor. Faint intermittent crying-like sound from farther along corridor. Hùng whispers: Anh nghe thấy không? Hình như có tiếng trẻ con. Both remain at stairwell entrance.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 43.553055555555595,
+          "to": 43.93972222222226
+        },
+        {
+          "item": "power_bank",
+          "from": 85.08333333333334,
+          "to": 84.88333333333334
+        },
+        {
+          "item": "headlamp",
+          "from": 75.06111111111107,
+          "to": 74.92777777777773
+        }
+      ],
+      "assumptions": "48 seconds dialogue and walking one floor; full stamina unchanged under light movement recovery. First floor observations fixed; sound not identified or attributed to specific apartment. No combat, collection or entry; NPC flashlight not visibly active and capacity unknown. Existing provisional charging and lamp rates continue."
     }
   ],
   "pending_events": [
@@ -5986,12 +6041,17 @@
       "id": "day3_1206_rendezvous",
       "day": 3,
       "time": "06:00:00",
-      "status": "both arrived at 06:00; exploration not begun",
+      "status": "both met and ascended to floor 13",
       "actors": [
         "ma_long",
         "resident_1206_male_01"
       ],
       "location": "building_A:floor12:outside_1206"
+    },
+    {
+      "id": "day3_floor13_faint_cry",
+      "time": "06:00:48",
+      "status": "faint intermittent crying-like sound in corridor, origin unidentified; no contact or entry"
     }
   ],
   "initialization": {
