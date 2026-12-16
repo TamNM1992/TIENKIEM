@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:33:35",
-    "elapsed_seconds": 84095,
+    "time": "06:33:57",
+    "elapsed_seconds": 84117,
     "day_hours": 24,
-    "phase": "unit_1203_threshold"
+    "phase": "unit_1203_survivor_contact"
   },
   "characters": {
     "ma_long": {
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:floor12:outside_1203",
+      "location": "building_A:1203:living_room_entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -264,7 +264,7 @@
           "soap_bars": 0.9,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 61.160000000000025,
+        "smartphone_battery_percent": 61.153888888888915,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -394,11 +394,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 95.32222222222221,
+                "charge_percent": 95.26111111111109,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 1684
+                "active_seconds": 1706
               }
             },
             {
@@ -522,7 +522,8 @@
           "day0_return_with_1201_supplies",
           "day1_clean_eat_sleep",
           "day1_approach_1202",
-          "day1_approach_1203"
+          "day1_approach_1203",
+          "day1_enter_1203"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -695,6 +696,43 @@
           "assumptions": "No invented tool, no numerical durability or stone yield rule for realm 0.0."
         }
       }
+    },
+    "resident_1203_male_01": {
+      "id": "resident_1203_male_01",
+      "name": "Trần Văn Phúc",
+      "age": 52,
+      "gender": "male",
+      "occupation": "accountant",
+      "realm": "0.0",
+      "household": "1203",
+      "location": "building_A:1203:living_room",
+      "personality": {
+        "traits": [
+          "guarded",
+          "practical",
+          "protective of own supplies",
+          "easily alarmed by unknown armed visitors"
+        ],
+        "risk_tolerance": "low",
+        "speech": "short, uses tôi/anh"
+      },
+      "objectives": [
+        "avoid further injury",
+        "find out whether other occupants have survived",
+        "retain control of home and supplies"
+      ],
+      "status": {
+        "conscious": true,
+        "ankle_swelling": "right, visible",
+        "mobility": "limited",
+        "known_infection": null,
+        "combat_stats_pending": true
+      },
+      "current_action": "attempts to shift fallen cabinet; stops on noticing armed visitor, grips wooden fragment and asks him to stop",
+      "knowledge": {
+        "cultivation": false
+      },
+      "provenance": "first contact NPC initialized; private motives not revealed to player; numerical stats not used"
     }
   },
   "world": {
@@ -759,8 +797,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:33:35",
-            "description": "Faint irregular thud audible near 1203, no source identified."
+            "at": "06:33:57",
+            "description": "Thud localized to resident moving fallen cabinet in 1203."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -772,7 +810,7 @@
           },
           "lighting": "main corridor lights off; headlamp illuminates immediate area",
           "unit_1202_door": "closed; did not open on gentle handle test",
-          "unit_1203_door": "slightly ajar"
+          "unit_1203_door": "opened enough for entry"
         }
       },
       "utilities": {
@@ -1064,13 +1102,20 @@
       },
       "unit_1203": {
         "observed": {
-          "time": "06:33:35",
-          "entry": "door slightly ajar, gap about 5 cm",
-          "visible_condition": "a toppled shoe rack visible immediately inside, no clear movement in narrow field of view",
-          "audible": "faint irregular thud from deeper inside, source unknown",
-          "occupancy": "unknown"
+          "time": "06:33:57",
+          "entry": "opened enough to enter, not latched",
+          "visible_condition": "overturned shoe rack, disordered living room, chair lying sideways, daylight through curtains",
+          "audible": "irregular thud from resident trying to shift a fallen wooden cabinet near his legs",
+          "occupancy": "one conscious adult male observed; remaining rooms not inspected",
+          "survivor": "adult male approximately 50, seated on floor beside fallen cabinet, gripping short wooden furniture fragment; speaks coherently, right ankle visibly swollen; no blood seen on exposed skin, infection status unknown"
         },
-        "provenance": "entry and immediate observable conditions initialized on first approach; interior inhabitants and supplies not yet observed"
+        "provenance": "entry and immediate observable conditions initialized on first approach; interior inhabitants and supplies not yet observed",
+        "layout": {
+          "entry": "partly open after Ma Long enters",
+          "living_room": "visible from entrance",
+          "kitchen": "partly visible",
+          "bedroom_doors": "two visible doors, not inspected"
+        }
       }
     },
     "local_events": [
@@ -2386,6 +2431,30 @@
         }
       ],
       "assumptions": "15 seconds of light movement and brief observation; first observable entry condition fixed; no entry, combat or loot."
+    },
+    {
+      "id": "day1_enter_1203",
+      "day": 1,
+      "time": "06:33:57",
+      "elapsed_seconds": 22,
+      "player_actions": [
+        "quietly enter apartment 1203",
+        "observe surroundings and investigate sound"
+      ],
+      "narrative": "Ma Long enters quietly and observes disordered living room. Adult male about fifty sits beside fallen cabinet, attempting to move it, right ankle swollen. He notices light and armed visitor, stops moving cabinet, holds wooden furniture fragment and says 'Khoan! Anh là ai? Vào nhà tôi làm gì?'. No hostile contact, no confirmation of infection, other rooms unsearched. Main door not secured by player.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 95.32222222222221,
+          "to": 95.26111111111109
+        },
+        {
+          "item": "phone in 1204",
+          "from": 61.160000000000025,
+          "to": 61.153888888888915
+        }
+      ],
+      "assumptions": "22 seconds of light movement and observation; initial NPC and visible room details fixed; no contested action or stat roll, no loot."
     }
   ],
   "pending_events": [
@@ -2420,7 +2489,7 @@
     {
       "id": "day1_1203_entry",
       "time": "06:33:35",
-      "status": "door ajar; faint sound within; no entry or identified occupant"
+      "status": "conscious male resident encountered, asks Ma Long to stop; no combat, other rooms unknown"
     }
   ],
   "initialization": {
