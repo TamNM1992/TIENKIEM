@@ -120,8 +120,8 @@
   },
   "date": {
     "day": 1,
-    "time": "06:44:36",
-    "elapsed_seconds": 84756,
+    "time": "06:44:56",
+    "elapsed_seconds": 84776,
     "day_hours": 24,
     "phase": "unit_1206_door_conversation"
   },
@@ -268,7 +268,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 60.97638888888891,
+        "smartphone_battery_percent": 60.97083333333336,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -398,11 +398,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 93.4861111111111,
+                "charge_percent": 93.43055555555554,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2345
+                "active_seconds": 2365
               }
             },
             {
@@ -535,7 +535,8 @@
           "day1_1205_food_request",
           "day1_1205_reply_about_corridor",
           "day1_leave_1205_approach_1206",
-          "day1_knock_1206"
+          "day1_knock_1206",
+          "day1_1206_household_food_question"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -607,9 +608,10 @@
         "observed": "heard disturbance near elevator earlier; does not know current location of aggressor; mobile group messages",
         "cultivation": false,
         "ma_long_report": "1204 resident does not know what happened downstairs; advised staying indoors",
-        "current_visitor": "recognizes 1204 neighbor through peephole, wearing military-style gear"
+        "current_visitor": "recognizes 1204 neighbor through peephole, wearing military-style gear",
+        "visitor_question": "asked household size and whether enough food remains"
       },
-      "current_action": "approaches closed entry, observes armored visitor through peephole, recognizes neighbor, asks what happened without opening",
+      "current_action": "answers neighbor through closed door, asks whether food shortage prompted visit",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -915,8 +917,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:44:36",
-            "description": "Male resident answers knock through closed door 1206."
+            "at": "06:44:56",
+            "description": "Quiet conversation at closed door 1206."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1460,10 +1462,11 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "06:44:36",
+          "time": "06:44:56",
           "entry": "closed; no opening",
-          "audible": "male voice familiar from previous day: Anh bên 1204 phải không? Có chuyện gì vậy anh?",
-          "occupancy": "not visually verified; previously male resident reported wife and daughter inside"
+          "audible": "Vẫn ba người, tôi, vợ tôi và con gái. Đồ ăn thì tạm thời vẫn đủ, chắc được vài ngày nữa. Anh hỏi vậy là bên anh hết đồ ăn rồi à?",
+          "occupancy": "resident verbally reports three household members; not visually verified",
+          "food_report": "resident says enough for a few more days; exact quantities not disclosed"
         },
         "provenance": "first direct observation of 1206 entrance; interior not examined"
       }
@@ -3361,6 +3364,29 @@
         }
       ],
       "assumptions": "12 seconds for knock, resident response and brief observation; resident recognition consistent with established relationship; no additional player speech, entry or resource transfer."
+    },
+    {
+      "id": "day1_1206_household_food_question",
+      "day": 1,
+      "time": "06:44:56",
+      "elapsed_seconds": 20,
+      "player_actions": [
+        "ask how many people are inside and whether they have enough food"
+      ],
+      "narrative": "Neighbor answers through closed door: Vẫn ba người, tôi, vợ tôi và con gái. Đồ ăn thì tạm thời vẫn đủ, chắc được vài ngày nữa. Anh hỏi vậy là bên anh hết đồ ăn rồi à?",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.4861111111111,
+          "to": 93.43055555555554
+        },
+        {
+          "item": "phone in 1204",
+          "from": 60.97638888888891,
+          "to": 60.97083333333336
+        }
+      ],
+      "assumptions": "20 seconds conversation; qualitative self-report only; no quantified household inventory or visual confirmation, no food transfer."
     }
   ],
   "pending_events": [
@@ -3405,7 +3431,7 @@
     {
       "id": "day1_1206_entry",
       "time": "06:44:24",
-      "status": "resident answers knock through closed door; recognizes Ma Long; no entry"
+      "status": "male resident reports household of three and food for a few more days; asks about neighbor's shortage; door closed"
     }
   ],
   "initialization": {
