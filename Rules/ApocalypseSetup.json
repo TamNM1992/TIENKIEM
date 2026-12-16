@@ -65,7 +65,8 @@
     "potential_assignment_semantics": "mutually exclusive innate maximum major realm distribution, confirmed",
     "initial_realms_depend_on_actual_evolution_history": true,
     "high_level_cognition": "gradually recover intelligence; may form independent factions",
-    "species_rule_reference": "Rules/ThiNhan.json; retain inherited mechanics except explicitly changed environmental absorption, post-transformation evolution, and high-grade intelligence"
+    "species_rule_reference": "Rules/ThiNhan.json (apocalypse branch): retain all human baseline and attained-realm stats, no transformation multipliers, normal realm growth",
+    "transformation_stat_policy": "All stats unchanged at transformation, including previously established human base stats; ordinary realm growth only on attained breakthroughs; no species-specific multipliers."
   },
   "stones": {
     "generic_name": "thi thach",
