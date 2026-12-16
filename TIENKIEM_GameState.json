@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:06:25",
-    "elapsed_seconds": 215665,
+    "time": "19:07:03",
+    "elapsed_seconds": 215703,
     "day_hours": 24,
-    "phase": "day2_floor11_corridor_checked"
+    "phase": "day2_entered_1102"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:floor11:outside_1106",
+      "location": "building_A:1102:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.61277777777781,
+        "smartphone_battery_percent": 24.602222222222256,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 92.79166666666666,
+                "charge_percent": 92.6861111111111,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2595
+                "active_seconds": 2633
               }
             },
             {
@@ -580,7 +580,8 @@
           "day2_shelter_until_neighbor_visit",
           "day2_reply_to_neighbor",
           "day2_wait_dark_descend_floor11",
-          "day2_floor11_corridor_check"
+          "day2_floor11_corridor_check",
+          "day2_enter_1102"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1624,7 +1625,11 @@
               "audible": "intermittent scraping and dull impacts from inside against door",
               "visible_condition": "door intact, handle intermittently moves slightly"
             }
-          ]
+          ],
+          "last_audible_update": {
+            "at": "19:07:03",
+            "description": "intermittent scraping still audible near 1106 while returning past corridor; no new movement of bodies observed"
+          }
         },
         "provenance": "floor layout inherited from established building; immediate observed conditions fixed on first visit, unknown identities and stats not resolved"
       },
@@ -1642,13 +1647,23 @@
       "unit_1102": {
         "observed": {
           "day": 2,
-          "time": "19:06:25",
-          "entry": "ajar about 15 cm",
-          "audible": "no clear sound",
-          "visible_condition": "dark entrance, overturned footwear visible",
-          "occupancy": "unknown; no interior inspection"
+          "time": "19:07:03",
+          "entry": "open enough to enter, not latched",
+          "audible": "no distinct sound inside during entry",
+          "visible_condition": "overturned footwear near entrance, open suitcase with clothes on living room floor, dining table with abandoned meal; no obvious blood in visible living room",
+          "occupancy": "no person visible in living room or immediate kitchen view; other rooms not cleared",
+          "kitchen": "visible from living room, cupboard doors partly open; contents not checked",
+          "bedroom_1": "door open, interior not searched",
+          "bedroom_2": "door closed, interior unknown",
+          "bathroom": "not inspected"
         },
-        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
+        "layout": {
+          "entry": "open enough for entry",
+          "living_room": "connected to kitchen",
+          "bedrooms": 2,
+          "bathroom": 1
+        }
       },
       "unit_1103": {
         "observed": {
@@ -3983,6 +3998,30 @@
         }
       ],
       "assumptions": "105 seconds light walking and exterior inspection; no force or interior entry implied by corridor check; first entrance conditions fixed, no hidden occupants identified, no combat. Stamina already full."
+    },
+    {
+      "id": "day2_enter_1102",
+      "day": 2,
+      "time": "19:07:03",
+      "elapsed_seconds": 38,
+      "player_actions": [
+        "return along floor 11 corridor to apartment 1102",
+        "enter apartment 1102"
+      ],
+      "narrative": "Ma Long returns to 1102, opens its already ajar door enough to enter, and sees an open suitcase with scattered clothing and an abandoned meal. No person or distinct sound in immediate living room. One bedroom door open, another closed, kitchen cupboards partly open, bathroom not inspected. No contact, loot or combat.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 92.79166666666666,
+          "to": 92.6861111111111
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.61277777777781,
+          "to": 24.602222222222256
+        }
+      ],
+      "assumptions": "38 seconds light walking and entry; first interior observations and layout fixed; no comprehensive search, no hidden occupant or resource identification, no door secured or additional action."
     }
   ],
   "pending_events": [
@@ -4058,6 +4097,11 @@
       "id": "day2_floor11_1106_noise",
       "time": "19:06:25",
       "status": "intermittent scraping and dull impact behind closed 1106, handle moves slightly; no contact or identified occupant"
+    },
+    {
+      "id": "day2_1102_entry",
+      "time": "19:07:03",
+      "status": "entered living room, no visible person; two bedrooms and bathroom not searched; supplies not examined"
     }
   ],
   "initialization": {
