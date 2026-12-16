@@ -119,11 +119,11 @@
     "latest_setup_blob_sha": "572fe3196c72f8a9f26deacb6e98fa40d7112757"
   },
   "date": {
-    "day": 2,
-    "time": "19:54:24",
-    "elapsed_seconds": 218544,
+    "day": 3,
+    "time": "05:00:00",
+    "elapsed_seconds": 251280,
     "day_hours": 24,
-    "phase": "day2_1202_lock_attempt_failed"
+    "phase": "day3_woke_after_dinner"
   },
   "characters": {
     "ma_long": {
@@ -180,13 +180,16 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "ate lunch from shelf-stable provisions; no numerical hunger model",
-        "hydration_observation": "1 L additional potable water consumed over interval",
+        "hunger_observation": "ate cooked noodles and canned food for dinner; no numerical hunger model",
+        "hydration_observation": "0.8 L potable water used in meal, 0.3 L consumed separately",
         "last_meal": {
           "day": 2,
-          "time": "12:10:00",
-          "canned_food_units": 2,
-          "drinking_water_l": 0.4
+          "time": "20:20:00",
+          "instant_noodle_packets": 2,
+          "canned_food_units": 1,
+          "drinking_water_l": 1.1,
+          "water_for_cooking_l": 0.8,
+          "water_drunk_separately_l": 0.3
         },
         "biological_contact": {
           "time": "22:10:05",
@@ -203,12 +206,12 @@
         },
         "last_sleep": {
           "start": {
-            "day": 1,
-            "time": "22:30:00"
+            "day": 2,
+            "time": "21:00:00"
           },
           "end": {
-            "day": 2,
-            "time": "06:30:00"
+            "day": 3,
+            "time": "05:00:00"
           },
           "duration_seconds": 28800,
           "interruptions": 0
@@ -246,10 +249,19 @@
             "time": "12:10:00",
             "canned_food_units": 2,
             "drinking_water_l": 0.4
+          },
+          {
+            "day": 2,
+            "time": "20:20:00",
+            "instant_noodle_packets": 2,
+            "canned_food_units": 1,
+            "drinking_water_l": 1.1,
+            "water_for_cooking_l": 0.8,
+            "water_drunk_separately_l": 0.3
           }
         ]
       },
-      "location": "building_A:floor12:outside_1202",
+      "location": "building_A:1204:bedroom",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -269,23 +281,14 @@
       },
       "inventory": {
         "worn": {
-          "field_uniform": 1,
-          "combat_boots": 1,
-          "tactical_gloves": 1,
-          "protective_helmet": 1,
-          "body_armor": 1,
-          "headlamp": 1,
-          "field_pack": 1
+          "casual_clothes": 1
         },
-        "carried": {
-          "field_knife": 1,
-          "screwdriver": 1
-        },
+        "carried": {},
         "apartment": {
-          "drinking_water_l": 32.75,
+          "drinking_water_l": 31.65,
           "rice_dry_kg": 22,
-          "instant_noodle_packets": 48,
-          "canned_food_units": 15,
+          "instant_noodle_packets": 46,
+          "canned_food_units": 14,
           "eggs": 6,
           "cooking_oil_l": 1.7,
           "kitchen_knife": 2,
@@ -297,16 +300,16 @@
           "smartphone": 1,
           "power_bank": 1,
           "ordinary_clothing_sets": 5,
-          "tap_water_stored_l": 142,
+          "tap_water_stored_l": 141,
           "television": 1,
           "cracker_packets": 2,
           "lighter": 1,
           "large_pot": 1,
           "toilet_paper_rolls": 3,
-          "soap_bars": 0.9,
+          "soap_bars": 0.88,
           "dry_vermicelli_kg": 1,
           "hammer": 1,
-          "screwdriver": 1,
+          "screwdriver": 2,
           "clean_towels": 2,
           "casual_clothes_removed": 1,
           "salt_kg": 0.5,
@@ -314,7 +317,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 23.813055555555593,
+        "smartphone_battery_percent": 14.71972222222226,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -344,7 +347,7 @@
               "id": "bathtub",
               "name": "Bồn tắm",
               "capacity_l": 120,
-              "water_l": 120,
+              "water_l": 119,
               "water_quality": "tap water, unverified potable, open container"
             },
             {
@@ -369,7 +372,7 @@
               "water_quality": "tap water, unverified potable"
             }
           ],
-          "total_l": 142,
+          "total_l": 141,
           "source": "mains",
           "potability": "unverified; separate from existing 18 L drinking water",
           "flow_l_min": 10,
@@ -387,7 +390,7 @@
               "condition": "good",
               "location": "split",
               "allocation": {
-                "worn": 1,
+                "gear_set_aside": 1,
                 "storage_trunk": 1
               }
             },
@@ -397,7 +400,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "tactical_gloves",
@@ -405,7 +408,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "worn",
+              "location": "1204:gear_set_aside",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
@@ -413,28 +416,28 @@
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
               "condition": "good, two plates present",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, drawn",
-              "location": "carried",
+              "condition": "good, set aside; residue not cleaned",
+              "location": "1204:gear_set_aside",
               "contamination": "fresh biological residue, not cleaned"
             },
             {
@@ -442,13 +445,13 @@
               "name": "Đèn đeo đầu",
               "qty": 1,
               "condition": "working",
-              "location": "worn",
+              "location": "1204:gear_set_aside",
               "power": {
-                "charge_percent": 84.79444444444442,
-                "active": true,
+                "charge_percent": 78.86111111111109,
+                "active": false,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 5474
+                "active_seconds": 7610
               }
             },
             {
@@ -483,7 +486,7 @@
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": true,
+          "equipped": false,
           "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
@@ -543,7 +546,7 @@
         "field_pack_contents": {
           "source": null,
           "items": [],
-          "status": "empty pack worn; all 1101 and 1103 supplies deposited",
+          "status": "empty pack set aside at 1204",
           "last_deposit": {
             "time": "19:51:04",
             "items": [
@@ -630,6 +633,19 @@
               }
             ]
           }
+        },
+        "cooking_equipment": {
+          "portable_gas_stove": {
+            "condition": "tested working on day 2, switched off after cooking"
+          },
+          "fuel": {
+            "sealed_canisters": 2,
+            "opened_canisters": 1,
+            "nominal_net_g_per_canister": 220,
+            "opened_remaining_g": 205,
+            "total_remaining_g": 645,
+            "provenance": "provisional ordinary mini-canister size 220 g, estimated 15 g for this meal; no confirmed fuel-consumption model"
+          }
         }
       },
       "knowledge": {
@@ -697,7 +713,8 @@
           "day2_inspect_1103_rooms",
           "day2_collect_1103_move_1105",
           "day2_attempt_1105_lock",
-          "day2_deposit_and_attempt_1202"
+          "day2_deposit_and_attempt_1202",
+          "day2_cook_dinner_rest_day3"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1145,7 +1162,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "closed on departure; external locking not established",
+        "entry": "closed and locked from inside on return",
         "occupants": [
           "ma_long"
         ],
@@ -5530,6 +5547,66 @@
         }
       ],
       "assumptions": "120 seconds return and deposit, 20 seconds move to first unchecked locked unit, 180 seconds one abstract attempt. First target 1202 by unit order; stop at result before additional occupied units. No new items, no consumption or entry."
+    },
+    {
+      "id": "day2_cook_dinner_rest_day3",
+      "day": 3,
+      "time": "05:00:00",
+      "elapsed_seconds": 32736,
+      "player_actions": [
+        "return to apartment",
+        "cook a small meal and eat",
+        "rest overnight"
+      ],
+      "narrative": "Ma Long returns and locks his door, sets gear aside, washes hands before handling food, tests the acquired mini gas stove successfully and cooks two packets of noodles with one canned food serving. Eats dinner and drinks water, switches stove off, rests and sleeps from 21:00 to 05:00. No disturbance wakes him; no outside situation verified. Knife remains uncleaned, no phone charging or new resources.",
+      "resource_changes": [
+        {
+          "item": "instant_noodle_packets",
+          "from": 48,
+          "to": 46
+        },
+        {
+          "item": "canned_food_units",
+          "from": 15,
+          "to": 14
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 32.75,
+          "to": 31.65
+        },
+        {
+          "item": "tap_water_stored_l",
+          "from": 142,
+          "to": 141
+        },
+        {
+          "item": "soap_bars",
+          "from": 0.9,
+          "to": 0.88
+        },
+        {
+          "item": "gas fuel (g, provisional)",
+          "from": 660,
+          "to": 645
+        },
+        {
+          "item": "screwdriver",
+          "from": "carried",
+          "to": "1204"
+        },
+        {
+          "item": "headlamp",
+          "from": 84.79444444444442,
+          "to": 78.86111111111109
+        },
+        {
+          "item": "phone",
+          "from": 23.813055555555593,
+          "to": 14.71972222222226
+        }
+      ],
+      "assumptions": "Meal chosen as ordinary small dinner, .8 L potable water in cooking and .3 L drink; 1 L stored tap water and .02 soap for handwashing only. Gas capacity and use provisional, stove works at first test. Lamp active until 20:30 then off. Eight hours sleep 21:00–05:00; no automatic charging, gear cleaning, or external NPC fate changes asserted."
     }
   ],
   "pending_events": [
