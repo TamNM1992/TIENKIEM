@@ -259,6 +259,34 @@
         }
       ],
       "elapsed_seconds": 20
+    },
+    {
+      "id": "restart_d3_0946",
+      "day": 3,
+      "time": "09:46",
+      "source": "user-authored canon",
+      "narrative": "Ma Long nói lời mang hàm ý cưỡng ép đổi lấy cứu trợ. Uyển phản đối, nhắc người đàn ông trước đó cũng nói tương tự, hỏi khác nhau ở đâu rồi lùi khỏi cửa, không chấp thuận."
+    },
+    {
+      "id": "restart_d3_0947",
+      "day": 3,
+      "time": "09:47",
+      "source": "user-authored canon",
+      "narrative": "Kiểm tra súng thu được: súng ngắn bán tự động cảnh sát Đại Khánh, số hiệu bị mài, băng chứa tối đa 8 viên, 5 viên trong băng và 1 trong buồng; tổng 6. Nguồn gốc chưa rõ."
+    },
+    {
+      "id": "restart_d3_0948",
+      "day": 3,
+      "time": "09:48",
+      "source": "user-authored canon",
+      "narrative": "Ma Long cắt băng keo ở cửa phòng tắm, mở cửa. Vợ chủ căn hộ bị trói cổ tay và chân vào khu vực bồn, có dấu hiệu chuyển hóa, mắt đục, phát âm 'Anh... Khải...' rồi lao tới trong giới hạn dây trói. Vòi sen và ốc vít có dấu hiệu lỏng; chưa biết cảnh giới/chỉ số."
+    },
+    {
+      "id": "restart_d3_0949",
+      "day": 3,
+      "time": "09:49",
+      "source": "user-authored canon",
+      "narrative": "Thấy ô trần kỹ thuật đủ một người chui và ghế đẩu lệch bên dưới; lối kỹ thuật chưa kiểm tra kết nối. Ngoài phòng khách, tủ lạnh mini rơi, cửa chính hé một gang, ngón tay thi nhân thò vào. Không xác nhận đường thoát hoặc thời gian cửa trụ."
     }
   ]
 }

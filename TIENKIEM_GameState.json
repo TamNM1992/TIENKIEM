@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "09:45:20",
-    "precision": "second (simulated offset from minute anchor)",
+    "time": "09:49:00",
+    "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7880
+    "elapsed_since_restart_seconds": 8100
   },
   "characters": {
     "ma_long": {
@@ -133,7 +133,7 @@
       "age": 34,
       "occupation": "Cựu quân nhân đẳng cấp thế giới",
       "military_service_years": 12,
-      "location": "Chung cư Thiên Hà, phòng khách 1205",
+      "location": "Ngưỡng cửa phòng tắm 1205",
       "realm": "mortal",
       "cultivation_started": false,
       "linh_current": 0,
@@ -193,10 +193,13 @@
             "name": "Súng ngắn thu từ 1205",
             "quantity": 1,
             "location": "Ma Long",
-            "model": null,
-            "ammo_remaining": null,
+            "model": "súng ngắn bán tự động cảnh sát Đại Khánh; mẫu cụ thể chưa rõ",
+            "ammo_remaining": 6,
             "condition": null,
-            "shots_fired_before_acquisition": 2
+            "shots_fired_before_acquisition": 2,
+            "magazine_capacity": 8,
+            "magazine_rounds": 5,
+            "chamber_rounds": 1
           }
         ],
         "food": [
@@ -361,9 +364,9 @@
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Hành lang trong 1205 gần phòng ngủ phụ và khẩu súng",
+      "last_position": "Ngưỡng cửa phòng tắm 1205",
       "held_weapon_at_0720": "Rìu chữa cháy",
-      "held_weapon_at_checkpoint": "Súng ngắn vừa nhặt; dao Ka-Bar vẫn mang theo",
+      "held_weapon_at_checkpoint": "Súng ngắn; dao găm mang theo",
       "pending_stamina_settlement": {
         "action": "restart_d3_0934_balcony1205",
         "amount": null,
@@ -422,7 +425,7 @@
     },
     "resident_1205_man": {
       "id": "resident_1205_man",
-      "name": "Người đàn ông phòng 1205",
+      "name": "Khải (tên suy ra từ lời vợ, chưa xác minh giấy tờ)",
       "status": "đã chết theo kết quả người chơi nêu",
       "location": "sàn gần cửa phòng ngủ chính 1205",
       "capability": "chưa biết chỉ số; có khả năng nói và di chuyển",
@@ -444,14 +447,15 @@
       "status": "còn sống, bị khóa trong phòng ngủ phụ",
       "location": "phòng ngủ phụ 1205, khóa ngoài",
       "capability": "chưa biết",
-      "observations": "Tự xưng sinh viên thuê 1207; lời khai về bạn, người đàn ông và vợ hắn chưa xác minh; xin mở cửa, nói sẽ tự tìm đường, chưa được thả."
+      "observations": "Phản đối lời đề nghị cưỡng ép, lùi về góc phòng; còn bị khóa."
     },
     "resident_1205_wife": {
       "id": "resident_1205_wife",
       "name": "Vợ người đàn ông 1205, chưa rõ tên",
-      "status": "chưa xác minh; theo Uyển bị cắn, trói vào bồn tắm, sáng nay im tiếng",
-      "location": "phòng tắm 1205 theo lời Uyển",
-      "source": "lời khai chưa kiểm chứng"
+      "status": "thi nhân đã chuyển hóa, đang bị trói nhưng giãy giụa",
+      "location": "bồn tắm 1205",
+      "source": "lời khai chưa kiểm chứng",
+      "observations": "Phát âm Anh... Khải..., lao về cửa, dây trói còn giữ, vòi sen lỏng; cảnh giới/chỉ số chưa xác minh."
     }
   },
   "world": {
@@ -529,9 +533,9 @@
         "lobby_hostiles_min": 1
       },
       "apartment_1205": {
-        "entry": "Cửa vẫn đóng; đồ chặn xê dịch, một dây điện bật, va đập tiếp tục",
+        "entry": "Tủ lạnh mini đã rơi; cửa chính hé một gang, ngón tay thi nhân thò vào; chưa bị phá hẳn",
         "living_room": "mùi javel và tanh, bàn ăn có đồ, sổ ghi chép",
-        "bathroom": "đóng; theo Uyển có vợ chủ 1205 bị cắn và trói, chưa kiểm tra",
+        "bathroom": "cửa đã mở khoảng 30cm; thi nhân nữ bị trói đang lao tới, vòi sen lỏng",
         "secondary_bedroom": "khóa ngoài; Hà Thục Uyển tự xưng đang bên trong",
         "master_bedroom": "người đàn ông chết trên sàn gần cửa",
         "supplies": {
@@ -544,13 +548,18 @@
         "gun": {
           "location": "Ma Long",
           "shots_fired": 2,
-          "ammo_remaining": null,
+          "ammo_remaining": 6,
           "looted": true
         },
         "key": {
           "claimed_location": "túi quần trái người chết",
           "verified": false,
           "looted": false
+        },
+        "technical_hatch": {
+          "location": "trần phía trên bồn tắm",
+          "status": "ô trần mở đủ người, kết nối chưa kiểm",
+          "stool": "lệch một bên"
         }
       }
     },
@@ -978,6 +987,34 @@
         }
       ],
       "elapsed_seconds": 20
+    },
+    {
+      "id": "restart_d3_0946",
+      "day": 3,
+      "time": "09:46",
+      "source": "user-authored canon",
+      "narrative": "Ma Long nói lời mang hàm ý cưỡng ép đổi lấy cứu trợ. Uyển phản đối, nhắc người đàn ông trước đó cũng nói tương tự, hỏi khác nhau ở đâu rồi lùi khỏi cửa, không chấp thuận."
+    },
+    {
+      "id": "restart_d3_0947",
+      "day": 3,
+      "time": "09:47",
+      "source": "user-authored canon",
+      "narrative": "Kiểm tra súng thu được: súng ngắn bán tự động cảnh sát Đại Khánh, số hiệu bị mài, băng chứa tối đa 8 viên, 5 viên trong băng và 1 trong buồng; tổng 6. Nguồn gốc chưa rõ."
+    },
+    {
+      "id": "restart_d3_0948",
+      "day": 3,
+      "time": "09:48",
+      "source": "user-authored canon",
+      "narrative": "Ma Long cắt băng keo ở cửa phòng tắm, mở cửa. Vợ chủ căn hộ bị trói cổ tay và chân vào khu vực bồn, có dấu hiệu chuyển hóa, mắt đục, phát âm 'Anh... Khải...' rồi lao tới trong giới hạn dây trói. Vòi sen và ốc vít có dấu hiệu lỏng; chưa biết cảnh giới/chỉ số."
+    },
+    {
+      "id": "restart_d3_0949",
+      "day": 3,
+      "time": "09:49",
+      "source": "user-authored canon",
+      "narrative": "Thấy ô trần kỹ thuật đủ một người chui và ghế đẩu lệch bên dưới; lối kỹ thuật chưa kiểm tra kết nối. Ngoài phòng khách, tủ lạnh mini rơi, cửa chính hé một gang, ngón tay thi nhân thò vào. Không xác nhận đường thoát hoặc thời gian cửa trụ."
     }
   ],
   "pending_events": [
@@ -1023,11 +1060,11 @@
     },
     {
       "id": "1205_door_pressure",
-      "status": "đồ chặn xê dịch, một dây điện bật, chưa vỡ"
+      "status": "cửa hé một gang, thi nhân thò ngón tay; chưa phá hẳn"
     },
     {
       "id": "1205_escape_claim",
-      "status": "người đàn ông nói có lối thoát khác; chưa biết"
+      "status": "ô trần kỹ thuật đã thấy, chưa xác minh tuyến thoát"
     },
     {
       "id": "1205_combat_numeric",
@@ -1039,11 +1076,11 @@
     },
     {
       "id": "1205_gun_inspection",
-      "status": "súng đã nhặt, loại/đạn/tình trạng chưa kiểm tra"
+      "status": "đã kiểm, 6 viên"
     },
     {
       "id": "1205_bathroom",
-      "status": "lời khai Uyển về vợ chủ căn hộ chưa xác minh"
+      "status": "thi nhân nữ bị trói, đang giãy; chưa phân xử"
     }
   ],
   "initialization": {
@@ -1059,5 +1096,14 @@
       "Numeric baseline stats not confirmed in restart; exact NPC stats/identities and statuses unresolved.",
       "Precise elapsed since outbreak unknown; opening timestamps have minute precision."
     ]
+  },
+  "pending_player_action": {
+    "at": "day 3 09:49",
+    "ordered": [
+      "Dùng dao tấn công thi nhân nữ ở phòng tắm",
+      "Quay ra lấy chìa khóa trong túi người đàn ông và mở khóa phòng ngủ phụ"
+    ],
+    "status": "pending combat resolution; subsequent actions not yet performed",
+    "blocker": "Combat requires locked Ma Long and target stats; initial stats and target realm not confirmed. No invented hit, damage, death or key acquisition."
   }
 }

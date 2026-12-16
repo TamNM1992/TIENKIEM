@@ -5,7 +5,7 @@
   "age": 34,
   "occupation": "Cựu quân nhân đẳng cấp thế giới",
   "military_service_years": 12,
-  "location": "Chung cư Thiên Hà, phòng khách 1205",
+  "location": "Ngưỡng cửa phòng tắm 1205",
   "realm": "mortal",
   "cultivation_started": false,
   "linh_current": 0,
@@ -65,10 +65,13 @@
         "name": "Súng ngắn thu từ 1205",
         "quantity": 1,
         "location": "Ma Long",
-        "model": null,
-        "ammo_remaining": null,
+        "model": "súng ngắn bán tự động cảnh sát Đại Khánh; mẫu cụ thể chưa rõ",
+        "ammo_remaining": 6,
         "condition": null,
-        "shots_fired_before_acquisition": 2
+        "shots_fired_before_acquisition": 2,
+        "magazine_capacity": 8,
+        "magazine_rounds": 5,
+        "chamber_rounds": 1
       }
     ],
     "food": [
@@ -233,9 +236,9 @@
     "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
   },
   "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-  "last_position": "Hành lang trong 1205 gần phòng ngủ phụ và khẩu súng",
+  "last_position": "Ngưỡng cửa phòng tắm 1205",
   "held_weapon_at_0720": "Rìu chữa cháy",
-  "held_weapon_at_checkpoint": "Súng ngắn vừa nhặt; dao Ka-Bar vẫn mang theo",
+  "held_weapon_at_checkpoint": "Súng ngắn; dao găm mang theo",
   "pending_stamina_settlement": {
     "action": "restart_d3_0934_balcony1205",
     "amount": null,

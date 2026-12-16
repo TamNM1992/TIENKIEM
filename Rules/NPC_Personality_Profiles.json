@@ -2881,24 +2881,75 @@
       "relationships": {
         "ma_long": {
           "role": "người lạ nghe tiếng ngoài phòng",
-          "trust": null,
+          "trust": 0,
           "affection": null,
           "respect": null,
           "fear": null,
           "resentment": null,
           "obligation": null,
           "last_contact": "day 3 09:45:20",
-          "evidence": "Nghe tiếng súng, đối thoại và im lặng sau xung đột; không trực tiếp nhìn thấy. Đã tự giới thiệu, đề nghị mở khóa; người ngoài hỏi lý do cứu."
+          "evidence": "Nghe tiếng súng, đối thoại và im lặng sau xung đột; không trực tiếp nhìn thấy. Đã tự giới thiệu, đề nghị mở khóa; người ngoài hỏi lý do cứu. Đã phản đối lời đề nghị lúc 09:46."
         }
       },
       "knowledge": {
-        "known": "Biết bản thân bị khóa, vị trí chìa theo lời mình, nghe đối thoại và tiếng đập cửa; Ma Long hỏi lý do cứu; không nhìn thấy hành động nhặt súng."
+        "known": "Biết bản thân bị khóa, vị trí chìa theo lời mình, nghe đối thoại và tiếng đập cửa; Ma Long hỏi lý do cứu; không nhìn thấy hành động nhặt súng. Nghe lời đề nghị có hàm ý cưỡng ép; chưa được thả."
       },
-      "current_emotional_state": "sợ bị bỏ lại, giọng khẩn thiết",
+      "current_emotional_state": "sợ hãi, mất lòng tin",
       "obligations": [],
-      "current_independent_plan": "Đề nghị chỉ mở khóa, tự tìm đường ra; không cam kết đi theo hoặc trao đổi thứ không có.",
-      "last_update": "day 3 09:45:20",
+      "current_independent_plan": "Giữ khoảng cách khỏi cửa, không đồng ý bị cưỡng ép, chưa biết có thể thoát không.",
+      "last_update": "day 3 09:46",
       "provenance": "User-authored chapter 5; provisional traits only, no invented history."
+    },
+    "resident_1205_wife": {
+      "id": "resident_1205_wife",
+      "name": "Vợ người đàn ông 1205, chưa rõ tên",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "provisional; observed behavior only",
+      "goals": [
+        {
+          "goal": "Phản ứng với kích thích hiện diện",
+          "priority": 95,
+          "horizon": "immediate",
+          "progress": null
+        }
+      ],
+      "values": [],
+      "red_lines": [],
+      "speech": {
+        "register": "Âm khàn đứt quãng; đã phát âm Anh... Khải",
+        "address_pairs": {}
+      },
+      "relationships": {},
+      "knowledge": {
+        "known": "Đã có biểu hiện phản ứng khi Ma Long mở cửa; mức nhận thức chưa rõ."
+      },
+      "current_emotional_state": "không xác minh",
+      "obligations": [],
+      "current_independent_plan": "Đang giãy trong dây trói; hành vi tiếp theo chưa phân xử.",
+      "last_update": "day 3 09:49",
+      "provenance": "User-authored chapter 8, no inferred stats or past history."
     }
   }
 }
