@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "16:32:42",
-    "elapsed_seconds": 206442,
+    "time": "19:04:40",
+    "elapsed_seconds": 215560,
     "day_hours": 24,
-    "phase": "day2_neighbor_conversation_ended"
+    "phase": "day2_floor11_arrival"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:1204:living_room",
+      "location": "building_A:floor11:stairwell_entrance",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -263,9 +263,17 @@
       },
       "inventory": {
         "worn": {
-          "casual_clothes": 1
+          "field_uniform": 1,
+          "combat_boots": 1,
+          "tactical_gloves": 1,
+          "protective_helmet": 1,
+          "body_armor": 1,
+          "field_pack": 1,
+          "headlamp": 1
         },
-        "carried": {},
+        "carried": {
+          "field_knife": 1
+        },
         "apartment": {
           "drinking_water_l": 22.25,
           "rice_dry_kg": 12,
@@ -292,9 +300,10 @@
           "dry_vermicelli_kg": 1,
           "hammer": 1,
           "screwdriver": 2,
-          "clean_towels": 2
+          "clean_towels": 2,
+          "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 27.174722222222254,
+        "smartphone_battery_percent": 24.641944444444476,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -367,7 +376,7 @@
               "condition": "good",
               "location": "split",
               "allocation": {
-                "gear_set_aside": 1,
+                "worn": 1,
                 "storage_trunk": 1
               }
             },
@@ -377,7 +386,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "tactical_gloves",
@@ -385,7 +394,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "1204:gear_set_aside",
+              "location": "worn",
               "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
@@ -393,28 +402,28 @@
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
               "condition": "good, two plates present",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "1204:gear_set_aside"
+              "location": "worn"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, set aside; residue not cleaned",
-              "location": "1204:gear_set_aside",
+              "condition": "good, sheathed; residue not cleaned",
+              "location": "carried",
               "contamination": "fresh biological residue, not cleaned"
             },
             {
@@ -422,13 +431,13 @@
               "name": "Đèn đeo đầu",
               "qty": 1,
               "condition": "working",
-              "location": "1204:gear_set_aside",
+              "location": "worn",
               "power": {
-                "charge_percent": 93.3611111111111,
-                "active": false,
+                "charge_percent": 93.08333333333333,
+                "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2390
+                "active_seconds": 2490
               }
             },
             {
@@ -463,7 +472,7 @@
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": false,
+          "equipped": true,
           "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
@@ -569,7 +578,8 @@
           "day2_shelter_until_reception_suspension",
           "day2_open_balcony_observe",
           "day2_shelter_until_neighbor_visit",
-          "day2_reply_to_neighbor"
+          "day2_reply_to_neighbor",
+          "day2_wait_dark_descend_floor11"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -913,7 +923,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "closed and locked from inside on return",
+        "entry": "closed on departure; external locking not established",
         "occupants": [
           "ma_long"
         ],
@@ -981,8 +991,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "16:32:42",
-            "description": "Familiar male voice replies with concern about food, footsteps recede toward 1206; entry not visually confirmed."
+            "at": "19:03:00",
+            "description": "No clear new disturbance during waiting and departure; no continuous corridor monitoring."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1555,6 +1565,29 @@
           "food_report": "male resident now estimates household food sufficient for about two more days; no quantities independently confirmed"
         },
         "provenance": "first direct observation of 1206 entrance; interior not examined"
+      },
+      "floor_11": {
+        "units": [
+          "1101",
+          "1102",
+          "1103",
+          "1104",
+          "1105",
+          "1106"
+        ],
+        "corridor": "central corridor",
+        "elevators": 3,
+        "emergency_stairwells": 2,
+        "observations": {
+          "day": 2,
+          "time": "19:04:40",
+          "stairwell_door": "closed but opens normally on arrival; no visible damage",
+          "lighting": "mains lights off; headlamp illuminates limited corridor",
+          "visible": "overturned plastic bucket near elevator lobby, dried blood marks on tiles, two motionless bodies visible near elevator doors approximately 8 m away",
+          "audible": "intermittent faint scraping from beyond elevator lobby; source unknown",
+          "occupancy": "unverified; no clearly moving person in immediate field of view; apartment doors not yet individually inspected"
+        },
+        "provenance": "floor layout inherited from established building; immediate observed conditions fixed on first visit, unknown identities and stats not resolved"
       }
     },
     "local_events": [
@@ -3797,6 +3830,30 @@
         }
       ],
       "assumptions": "42 seconds of conversation and departure; NPC gives approximate self-reported food endurance consistent with prior report, not verified inventory. No confirmation entire floor is safe, no visual verification of visitor return, no resource transfer."
+    },
+    {
+      "id": "day2_wait_dark_descend_floor11",
+      "day": 2,
+      "time": "19:04:40",
+      "elapsed_seconds": 9118,
+      "player_actions": [
+        "wait until dark",
+        "descend to floor 11"
+      ],
+      "narrative": "Ma Long waits in 1204 until darkness, dons previously used military equipment and carries sheathed field knife, leaves apartment and descends via emergency stairwell. Reaches floor 11 and observes two motionless bodies near elevator lobby and faint scraping beyond. No contact, combat, further room inspection, food or water consumed. No new emergency message received.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.3611111111111,
+          "to": 93.08333333333333
+        },
+        {
+          "item": "phone in 1204",
+          "from": 27.174722222222254,
+          "to": 24.641944444444476
+        }
+      ],
+      "assumptions": "Darkness set at 19:00 in fictional city; 4 min 40 sec for routine gear and descent, lamp active final 100 sec. Same gear as prior outings assumed as incidental preparation; no automatic meal, cleaning, charging, or external locking; no hidden occupant identification or combat."
     }
   ],
   "pending_events": [
@@ -3862,6 +3919,11 @@
       "id": "day2_1206_information_visit",
       "time": "16:32:00",
       "status": "conversation ended through closed 1204 door; visitor reports food for about two more days, footsteps depart; no visual confirmation"
+    },
+    {
+      "id": "day2_floor11_bodies",
+      "time": "19:04:40",
+      "status": "two motionless bodies near elevator lobby observed at distance; faint scraping beyond, source unidentified; no examination or combat"
     }
   ],
   "initialization": {
