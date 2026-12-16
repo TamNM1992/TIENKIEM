@@ -1,28 +1,28 @@
 {
   "status": "confirmed_by_player",
-  "source": "Apocalypse campaign player correction: thi nhân retain human stats and grow by realm; replaces old species multipliers for this branch only",
+  "source": "Apocalypse player corrections: human-equivalent stats and normal realm growth, except Chuẩn and Liên ×0.5.",
   "multipliers": {
     "hp": 1,
     "vat": 1,
     "the": 1,
-    "lien": 1,
+    "lien": 0.5,
     "giap": 1,
     "thu": 1,
-    "chuan": 1,
+    "chuan": 0.5,
     "khong": 1,
     "an": 1,
     "toc": 1
   },
-  "realm_growth": "Initialize the individual with ordinary human stats, physique and attained realm. Transformation itself does not multiply or reduce stats. Subsequent evolution uses the applicable ordinary realm growth rules, with environmental absorption and timing governed by ApocalypseSetup.json. Do not presume maximum growth or a realm not actually attained.",
+  "realm_growth": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs. Environmental absorption and evolution timing remain governed by ApocalypseSetup.json.",
   "normal_thi_nhan": {
-    "stat_policy": "Same human baseline and realm-dependent stats, including Tri as a numeric attribute. No species stat bonus or penalty. Behavior and cognition remain governed by the apocalypse setting.",
+    "stat_policy": "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs.",
     "active_martial_arts": false,
     "active_spiritual_sense": "subject to attained realm and actual abilities",
     "active_linh": "subject to attained realm; environmental absorption and crystallization governed by ApocalypseSetup.json"
   },
   "origin": "distinguish mortal 0.0 and cultivator realm; do not assign arbitrary stats",
   "notes": [
-    "No transformation multipliers, including no reduction of Chuẩn, Khống, Ẩn or Trí.",
+    "Chuẩn and Liên are 50% of the equivalent human value at the same realm, applied once after ordinary growth; all other stats retain human values. No repeated halving on breakthroughs.",
     "Use actual individual rolls or previously established stats; lock before combat.",
     "Environmental absorption, evolution potential and 1/10 reference timing are unchanged.",
     "No changes to main branch."
@@ -30,7 +30,7 @@
   "initialization_order": [
     "Initialize ordinary human individual stats and physique",
     "Establish actual attained realm without equating potential with current realm",
-    "Retain stats on transformation; apply ordinary realm growth only when attained",
+    "Compute ordinary realm growth; apply Chuẩn and Liên ×0.5 once to human-equivalent values, all other stats ×1",
     "Lock resulting stats before combat"
   ]
 }
