@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:33:20",
-    "elapsed_seconds": 84080,
+    "time": "06:33:35",
+    "elapsed_seconds": 84095,
     "day_hours": 24,
-    "phase": "unit_1202_entry_locked"
+    "phase": "unit_1203_threshold"
   },
   "characters": {
     "ma_long": {
@@ -214,7 +214,7 @@
           "interruptions": 0
         }
       },
-      "location": "building_A:floor12:outside_1202",
+      "location": "building_A:floor12:outside_1203",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -264,7 +264,7 @@
           "soap_bars": 0.9,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 61.164166666666695,
+        "smartphone_battery_percent": 61.160000000000025,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -394,11 +394,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 95.36388888888888,
+                "charge_percent": 95.32222222222221,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 1669
+                "active_seconds": 1684
               }
             },
             {
@@ -521,7 +521,8 @@
           "day0_attempt_cranial_examination",
           "day0_return_with_1201_supplies",
           "day1_clean_eat_sleep",
-          "day1_approach_1202"
+          "day1_approach_1202",
+          "day1_approach_1203"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -743,7 +744,7 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "06:33:20",
+          "at": "06:33:35",
           "unit_1201_door": "closed on departure",
           "hallway_woman": {
             "id": "hall12_woman_01",
@@ -758,8 +759,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:33:20",
-            "description": "No clear movement in immediate corridor or inside 1202 during brief observation."
+            "at": "06:33:35",
+            "description": "Faint irregular thud audible near 1203, no source identified."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -770,7 +771,8 @@
             "statement": "Vâng. Vợ con tôi cũng đang ở trong phòng. Nếu có tin gì thì anh nhắn lên nhóm cư dân nhé."
           },
           "lighting": "main corridor lights off; headlamp illuminates immediate area",
-          "unit_1202_door": "closed; did not open on gentle handle test"
+          "unit_1202_door": "closed; did not open on gentle handle test",
+          "unit_1203_door": "slightly ajar"
         }
       },
       "utilities": {
@@ -1059,6 +1061,16 @@
           "occupancy": "unknown"
         },
         "provenance": "entry condition initialized at first inspection; interior, inhabitants and supplies not yet observed"
+      },
+      "unit_1203": {
+        "observed": {
+          "time": "06:33:35",
+          "entry": "door slightly ajar, gap about 5 cm",
+          "visible_condition": "a toppled shoe rack visible immediately inside, no clear movement in narrow field of view",
+          "audible": "faint irregular thud from deeper inside, source unknown",
+          "occupancy": "unknown"
+        },
+        "provenance": "entry and immediate observable conditions initialized on first approach; interior inhabitants and supplies not yet observed"
       }
     },
     "local_events": [
@@ -2351,6 +2363,29 @@
         }
       ],
       "assumptions": "4 min 15 s to equip and approach; same gear as previous sortie, headlamp active 35 s, brief handle test treated as incidental inspection; own door closed but external locking not assumed; no new resources or interior facts disclosed."
+    },
+    {
+      "id": "day1_approach_1203",
+      "day": 1,
+      "time": "06:33:35",
+      "elapsed_seconds": 15,
+      "player_actions": [
+        "leave 1202 and approach 1203"
+      ],
+      "narrative": "Ma Long moves to 1203. Door is slightly ajar, with a toppled shoe rack visible in the gap. Faint irregular thud from deeper within; no visible moving person. Ma Long stops outside, knife sheathed. 1202 unchanged.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 95.36388888888888,
+          "to": 95.32222222222221
+        },
+        {
+          "item": "phone in 1204",
+          "from": 61.164166666666695,
+          "to": 61.160000000000025
+        }
+      ],
+      "assumptions": "15 seconds of light movement and brief observation; first observable entry condition fixed; no entry, combat or loot."
     }
   ],
   "pending_events": [
@@ -2381,6 +2416,11 @@
       "id": "day1_1202_entry",
       "time": "06:33:20",
       "status": "closed entry, did not open on gentle handle test; no forced entry, no occupant identified"
+    },
+    {
+      "id": "day1_1203_entry",
+      "time": "06:33:35",
+      "status": "door ajar; faint sound within; no entry or identified occupant"
     }
   ],
   "initialization": {
