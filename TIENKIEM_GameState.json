@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:40:44",
-    "elapsed_seconds": 217724,
+    "time": "19:42:19",
+    "elapsed_seconds": 217819,
     "day_hours": 24,
-    "phase": "day2_1103_door_opened"
+    "phase": "day2_1103_rooms_checked"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:floor11:outside_1103",
+      "location": "building_A:1103:kitchen",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -314,7 +314,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 24.04083333333337,
+        "smartphone_battery_percent": 24.014444444444482,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -444,11 +444,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 87.0722222222222,
+                "charge_percent": 86.80833333333331,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 4654
+                "active_seconds": 4749
               }
             },
             {
@@ -811,7 +811,8 @@
           "day2_attempt_1101_lock",
           "day2_inspect_1101_rooms",
           "day2_1101_explain_entry",
-          "day2_1101_damage_collect_attempt_1103"
+          "day2_1101_damage_collect_attempt_1103",
+          "day2_inspect_1103_rooms"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -2202,13 +2203,24 @@
       "unit_1103": {
         "observed": {
           "day": 2,
-          "time": "19:40:44",
-          "entry": "opened slightly after abstract skill check",
-          "audible": "no clear sound from within during attempt",
-          "visible_condition": "dried blood on threshold, dark interior, no moving person visible in narrow view",
-          "occupancy": "unknown, no room entry"
+          "time": "19:42:19",
+          "entry": "open, not latched",
+          "audible": "no distinct sound inside during search",
+          "visible_condition": "dried blood on threshold and living room tiles; overturned small table, broken drinking glass; blood trail ends near sofa, no body visible",
+          "occupancy": "no occupants found during visual inspection of all rooms; whereabouts of prior occupants unknown",
+          "living_room": "no visible occupants, disorder and dried blood",
+          "bedroom_1": "door open, no visible occupant",
+          "bedroom_2": "door closed before check, opened normally, no visible occupant; drawers open and some belongings missing",
+          "bathroom": "no visible occupant",
+          "kitchen": "no visible occupant; refrigerator off, unpleasant odor; cupboard contents not inventoried"
         },
-        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
+        "layout": {
+          "entry": "open, not latched",
+          "living_room": "connected to kitchen",
+          "bedrooms": 2,
+          "bathroom": 1
+        }
       },
       "unit_1104": {
         "observed": {
@@ -5366,6 +5378,29 @@
         }
       ],
       "assumptions": "Bedroom lock interpreted as target since resident is behind it; abstract encounter-specific 45% checks as earlier, no global rule. Kitchen stock fixed once; resident's private room not searched. 7 min 15 sec total, no forced entry at 1103 or other unrequested actions. No capacity formula."
+    },
+    {
+      "id": "day2_inspect_1103_rooms",
+      "day": 2,
+      "time": "19:42:19",
+      "elapsed_seconds": 95,
+      "player_actions": [
+        "enter and inspect 1103"
+      ],
+      "narrative": "Ma Long enters and visually checks all rooms. Dried blood trail ends near sofa, overturned table and broken glass. Both bedrooms and bathroom empty of visible occupants. Some drawers open and belongings absent. Kitchen has refrigerator off and unpleasant odor; cupboard supplies not inventoried. No new contact, combat or collected items; main door remains open.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 87.0722222222222,
+          "to": 86.80833333333331
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.04083333333337,
+          "to": 24.014444444444482
+        }
+      ],
+      "assumptions": "95 seconds light movement and visual room checks; first interior layout and observations fixed. Inspection interpreted as room safety check, not resource inventory or collection. No new verified information about resident in 1101."
     }
   ],
   "pending_events": [
@@ -5468,7 +5503,7 @@
     {
       "id": "day2_1103_lock_attempt",
       "time": "19:40:44",
-      "status": "opened slightly, interior unknown"
+      "status": "entered and visually checked all rooms, no occupant found; supplies not inventoried"
     }
   ],
   "initialization": {
