@@ -10,23 +10,23 @@
   "cultivation_started": false,
   "linh_current": 0,
   "stats": {
-    "mau": null,
+    "mau": 650,
     "linh": 0,
-    "suc": null,
-    "phat": null,
-    "cong": null,
-    "thu": null,
-    "khong": null,
-    "an": null,
-    "toc": null,
-    "chuan": null,
-    "vat": null,
-    "giap": null,
-    "the": null,
-    "lien": null,
+    "suc": 0,
+    "phat": 0,
+    "cong": 0,
+    "thu": 0,
+    "khong": 0,
+    "an": 0,
+    "toc": 10,
+    "chuan": 100,
+    "vat": 70,
+    "giap": 40,
+    "the": 400,
+    "lien": 0.7,
     "tri": 6500
   },
-  "stats_status": "initial numeric stats pending; no old progress imported",
+  "stats_status": "Locked runtime baseline under Rules/RuntimeMissingParameters-57-06-21.json, mortal ranges in Rules/04_Promt_chi_so(2).txt and world-class veteran advantages in ApocalypseSetup; spiritual stats inactive. Current values provisional because prior unquantified actions cannot be reconstructed exactly; no retroactive damage invented. Thể max 500 from Git range; full after long rest assumed, prior costs pending. Current Thể 400 is an explicit conservative initialization estimate for unresolved earlier exertion, not measured expenditure.",
   "injuries": "Ù tai tạm thời sau tiếng súng, hơi nóng táp má trái theo đoạn người chơi; không ghi nhận trúng đạn; chỉ số Máu chưa xác minh.",
   "skills": {
     "Cận chiến": "Bậc thầy",
@@ -247,5 +247,11 @@
   "pending_combat_settlement": {
     "event": "restart_d3_0939_1205_fight",
     "status": "user-authored outcomes preserved; numeric stamina and damage not available; no retroactive reroll"
-  }
+  },
+  "max_stats": {
+    "mau": 650,
+    "linh": 0,
+    "the": 500
+  },
+  "van": 100
 }
