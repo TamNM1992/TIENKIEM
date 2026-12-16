@@ -2815,15 +2815,16 @@
       "knowledge": {
         "known": "Ma Long từ ban công vào, có dao, căn hộ là nơi đang kiểm soát; biết vị trí tài nguyên và tình hình trong nhà của mình; chưa biết tên/khả năng thực tế của Ma Long. Ma Long nói về khẩu súng, nhắc đồ ăn ở ngoài; mục đích thật chưa rõ."
       },
-      "current_emotional_state": "cảnh giác, cố giữ bình tĩnh",
+      "current_emotional_state": null,
       "obligations": [],
-      "current_independent_plan": "Xác định mục đích, giữ quyền kiểm soát tài nguyên; cho phép rời đi với truyền đơn nếu không tranh đồ; chưa khai hỏa.",
-      "last_update": "day 3 09:38:15",
-      "provenance": "User-authored chapter 5; provisional traits only, no invented history."
+      "current_independent_plan": null,
+      "last_update": "day 3 09:40",
+      "provenance": "User-authored chapter 5; provisional traits only, no invented history.",
+      "life_status": "deceased"
     },
     "resident_1205_locked_person": {
       "id": "resident_1205_locked_person",
-      "name": "Người bị nhốt phòng ngủ phụ",
+      "name": "Người phụ nữ bị nhốt phòng ngủ phụ",
       "campaign_id": "apocalypse-restart-2026-12-16",
       "traits": {
         "ambition": null,
@@ -2859,17 +2860,34 @@
       "values": [],
       "red_lines": [],
       "speech": {
-        "register": "chưa nghe lời nói",
-        "address_pairs": {}
+        "register": "Giọng run, nói ngắn, dè dặt",
+        "address_pairs": {
+          "ma_long": {
+            "self": "tôi",
+            "other": "anh"
+          }
+        }
       },
-      "relationships": {},
+      "relationships": {
+        "ma_long": {
+          "role": "người lạ nghe tiếng ngoài phòng",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "day 3 09:40",
+          "evidence": "Nghe tiếng súng, đối thoại và im lặng sau xung đột; không trực tiếp nhìn thấy."
+        }
+      },
       "knowledge": {
-        "known": "chưa xác minh"
+        "known": "Nghe tiếng súng, lời người đàn ông về sáu chai nước và chìa khóa, nghe tiếng động ngừng; không biết chắc kết quả hoặc danh tính người lạ."
       },
       "current_emotional_state": "có dấu hiệu sợ hãi theo tiếng thở",
       "obligations": [],
-      "current_independent_plan": "Giữ im lặng, chưa có căn cứ để phát ngôn.",
-      "last_update": "day 3 09:38",
+      "current_independent_plan": "Thăm dò bằng câu hỏi nhỏ để biết ai đang ở bên ngoài; chưa dám gây thêm tiếng động.",
+      "last_update": "day 3 09:40",
       "provenance": "User-authored chapter 5; provisional traits only, no invented history."
     }
   }

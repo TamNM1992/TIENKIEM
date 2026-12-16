@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "09:38:15",
-    "precision": "second (simulated offset from minute anchor)",
+    "time": "09:40:00",
+    "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7455
+    "elapsed_since_restart_seconds": 7560
   },
   "characters": {
     "ma_long": {
@@ -155,7 +155,7 @@
         "tri": 6500
       },
       "stats_status": "initial numeric stats pending; no old progress imported",
-      "injuries": "không ghi nhận thương tích trong đoạn mở đầu; chưa kiểm định chỉ số",
+      "injuries": "Ù tai tạm thời sau tiếng súng, hơi nóng táp má trái theo đoạn người chơi; không ghi nhận trúng đạn; chỉ số Máu chưa xác minh.",
       "skills": {
         "Cận chiến": "Bậc thầy",
         "Bắn súng": "Bậc thầy",
@@ -308,13 +308,17 @@
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Phòng khách 1205",
+      "last_position": "Sàn hành lang trong, gần cửa phòng ngủ chính 1205",
       "held_weapon_at_0720": "Rìu chữa cháy",
-      "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar, tay phải",
+      "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar",
       "pending_stamina_settlement": {
         "action": "restart_d3_0934_balcony1205",
         "amount": null,
         "reason": "initial Thể and applicable jump calculation not confirmed"
+      },
+      "pending_combat_settlement": {
+        "event": "restart_d3_0939_1205_fight",
+        "status": "user-authored outcomes preserved; numeric stamina and damage not available; no retroactive reroll"
       }
     },
     "resident_1206_liu": {
@@ -366,26 +370,28 @@
     "resident_1205_man": {
       "id": "resident_1205_man",
       "name": "Người đàn ông phòng 1205",
-      "status": "sống",
-      "location": "gần cửa phòng ngủ chính, đã bước ra khỏi bóng tối, chưa đến bàn ăn",
+      "status": "đã chết theo kết quả người chơi nêu",
+      "location": "sàn gần cửa phòng ngủ chính 1205",
       "capability": "chưa biết chỉ số; có khả năng nói và di chuyển",
-      "observations": "Người đậm, áo sơ mi xám xắn tay, cầm súng ngắn; loại, tình trạng và đạn chưa rõ. Hỏi mục đích Ma Long, cho lấy truyền đơn rồi đi nếu chỉ cần giấy.",
+      "observations": "Đã bị tước súng và khống chế, sau đó bị kết liễu; lời khai về chìa khóa và lối thoát chưa xác minh.",
       "relationship": "hàng xóm chưa rõ danh tính",
       "weapon": {
         "type": "súng ngắn",
         "model": null,
         "ammo": null,
         "condition": null,
-        "observed": true
+        "observed": true,
+        "location": "sàn hành lang trong, chưa thu",
+        "shots_fired": 2
       }
     },
     "resident_1205_locked_person": {
       "id": "resident_1205_locked_person",
-      "name": "Người bị nhốt phòng ngủ phụ",
-      "status": "còn sống theo tiếng thở, chưa nhìn trực tiếp",
+      "name": "Người phụ nữ bị nhốt phòng ngủ phụ",
+      "status": "còn sống theo tiếng nói, chưa nhìn trực tiếp",
       "location": "phòng ngủ phụ 1205, khóa ngoài",
       "capability": "chưa biết",
-      "observations": "Thở gấp, sụt sịt; danh tính và giới tính chưa xác minh"
+      "observations": "La hét, im sau khi nghe lời người đàn ông; hỏi 'Anh... anh còn ở đó không?'"
     }
   },
   "world": {
@@ -428,7 +434,7 @@
         "approx_horizontal_distance_m": 2.5,
         "door_1204": "đã mở theo hành động người chơi",
         "apartment_1205": {
-          "door": "không khóa, khép hé sau khi Ma Long vào",
+          "door": "kính bị vỡ sau phát súng; trước đó cửa khép hé",
           "curtain": "kéo một phần",
           "occupants": "ít nhất một người đàn ông và một người bị nhốt",
           "leaflet": "mắc lan can, chưa thu hoặc đọc"
@@ -440,7 +446,8 @@
         "exact_count": null,
         "count_basis": "ước lượng người chơi, sau 09:31",
         "at_1204": "chưa rõ vị trí người đàn ông",
-        "at_1204_min": null
+        "at_1204_min": null,
+        "concentration": "cửa 1205; số lượng hiện tại chưa xác minh sau tiếng súng"
       },
       "courtyard_hostiles": {
         "observed_min": 20,
@@ -462,18 +469,29 @@
         "lobby_hostiles_min": 1
       },
       "apartment_1205": {
-        "entry": "cửa chính bị chặn kín",
+        "entry": "cửa đóng, đồ chặn rung, tủ lạnh mini xê dịch nhẹ; chưa bị phá",
         "living_room": "mùi javel và tanh, bàn ăn có đồ, sổ ghi chép",
         "bathroom": "đóng, chưa kiểm tra",
-        "secondary_bedroom": "khóa xích ngoài, nghe người sống",
-        "master_bedroom": "người đàn ông ở cửa",
+        "secondary_bedroom": "khóa xích ngoài, nghe tiếng phụ nữ hỏi",
+        "master_bedroom": "người đàn ông chết trên sàn gần cửa",
         "supplies": {
           "water_bottles_approx": 20,
           "food": "mì, đồ hộp, gạo; số lượng chưa kiểm",
           "medicine": "chưa biết loại",
           "ownership": "chưa chuyển"
         },
-        "notebook": "Mùi javel và mùi tanh; cửa chính bị chặn sofa, kệ tivi, tủ lạnh mini, dây điện và dây phơi. Trên bàn đồ ăn, khoảng 20 chai nước, gạo, thuốc chưa rõ, sổ: Ngày 2 – 1203: 4 mì, 2 hộp cá, 1 chai dầu. (Bà già không mở cửa. Đã xử lý.); Ngày 2 – 1207: 6 chai nước, gạo. Cô ta đồng ý điều kiện.; Ngày 3 – 1204: ??? (1 người, đàn ông, có kinh nghiệm. Cẩn thận.). Nội dung sổ không tự chứng minh số phận người khác."
+        "notebook": "Mùi javel và mùi tanh; cửa chính bị chặn sofa, kệ tivi, tủ lạnh mini, dây điện và dây phơi. Trên bàn đồ ăn, khoảng 20 chai nước, gạo, thuốc chưa rõ, sổ: Ngày 2 – 1203: 4 mì, 2 hộp cá, 1 chai dầu. (Bà già không mở cửa. Đã xử lý.); Ngày 2 – 1207: 6 chai nước, gạo. Cô ta đồng ý điều kiện.; Ngày 3 – 1204: ??? (1 người, đàn ông, có kinh nghiệm. Cẩn thận.). Nội dung sổ không tự chứng minh số phận người khác.",
+        "gun": {
+          "location": "sàn hành lang trong",
+          "shots_fired": 2,
+          "ammo_remaining": null,
+          "looted": false
+        },
+        "key": {
+          "claimed_location": "túi quần người đàn ông",
+          "verified": false,
+          "looted": false
+        }
       }
     },
     "local_events": [
@@ -825,6 +843,35 @@
       ],
       "narrative": "Người đàn ông im lặng vài giây rồi bước ra khỏi bóng tối đủ để thấy người đậm, áo sơ mi xám xắn tay và khẩu súng ngắn trong tay; loại, tình trạng và đạn chưa rõ. Hắn nhìn Ma Long rồi liếc bàn ăn, đáp: 'Đồ ăn của tôi. Anh tự ý vào nhà tôi, giờ còn lo tôi bị đói à?' Hắn không tiến lại bàn, nói tiếp: 'Anh sang đây lấy gì? Nếu chỉ muốn tờ giấy ngoài ban công thì cứ lấy rồi đi.' Không khai hỏa, không giao chiến, không chuyển tài nguyên.",
       "resource_changes": []
+    },
+    {
+      "id": "restart_d3_0939_1205_fight",
+      "day": 3,
+      "time": "09:39",
+      "source": "user-authored chapter 6, established narrative outcome",
+      "narrative": "Ma Long áp sát người đàn ông phòng 1205; hai phát súng nổ, một viên làm vỡ kính ban công, một viên trúng trần. Người đàn ông bị tước súng, ngã úp và bị khống chế, cổ tay bị thương; khẩu súng nằm trên sàn hành lang trong. Ma Long ù tai tạm thời, má trái bị hơi nóng táp; không có thương tích xuyên đạn được ghi nhận. Không tính lại giao chiến đã được người chơi viết, hai phát súng đã nổ, số đạn còn lại chưa biết.",
+      "resource_changes": [],
+      "unsettled": "Chỉ số và chi phí Thể của giao chiến chưa xác minh; không tự đặt sát thương hoặc số đạn còn."
+    },
+    {
+      "id": "restart_d3_0940_1205_bargain",
+      "day": 3,
+      "time": "09:40",
+      "source": "user-authored chapter 6",
+      "narrative": "Nghe phụ nữ la hét trong phòng khóa xích rồi im sau lời người đàn ông. Thi nhân ngoài hành lang gào và đập cửa 1205, tủ lạnh mini xê dịch nhẹ. Người đàn ông nói cửa trụ 15–20 phút, biết lối rời tầng không qua hành lang, chìa khóa xích trong túi quần, tự nhận đã trả 6 chai nước để có người phụ nữ. Các lời khai và thời gian chịu lực chưa kiểm chứng."
+    },
+    {
+      "id": "restart_d3_0940_1205_death",
+      "day": 3,
+      "time": "09:40",
+      "source": "player explicitly authored action and lethal outcome",
+      "player_actions": [
+        "Nói: Tôi nghĩ khác đó, anh bạn.",
+        "Dùng dao kết liễu người đàn ông đang bị khống chế bằng một nhát."
+      ],
+      "narrative": "Người đàn ông không còn cử động. Cái chết được ghi theo kết quả người chơi đã nêu, không thực hiện phân xử chỉ số hoặc thêm đòn. Người phụ nữ sau cửa xích nghe tiếng động ngừng, hỏi bằng giọng run rẩy: 'Anh... anh còn ở đó không?' Ngoài cửa chính tiếng va đập tiếp tục, đồ chặn cửa rung; cửa vẫn đóng. Súng vẫn trên sàn; chìa khóa chưa thu, lời khai về vị trí chưa kiểm chứng. Không tự gán hành động khác cho Ma Long.",
+      "resource_changes": [],
+      "resolution": "Import explicit player-authored terminal result from already-established restraint, not an opposed combat roll. Numerical combat and stamina reconciliation remains pending; no invented values."
     }
   ],
   "pending_events": [
@@ -862,11 +909,23 @@
     },
     {
       "id": "1205_confrontation",
-      "status": "Đang đối thoại; súng ngắn đã thấy nhưng chưa biết loại, tình trạng hoặc đạn; chưa giao chiến."
+      "status": "đã kết thúc; người đàn ông chết, súng và chìa khóa chưa thu"
     },
     {
       "id": "1205_locked_person",
-      "status": "người sống trong phòng khóa ngoài, chưa rõ danh tính"
+      "status": "giọng phụ nữ, đang hỏi, chưa mở xích"
+    },
+    {
+      "id": "1205_door_pressure",
+      "status": "thi nhân đập cửa, chưa thủng; lời khai 15–20 phút không xác minh"
+    },
+    {
+      "id": "1205_escape_claim",
+      "status": "người đàn ông nói có lối thoát khác; chưa biết"
+    },
+    {
+      "id": "1205_combat_numeric",
+      "status": "Kết quả người chơi viết được bảo toàn; chỉ số và tiêu hao chưa xác lập."
     }
   ],
   "initialization": {

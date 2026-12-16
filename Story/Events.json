@@ -189,6 +189,35 @@
       ],
       "narrative": "Người đàn ông im lặng vài giây rồi bước ra khỏi bóng tối đủ để thấy người đậm, áo sơ mi xám xắn tay và khẩu súng ngắn trong tay; loại, tình trạng và đạn chưa rõ. Hắn nhìn Ma Long rồi liếc bàn ăn, đáp: 'Đồ ăn của tôi. Anh tự ý vào nhà tôi, giờ còn lo tôi bị đói à?' Hắn không tiến lại bàn, nói tiếp: 'Anh sang đây lấy gì? Nếu chỉ muốn tờ giấy ngoài ban công thì cứ lấy rồi đi.' Không khai hỏa, không giao chiến, không chuyển tài nguyên.",
       "resource_changes": []
+    },
+    {
+      "id": "restart_d3_0939_1205_fight",
+      "day": 3,
+      "time": "09:39",
+      "source": "user-authored chapter 6, established narrative outcome",
+      "narrative": "Ma Long áp sát người đàn ông phòng 1205; hai phát súng nổ, một viên làm vỡ kính ban công, một viên trúng trần. Người đàn ông bị tước súng, ngã úp và bị khống chế, cổ tay bị thương; khẩu súng nằm trên sàn hành lang trong. Ma Long ù tai tạm thời, má trái bị hơi nóng táp; không có thương tích xuyên đạn được ghi nhận. Không tính lại giao chiến đã được người chơi viết, hai phát súng đã nổ, số đạn còn lại chưa biết.",
+      "resource_changes": [],
+      "unsettled": "Chỉ số và chi phí Thể của giao chiến chưa xác minh; không tự đặt sát thương hoặc số đạn còn."
+    },
+    {
+      "id": "restart_d3_0940_1205_bargain",
+      "day": 3,
+      "time": "09:40",
+      "source": "user-authored chapter 6",
+      "narrative": "Nghe phụ nữ la hét trong phòng khóa xích rồi im sau lời người đàn ông. Thi nhân ngoài hành lang gào và đập cửa 1205, tủ lạnh mini xê dịch nhẹ. Người đàn ông nói cửa trụ 15–20 phút, biết lối rời tầng không qua hành lang, chìa khóa xích trong túi quần, tự nhận đã trả 6 chai nước để có người phụ nữ. Các lời khai và thời gian chịu lực chưa kiểm chứng."
+    },
+    {
+      "id": "restart_d3_0940_1205_death",
+      "day": 3,
+      "time": "09:40",
+      "source": "player explicitly authored action and lethal outcome",
+      "player_actions": [
+        "Nói: Tôi nghĩ khác đó, anh bạn.",
+        "Dùng dao kết liễu người đàn ông đang bị khống chế bằng một nhát."
+      ],
+      "narrative": "Người đàn ông không còn cử động. Cái chết được ghi theo kết quả người chơi đã nêu, không thực hiện phân xử chỉ số hoặc thêm đòn. Người phụ nữ sau cửa xích nghe tiếng động ngừng, hỏi bằng giọng run rẩy: 'Anh... anh còn ở đó không?' Ngoài cửa chính tiếng va đập tiếp tục, đồ chặn cửa rung; cửa vẫn đóng. Súng vẫn trên sàn; chìa khóa chưa thu, lời khai về vị trí chưa kiểm chứng. Không tự gán hành động khác cho Ma Long.",
+      "resource_changes": [],
+      "resolution": "Import explicit player-authored terminal result from already-established restraint, not an opposed combat roll. Numerical combat and stamina reconciliation remains pending; no invented values."
     }
   ]
 }
