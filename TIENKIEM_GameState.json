@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:45:26",
-    "elapsed_seconds": 84806,
+    "time": "14:18:00",
+    "elapsed_seconds": 111960,
     "day_hours": 24,
-    "phase": "returned_to_1204_after_floor12_check"
+    "phase": "day1_emergency_notice_received"
   },
   "characters": {
     "ma_long": {
@@ -180,13 +180,13 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "light snack before sleep; no numerical penalty",
-        "hydration_observation": "drank 0.3 L potable water before sleep; no numerical model",
+        "hunger_observation": "two ordinary shelf-stable meals eaten during shelter; no numerical model",
+        "hydration_observation": "1.2 L potable water consumed gradually including 0.3 L between meals",
         "last_meal": {
-          "day": 0,
-          "time": "22:29:05",
-          "cracker_packets": 1,
-          "drinking_water_l": 0.3
+          "day": 1,
+          "time": "12:05:00",
+          "canned_food_units": 2,
+          "drinking_water_l": 0.5
         },
         "biological_contact": {
           "time": "22:10:05",
@@ -212,7 +212,22 @@
           },
           "duration_seconds": 28800,
           "interruptions": 0
-        }
+        },
+        "meals_day1": [
+          {
+            "day": 1,
+            "time": "07:05:00",
+            "canned_food_units": 1,
+            "cracker_packets": 1,
+            "drinking_water_l": 0.4
+          },
+          {
+            "day": 1,
+            "time": "12:05:00",
+            "canned_food_units": 2,
+            "drinking_water_l": 0.5
+          }
+        ]
       },
       "location": "building_A:1204:living_room",
       "skills": {
@@ -240,10 +255,10 @@
           "field_knife": 1
         },
         "apartment": {
-          "drinking_water_l": 25.95,
+          "drinking_water_l": 24.75,
           "rice_dry_kg": 12,
           "instant_noodle_packets": 22,
-          "canned_food_units": 11,
+          "canned_food_units": 8,
           "eggs": 6,
           "cooking_oil_l": 1.2,
           "kitchen_knife": 2,
@@ -257,7 +272,7 @@
           "ordinary_clothing_sets": 5,
           "tap_water_stored_l": 142,
           "television": 1,
-          "cracker_packets": 1,
+          "cracker_packets": 0,
           "lighter": 1,
           "large_pot": 1,
           "toilet_paper_rolls": 3,
@@ -268,7 +283,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 60.96250000000003,
+        "smartphone_battery_percent": 53.41972222222225,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -537,7 +552,8 @@
           "day1_leave_1205_approach_1206",
           "day1_knock_1206",
           "day1_1206_household_food_question",
-          "day1_return_1204_after_1206"
+          "day1_return_1204_after_1206",
+          "day1_shelter_until_notice"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -919,8 +935,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:45:26",
-            "description": "No additional movement observed during return to 1204; corridor not continuously monitored."
+            "at": "14:18:00",
+            "description": "No clear knock or call heard at 1204 during shelter; no corridor inspection."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -940,7 +956,7 @@
       "utilities": {
         "electricity": "apartment mains still off",
         "water": "last confirmed on; not retested since outage",
-        "internet": "home Wi-Fi unavailable; mobile network remains unavailable during periodic checks",
+        "internet": "home Wi-Fi unavailable; brief mobile signal sufficient for one SMS at 14:18, mobile data unavailable",
         "elevator_status": "unknown, not tested"
       },
       "environment": {
@@ -1479,33 +1495,42 @@
         "time": "07:12:00",
         "observed": "pounding on door, woman's shout, then silence",
         "cause": "unresolved until local simulation, no specific individual revealed"
+      },
+      {
+        "id": "day1_emergency_notice",
+        "day": 1,
+        "time": "14:18:00",
+        "observed": "phone receives emergency SMS after brief mobile signal recovery; no local evacuation details",
+        "source": {
+          "day": 1,
+          "time": "14:18:00",
+          "source": "one emergency SMS received during brief mobile signal recovery",
+          "claims": [
+            "Emergency units are securing several temporary reception sites.",
+            "Residents should remain sheltered until a specific local evacuation notice is received.",
+            "No reception site or departure time for this district is provided in the message."
+          ],
+          "verification": "message received on phone; claimed source emergency authority, no independent confirmation of implementation"
+        }
       }
     ],
     "online_reports": {
-      "as_of": "12:43:11",
+      "as_of": "14:18:00",
+      "day": 1,
       "official_broadcast": {
-        "time": "11:24",
-        "source": "last emergency notice received via mobile data",
+        "day": 1,
+        "time": "14:18:00",
+        "source": "one emergency SMS received during brief mobile signal recovery",
         "claims": [
-          "Remain sheltered where possible; rescue crews cannot respond to all districts; avoid unconfirmed evacuation rumors."
-        ]
+          "Emergency units are securing several temporary reception sites.",
+          "Residents should remain sheltered until a specific local evacuation notice is received.",
+          "No reception site or departure time for this district is provided in the message."
+        ],
+        "verification": "message received on phone; claimed source emergency authority, no independent confirmation of implementation"
       },
-      "unverified": [
-        "11:52 resident reports smoke rising from a nearby street, exact source unknown."
-      ],
-      "resident_messages": [
-        {
-          "time": "11:08",
-          "sender": "unit 1206",
-          "text": "Tôi đã về phòng. Tạm thời cứ đóng cửa, có tin gì báo nhau."
-        },
-        {
-          "time": "12:16",
-          "sender": "unit 2104",
-          "text": "Có ai còn gọi điện được không? Tôi gọi không được nữa."
-        }
-      ],
-      "knowledge_limit": "Reports unverified; no new cultivation knowledge; mobile connection lost at end of interval."
+      "unverified": [],
+      "resident_messages": [],
+      "knowledge_limit": "brief signal only, mobile data still unavailable; no additional confirmation or cultivation knowledge"
     },
     "online_reports_history": [
       {
@@ -1623,6 +1648,32 @@
           }
         ],
         "knowledge_limit": "No reliable discovery of stones or cultivation; resident reports unverified."
+      },
+      {
+        "as_of": "12:43:11",
+        "official_broadcast": {
+          "time": "11:24",
+          "source": "last emergency notice received via mobile data",
+          "claims": [
+            "Remain sheltered where possible; rescue crews cannot respond to all districts; avoid unconfirmed evacuation rumors."
+          ]
+        },
+        "unverified": [
+          "11:52 resident reports smoke rising from a nearby street, exact source unknown."
+        ],
+        "resident_messages": [
+          {
+            "time": "11:08",
+            "sender": "unit 1206",
+            "text": "Tôi đã về phòng. Tạm thời cứ đóng cửa, có tin gì báo nhau."
+          },
+          {
+            "time": "12:16",
+            "sender": "unit 2104",
+            "text": "Có ai còn gọi điện được không? Tôi gọi không được nữa."
+          }
+        ],
+        "knowledge_limit": "Reports unverified; no new cultivation knowledge; mobile connection lost at end of interval."
       }
     ]
   },
@@ -3413,6 +3464,41 @@
         }
       ],
       "assumptions": "30 seconds for conversation and return; routine securing of own door and switching off lamp on entering daylight apartment; no food transfer, no additional promises or actions."
+    },
+    {
+      "id": "day1_shelter_until_notice",
+      "day": 1,
+      "time": "14:18:00",
+      "elapsed_seconds": 27154,
+      "player_actions": [
+        "remain in apartment",
+        "eat and drink normally",
+        "wait for information"
+      ],
+      "narrative": "Ma Long remains inside 1204 with doors secured, eats two shelf-stable meals and drinks potable water over the morning and afternoon. Power remains off; no further knock or clear call heard. At 14:18, phone briefly receives an emergency SMS about temporary reception sites, with no specific local evacuation directions. Mobile data still unavailable. Stop at meaningful new information. No gear cleaning or new resource acquisition.",
+      "resource_changes": [
+        {
+          "item": "canned_food_units",
+          "from": 11,
+          "to": 8
+        },
+        {
+          "item": "cracker_packets",
+          "from": 1,
+          "to": 0
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 25.95,
+          "to": 24.75
+        },
+        {
+          "item": "phone",
+          "from": 60.96250000000003,
+          "to": 53.41972222222225
+        }
+      ],
+      "assumptions": "Advance until first meaningful information; two meals totaling three cans and one cracker packet, 1.2 L drinking water; no cooking fuel assumed, no extra cleaning, no unobserved NPC facts asserted, phone standby 1 percentage point/hour. Fictional emergency notice established as new world event, not independently verified. No sleep or stat changes."
     }
   ],
   "pending_events": [
@@ -3458,6 +3544,11 @@
       "id": "day1_1206_entry",
       "time": "06:44:24",
       "status": "conversation ended, resident remained sheltered; no resources transferred"
+    },
+    {
+      "id": "day1_emergency_notice",
+      "time": "14:18:00",
+      "status": "received notice; local reception site and schedule not announced; further developments unknown"
     }
   ],
   "initialization": {
