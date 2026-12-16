@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:02:59",
-    "elapsed_seconds": 53459,
+    "time": "22:03:05",
+    "elapsed_seconds": 53465,
     "day_hours": 24,
-    "phase": "unit_1201_combat_active"
+    "phase": "unit_1201_first_thi_nhan_defeated"
   },
   "characters": {
     "ma_long": {
@@ -163,7 +163,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 700
+          "current": 628
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -234,7 +234,7 @@
           "television": 1,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 69.67000000000002,
+        "smartphone_battery_percent": 69.66833333333335,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -362,11 +362,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 99.81111111111112,
+                "charge_percent": 99.79444444444445,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 68
+                "active_seconds": 74
               }
             },
             {
@@ -482,7 +482,8 @@
           "day0_enter_1201",
           "day0_secure_1201_approach_bedroom",
           "day0_open_1201_bedroom",
-          "day0_first_combat_1201"
+          "day0_first_combat_1201",
+          "day0_continuous_knife_1201"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -572,7 +573,7 @@
       "stats": {
         "hp": {
           "max": 686,
-          "current": 603
+          "current": 0
         },
         "linh": {
           "max": 0,
@@ -595,7 +596,7 @@
         "giap": 22,
         "the": {
           "max": 335,
-          "current": 329
+          "current": 323
         },
         "lien": {
           "base_per_second": 0.305,
@@ -608,12 +609,13 @@
         },
         "tri": 93
       },
-      "van_percent": 100,
-      "location": "building_A:1201:bedroom_threshold_inside",
+      "van_percent": 0,
+      "location": "building_A:1201:bedroom_floor_near_threshold",
       "status": {
-        "alive": true,
-        "aggressive": true,
-        "visible": true
+        "alive": false,
+        "aggressive": false,
+        "visible": true,
+        "dead_at": "22:03:05"
       },
       "initialization_audit": {
         "seed": 53457,
@@ -695,7 +697,7 @@
           },
           "hallway_man": {
             "id": "hall12_man_01",
-            "observable_state": "identified as matching male in 1201, active hostile encounter",
+            "observable_state": "adult male collapsed motionless after sustained knife attacks; no further movement observed",
             "alerted_to_ma_long": true
           },
           "other_sound": "no footsteps audible during observation",
@@ -771,13 +773,13 @@
           "bathroom": 1
         },
         "observed": {
-          "time": "22:02:59",
+          "time": "22:03:05",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
           "food_on_dining_table": "partly eaten meal, uncollected, unsafe status unknown",
           "bedroom_door": "fully opened",
-          "bedroom_occupant": "same adult male, active and aggressive after one successful physical hit; remains within immediate melee distance",
+          "bedroom_occupant": "adult male collapsed motionless after sustained knife attacks; no further movement observed",
           "no_visible_moving_person": "living room and visible part of kitchen only",
           "bedroom_visible": "side of bed and displaced bedside table visible through gap; remainder unexamined"
         },
@@ -1678,6 +1680,168 @@
       ],
       "resource_changes": [],
       "assumption": "Apply immediately at current checkpoint; retain completed exchange, no replay or elapsed time; no new player action."
+    },
+    {
+      "id": "day0_continuous_knife_1201",
+      "time": "22:03:05",
+      "elapsed_seconds": 6,
+      "player_actions": [
+        "continue attacking opponent with field knife"
+      ],
+      "narrative": "Repeated knife strikes reduce the hostile to zero HP. It collapses and ceases moving. Ma Long remains uninjured, no examination of remains or search performed.",
+      "combat": {
+        "before": {
+          "hp": 700,
+          "the": 700,
+          "enemy_hp": 603,
+          "enemy_the": 329
+        },
+        "records": [
+          {
+            "t": 0.8571428571809525,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "probability": 1,
+            "roll": 0.6850170250982046,
+            "hit": true,
+            "raw": 135,
+            "armor": 22,
+            "damage": 113,
+            "enemy_hp": 490,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 1.809523809561905,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "probability": 1,
+            "roll": 0.1997695618774742,
+            "hit": true,
+            "raw": 135,
+            "armor": 22,
+            "damage": 113,
+            "enemy_hp": 377,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 2.7619047619428576,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "probability": 1,
+            "roll": 0.6660520755685866,
+            "hit": true,
+            "raw": 135,
+            "armor": 22,
+            "damage": 113,
+            "enemy_hp": 264,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 2.918032786885246,
+            "actor": "hallway_man_01",
+            "action": "unarmed counterattack",
+            "probability": 0.3024,
+            "roll": 0.5671537744347006,
+            "hit": false,
+            "raw": 30,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "player_hp": 700,
+            "defense": "no active dodge or block; if hit, contact at armored torso",
+            "van_percent": 75
+          },
+          {
+            "t": 3.71428571432381,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "probability": 1,
+            "roll": 0.8724588928744197,
+            "hit": true,
+            "raw": 135,
+            "armor": 22,
+            "damage": 113,
+            "enemy_hp": 151,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 4.666666666704763,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "probability": 1,
+            "roll": 0.8747297662775964,
+            "hit": true,
+            "raw": 135,
+            "armor": 22,
+            "damage": 113,
+            "enemy_hp": 38,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 5.619047619085715,
+            "actor": "ma_long",
+            "action": "knife strike",
+            "probability": 1,
+            "roll": 0.800281188916415,
+            "hit": true,
+            "raw": 135,
+            "armor": 22,
+            "damage": 38,
+            "enemy_hp": 0,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          }
+        ],
+        "exact_elapsed_seconds": 5.619047619085715,
+        "after": {
+          "hp": 700,
+          "the": 628,
+          "enemy_hp": 0,
+          "enemy_the": 323
+        },
+        "formula": "Continue prior Chuẩn difference formula capped to 0–100%; basic damage max(0,Vật×Vận−Giáp), capped to remaining HP; no instant kill; Liên schedule continues from last attack with corrected thi nhân interval.",
+        "assumptions": "Prior RNG 12 draws (9 initialization, 3 combat) advanced before new combat rolls; ordinary knife attack 12 Thể, enemy 6 Thể; no automatic dodge or block, no wear formula introduced; whole-second clock rounded up, exact combat timestamps preserved. No stone assumed or collected."
+      },
+      "resource_changes": [
+        {
+          "item": "the",
+          "from": 700,
+          "to": 628
+        },
+        {
+          "item": "headlamp",
+          "from": 99.81111111111112,
+          "to": 99.79444444444445
+        },
+        {
+          "item": "phone",
+          "from": 69.67000000000002,
+          "to": 69.66833333333335
+        }
+      ]
     }
   ],
   "pending_events": [
@@ -1702,7 +1866,7 @@
     {
       "id": "day0_1201_closed_bedroom",
       "time": "22:02:35",
-      "status": "active melee; opponent remains alive; first kick landed, counter missed, knife attack missed; await player action"
+      "status": "hostile defeated; remains not searched; no stone or loot discovered"
     }
   ],
   "initialization": {
