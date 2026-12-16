@@ -218,6 +218,47 @@
       "narrative": "Người đàn ông không còn cử động. Cái chết được ghi theo kết quả người chơi đã nêu, không thực hiện phân xử chỉ số hoặc thêm đòn. Người phụ nữ sau cửa xích nghe tiếng động ngừng, hỏi bằng giọng run rẩy: 'Anh... anh còn ở đó không?' Ngoài cửa chính tiếng va đập tiếp tục, đồ chặn cửa rung; cửa vẫn đóng. Súng vẫn trên sàn; chìa khóa chưa thu, lời khai về vị trí chưa kiểm chứng. Không tự gán hành động khác cho Ma Long.",
       "resource_changes": [],
       "resolution": "Import explicit player-authored terminal result from already-established restraint, not an opposed combat roll. Numerical combat and stamina reconciliation remains pending; no invented values."
+    },
+    {
+      "id": "restart_d3_0941_loot",
+      "day": 3,
+      "time": "09:41",
+      "source": "user-authored canon",
+      "narrative": "Ma Long gom toàn bộ mì, đồ hộp, gạo trên bàn vào ba lô leo núi cũ; 20 chai nước vào hai túi vải; bỏ các vỉ thuốc chưa đọc nhãn vào túi quần và sổ bìa da vào túi áo khoác. Tủ lạnh mini xê dịch, một dây điện chằng bật ra."
+    },
+    {
+      "id": "restart_d3_0943_transfer",
+      "day": 3,
+      "time": "09:43",
+      "source": "user-authored canon",
+      "narrative": "Ném ba lô và hai túi nước sang ban công 1204. Quai túi thứ hai đứt, 4 trong 20 chai rơi xuống sân vỡ, kích hoạt còi báo động ô tô; 16 chai và ba lô sang được ban công 1204. Ma Long lấy truyền đơn mắc lan can 1205, gập bỏ túi áo; chưa đọc. Thi nhân dưới sân chú ý còi xe."
+    },
+    {
+      "id": "restart_d3_0945_uyen",
+      "day": 3,
+      "time": "09:45",
+      "source": "user-authored canon",
+      "narrative": "Ma Long gõ cửa phòng ngủ phụ, hỏi cô là ai. Cô tự xưng Hà Thục Uyển, sinh viên thuê phòng 1207 với bạn; nói bạn bị cắn ngày đầu, mình nhốt bạn ngoài cửa. Hôm qua chủ 1205 dụ bằng nước và thức ăn, lấy đồ của cô rồi đưa cô sang, cô phủ nhận đồng ý. Cô xin mở cửa, nói chìa ở túi quần trái của người chết. Cảnh báo vợ hắn bị cắn hôm qua, bị trói vào bồn tắm, sáng nay im tiếng. Lời khai chưa kiểm chứng. Ngoài cửa chính có thêm một giọng gào, đồ chặn chưa sập."
+    },
+    {
+      "id": "restart_d3_0945_uyen_bargain",
+      "day": 3,
+      "time": "09:45:20",
+      "player_actions": [
+        "Nói: Sao tôi phải cứu cô, cô gái?",
+        "Nhặt khẩu súng ngắn lên."
+      ],
+      "narrative": "Ma Long nhặt súng, chưa kiểm tra loại hoặc số đạn. Uyển im lặng một lúc, rồi nói qua cửa: 'Tôi không có gì để trả anh. Đồ của tôi hắn lấy hết rồi.' Cô nói tiếp: 'Tôi không xin anh mang tôi theo. Anh chỉ cần mở khóa, tôi tự tìm đường ra. Nếu anh để tôi lại đây, tôi không còn cách nào mở cửa từ bên trong.' Tiếng va đập ngoài cửa chính vẫn tiếp diễn, đồ đạc chặn cửa kêu cót két. Cô chưa được thả; không chuyển tài nguyên cho cô.",
+      "resource_changes": [
+        {
+          "item": "súng ngắn",
+          "quantity": 1,
+          "from": "sàn 1205",
+          "to": "Ma Long",
+          "ammo_remaining": null
+        }
+      ],
+      "elapsed_seconds": 20
     }
   ]
 }

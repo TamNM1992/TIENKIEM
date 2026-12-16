@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "09:40:00",
-    "precision": "minute",
+    "time": "09:45:20",
+    "precision": "second (simulated offset from minute anchor)",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7560
+    "elapsed_since_restart_seconds": 7880
   },
   "characters": {
     "ma_long": {
@@ -188,6 +188,15 @@
           {
             "name": "Mũi tên nỏ",
             "quantity": 6
+          },
+          {
+            "name": "Súng ngắn thu từ 1205",
+            "quantity": 1,
+            "location": "Ma Long",
+            "model": null,
+            "ammo_remaining": null,
+            "condition": null,
+            "shots_fired_before_acquisition": 2
           }
         ],
         "food": [
@@ -208,6 +217,13 @@
             "name": "Bánh quy",
             "quantity": 1,
             "unit": "túi"
+          },
+          {
+            "name": "Thực phẩm thu từ 1205",
+            "quantity": null,
+            "contents": "mì gói, đồ hộp, gạo",
+            "location": "ba lô leo núi tại ban công 1204",
+            "count_pending": true
           }
         ],
         "water": [
@@ -222,6 +238,14 @@
             "quantity": 12,
             "unit": "chai",
             "volume_per_bottle": null
+          },
+          {
+            "name": "Nước đóng chai thu từ 1205",
+            "quantity": 16,
+            "unit": "chai",
+            "location": "ban công 1204",
+            "volume_per_bottle": null,
+            "source": "20 chai trừ 4 chai rơi vỡ"
           }
         ],
         "medical": [
@@ -250,6 +274,12 @@
             "quantity": 10,
             "unit": "viên",
             "packaging": "1 vỉ nguyên"
+          },
+          {
+            "name": "Các vỉ thuốc thu từ 1205",
+            "quantity": null,
+            "location": "túi quần",
+            "type_pending": true
           }
         ],
         "tools": [
@@ -303,14 +333,37 @@
             "last_known_battery_percent": 34,
             "battery_observation_time": "09:38",
             "current_battery_percent": 34
+          },
+          {
+            "name": "Sổ bìa da 1205",
+            "quantity": 1,
+            "location": "túi áo khoác"
+          },
+          {
+            "name": "Truyền đơn Quân đoàn Phòng vệ",
+            "quantity": 1,
+            "location": "túi áo",
+            "read": false
+          },
+          {
+            "name": "Ba lô leo núi cũ",
+            "quantity": 1,
+            "location": "ban công 1204",
+            "contents": "mì, đồ hộp, gạo thu từ bàn 1205; chưa kiểm số lượng"
+          },
+          {
+            "name": "Túi vải siêu thị thu từ 1205",
+            "quantity": 2,
+            "location": "ban công 1204",
+            "condition": "một túi đứt quai; xác nhận hai túi được ném, tình trạng chi tiết chưa kiểm"
           }
         ],
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Sàn hành lang trong, gần cửa phòng ngủ chính 1205",
+      "last_position": "Hành lang trong 1205 gần phòng ngủ phụ và khẩu súng",
       "held_weapon_at_0720": "Rìu chữa cháy",
-      "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar",
+      "held_weapon_at_checkpoint": "Súng ngắn vừa nhặt; dao Ka-Bar vẫn mang theo",
       "pending_stamina_settlement": {
         "action": "restart_d3_0934_balcony1205",
         "amount": null,
@@ -381,17 +434,24 @@
         "ammo": null,
         "condition": null,
         "observed": true,
-        "location": "sàn hành lang trong, chưa thu",
+        "location": "Ma Long đã nhặt",
         "shots_fired": 2
       }
     },
     "resident_1205_locked_person": {
       "id": "resident_1205_locked_person",
-      "name": "Người phụ nữ bị nhốt phòng ngủ phụ",
-      "status": "còn sống theo tiếng nói, chưa nhìn trực tiếp",
+      "name": "Hà Thục Uyển",
+      "status": "còn sống, bị khóa trong phòng ngủ phụ",
       "location": "phòng ngủ phụ 1205, khóa ngoài",
       "capability": "chưa biết",
-      "observations": "La hét, im sau khi nghe lời người đàn ông; hỏi 'Anh... anh còn ở đó không?'"
+      "observations": "Tự xưng sinh viên thuê 1207; lời khai về bạn, người đàn ông và vợ hắn chưa xác minh; xin mở cửa, nói sẽ tự tìm đường, chưa được thả."
+    },
+    "resident_1205_wife": {
+      "id": "resident_1205_wife",
+      "name": "Vợ người đàn ông 1205, chưa rõ tên",
+      "status": "chưa xác minh; theo Uyển bị cắn, trói vào bồn tắm, sáng nay im tiếng",
+      "location": "phòng tắm 1205 theo lời Uyển",
+      "source": "lời khai chưa kiểm chứng"
     }
   },
   "world": {
@@ -437,7 +497,7 @@
           "door": "kính bị vỡ sau phát súng; trước đó cửa khép hé",
           "curtain": "kéo một phần",
           "occupants": "ít nhất một người đàn ông và một người bị nhốt",
-          "leaflet": "mắc lan can, chưa thu hoặc đọc"
+          "leaflet": "Ma Long đã thu, chưa đọc"
         }
       },
       "hallway_hostiles": {
@@ -453,7 +513,7 @@
         "observed_min": 20,
         "observation_time": "06:47",
         "exact_count": null,
-        "last_observed": "09:33 còn khoảng 5–6 thi nhân chậm, đa số đi Đông Bắc",
+        "last_observed": "09:43 thi nhân quanh sân quay đầu về ô tô báo động; số hiện tại chưa kiểm",
         "current_estimate_min": 5,
         "current_estimate_max": 6
       },
@@ -469,26 +529,26 @@
         "lobby_hostiles_min": 1
       },
       "apartment_1205": {
-        "entry": "cửa đóng, đồ chặn rung, tủ lạnh mini xê dịch nhẹ; chưa bị phá",
+        "entry": "Cửa vẫn đóng; đồ chặn xê dịch, một dây điện bật, va đập tiếp tục",
         "living_room": "mùi javel và tanh, bàn ăn có đồ, sổ ghi chép",
-        "bathroom": "đóng, chưa kiểm tra",
-        "secondary_bedroom": "khóa xích ngoài, nghe tiếng phụ nữ hỏi",
+        "bathroom": "đóng; theo Uyển có vợ chủ 1205 bị cắn và trói, chưa kiểm tra",
+        "secondary_bedroom": "khóa ngoài; Hà Thục Uyển tự xưng đang bên trong",
         "master_bedroom": "người đàn ông chết trên sàn gần cửa",
         "supplies": {
-          "water_bottles_approx": 20,
-          "food": "mì, đồ hộp, gạo; số lượng chưa kiểm",
-          "medicine": "chưa biết loại",
-          "ownership": "chưa chuyển"
+          "water_bottles_remaining": 0,
+          "food": "đồ trên bàn đã thu, chưa kiểm khu vực khác",
+          "medicine": "vỉ trên bàn đã thu",
+          "transfer": "16 chai và ba lô thực phẩm tại ban công 1204; 4 chai vỡ dưới sân"
         },
         "notebook": "Mùi javel và mùi tanh; cửa chính bị chặn sofa, kệ tivi, tủ lạnh mini, dây điện và dây phơi. Trên bàn đồ ăn, khoảng 20 chai nước, gạo, thuốc chưa rõ, sổ: Ngày 2 – 1203: 4 mì, 2 hộp cá, 1 chai dầu. (Bà già không mở cửa. Đã xử lý.); Ngày 2 – 1207: 6 chai nước, gạo. Cô ta đồng ý điều kiện.; Ngày 3 – 1204: ??? (1 người, đàn ông, có kinh nghiệm. Cẩn thận.). Nội dung sổ không tự chứng minh số phận người khác.",
         "gun": {
-          "location": "sàn hành lang trong",
+          "location": "Ma Long",
           "shots_fired": 2,
           "ammo_remaining": null,
-          "looted": false
+          "looted": true
         },
         "key": {
-          "claimed_location": "túi quần người đàn ông",
+          "claimed_location": "túi quần trái người chết",
           "verified": false,
           "looted": false
         }
@@ -499,6 +559,11 @@
         "time": "09:31",
         "type": "military_helicopter",
         "description": "Trực thăng vận tải xám chì của Quân đoàn Phòng vệ Đại Khánh (huy hiệu đầu rồng đen vòng vàng) từ Nam bay thấp về Đông Bắc, xạ thủ ở khoang, rải truyền đơn. Một tờ mắc lan can ban công 1205, chưa đọc. Bầy dưới sân đuổi theo, còn khoảng 5–6 con chậm chạp sau hai phút. Tiếng đập cửa 1204 ngừng, vị trí gã đàn ông chưa rõ. Hành lang ước tính 2–4 thi nhân, chưa xác minh. Pin 34%, thuốc hạ sốt 6 viên trong túi ngực."
+      },
+      {
+        "time": "09:43",
+        "type": "car_alarm",
+        "description": "4 chai nước rơi vỡ trên mui xe, còi báo động kích hoạt; chưa xác nhận đã tắt"
       }
     ],
     "online_reports": [
@@ -872,6 +937,47 @@
       "narrative": "Người đàn ông không còn cử động. Cái chết được ghi theo kết quả người chơi đã nêu, không thực hiện phân xử chỉ số hoặc thêm đòn. Người phụ nữ sau cửa xích nghe tiếng động ngừng, hỏi bằng giọng run rẩy: 'Anh... anh còn ở đó không?' Ngoài cửa chính tiếng va đập tiếp tục, đồ chặn cửa rung; cửa vẫn đóng. Súng vẫn trên sàn; chìa khóa chưa thu, lời khai về vị trí chưa kiểm chứng. Không tự gán hành động khác cho Ma Long.",
       "resource_changes": [],
       "resolution": "Import explicit player-authored terminal result from already-established restraint, not an opposed combat roll. Numerical combat and stamina reconciliation remains pending; no invented values."
+    },
+    {
+      "id": "restart_d3_0941_loot",
+      "day": 3,
+      "time": "09:41",
+      "source": "user-authored canon",
+      "narrative": "Ma Long gom toàn bộ mì, đồ hộp, gạo trên bàn vào ba lô leo núi cũ; 20 chai nước vào hai túi vải; bỏ các vỉ thuốc chưa đọc nhãn vào túi quần và sổ bìa da vào túi áo khoác. Tủ lạnh mini xê dịch, một dây điện chằng bật ra."
+    },
+    {
+      "id": "restart_d3_0943_transfer",
+      "day": 3,
+      "time": "09:43",
+      "source": "user-authored canon",
+      "narrative": "Ném ba lô và hai túi nước sang ban công 1204. Quai túi thứ hai đứt, 4 trong 20 chai rơi xuống sân vỡ, kích hoạt còi báo động ô tô; 16 chai và ba lô sang được ban công 1204. Ma Long lấy truyền đơn mắc lan can 1205, gập bỏ túi áo; chưa đọc. Thi nhân dưới sân chú ý còi xe."
+    },
+    {
+      "id": "restart_d3_0945_uyen",
+      "day": 3,
+      "time": "09:45",
+      "source": "user-authored canon",
+      "narrative": "Ma Long gõ cửa phòng ngủ phụ, hỏi cô là ai. Cô tự xưng Hà Thục Uyển, sinh viên thuê phòng 1207 với bạn; nói bạn bị cắn ngày đầu, mình nhốt bạn ngoài cửa. Hôm qua chủ 1205 dụ bằng nước và thức ăn, lấy đồ của cô rồi đưa cô sang, cô phủ nhận đồng ý. Cô xin mở cửa, nói chìa ở túi quần trái của người chết. Cảnh báo vợ hắn bị cắn hôm qua, bị trói vào bồn tắm, sáng nay im tiếng. Lời khai chưa kiểm chứng. Ngoài cửa chính có thêm một giọng gào, đồ chặn chưa sập."
+    },
+    {
+      "id": "restart_d3_0945_uyen_bargain",
+      "day": 3,
+      "time": "09:45:20",
+      "player_actions": [
+        "Nói: Sao tôi phải cứu cô, cô gái?",
+        "Nhặt khẩu súng ngắn lên."
+      ],
+      "narrative": "Ma Long nhặt súng, chưa kiểm tra loại hoặc số đạn. Uyển im lặng một lúc, rồi nói qua cửa: 'Tôi không có gì để trả anh. Đồ của tôi hắn lấy hết rồi.' Cô nói tiếp: 'Tôi không xin anh mang tôi theo. Anh chỉ cần mở khóa, tôi tự tìm đường ra. Nếu anh để tôi lại đây, tôi không còn cách nào mở cửa từ bên trong.' Tiếng va đập ngoài cửa chính vẫn tiếp diễn, đồ đạc chặn cửa kêu cót két. Cô chưa được thả; không chuyển tài nguyên cho cô.",
+      "resource_changes": [
+        {
+          "item": "súng ngắn",
+          "quantity": 1,
+          "from": "sàn 1205",
+          "to": "Ma Long",
+          "ammo_remaining": null
+        }
+      ],
+      "elapsed_seconds": 20
     }
   ],
   "pending_events": [
@@ -897,11 +1003,11 @@
     },
     {
       "id": "1205_leaflet",
-      "status": "Truyền đơn còn mắc lan can, chưa lấy/đọc"
+      "status": "đã thu, chưa đọc"
     },
     {
       "id": "1205_interior",
-      "status": "Cửa kính khép, rèm kéo một phần; chưa xác minh người bên trong"
+      "status": "chủ căn hộ chết, Uyển bị khóa, phòng tắm chưa kiểm"
     },
     {
       "id": "jump_stamina",
@@ -909,15 +1015,15 @@
     },
     {
       "id": "1205_confrontation",
-      "status": "đã kết thúc; người đàn ông chết, súng và chìa khóa chưa thu"
+      "status": "người đàn ông chết; súng đã thu, chìa chưa thu"
     },
     {
       "id": "1205_locked_person",
-      "status": "giọng phụ nữ, đang hỏi, chưa mở xích"
+      "status": "Hà Thục Uyển đề nghị mở khóa, chưa giải cứu"
     },
     {
       "id": "1205_door_pressure",
-      "status": "thi nhân đập cửa, chưa thủng; lời khai 15–20 phút không xác minh"
+      "status": "đồ chặn xê dịch, một dây điện bật, chưa vỡ"
     },
     {
       "id": "1205_escape_claim",
@@ -926,6 +1032,18 @@
     {
       "id": "1205_combat_numeric",
       "status": "Kết quả người chơi viết được bảo toàn; chỉ số và tiêu hao chưa xác lập."
+    },
+    {
+      "id": "1205_supplies_count",
+      "status": "16 chai xác nhận, thức ăn và thuốc thu được chưa kiểm số lượng/loại"
+    },
+    {
+      "id": "1205_gun_inspection",
+      "status": "súng đã nhặt, loại/đạn/tình trạng chưa kiểm tra"
+    },
+    {
+      "id": "1205_bathroom",
+      "status": "lời khai Uyển về vợ chủ căn hộ chưa xác minh"
     }
   ],
   "initialization": {

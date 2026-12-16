@@ -2,11 +2,11 @@
   "campaign_id": "apocalypse-restart-2026-12-16",
   "checkpoint": {
     "day": 3,
-    "time": "09:40:00",
-    "precision": "minute",
+    "time": "09:45:20",
+    "precision": "second (simulated offset from minute anchor)",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7560
+    "elapsed_since_restart_seconds": 7880
   },
   "characters": [
     {
@@ -55,6 +55,12 @@
       "path": "TIENKIEM_GameState.json#characters/resident_1205_locked_person",
       "verified": false,
       "reason": "provisional observations and runtime profile"
+    },
+    {
+      "id": "resident_1205_wife",
+      "path": "TIENKIEM_GameState.json#characters/resident_1205_wife",
+      "verified": false,
+      "reason": "self-report from Uyển only; no autonomous action"
     }
   ]
 }

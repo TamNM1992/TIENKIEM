@@ -2824,41 +2824,51 @@
     },
     "resident_1205_locked_person": {
       "id": "resident_1205_locked_person",
-      "name": "Người phụ nữ bị nhốt phòng ngủ phụ",
+      "name": "Hà Thục Uyển",
       "campaign_id": "apocalypse-restart-2026-12-16",
       "traits": {
         "ambition": null,
         "self_respect": null,
         "arrogance": null,
-        "suspicion": null,
+        "suspicion": 65,
         "greed": null,
         "compassion": null,
         "cruelty": null,
-        "deliberation": null,
+        "deliberation": 55,
         "temper": null,
         "patience": null,
         "promise_keeping": null,
         "attachment": null,
         "vengefulness": null,
-        "survival": null,
+        "survival": 90,
         "risk_taking": null,
-        "autonomy": null,
+        "autonomy": 65,
         "obsession": null,
         "discretion": null,
-        "adaptability": null,
+        "adaptability": 60,
         "loyalty": null
       },
-      "confidence": "provisional simulation baseline; sparse observations",
+      "confidence": "provisional; self-reported history and audible behavior",
       "goals": [
         {
-          "goal": "Tránh bị phát hiện hoặc gây thêm nguy hiểm",
-          "priority": 85,
+          "goal": "Thoát khỏi phòng khóa",
+          "priority": 100,
+          "horizon": "immediate",
+          "progress": "đang đề nghị người ngoài mở"
+        },
+        {
+          "goal": "Giữ mạng và tránh bị cưỡng ép",
+          "priority": 98,
           "horizon": "immediate",
           "progress": null
         }
       ],
-      "values": [],
-      "red_lines": [],
+      "values": [
+        "Không muốn bị giữ làm tài sản"
+      ],
+      "red_lines": [
+        "Phản đối việc bị giam giữ theo lời khai"
+      ],
       "speech": {
         "register": "Giọng run, nói ngắn, dè dặt",
         "address_pairs": {
@@ -2877,17 +2887,17 @@
           "fear": null,
           "resentment": null,
           "obligation": null,
-          "last_contact": "day 3 09:40",
-          "evidence": "Nghe tiếng súng, đối thoại và im lặng sau xung đột; không trực tiếp nhìn thấy."
+          "last_contact": "day 3 09:45:20",
+          "evidence": "Nghe tiếng súng, đối thoại và im lặng sau xung đột; không trực tiếp nhìn thấy. Đã tự giới thiệu, đề nghị mở khóa; người ngoài hỏi lý do cứu."
         }
       },
       "knowledge": {
-        "known": "Nghe tiếng súng, lời người đàn ông về sáu chai nước và chìa khóa, nghe tiếng động ngừng; không biết chắc kết quả hoặc danh tính người lạ."
+        "known": "Biết bản thân bị khóa, vị trí chìa theo lời mình, nghe đối thoại và tiếng đập cửa; Ma Long hỏi lý do cứu; không nhìn thấy hành động nhặt súng."
       },
-      "current_emotional_state": "có dấu hiệu sợ hãi theo tiếng thở",
+      "current_emotional_state": "sợ bị bỏ lại, giọng khẩn thiết",
       "obligations": [],
-      "current_independent_plan": "Thăm dò bằng câu hỏi nhỏ để biết ai đang ở bên ngoài; chưa dám gây thêm tiếng động.",
-      "last_update": "day 3 09:40",
+      "current_independent_plan": "Đề nghị chỉ mở khóa, tự tìm đường ra; không cam kết đi theo hoặc trao đổi thứ không có.",
+      "last_update": "day 3 09:45:20",
       "provenance": "User-authored chapter 5; provisional traits only, no invented history."
     }
   }

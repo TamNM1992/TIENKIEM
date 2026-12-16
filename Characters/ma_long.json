@@ -60,6 +60,15 @@
       {
         "name": "Mũi tên nỏ",
         "quantity": 6
+      },
+      {
+        "name": "Súng ngắn thu từ 1205",
+        "quantity": 1,
+        "location": "Ma Long",
+        "model": null,
+        "ammo_remaining": null,
+        "condition": null,
+        "shots_fired_before_acquisition": 2
       }
     ],
     "food": [
@@ -80,6 +89,13 @@
         "name": "Bánh quy",
         "quantity": 1,
         "unit": "túi"
+      },
+      {
+        "name": "Thực phẩm thu từ 1205",
+        "quantity": null,
+        "contents": "mì gói, đồ hộp, gạo",
+        "location": "ba lô leo núi tại ban công 1204",
+        "count_pending": true
       }
     ],
     "water": [
@@ -94,6 +110,14 @@
         "quantity": 12,
         "unit": "chai",
         "volume_per_bottle": null
+      },
+      {
+        "name": "Nước đóng chai thu từ 1205",
+        "quantity": 16,
+        "unit": "chai",
+        "location": "ban công 1204",
+        "volume_per_bottle": null,
+        "source": "20 chai trừ 4 chai rơi vỡ"
       }
     ],
     "medical": [
@@ -122,6 +146,12 @@
         "quantity": 10,
         "unit": "viên",
         "packaging": "1 vỉ nguyên"
+      },
+      {
+        "name": "Các vỉ thuốc thu từ 1205",
+        "quantity": null,
+        "location": "túi quần",
+        "type_pending": true
       }
     ],
     "tools": [
@@ -175,14 +205,37 @@
         "last_known_battery_percent": 34,
         "battery_observation_time": "09:38",
         "current_battery_percent": 34
+      },
+      {
+        "name": "Sổ bìa da 1205",
+        "quantity": 1,
+        "location": "túi áo khoác"
+      },
+      {
+        "name": "Truyền đơn Quân đoàn Phòng vệ",
+        "quantity": 1,
+        "location": "túi áo",
+        "read": false
+      },
+      {
+        "name": "Ba lô leo núi cũ",
+        "quantity": 1,
+        "location": "ban công 1204",
+        "contents": "mì, đồ hộp, gạo thu từ bàn 1205; chưa kiểm số lượng"
+      },
+      {
+        "name": "Túi vải siêu thị thu từ 1205",
+        "quantity": 2,
+        "location": "ban công 1204",
+        "condition": "một túi đứt quai; xác nhận hai túi được ném, tình trạng chi tiết chưa kiểm"
       }
     ],
     "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
   },
   "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-  "last_position": "Sàn hành lang trong, gần cửa phòng ngủ chính 1205",
+  "last_position": "Hành lang trong 1205 gần phòng ngủ phụ và khẩu súng",
   "held_weapon_at_0720": "Rìu chữa cháy",
-  "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar",
+  "held_weapon_at_checkpoint": "Súng ngắn vừa nhặt; dao Ka-Bar vẫn mang theo",
   "pending_stamina_settlement": {
     "action": "restart_d3_0934_balcony1205",
     "amount": null,
