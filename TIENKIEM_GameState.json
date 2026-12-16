@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "16:32:00",
-    "elapsed_seconds": 206400,
+    "time": "16:32:42",
+    "elapsed_seconds": 206442,
     "day_hours": 24,
-    "phase": "day2_neighbor_requests_information"
+    "phase": "day2_neighbor_conversation_ended"
   },
   "characters": {
     "ma_long": {
@@ -294,7 +294,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 27.18638888888892,
+        "smartphone_battery_percent": 27.174722222222254,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -568,7 +568,8 @@
           "day1_wait_until_local_evacuation_notice",
           "day2_shelter_until_reception_suspension",
           "day2_open_balcony_observe",
-          "day2_shelter_until_neighbor_visit"
+          "day2_shelter_until_neighbor_visit",
+          "day2_reply_to_neighbor"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -614,7 +615,7 @@
       "gender": "male",
       "occupation": "building services technician at a different property",
       "realm": "0.0",
-      "location": "building_A:floor12:outside_1204",
+      "location": "building_A:floor12:toward_1206",
       "household": "1206",
       "appearance": "short hair, gray polo shirt, dark trousers, adult male, no visible blood on front of clothing",
       "personality": {
@@ -643,9 +644,10 @@
         "current_visitor": "recognizes 1204 neighbor through peephole, wearing military-style gear",
         "visitor_question": "asked household size and whether enough food remains",
         "visitor_statement": "checking household situation; mentioned communicating if help needed",
-        "latest_report": "received suspension SMS in morning, unable to access mobile data"
+        "latest_report": "received suspension SMS in morning, unable to access mobile data",
+        "ma_long_latest_report": "same suspension SMS, claims no infected on this floor for now, advises waiting"
       },
-      "current_action": "stands outside 1204 after knocking, asks whether neighbor received further emergency information",
+      "current_action": "acknowledges advice but concerned about dwindling food; returns toward 1206 to discuss with family",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -979,8 +981,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "16:32:00",
-            "description": "Three knocks at 1204 followed by familiar male voice claiming 1206 and asking about further notices; not visually confirmed"
+            "at": "16:32:42",
+            "description": "Familiar male voice replies with concern about food, footsteps recede toward 1206; entry not visually confirmed."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1550,7 +1552,7 @@
           "entry": "closed; no opening",
           "audible": "Vâng, cảm ơn anh. Có gì chúng ta báo nhau.",
           "occupancy": "resident verbally reports three household members; not visually verified",
-          "food_report": "resident says enough for a few more days; exact quantities not disclosed"
+          "food_report": "male resident now estimates household food sufficient for about two more days; no quantities independently confirmed"
         },
         "provenance": "first direct observation of 1206 entrance; interior not examined"
       }
@@ -3777,6 +3779,24 @@
         }
       ],
       "assumptions": "7h38m advance to meaningful external interaction; routine closure of balcony after returning inside; two cans and one liter water, no cooking fuel assumed or automatic charging; neighbor acts independently based on earlier mutual information agreement; identity only claimed and voice familiar to player, no visual confirmation. No combat, sleep, extra resources or gear cleaning."
+    },
+    {
+      "id": "day2_reply_to_neighbor",
+      "day": 2,
+      "time": "16:32:42",
+      "elapsed_seconds": 42,
+      "player_actions": [
+        "say received same notice, no infected on this floor for now, advise waiting"
+      ],
+      "narrative": "Ma Long answers through locked door. Neighbor replies: Vâng. Nhưng nhà tôi cũng chỉ còn đủ ăn khoảng hai ngày nữa. Nếu đến lúc đó vẫn không có cứu hộ, chắc tôi phải tìm cách kiếm thêm đồ ăn. Tôi về trước nhé anh. Footsteps recede. No further player action, door remains locked.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 27.18638888888892,
+          "to": 27.174722222222254
+        }
+      ],
+      "assumptions": "42 seconds of conversation and departure; NPC gives approximate self-reported food endurance consistent with prior report, not verified inventory. No confirmation entire floor is safe, no visual verification of visitor return, no resource transfer."
     }
   ],
   "pending_events": [
@@ -3841,7 +3861,7 @@
     {
       "id": "day2_1206_information_visit",
       "time": "16:32:00",
-      "status": "visitor outside closed 1204 door, claims 1206; no response or visual verification yet"
+      "status": "conversation ended through closed 1204 door; visitor reports food for about two more days, footsteps depart; no visual confirmation"
     }
   ],
   "initialization": {
