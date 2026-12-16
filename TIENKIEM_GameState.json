@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:32:08",
-    "elapsed_seconds": 217208,
+    "time": "19:33:11",
+    "elapsed_seconds": 217271,
     "day_hours": 24,
-    "phase": "day2_1101_door_opened"
+    "phase": "day2_1101_survivor_contact"
   },
   "characters": {
     "ma_long": {
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:floor11:outside_1101",
+      "location": "building_A:1101:outside_bedroom_1",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -314,7 +314,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 24.1841666666667,
+        "smartphone_battery_percent": 24.166666666666703,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -444,11 +444,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 88.50555555555552,
+                "charge_percent": 88.33055555555552,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 4138
+                "active_seconds": 4201
               }
             },
             {
@@ -771,7 +771,8 @@
           "day2_approach_knock_1106",
           "day2_open_1106_combat",
           "day2_collect_1106_return_1204",
-          "day2_attempt_1101_lock"
+          "day2_attempt_1101_lock",
+          "day2_inspect_1101_rooms"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1165,6 +1166,36 @@
           "lien": 0.5
         }
       }
+    },
+    "resident_1101_female_01": {
+      "id": "resident_1101_female_01",
+      "name": "Lê Thị Mai",
+      "age": 62,
+      "gender": "female",
+      "species": "human",
+      "realm": "0.0",
+      "occupation": "retired garment worker",
+      "location": "building_A:1101:bedroom_1",
+      "personality": {
+        "traits": [
+          "cautious",
+          "fearful of strangers",
+          "protective of own shelter"
+        ],
+        "goals": [
+          "survive until help arrives",
+          "avoid admitting unknown people"
+        ],
+        "speech": "tôi/cậu",
+        "risk_tolerance": "low"
+      },
+      "status": {
+        "alive": true,
+        "visible": false,
+        "aggressive": false
+      },
+      "current_action": "sheltering behind closed bedroom door; challenges unknown entrant verbally",
+      "stats_initialization": "not resolved; lock ordinary human stats before numerical adjudication"
     }
   },
   "world": {
@@ -1900,13 +1931,23 @@
       "unit_1101": {
         "observed": {
           "day": 2,
-          "time": "19:32:08",
-          "entry": "opened after abstract lock-opening check; remains slightly open",
-          "audible": "no clear sound during attempt",
-          "visible_condition": "door slightly open, no obvious external damage; dark interior, narrow view of entry, no visible person",
-          "occupancy": "unknown; no interior inspection"
+          "time": "19:33:11",
+          "entry": "open, not latched",
+          "audible": "female voice from closed bedroom, coherent speech",
+          "visible_condition": "living room relatively orderly, curtains drawn, drinking glass on table, no obvious blood in inspected areas",
+          "occupancy": "at least one person speaking behind bedroom door; identity and condition unverified; other inspected rooms no visible occupants",
+          "kitchen": "no visible person; supplies not inventoried",
+          "bedroom_2": "open, no visible person",
+          "bathroom": "empty of visible occupants",
+          "bedroom_1": "closed; heard hurried movement, then older-sounding female voice asking who is there and why they entered"
         },
-        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
+        "layout": {
+          "entry": "open, not latched",
+          "living_room": "connected to kitchen",
+          "bedrooms": 2,
+          "bathroom": 1
+        }
       },
       "unit_1102": {
         "observed": {
@@ -5098,6 +5139,29 @@
         }
       ],
       "assumptions": "Professional lock-opening experience established by player; one existing ordinary household tool carried as incidental preparation, no dedicated kit generated. Provisional one-off 45% success check because no confirmed skill or lock difficulty formula; not a global rule. Four minutes twenty seconds total. No forced entry damage, no inside inspection or automatic food/cleaning."
+    },
+    {
+      "id": "day2_inspect_1101_rooms",
+      "day": 2,
+      "time": "19:33:11",
+      "elapsed_seconds": 63,
+      "player_actions": [
+        "enter 1101 and inspect rooms"
+      ],
+      "narrative": "Ma Long enters and visually checks living room, kitchen, bathroom and open bedroom. Apartment relatively orderly, no obvious blood, no visible occupant in inspected rooms. At closed bedroom, hurried movement is heard and an older-sounding female voice asks: Ai đấy? Sao cậu vào được nhà tôi? Player remains outside bedroom, no further entry or dialogue, no supplies collected.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 88.50555555555552,
+          "to": 88.33055555555552
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.1841666666667,
+          "to": 24.166666666666703
+        }
+      ],
+      "assumptions": "63 seconds light movement and visual room inspection, interrupted by independent resident verbal challenge; initial resident profile fixed, identity private; no numerical check or combat, no resource search or collection."
     }
   ],
   "pending_events": [
@@ -5187,7 +5251,15 @@
     {
       "id": "day2_1101_lock_opening",
       "time": "19:32:08",
-      "status": "door opened slightly; player outside, interior unknown"
+      "status": "entered, visually checked accessible rooms; coherent female voice behind closed bedroom door; no entry to that room"
+    },
+    {
+      "id": "day2_1101_survivor_contact",
+      "time": "19:33:11",
+      "status": "unknown woman asks who entered; bedroom remains closed, no contact or combat",
+      "actors": [
+        "resident_1101_female_01"
+      ]
     }
   ],
   "initialization": {
