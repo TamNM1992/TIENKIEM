@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 0,
-    "time": "22:11:05",
-    "elapsed_seconds": 53945,
+    "time": "22:14:05",
+    "elapsed_seconds": 54125,
     "day_hours": 24,
-    "phase": "unit_1201_cranial_examination_attempt"
+    "phase": "returned_home_with_supplies"
   },
   "characters": {
     "ma_long": {
@@ -199,7 +199,7 @@
           "infection_check": "not triggered by observed contact alone under current wound-exposure rule; no guarantee of sterility"
         }
       },
-      "location": "building_A:1201:bedroom_floor_near_threshold",
+      "location": "building_A:1204:living_room",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -225,26 +225,31 @@
           "field_knife": 1
         },
         "apartment": {
-          "drinking_water_l": 17.25,
-          "rice_dry_kg": 5,
-          "instant_noodle_packets": 8,
-          "canned_food_units": 4,
+          "drinking_water_l": 20.25,
+          "rice_dry_kg": 8,
+          "instant_noodle_packets": 13,
+          "canned_food_units": 7,
           "eggs": 6,
           "cooking_oil_l": 0.7,
-          "kitchen_knife": 1,
+          "kitchen_knife": 2,
           "utility_knife": 1,
           "flashlight": 1,
           "spare_AA_batteries": 4,
           "first_aid_kit": 1,
-          "backpack": 1,
+          "backpack": 2,
           "smartphone": 1,
           "power_bank": 1,
           "ordinary_clothing_sets": 5,
           "tap_water_stored_l": 145,
           "television": 1,
-          "casual_clothes_removed": 1
+          "casual_clothes_removed": 1,
+          "cracker_packets": 2,
+          "lighter": 1,
+          "large_pot": 1,
+          "toilet_paper_rolls": 3,
+          "soap_bars": 1
         },
-        "smartphone_battery_percent": 69.53500000000003,
+        "smartphone_battery_percent": 69.48500000000003,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -374,11 +379,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 98.46111111111111,
+                "charge_percent": 97.96111111111111,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 554
+                "active_seconds": 734
               }
             },
             {
@@ -498,7 +503,8 @@
           "day0_continuous_knife_1201",
           "day0_search_1201_supplies",
           "day0_examine_thi_nhan_torso",
-          "day0_attempt_cranial_examination"
+          "day0_attempt_cranial_examination",
+          "day0_return_with_1201_supplies"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -695,7 +701,7 @@
           "bathroom",
           "balcony"
         ],
-        "entry": "unlocked and opened by Ma Long; remains ajar behind him; not assumed relocked",
+        "entry": "closed and locked from inside on return",
         "occupants": [
           "ma_long"
         ],
@@ -720,12 +726,12 @@
         "elevators": 3,
         "emergency_stairwells": 2,
         "observations": {
-          "at": "22:02:11",
-          "unit_1201_door": "closed and latched",
+          "at": "22:14:05",
+          "unit_1201_door": "closed on departure",
           "hallway_woman": {
             "id": "hall12_woman_01",
             "distance_from_1204_m": 3,
-            "observable_state": "lying at original location, motionless in headlamp light; vital status unverified"
+            "observable_state": "still motionless at original location during return; not examined"
           },
           "hallway_man": {
             "id": "hall12_man_01",
@@ -735,8 +741,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "22:02:35",
-            "description": "source of intermittent scraping localized to closed bedroom door inside 1201; cause unknown"
+            "at": "22:14:05",
+            "description": "No new movement or approach observed during crossing."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -798,14 +804,14 @@
       },
       "unit_1201": {
         "layout": {
-          "entry": "closed and latched from inside by Ma Long",
+          "entry": "closed, not latched after departure",
           "living_room": "immediately inside",
           "kitchen": "opens from living room",
           "bedrooms": 2,
           "bathroom": 1
         },
         "observed": {
-          "time": "22:11:05",
+          "time": "22:14:05",
           "overturned_chair": true,
           "broken_glass_on_floor": true,
           "dried_blood_marks": "entry to living room",
@@ -826,7 +832,7 @@
             {
               "id": "rice",
               "name": "Gạo khô",
-              "qty": 3,
+              "qty": 0,
               "unit": "kg",
               "condition": "dry sealed bag",
               "location": "kitchen cupboard"
@@ -834,7 +840,7 @@
             {
               "id": "instant_noodles",
               "name": "Mì ăn liền",
-              "qty": 5,
+              "qty": 0,
               "unit": "gói",
               "condition": "sealed",
               "location": "kitchen cupboard"
@@ -842,7 +848,7 @@
             {
               "id": "canned_food",
               "name": "Thực phẩm đóng hộp",
-              "qty": 3,
+              "qty": 0,
               "unit": "hộp",
               "condition": "intact",
               "location": "kitchen cupboard"
@@ -850,7 +856,7 @@
             {
               "id": "crackers",
               "name": "Bánh quy",
-              "qty": 2,
+              "qty": 0,
               "unit": "gói",
               "condition": "sealed",
               "location": "kitchen cupboard"
@@ -858,7 +864,7 @@
             {
               "id": "bottled_water",
               "name": "Nước uống đóng chai",
-              "qty": 6,
+              "qty": 0,
               "unit": "chai 500 ml",
               "condition": "sealed",
               "location": "kitchen floor"
@@ -866,7 +872,7 @@
             {
               "id": "lighter",
               "name": "Bật lửa",
-              "qty": 1,
+              "qty": 0,
               "unit": "cái",
               "condition": "visually intact; untested",
               "location": "kitchen drawer"
@@ -874,7 +880,7 @@
             {
               "id": "kitchen_knife",
               "name": "Dao nhà bếp",
-              "qty": 1,
+              "qty": 0,
               "unit": "cái",
               "condition": "intact",
               "location": "kitchen drawer"
@@ -882,7 +888,7 @@
             {
               "id": "large_pot",
               "name": "Nồi inox",
-              "qty": 1,
+              "qty": 0,
               "unit": "cái",
               "condition": "intact",
               "location": "kitchen cupboard"
@@ -890,7 +896,7 @@
             {
               "id": "toilet_paper",
               "name": "Giấy vệ sinh",
-              "qty": 3,
+              "qty": 0,
               "unit": "cuộn",
               "condition": "dry",
               "location": "bathroom shelf"
@@ -898,7 +904,7 @@
             {
               "id": "soap",
               "name": "Xà phòng",
-              "qty": 1,
+              "qty": 0,
               "unit": "bánh",
               "condition": "wrapped",
               "location": "bathroom shelf"
@@ -906,13 +912,124 @@
             {
               "id": "backpack",
               "name": "Ba lô thông thường",
-              "qty": 1,
+              "qty": 0,
               "unit": "cái",
               "condition": "intact",
               "location": "second bedroom"
             }
           ],
-          "collected": []
+          "collected": [
+            {
+              "id": "rice",
+              "name": "Gạo khô",
+              "qty": 3,
+              "unit": "kg",
+              "condition": "dry sealed bag",
+              "location": "kitchen cupboard",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 5,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 3,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "crackers",
+              "name": "Bánh quy",
+              "qty": 2,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống đóng chai",
+              "qty": 6,
+              "unit": "chai 500 ml",
+              "condition": "sealed",
+              "location": "kitchen floor",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "lighter",
+              "name": "Bật lửa",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "visually intact; untested",
+              "location": "kitchen drawer",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "kitchen_knife",
+              "name": "Dao nhà bếp",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "kitchen drawer",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "large_pot",
+              "name": "Nồi inox",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "kitchen cupboard",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "toilet_paper",
+              "name": "Giấy vệ sinh",
+              "qty": 3,
+              "unit": "cuộn",
+              "condition": "dry",
+              "location": "bathroom shelf",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "soap",
+              "name": "Xà phòng",
+              "qty": 1,
+              "unit": "bánh",
+              "condition": "wrapped",
+              "location": "bathroom shelf",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            },
+            {
+              "id": "backpack",
+              "name": "Ba lô thông thường",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "intact",
+              "location": "second bedroom",
+              "transferred_to": "1204",
+              "time": "22:14:05"
+            }
+          ]
         }
       }
     },
@@ -2048,6 +2165,95 @@
         }
       ],
       "assumptions": "One minute for unsuccessful attempt; no new equipment or stone generated; no numerical wear or separate noncombat exertion cost without established rule."
+    },
+    {
+      "id": "day0_return_with_1201_supplies",
+      "time": "22:14:05",
+      "elapsed_seconds": 180,
+      "player_actions": [
+        "collect previously found usable household supplies",
+        "return to own apartment with loot"
+      ],
+      "narrative": "Ma Long collects all previously identified supplies using existing field pack and found ordinary backpack, returns across corridor without incident, brings supplies into 1204 and closes and locks own door. 1201 door closed but not locked. Woman remains motionless and unexamined. No corpse items or stones taken, no food consumed. Gear and gloves remain contaminated and supplies not assumed cleaned.",
+      "resource_changes": [
+        {
+          "item": "rice_dry_kg",
+          "from": 5,
+          "to": 8,
+          "source": "1201"
+        },
+        {
+          "item": "instant_noodle_packets",
+          "from": 8,
+          "to": 13,
+          "source": "1201"
+        },
+        {
+          "item": "canned_food_units",
+          "from": 4,
+          "to": 7,
+          "source": "1201"
+        },
+        {
+          "item": "cracker_packets",
+          "from": 0,
+          "to": 2,
+          "source": "1201"
+        },
+        {
+          "item": "drinking_water_l",
+          "from": 17.25,
+          "to": 20.25,
+          "source": "1201"
+        },
+        {
+          "item": "lighter",
+          "from": 0,
+          "to": 1,
+          "source": "1201"
+        },
+        {
+          "item": "kitchen_knife",
+          "from": 1,
+          "to": 2,
+          "source": "1201"
+        },
+        {
+          "item": "large_pot",
+          "from": 0,
+          "to": 1,
+          "source": "1201"
+        },
+        {
+          "item": "toilet_paper_rolls",
+          "from": 0,
+          "to": 3,
+          "source": "1201"
+        },
+        {
+          "item": "soap_bars",
+          "from": 0,
+          "to": 1,
+          "source": "1201"
+        },
+        {
+          "item": "backpack",
+          "from": 1,
+          "to": 2,
+          "source": "1201"
+        },
+        {
+          "item": "headlamp",
+          "from": 98.46111111111111,
+          "to": 97.96111111111111
+        },
+        {
+          "item": "phone",
+          "from": 69.53500000000003,
+          "to": 69.48500000000003
+        }
+      ],
+      "assumptions": "3 minutes for packing and short return; carry all previously identified usable items in two bags, no new container capacity rule; close and lock own door as incidental return action, leave gear worn and knife uncleaned; no additional resource generation or exposure through observed wounds."
     }
   ],
   "pending_events": [
