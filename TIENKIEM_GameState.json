@@ -119,11 +119,11 @@
     "latest_setup_blob_sha": "572fe3196c72f8a9f26deacb6e98fa40d7112757"
   },
   "date": {
-    "day": 0,
-    "time": "22:14:05",
-    "elapsed_seconds": 54125,
+    "day": 1,
+    "time": "06:29:05",
+    "elapsed_seconds": 83825,
     "day_hours": 24,
-    "phase": "returned_home_with_supplies"
+    "phase": "first_morning_after_sleep"
   },
   "characters": {
     "ma_long": {
@@ -180,13 +180,13 @@
         "wounds": [],
         "known_infection": false,
         "rested": true,
-        "hunger_observation": "relieved following meal",
-        "hydration_observation": "drank 0.75 L stored drinking water gradually during meal; no numerical hydration model",
+        "hunger_observation": "light snack before sleep; no numerical penalty",
+        "hydration_observation": "drank 0.3 L potable water before sleep; no numerical model",
         "last_meal": {
           "day": 0,
-          "time": "21:58:11",
-          "canned_food_units": 2,
-          "drinking_water_l": 0.75
+          "time": "22:29:05",
+          "cracker_packets": 1,
+          "drinking_water_l": 0.3
         },
         "biological_contact": {
           "time": "22:10:05",
@@ -196,10 +196,25 @@
           ],
           "visible_skin_wounds": false,
           "known_wound_exposure": false,
-          "infection_check": "not triggered by observed contact alone under current wound-exposure rule; no guarantee of sterility"
+          "infection_check": "not triggered by observed contact alone under current wound-exposure rule; no guarantee of sterility",
+          "cleaned_at": "22:24:05",
+          "visible_residue_removed": true,
+          "sterility_verified": false
+        },
+        "last_sleep": {
+          "start": {
+            "day": 0,
+            "time": "22:29:05"
+          },
+          "end": {
+            "day": 1,
+            "time": "06:29:05"
+          },
+          "duration_seconds": 28800,
+          "interruptions": 0
         }
       },
-      "location": "building_A:1204:living_room",
+      "location": "building_A:1204:bedroom",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -213,19 +228,11 @@
       },
       "inventory": {
         "worn": {
-          "field_uniform": 1,
-          "combat_boots": 1,
-          "tactical_gloves": 1,
-          "protective_helmet": 1,
-          "body_armor": 1,
-          "field_pack": 1,
-          "headlamp": 1
+          "casual_clothes": 1
         },
-        "carried": {
-          "field_knife": 1
-        },
+        "carried": {},
         "apartment": {
-          "drinking_water_l": 20.25,
+          "drinking_water_l": 19.95,
           "rice_dry_kg": 8,
           "instant_noodle_packets": 13,
           "canned_food_units": 7,
@@ -240,16 +247,15 @@
           "smartphone": 1,
           "power_bank": 1,
           "ordinary_clothing_sets": 5,
-          "tap_water_stored_l": 145,
+          "tap_water_stored_l": 142,
           "television": 1,
-          "casual_clothes_removed": 1,
-          "cracker_packets": 2,
+          "cracker_packets": 1,
           "lighter": 1,
           "large_pot": 1,
           "toilet_paper_rolls": 3,
-          "soap_bars": 1
+          "soap_bars": 0.9
         },
-        "smartphone_battery_percent": 69.48500000000003,
+        "smartphone_battery_percent": 61.23500000000003,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -286,7 +292,7 @@
               "id": "household_bucket",
               "name": "Xô nhựa",
               "capacity_l": 15,
-              "water_l": 15,
+              "water_l": 12,
               "water_quality": "tap water, unverified potable"
             },
             {
@@ -304,7 +310,7 @@
               "water_quality": "tap water, unverified potable"
             }
           ],
-          "total_l": 145,
+          "total_l": 142,
           "source": "mains",
           "potability": "unverified; separate from existing 18 L drinking water",
           "flow_l_min": 10,
@@ -322,7 +328,7 @@
               "condition": "good",
               "location": "split",
               "allocation": {
-                "worn": 1,
+                "gear_set_aside": 1,
                 "storage_trunk": 1
               }
             },
@@ -332,7 +338,7 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "tactical_gloves",
@@ -340,50 +346,50 @@
               "qty": 1,
               "unit": "pair",
               "condition": "good",
-              "location": "worn",
-              "contamination": "contact with biological residue during examination; not cleaned"
+              "location": "1204:gear_set_aside",
+              "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
               "id": "protective_helmet",
               "name": "Mũ bảo hộ tác chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "body_armor",
               "name": "Áo giáp bảo hộ có tấm giáp",
               "qty": 1,
               "condition": "good, two plates present",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "field_pack",
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "1204:gear_set_aside"
             },
             {
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, drawn",
-              "location": "carried",
-              "contamination": "visible biological residue from thi nhân; not cleaned"
+              "condition": "good, sheathed after cleaning",
+              "location": "1204:gear_set_aside",
+              "contamination": "visible residue washed off with soap and stored tap water; pathogen viability not verified"
             },
             {
               "id": "headlamp",
               "name": "Đèn đeo đầu",
               "qty": 1,
               "condition": "working",
-              "location": "worn",
+              "location": "1204:gear_set_aside",
               "power": {
-                "charge_percent": 97.96111111111111,
-                "active": true,
+                "charge_percent": 95.46111111111111,
+                "active": false,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 734
+                "active_seconds": 1634
               }
             },
             {
@@ -418,7 +424,7 @@
           ],
           "firearms": 0,
           "ammunition": 0,
-          "equipped": true,
+          "equipped": false,
           "combat_modifier_status": "item-specific initialized fictional game values, no global rule changes; armor applies only to covered hit location; base stats unchanged",
           "last_inspection": {
             "time": "07:40:20",
@@ -504,7 +510,8 @@
           "day0_search_1201_supplies",
           "day0_examine_thi_nhan_torso",
           "day0_attempt_cranial_examination",
-          "day0_return_with_1201_supplies"
+          "day0_return_with_1201_supplies",
+          "day1_clean_eat_sleep"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -741,8 +748,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "22:14:05",
-            "description": "No new movement or approach observed during crossing."
+            "at": "06:29:05",
+            "description": "No disturbance sufficiently loud to wake Ma Long during sleep; corridor conditions not checked."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -2254,6 +2261,51 @@
         }
       ],
       "assumptions": "3 minutes for packing and short return; carry all previously identified usable items in two bags, no new container capacity rule; close and lock own door as incidental return action, leave gear worn and knife uncleaned; no additional resource generation or exposure through observed wounds."
+    },
+    {
+      "id": "day1_clean_eat_sleep",
+      "day": 1,
+      "time": "06:29:05",
+      "elapsed_seconds": 29700,
+      "player_actions": [
+        "clean equipment",
+        "eat and drink a little",
+        "sleep"
+      ],
+      "narrative": "Ma Long washes visible biological residue off gear using existing soap and stored tap water, removes military gear, eats one packet of crackers and drinks 0.3 L potable water, turns off headlamp and sleeps eight hours. No disturbance wakes him; morning conditions outside and utility status not retested. No wounds observed; cleaning does not establish sterilization.",
+      "resource_changes": [
+        {
+          "item": "drinking_water_l",
+          "from": 20.25,
+          "to": 19.95
+        },
+        {
+          "item": "tap_water_stored_l",
+          "from": 145,
+          "to": 142
+        },
+        {
+          "item": "soap_bars",
+          "from": 1,
+          "to": 0.9
+        },
+        {
+          "item": "cracker_packets",
+          "from": 2,
+          "to": 1
+        },
+        {
+          "item": "phone",
+          "from": 69.48500000000003,
+          "to": 61.23500000000003
+        },
+        {
+          "item": "headlamp",
+          "from": 97.96111111111111,
+          "to": 95.46111111111111
+        }
+      ],
+      "assumptions": "15 min preparation and 8h uninterrupted sleep, existing phone standby 1 percentage point/hour, headlamp off during sleep. No automatic further food/water consumption, no sterilization or unconfirmed infection roll. No observation while asleep."
     }
   ],
   "pending_events": [
