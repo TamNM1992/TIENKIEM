@@ -119,11 +119,11 @@
   },
   "date": {
     "day": 3,
-    "time": "09:34:00",
+    "time": "09:38:00",
     "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7200
+    "elapsed_since_restart_seconds": 7440
   },
   "characters": {
     "ma_long": {
@@ -133,7 +133,7 @@
       "age": 34,
       "occupation": "Cựu quân nhân đẳng cấp thế giới",
       "military_service_years": 12,
-      "location": "Chung cư Thiên Hà, tầng 12, ban công 1205",
+      "location": "Chung cư Thiên Hà, phòng khách 1205",
       "realm": "mortal",
       "cultivation_started": false,
       "linh_current": 0,
@@ -178,7 +178,8 @@
           {
             "name": "Rìu chữa cháy",
             "quantity": 1,
-            "origin": "Hộp cứu hỏa hành lang ngày 2"
+            "origin": "Hộp cứu hỏa hành lang ngày 2",
+            "location": "1204"
           },
           {
             "name": "Nỏ thể thao",
@@ -300,16 +301,16 @@
             "name": "Điện thoại",
             "quantity": 1,
             "last_known_battery_percent": 34,
-            "battery_observation_time": "09:33",
-            "current_battery_percent": null
+            "battery_observation_time": "09:38",
+            "current_battery_percent": 34
           }
         ],
         "note": "Danh mục người chơi cung cấp; không xác nhận hao hụt vật tư ngoài đoạn mở đầu; không tự tạo thêm tài nguyên."
       },
       "knowledge": "Không có kiến thức tu luyện/thi thạch chưa khám phá; chỉ biết các sự kiện được cung cấp.",
-      "last_position": "Ban công 1205",
+      "last_position": "Phòng khách 1205",
       "held_weapon_at_0720": "Rìu chữa cháy",
-      "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar",
+      "held_weapon_at_checkpoint": "Dao chiến đấu Ka-Bar, tay phải",
       "pending_stamina_settlement": {
         "action": "restart_d3_0934_balcony1205",
         "amount": null,
@@ -361,6 +362,23 @@
       "name": "Chồng Vy, chưa rõ tên",
       "status": "mất tích từ chiều ngày 1",
       "location": null
+    },
+    "resident_1205_man": {
+      "id": "resident_1205_man",
+      "name": "Người đàn ông phòng 1205",
+      "status": "sống",
+      "location": "cửa phòng ngủ chính 1205",
+      "capability": "chưa biết chỉ số; có khả năng nói và di chuyển",
+      "observations": "Giọng trầm bình thản, nặng ký; thấy Ma Long sang, yêu cầu bỏ dao; vũ khí chưa xác minh.",
+      "relationship": "hàng xóm chưa rõ danh tính"
+    },
+    "resident_1205_locked_person": {
+      "id": "resident_1205_locked_person",
+      "name": "Người bị nhốt phòng ngủ phụ",
+      "status": "còn sống theo tiếng thở, chưa nhìn trực tiếp",
+      "location": "phòng ngủ phụ 1205, khóa ngoài",
+      "capability": "chưa biết",
+      "observations": "Thở gấp, sụt sịt; danh tính và giới tính chưa xác minh"
     }
   },
   "world": {
@@ -403,9 +421,9 @@
         "approx_horizontal_distance_m": 2.5,
         "door_1204": "đã mở theo hành động người chơi",
         "apartment_1205": {
-          "door": "cửa kính trượt khép, khóa chưa biết",
+          "door": "không khóa, khép hé sau khi Ma Long vào",
           "curtain": "kéo một phần",
-          "occupants": "chưa xác minh",
+          "occupants": "ít nhất một người đàn ông và một người bị nhốt",
           "leaflet": "mắc lan can, chưa thu hoặc đọc"
         }
       },
@@ -435,6 +453,20 @@
         "hallway_hostiles_min_reported": 2,
         "apartment_door": "khóa và chặn tủ lạnh theo Vy",
         "lobby_hostiles_min": 1
+      },
+      "apartment_1205": {
+        "entry": "cửa chính bị chặn kín",
+        "living_room": "mùi javel và tanh, bàn ăn có đồ, sổ ghi chép",
+        "bathroom": "đóng, chưa kiểm tra",
+        "secondary_bedroom": "khóa xích ngoài, nghe người sống",
+        "master_bedroom": "người đàn ông ở cửa",
+        "supplies": {
+          "water_bottles_approx": 20,
+          "food": "mì, đồ hộp, gạo; số lượng chưa kiểm",
+          "medicine": "chưa biết loại",
+          "ownership": "chưa chuyển"
+        },
+        "notebook": "Mùi javel và mùi tanh; cửa chính bị chặn sofa, kệ tivi, tủ lạnh mini, dây điện và dây phơi. Trên bàn đồ ăn, khoảng 20 chai nước, gạo, thuốc chưa rõ, sổ: Ngày 2 – 1203: 4 mì, 2 hộp cá, 1 chai dầu. (Bà già không mở cửa. Đã xử lý.); Ngày 2 – 1207: 6 chai nước, gạo. Cô ta đồng ý điều kiện.; Ngày 3 – 1204: ??? (1 người, đàn ông, có kinh nghiệm. Cẩn thận.). Nội dung sổ không tự chứng minh số phận người khác."
       }
     },
     "local_events": [
@@ -747,6 +779,34 @@
         "Chi phí Thể của cú nhảy chưa chốt; không giả định bằng 0.",
         "Thời điểm 09:34 là mốc phân xử ước lượng."
       ]
+    },
+    {
+      "id": "restart_d3_0935",
+      "day": 3,
+      "time": "09:35",
+      "source": "user-authored canon",
+      "narrative": "Ma Long mở cửa kính ban công 1205 không khóa, vào nhà rồi khép lại chừa khe nhỏ. Cầm dao tay phải."
+    },
+    {
+      "id": "restart_d3_0936",
+      "day": 3,
+      "time": "09:36",
+      "source": "user-authored canon",
+      "narrative": "Mùi javel và mùi tanh; cửa chính bị chặn sofa, kệ tivi, tủ lạnh mini, dây điện và dây phơi. Trên bàn đồ ăn, khoảng 20 chai nước, gạo, thuốc chưa rõ, sổ: Ngày 2 – 1203: 4 mì, 2 hộp cá, 1 chai dầu. (Bà già không mở cửa. Đã xử lý.); Ngày 2 – 1207: 6 chai nước, gạo. Cô ta đồng ý điều kiện.; Ngày 3 – 1204: ??? (1 người, đàn ông, có kinh nghiệm. Cẩn thận.). Nội dung sổ không tự chứng minh số phận người khác."
+    },
+    {
+      "id": "restart_d3_0937",
+      "day": 3,
+      "time": "09:37",
+      "source": "user-authored canon",
+      "narrative": "Vệt lau nâu nhạt dẫn vào hành lang trong; phòng tắm đóng im lặng; phòng ngủ phụ khóa xích ngoài bằng ổ khóa xe máy, nghe hơi thở và tiếng sụt sịt của người sống; chưa biết danh tính."
+    },
+    {
+      "id": "restart_d3_0938",
+      "day": 3,
+      "time": "09:38",
+      "source": "user-authored canon",
+      "narrative": "Dép ướt, trà còn ấm, bút mở nắp. Một đàn ông nặng ký trong bóng tối cửa phòng ngủ chính, sau lưng trái Ma Long khoảng 4–5m, nói: 'Tôi thấy anh nhảy qua đấy, hàng xóm. Đẹp lắm.' và 'Đặt con dao lên bàn. Chậm thôi. Tôi không muốn làm bẩn sàn thêm lần nữa.' Vũ khí chưa xác minh tại mốc này. Rìu để lại 1204; pin 34%; 6 viên thuốc hạ sốt còn túi ngực."
     }
   ],
   "pending_events": [
@@ -781,6 +841,14 @@
     {
       "id": "jump_stamina",
       "status": "Chờ xác lập chi phí và Thể ban đầu, không tự đặt số."
+    },
+    {
+      "id": "1205_confrontation",
+      "status": "người đàn ông yêu cầu bỏ dao; chưa xác định vũ khí"
+    },
+    {
+      "id": "1205_locked_person",
+      "status": "người sống trong phòng khóa ngoài, chưa rõ danh tính"
     }
   ],
   "initialization": {

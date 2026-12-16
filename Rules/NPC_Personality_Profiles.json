@@ -2736,6 +2736,141 @@
       "current_independent_plan": "Không phát sinh hành động riêng khi trạng thái chưa xác minh.",
       "last_update": "day 3 07:51",
       "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
+    },
+    "resident_1205_man": {
+      "id": "resident_1205_man",
+      "name": "Người đàn ông phòng 1205",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": 65,
+        "self_respect": 70,
+        "arrogance": 45,
+        "suspicion": 85,
+        "greed": 80,
+        "compassion": 15,
+        "cruelty": 70,
+        "deliberation": 80,
+        "temper": 30,
+        "patience": 80,
+        "promise_keeping": 30,
+        "attachment": null,
+        "vengefulness": 55,
+        "survival": 95,
+        "risk_taking": 35,
+        "autonomy": 90,
+        "obsession": 40,
+        "discretion": 85,
+        "adaptability": 75,
+        "loyalty": null
+      },
+      "confidence": "provisional simulation baseline; sparse observations",
+      "goals": [
+        {
+          "goal": "Giữ quyền kiểm soát căn hộ và tài nguyên",
+          "priority": 98,
+          "horizon": "immediate",
+          "progress": null
+        },
+        {
+          "goal": "Bảo toàn bản thân",
+          "priority": 95,
+          "horizon": "immediate",
+          "progress": null
+        },
+        {
+          "goal": "Xác định ý đồ người xâm nhập",
+          "priority": 80,
+          "horizon": "immediate",
+          "progress": null
+        }
+      ],
+      "values": [
+        "Không tự nguyện từ bỏ nguồn dự trữ hay chấp nhận bị áp đặt"
+      ],
+      "red_lines": [
+        "Không tự nguyện từ bỏ nguồn dự trữ hay chấp nhận bị áp đặt"
+      ],
+      "speech": {
+        "register": "Giọng bình thản, ngắn, có tính đe dọa; tôi/anh",
+        "address_pairs": {
+          "ma_long": {
+            "self": "tôi",
+            "other": "anh/hàng xóm"
+          }
+        }
+      },
+      "relationships": {
+        "ma_long": {
+          "role": "hàng xóm xa lạ, xâm nhập nhà",
+          "trust": 10,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": "day 3 09:38",
+          "evidence": "Đã thấy nhảy sang, đang mang dao; sổ có ghi phòng 1204."
+        }
+      },
+      "knowledge": {
+        "known": "Ma Long từ ban công vào, có dao, căn hộ là nơi đang kiểm soát; biết vị trí tài nguyên và tình hình trong nhà của mình; chưa biết tên/khả năng thực tế của Ma Long."
+      },
+      "current_emotional_state": "cảnh giác, cố giữ bình tĩnh",
+      "obligations": [],
+      "current_independent_plan": "Yêu cầu người xâm nhập bỏ dao, giữ khoảng cách và quan sát phản ứng; không mặc nhiên hợp tác.",
+      "last_update": "day 3 09:38",
+      "provenance": "User-authored chapter 5; provisional traits only, no invented history."
+    },
+    "resident_1205_locked_person": {
+      "id": "resident_1205_locked_person",
+      "name": "Người bị nhốt phòng ngủ phụ",
+      "campaign_id": "apocalypse-restart-2026-12-16",
+      "traits": {
+        "ambition": null,
+        "self_respect": null,
+        "arrogance": null,
+        "suspicion": null,
+        "greed": null,
+        "compassion": null,
+        "cruelty": null,
+        "deliberation": null,
+        "temper": null,
+        "patience": null,
+        "promise_keeping": null,
+        "attachment": null,
+        "vengefulness": null,
+        "survival": null,
+        "risk_taking": null,
+        "autonomy": null,
+        "obsession": null,
+        "discretion": null,
+        "adaptability": null,
+        "loyalty": null
+      },
+      "confidence": "provisional simulation baseline; sparse observations",
+      "goals": [
+        {
+          "goal": "Tránh bị phát hiện hoặc gây thêm nguy hiểm",
+          "priority": 85,
+          "horizon": "immediate",
+          "progress": null
+        }
+      ],
+      "values": [],
+      "red_lines": [],
+      "speech": {
+        "register": "chưa nghe lời nói",
+        "address_pairs": {}
+      },
+      "relationships": {},
+      "knowledge": {
+        "known": "chưa xác minh"
+      },
+      "current_emotional_state": "có dấu hiệu sợ hãi theo tiếng thở",
+      "obligations": [],
+      "current_independent_plan": "Giữ im lặng, chưa có căn cứ để phát ngôn.",
+      "last_update": "day 3 09:38",
+      "provenance": "User-authored chapter 5; provisional traits only, no invented history."
     }
   }
 }

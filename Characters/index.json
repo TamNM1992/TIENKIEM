@@ -2,11 +2,11 @@
   "campaign_id": "apocalypse-restart-2026-12-16",
   "checkpoint": {
     "day": 3,
-    "time": "09:34:00",
+    "time": "09:38:00",
     "precision": "minute",
     "day_hours": 24,
     "elapsed_seconds": null,
-    "elapsed_since_restart_seconds": 7200
+    "elapsed_since_restart_seconds": 7440
   },
   "characters": [
     {
@@ -43,6 +43,18 @@
       "path": "TIENKIEM_GameState.json#characters/vy_husband",
       "verified": false,
       "reason": "observable facts; provisional profile where relevant"
+    },
+    {
+      "id": "resident_1205_man",
+      "path": "TIENKIEM_GameState.json#characters/resident_1205_man",
+      "verified": false,
+      "reason": "provisional observations and runtime profile"
+    },
+    {
+      "id": "resident_1205_locked_person",
+      "path": "TIENKIEM_GameState.json#characters/resident_1205_locked_person",
+      "verified": false,
+      "reason": "provisional observations and runtime profile"
     }
   ]
 }
