@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 1,
-    "time": "06:43:23",
-    "elapsed_seconds": 84683,
+    "time": "06:43:47",
+    "elapsed_seconds": 84707,
     "day_hours": 24,
-    "phase": "unit_1205_threshold"
+    "phase": "unit_1205_door_conversation"
   },
   "characters": {
     "ma_long": {
@@ -268,7 +268,7 @@
           "screwdriver": 2,
           "clean_towels": 2
         },
-        "smartphone_battery_percent": 60.99666666666669,
+        "smartphone_battery_percent": 60.99000000000002,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -398,11 +398,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 93.68888888888887,
+                "charge_percent": 93.6222222222222,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 2272
+                "active_seconds": 2296
               }
             },
             {
@@ -531,7 +531,8 @@
           "day1_1203_attack_resident",
           "day1_1203_finish_encounter",
           "day1_search_1203_supplies",
-          "day1_transfer_1203_approach_1205"
+          "day1_transfer_1203_approach_1205",
+          "day1_1205_food_request"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -808,6 +809,42 @@
         "source": "Rules/04_Promt_chi_so(2).txt and ActiveMechanics base Liên",
         "notes": "Ankle injury limits movement as observed; no unsupported numerical damage modifier."
       }
+    },
+    "resident_1205_female_01": {
+      "id": "resident_1205_female_01",
+      "name": "Phạm Thu Hạnh",
+      "age": 36,
+      "gender": "female",
+      "occupation": "pharmacy shop employee",
+      "realm": "0.0",
+      "household": "1205",
+      "location": "building_A:1205:inside_entry",
+      "personality": {
+        "traits": [
+          "cautious",
+          "protective of household resources",
+          "alert to strangers",
+          "willing to negotiate without opening door"
+        ],
+        "risk_tolerance": "low",
+        "speech": "quiet, uses tôi/anh"
+      },
+      "objectives": [
+        "remain sheltered",
+        "conserve supplies",
+        "avoid exposing household to unknown visitors"
+      ],
+      "status": {
+        "conscious": true,
+        "known_infection": null,
+        "combat_stats_pending": true
+      },
+      "knowledge": {
+        "cultivation": false,
+        "heard_disturbance_earlier": "heard indistinct shouting from corridor direction; cannot identify source or actors"
+      },
+      "current_action": "speaks through closed door, asks which apartment visitor lives in, does not open",
+      "provenance": "first interaction NPC initialized; private profile not revealed; no visual identification or numeric combat roll"
     }
   },
   "world": {
@@ -872,8 +909,8 @@
           "other_sound": "no footsteps audible during observation",
           "hidden_stats": "not resolved; initialize and lock before combat or other numerical adjudication",
           "last_audible_update": {
-            "at": "06:43:23",
-            "description": "Female voice audible from inside 1205, asking who is outside."
+            "at": "06:43:47",
+            "description": "Quiet conversation across closed door of 1205."
           },
           "blood_trace": "smear toward elevator end",
           "caller": {
@@ -1406,11 +1443,11 @@
       },
       "unit_1205": {
         "observed": {
-          "time": "06:43:23",
-          "entry": "closed, intact",
+          "time": "06:43:47",
+          "entry": "closed and intact; no opening",
           "visible_condition": "a plastic bag of groceries sits beside the entrance, contents not examined",
-          "audible": "a female voice from inside says 'Ai ở ngoài đấy?' after hearing footsteps",
-          "occupancy": "at least one person capable of speech; not visually identified"
+          "audible": "female voice replies quietly: 'Anh ở phòng nào? Nhà tôi cũng không còn nhiều đồ ăn đâu. Lúc nãy tôi nghe có người kêu cứu, anh có biết chuyện gì không?'",
+          "occupancy": "at least one female speaker; identity and other occupants not confirmed"
         },
         "provenance": "immediate conditions fixed upon first approach; contents, identities and interior not examined"
       }
@@ -3214,6 +3251,30 @@
         }
       ],
       "assumptions": "Four minutes to transfer all previously identified supplies in manageable loads, 15 seconds to approach next door; no unconfirmed carrying capacity rule; light activity recovery, no automatic consumption; no additional resources generated; own door closed but external locking not assumed."
+    },
+    {
+      "id": "day1_1205_food_request",
+      "day": 1,
+      "time": "06:43:47",
+      "elapsed_seconds": 24,
+      "player_actions": [
+        "knock on 1205 door",
+        "say quietly that he wants to find a little food"
+      ],
+      "narrative": "Ma Long knocks and quietly asks for food. Female resident pauses and replies through closed door, asking his apartment, saying her household does not have much food, and asking about the earlier cry for help. Door remains closed. No food transferred, no additional speech by Ma Long.",
+      "resource_changes": [
+        {
+          "item": "headlamp",
+          "from": 93.68888888888887,
+          "to": 93.6222222222222
+        },
+        {
+          "item": "phone in 1204",
+          "from": 60.99666666666669,
+          "to": 60.99000000000002
+        }
+      ],
+      "assumptions": "24 seconds of conversation; NPC response based on fixed cautious profile and earlier shouting, not knowledge of player actions; no confirmed food stock quantity or other occupants."
     }
   ],
   "pending_events": [
@@ -3253,7 +3314,7 @@
     {
       "id": "day1_1205_entry",
       "time": "06:43:23",
-      "status": "closed door; female voice asks who is outside; no direct contact or examination"
+      "status": "female resident replies through closed door, asks visitor apartment and about earlier shouting; no agreement or entry"
     }
   ],
   "initialization": {
