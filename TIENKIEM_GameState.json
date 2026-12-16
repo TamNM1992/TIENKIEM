@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:18:40",
-    "elapsed_seconds": 216400,
+    "time": "19:18:48",
+    "elapsed_seconds": 216408,
     "day_hours": 24,
-    "phase": "day2_1106_knock_response"
+    "phase": "day2_1106_enemy_defeated"
   },
   "characters": {
     "ma_long": {
@@ -163,7 +163,7 @@
         "giap": 60,
         "the": {
           "max": 720,
-          "current": 720
+          "current": 659
         },
         "lien": {
           "base_per_second": 1.0499999999999998,
@@ -249,7 +249,7 @@
           }
         ]
       },
-      "location": "building_A:floor11:outside_1106",
+      "location": "building_A:1106:entry",
       "skills": {
         "modern_experience": [
           "military physical training",
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.408611111111146,
+        "smartphone_battery_percent": 24.406388888888923,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -422,7 +422,7 @@
               "id": "field_knife",
               "name": "Dao dã chiến",
               "qty": 1,
-              "condition": "good, sheathed; residue not cleaned",
+              "condition": "good, drawn",
               "location": "carried",
               "contamination": "fresh biological residue, not cleaned"
             },
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 90.74999999999997,
+                "charge_percent": 90.72777777777775,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 3330
+                "active_seconds": 3338
               }
             },
             {
@@ -628,7 +628,7 @@
               "qty": 1,
               "unit": "cái",
               "condition": "visually intact, not tested",
-              "location": "carried_by_hand",
+              "location": "building_A:floor11:outside_1106",
               "source": "1104"
             },
             {
@@ -641,7 +641,7 @@
               "source": "1104"
             }
           ],
-          "status": "carried, not yet deposited at 1204; stove carried separately by hand"
+          "status": "pack carried; stove set down outside 1106, not lost or deposited at home"
         }
       },
       "knowledge": {
@@ -699,7 +699,8 @@
           "day2_collect_1102_enter_1104",
           "day2_inspect_1104_rooms",
           "day2_collect_1104_supplies",
-          "day2_approach_knock_1106"
+          "day2_approach_knock_1106",
+          "day2_open_1106_combat"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1019,6 +1020,80 @@
       },
       "current_action": "remains behind closed door; conversation ended",
       "provenance": "first interaction NPC initialized; private profile not revealed; no visual identification or numeric combat roll"
+    },
+    "thi_nhan_1106_01": {
+      "id": "thi_nhan_1106_01",
+      "species": "thi_nhan",
+      "realm": "0.0",
+      "realm_initialization": "encounter-specific mortal baseline; first awakening chronology unresolved; no unverified cultivation advancement",
+      "evolution_potential_major": 1,
+      "physique": "ordinary",
+      "stats": {
+        "hp": {
+          "max": 430,
+          "current": 0
+        },
+        "linh": {
+          "max": 0,
+          "current": 0
+        },
+        "suc": 0,
+        "phat": 0,
+        "cong_percent": 0,
+        "thu": 0,
+        "khong": 0,
+        "an": 0,
+        "toc": {
+          "base_points": 0,
+          "points": 0,
+          "B": 16.666666666666668,
+          "muscle_m_s": 6
+        },
+        "chuan": 42,
+        "vat": 57,
+        "giap": 32,
+        "the": {
+          "max": 202,
+          "current": 196
+        },
+        "lien": {
+          "base_per_second": 0.405,
+          "points": 0,
+          "per_second": 0.405,
+          "interval_seconds": 2.4691358024691357,
+          "human_equivalent_per_second": 0.81,
+          "species_multiplier": 0.5
+        },
+        "tri": 64
+      },
+      "van_percent": 0,
+      "location": "building_A:1106:entry_floor",
+      "status": {
+        "alive": false,
+        "aggressive": false,
+        "visible": true,
+        "dead_at": "19:18:48"
+      },
+      "initialization_audit": {
+        "seed": 216400,
+        "algorithm": "LCG32",
+        "baseline": {
+          "hp": 430,
+          "vat": 57,
+          "giap": 32,
+          "the": 202,
+          "chuan": 84,
+          "speed": 6,
+          "lien": 0.81,
+          "tri": 64
+        },
+        "potential_roll": 0.4626492240931839,
+        "source": "Rules/ThiNhan.json and Rules/04_Promt_chi_so(2).txt",
+        "species_multiplier_exceptions": {
+          "chuan": 0.5,
+          "lien": 0.5
+        }
+      }
     }
   },
   "world": {
@@ -2061,13 +2136,17 @@
       "unit_1106": {
         "observed": {
           "day": 2,
-          "time": "19:18:40",
-          "entry": "closed, not opened; handle not tested",
-          "audible": "after knock, brief silence followed by hoarse groan and repeated impacts against inner side of door; no intelligible speech",
+          "time": "19:18:48",
+          "entry": "opened normally, remains open",
+          "audible": "impacts ceased after combat",
           "visible_condition": "door remains intact; vibrates slightly under impacts; handle moves intermittently",
-          "occupancy": "source of sounds not visually identified; number and condition unknown"
+          "occupancy": "one thi nhan defeated at entry; other rooms unexamined"
         },
-        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock"
+        "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
+        "layout": {
+          "entry": "open after handle test; unlocked at first test",
+          "living_room": "partly visible from entry, not searched"
+        }
       }
     },
     "local_events": [
@@ -4562,6 +4641,143 @@
         }
       ],
       "assumptions": "35 seconds walking, knocking and brief observation; closing 1104 treated as routine departure; no duplicate collection, no forced entry or combat; no numeric door damage inferred."
+    },
+    {
+      "id": "day2_open_1106_combat",
+      "day": 2,
+      "time": "19:18:48",
+      "elapsed_seconds": 8,
+      "player_actions": [
+        "try opening 1106",
+        "enter and deal with thi nhan"
+      ],
+      "narrative": "Door opens normally. Ma Long sets stove outside and enters with existing gear, encountering one hostile thi nhan. Abstract combat resolved using locked stats and existing basic physical formulas. Thi nhan defeated. Other rooms unsearched, no loot or stone established, stove remains outside.",
+      "combat": {
+        "seed": 216400,
+        "records": [
+          {
+            "t": 2,
+            "actor": "ma_long",
+            "hit": true,
+            "probability": 1,
+            "roll": 0.43580167973414063,
+            "raw": 135,
+            "armor": 32,
+            "damage": 103,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 2.9523809523809526,
+            "actor": "ma_long",
+            "hit": true,
+            "probability": 1,
+            "roll": 0.02702744328416884,
+            "raw": 135,
+            "armor": 32,
+            "damage": 103,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 3.4691358024691357,
+            "actor": "thi_nhan_1106_01",
+            "hit": true,
+            "probability": 0.3024,
+            "roll": 0.09110055398195982,
+            "raw": 51.3,
+            "armor": 100,
+            "damage": 0,
+            "stamina_cost": 6,
+            "van_percent": 90,
+            "defense": "abstract armored contact; no active dodge/block"
+          },
+          {
+            "t": 3.904761904761905,
+            "actor": "ma_long",
+            "hit": true,
+            "probability": 1,
+            "roll": 0.3856847945135087,
+            "raw": 135,
+            "armor": 32,
+            "damage": 103,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 4.857142857142858,
+            "actor": "ma_long",
+            "hit": true,
+            "probability": 1,
+            "roll": 0.2186555708758533,
+            "raw": 135,
+            "armor": 32,
+            "damage": 103,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          },
+          {
+            "t": 5.80952380952381,
+            "actor": "ma_long",
+            "hit": true,
+            "probability": 1,
+            "roll": 0.9001801025588065,
+            "raw": 135,
+            "armor": 32,
+            "damage": 18,
+            "stamina_cost": 12,
+            "suc": 0,
+            "linh": 0,
+            "cong_percent": 0,
+            "van_percent": 100
+          }
+        ],
+        "before": {
+          "hp": 700,
+          "the": 720
+        },
+        "after": {
+          "hp": 700,
+          "the": 659,
+          "npc_hp": 0
+        },
+        "exact_combat_end_seconds": 5.80952380952381
+      },
+      "resource_changes": [
+        {
+          "item": "the",
+          "from": 720,
+          "to": 659
+        },
+        {
+          "item": "hp",
+          "from": 700,
+          "to": 700
+        },
+        {
+          "item": "headlamp",
+          "from": 90.74999999999997,
+          "to": 90.72777777777775
+        },
+        {
+          "item": "phone",
+          "from": 24.408611111111146,
+          "to": 24.406388888888923
+        }
+      ],
+      "assumptions": "Door unlocked initialized at first handle test; stove set aside as incidental preparation, 2m rush costs 1 Thể; same abstract torso armor contact rule if enemy hits, no extra dodge/block. Mortal baseline pending first evolution timeline; no 0.0 stone yield rule. No carrying capacity formula, no body examination or loot."
     }
   ],
   "pending_events": [
@@ -4636,7 +4852,7 @@
     {
       "id": "day2_floor11_1106_noise",
       "time": "19:06:25",
-      "status": "knock elicited groan and repeated impacts from inside; door still closed, source unidentified"
+      "status": "source identified as one thi nhan, defeated; other rooms unexamined"
     },
     {
       "id": "day2_1102_entry",
