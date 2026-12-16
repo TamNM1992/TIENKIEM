@@ -2575,20 +2575,20 @@
           "fear": null,
           "resentment": null,
           "obligation": null,
-          "last_contact": "day 3 07:51",
-          "evidence": "Anh cảnh báo ngừng dùng gương và hỏi tình hình."
+          "last_contact": "day 3 07:53",
+          "evidence": "Anh cảnh báo ngừng dùng gương và hỏi tình hình. Anh cảnh báo chưa có nơi an toàn."
         }
       },
       "knowledge": {
-        "known": "Con sốt, thiếu nước, chồng mất tích; đã thấy Ma Long ra hiệu, thấy thi nhân chú ý đến gương; không biết tên anh.",
+        "known": "Con sốt, thiếu nước, chồng mất tích; đã thấy Ma Long ra hiệu, thấy thi nhân chú ý đến gương; không biết tên anh. Ma Long khuyên ở yên; chưa biết anh có thuốc hay không.",
         "uncertain": "Điểm sơ tán còn hoạt động hay không; nguyên nhân sốt."
       },
       "current_emotional_state": "lo lắng cao",
       "obligations": [
         "Chăm sóc Bông"
       ],
-      "current_independent_plan": "Tạm ẩn khỏi ban công, giữ liên lạc và tìm trợ giúp thực tế.",
-      "last_update": "day 3 07:51",
+      "current_independent_plan": "Không đưa con ra hành lang lúc này; hỏi thuốc, tiếp tục chăm con và tìm hỗ trợ.",
+      "last_update": "day 3 07:53",
       "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
     },
     "hallway_man": {
@@ -2638,8 +2638,8 @@
       },
       "current_emotional_state": "không xác minh được",
       "obligations": [],
-      "current_independent_plan": "Tiếp tục hành vi hiện tại tại cửa 1204; phản ứng theo kích thích.",
-      "last_update": "day 3 07:51",
+      "current_independent_plan": "Tiếp tục hành vi quan sát được tại cửa 1204, ngắt quãng.",
+      "last_update": "day 3 07:53",
       "provenance": "User-provided opening and chapter 2; provisional simulation parameters, not past history."
     },
     "opposite_child": {

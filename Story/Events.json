@@ -54,6 +54,21 @@
       "day": 3,
       "time": "07:51",
       "narrative": "Hai trong ba thi nhân dưới sân mất hứng thú; con thứ ba qua đại lộ Tử Đằng tới sảnh Nguyệt Hoa, cửa kính đã vỡ. Người đàn ông đã chuyển hóa, đi nhanh và mạnh hơn các con khác, từ 1206 qua 1205 rồi đập hai tay vào 1204. Cửa và tủ vẫn vững tại mốc này. 4–5 thi nhân quanh 1206, tổng số chưa xác minh. Điện thoại Ma Long còn 37%. Địa danh: Vân Kinh, thủ phủ Đại Khánh, quận Lưu Ly, đại lộ Tử Đằng. 1205 có khả năng trống, chưa xác minh."
+    },
+    {
+      "id": "restart_d3_0753_vy_reply",
+      "day": 3,
+      "time": "07:53",
+      "player_actions": [
+        "Nhắn cho Lâm Thanh Vy: hãy ở yên, hiện không có nơi nào an toàn hết."
+      ],
+      "narrative": "Sau khoảng hai phút tin nhắn trả lời đến: Vy nhắn 'Tôi không định đưa con bé ra ngoài. Nhưng nó nóng lắm, gọi cũng khó tỉnh. Anh có thuốc hạ sốt không?' Ngoài cửa 1204, thi nhân người đàn ông tiếp tục đập cửa, ngừng từng quãng rồi lại đập. Cửa chưa mở; không xác nhận tổn hại mới hoặc thay đổi vị trí các thi nhân khác. Không gán hành động khác cho Ma Long.",
+      "elapsed_seconds": 120,
+      "resource_changes": [],
+      "uncertainties": [
+        "Mức pin sau trao đổi chưa đo, lần cuối 37%.",
+        "Tình trạng Bông theo lời Vy; không xác minh trực tiếp."
+      ]
     }
   ]
 }
