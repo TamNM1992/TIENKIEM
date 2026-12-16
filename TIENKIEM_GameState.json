@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 3,
-    "time": "05:02:09",
-    "elapsed_seconds": 251409,
+    "time": "05:02:41",
+    "elapsed_seconds": 251441,
     "day_hours": 24,
-    "phase": "day3_1206_discuss_food_search"
+    "phase": "day3_1206_consider_upper_floors"
   },
   "characters": {
     "ma_long": {
@@ -318,8 +318,8 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 15.592222222222258,
-        "power_bank_charge_percent": 99.54583333333333,
+        "smartphone_battery_percent": 15.850000000000037,
+        "power_bank_charge_percent": 99.4125,
         "stone_count": 0,
         "firearms": 0,
         "charging": {
@@ -451,11 +451,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 78.58611111111108,
+                "charge_percent": 78.49722222222219,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 7709
+                "active_seconds": 7741
               }
             },
             {
@@ -720,7 +720,8 @@
           "day2_deposit_and_attempt_1202",
           "day2_cook_dinner_rest_day3",
           "day3_charge_phone_visit_1206",
-          "day3_1206_reply_about_conditions"
+          "day3_1206_reply_about_conditions",
+          "day3_1206_discuss_stairs"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -796,9 +797,9 @@
         "visitor_question": "asked household size and whether enough food remains",
         "visitor_statement": "checking household situation; mentioned communicating if help needed",
         "latest_report": "no new rescue notice received since previous suspension; reports food for today and perhaps tomorrow morning; asks whether neighbor has heard anything and whether corridor is safe",
-        "ma_long_latest_report": "Ma Long says conditions unchanged, individual small floors relatively quiet, street still chaotic; unverified as general report"
+        "ma_long_latest_report": "Ma Long says few survivors remain and suspects zombies cannot climb stairs, thus lower floors may be more dangerous. Claim unverified, not a species rule."
       },
-      "current_action": "speaks through closed door; considers searching within building first, asks about lower floors",
+      "current_action": "weighs suggestion of upper floors, remains inside; asks about going together after daylight without committing",
       "status": {
         "observable": "alert, breathing quickly, no visible injury on exposed areas; infection not established by visual inspection",
         "combat_stats_pending": true
@@ -1804,9 +1805,9 @@
       },
       "unit_1206": {
         "observed": {
-          "time": "05:02:09",
+          "time": "05:02:41",
           "entry": "closed, not opened",
-          "audible": "man says he may search within building before going to street, asks whether Ma Long has been downstairs and whether infected are numerous",
+          "audible": "man says he will consider upper floors but is unsure whether infected can climb, asks if neighbor intends to go upstairs after dawn",
           "occupancy": "resident verbally reports three household members; not visually verified",
           "food_report": "resident self-reports sufficient food for today and possibly tomorrow morning; quantities unverified",
           "day": 3
@@ -5671,6 +5672,34 @@
         }
       ],
       "assumptions": "39 seconds conversation; NPC treats player statement as report, not verified building-wide or fresh street observation. Charging and lamp use continue at existing provisional rates."
+    },
+    {
+      "id": "day3_1206_discuss_stairs",
+      "day": 3,
+      "time": "05:02:41",
+      "elapsed_seconds": 32,
+      "player_actions": [
+        "tell neighbor few survivors remain, zombies seem unable to climb stairs, lower floors likely more dangerous"
+      ],
+      "narrative": "Ma Long gives his assessment. Hùng replies through closed door: Vậy tôi thử tìm ở mấy tầng trên trước. Nhưng cũng chưa chắc chúng không leo được cầu thang đâu. Lúc trời sáng, anh có định lên trên không? Nếu có thì tôi muốn đi cùng một đoạn. No commitment by Ma Long, no door opening or transfer.",
+      "resource_changes": [
+        {
+          "item": "phone",
+          "from": 15.592222222222258,
+          "to": 15.850000000000037
+        },
+        {
+          "item": "power_bank",
+          "from": 99.54583333333333,
+          "to": 99.4125
+        },
+        {
+          "item": "headlamp",
+          "from": 78.58611111111108,
+          "to": 78.49722222222219
+        }
+      ],
+      "assumptions": "32 seconds of dialogue. Player's assessment is a hypothesis spoken in character; no new rule about thi nhan stair mobility or survivor population. NPC suggestion is conditional and independent. Existing charge and lamp models continue."
     }
   ],
   "pending_events": [
@@ -5788,7 +5817,7 @@
     {
       "id": "day3_1206_morning_contact",
       "time": "05:01:30",
-      "status": "ongoing conversation; resident considers searching building first and asks about lower floors",
+      "status": "conversation ongoing; resident considering searching upper floors, asks about accompanying player",
       "actors": [
         "resident_1206_male_01"
       ]
