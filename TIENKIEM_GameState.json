@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:33:11",
-    "elapsed_seconds": 217271,
+    "time": "19:33:29",
+    "elapsed_seconds": 217289,
     "day_hours": 24,
-    "phase": "day2_1101_survivor_contact"
+    "phase": "day2_1101_resident_reply"
   },
   "characters": {
     "ma_long": {
@@ -274,7 +274,6 @@
           "tactical_gloves": 1,
           "protective_helmet": 1,
           "body_armor": 1,
-          "field_pack": 1,
           "headlamp": 1
         },
         "carried": {
@@ -314,7 +313,7 @@
           "butane_canister": 3,
           "sugar_kg": 0.5
         },
-        "smartphone_battery_percent": 24.166666666666703,
+        "smartphone_battery_percent": 24.161666666666704,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -427,7 +426,7 @@
               "name": "Ba lô dã chiến",
               "qty": 1,
               "condition": "good",
-              "location": "worn"
+              "location": "building_A:1101:outside_bedroom_1:floor"
             },
             {
               "id": "field_knife",
@@ -444,11 +443,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 88.33055555555552,
+                "charge_percent": 88.28055555555552,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 4201
+                "active_seconds": 4219
               }
             },
             {
@@ -543,7 +542,7 @@
         "field_pack_contents": {
           "source": null,
           "items": [],
-          "status": "all supplies deposited at 1204; stove recovered from outside 1106",
+          "status": "empty pack placed on floor outside bedroom 1 in 1101",
           "last_deposit": {
             "time": "19:27:48",
             "items": [
@@ -772,7 +771,8 @@
           "day2_open_1106_combat",
           "day2_collect_1106_return_1204",
           "day2_attempt_1101_lock",
-          "day2_inspect_1101_rooms"
+          "day2_inspect_1101_rooms",
+          "day2_1101_explain_entry"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1194,7 +1194,7 @@
         "visible": false,
         "aggressive": false
       },
-      "current_action": "sheltering behind closed bedroom door; challenges unknown entrant verbally",
+      "current_action": "remains behind closed bedroom door, skeptical of explanation, asks visitor to leave",
       "stats_initialization": "not resolved; lock ordinary human stats before numerical adjudication"
     }
   },
@@ -1931,15 +1931,15 @@
       "unit_1101": {
         "observed": {
           "day": 2,
-          "time": "19:33:11",
+          "time": "19:33:29",
           "entry": "open, not latched",
-          "audible": "female voice from closed bedroom, coherent speech",
+          "audible": "woman replies coherently that she locked the door herself and asks visitor to leave",
           "visible_condition": "living room relatively orderly, curtains drawn, drinking glass on table, no obvious blood in inspected areas",
-          "occupancy": "at least one person speaking behind bedroom door; identity and condition unverified; other inspected rooms no visible occupants",
+          "occupancy": "at least one coherent speaker behind closed bedroom door, no visual identification",
           "kitchen": "no visible person; supplies not inventoried",
           "bedroom_2": "open, no visible person",
           "bathroom": "empty of visible occupants",
-          "bedroom_1": "closed; heard hurried movement, then older-sounding female voice asking who is there and why they entered"
+          "bedroom_1": "closed, woman speaking from inside"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
         "layout": {
@@ -5162,6 +5162,35 @@
         }
       ],
       "assumptions": "63 seconds light movement and visual room inspection, interrupted by independent resident verbal challenge; initial resident profile fixed, identity private; no numerical check or combat, no resource search or collection."
+    },
+    {
+      "id": "day2_1101_explain_entry",
+      "day": 2,
+      "time": "19:33:29",
+      "elapsed_seconds": 18,
+      "player_actions": [
+        "set down field pack",
+        "say the door lock was broken so entry was possible"
+      ],
+      "narrative": "Ma Long places empty field pack on floor and tells resident lock was broken. Woman replies from behind closed door: Hỏng sao được? Chính tay tôi khóa cửa mà. Cậu có việc gì thì nói, không thì ra ngoài giúp tôi. She does not open the door. No contact, transfer, combat, or further action.",
+      "resource_changes": [
+        {
+          "item": "field_pack",
+          "from": "worn",
+          "to": "1101 floor outside bedroom 1"
+        },
+        {
+          "item": "headlamp",
+          "from": 88.33055555555552,
+          "to": 88.28055555555552
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.166666666666703,
+          "to": 24.161666666666704
+        }
+      ],
+      "assumptions": "18 seconds for putting down empty pack and short exchange; resident responds based on own recollection and cautious personality, not knowledge of actual lock opening; knife and screwdriver remain carried."
     }
   ],
   "pending_events": [
@@ -5256,7 +5285,7 @@
     {
       "id": "day2_1101_survivor_contact",
       "time": "19:33:11",
-      "status": "unknown woman asks who entered; bedroom remains closed, no contact or combat",
+      "status": "player claims lock broken; woman skeptical, asks visitor to leave; bedroom remains closed",
       "actors": [
         "resident_1101_female_01"
       ]
