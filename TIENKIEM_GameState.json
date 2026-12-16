@@ -120,10 +120,10 @@
   },
   "date": {
     "day": 2,
-    "time": "19:14:05",
-    "elapsed_seconds": 216125,
+    "time": "19:18:05",
+    "elapsed_seconds": 216365,
     "day_hours": 24,
-    "phase": "day2_1104_rooms_observed"
+    "phase": "day2_1104_supplies_collected"
   },
   "characters": {
     "ma_long": {
@@ -303,7 +303,7 @@
           "clean_towels": 2,
           "casual_clothes_removed": 1
         },
-        "smartphone_battery_percent": 24.485000000000035,
+        "smartphone_battery_percent": 24.41833333333337,
         "power_bank_charge_percent": 100,
         "stone_count": 0,
         "firearms": 0,
@@ -433,11 +433,11 @@
               "condition": "working",
               "location": "worn",
               "power": {
-                "charge_percent": 91.51388888888887,
+                "charge_percent": 90.8472222222222,
                 "active": true,
                 "initialized": "full at first use, ordinary gear assumption",
                 "runtime_model": "10%/hour active provisional",
-                "active_seconds": 3055
+                "active_seconds": 3295
               }
             },
             {
@@ -530,7 +530,7 @@
           }
         },
         "field_pack_contents": {
-          "source": "1102",
+          "source": "1102 and 1104",
           "items": [
             {
               "id": "rice",
@@ -538,7 +538,8 @@
               "qty": 3,
               "unit": "kg",
               "condition": "dry",
-              "location": "field_pack"
+              "location": "field_pack",
+              "source": "1102"
             },
             {
               "id": "instant_noodles",
@@ -546,7 +547,8 @@
               "qty": 6,
               "unit": "gói",
               "condition": "sealed",
-              "location": "field_pack"
+              "location": "field_pack",
+              "source": "1102"
             },
             {
               "id": "canned_food",
@@ -554,7 +556,8 @@
               "qty": 3,
               "unit": "hộp",
               "condition": "intact",
-              "location": "field_pack"
+              "location": "field_pack",
+              "source": "1102"
             },
             {
               "id": "bottled_water",
@@ -562,7 +565,8 @@
               "qty": 2,
               "unit": "chai 1.5 L",
               "condition": "sealed",
-              "location": "field_pack"
+              "location": "field_pack",
+              "source": "1102"
             },
             {
               "id": "crackers",
@@ -570,7 +574,8 @@
               "qty": 2,
               "unit": "gói",
               "condition": "sealed",
-              "location": "field_pack"
+              "location": "field_pack",
+              "source": "1102"
             },
             {
               "id": "salt",
@@ -578,10 +583,65 @@
               "qty": 0.5,
               "unit": "kg",
               "condition": "sealed",
-              "location": "field_pack"
+              "location": "field_pack",
+              "source": "1102"
+            },
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 2,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "field_pack",
+              "source": "1104"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 5,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "field_pack",
+              "source": "1104"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 2,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "field_pack",
+              "source": "1104"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 3,
+              "unit": "chai 500 ml",
+              "condition": "sealed",
+              "location": "field_pack",
+              "source": "1104"
+            },
+            {
+              "id": "portable_gas_stove",
+              "name": "Bếp gas mini",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "visually intact, not tested",
+              "location": "carried_by_hand",
+              "source": "1104"
+            },
+            {
+              "id": "butane_canister",
+              "name": "Bình gas mini",
+              "qty": 2,
+              "unit": "bình",
+              "condition": "unused sealed, not tested",
+              "location": "field_pack",
+              "source": "1104"
             }
           ],
-          "status": "carried, not yet deposited at 1204"
+          "status": "carried, not yet deposited at 1204; stove carried separately by hand"
         }
       },
       "knowledge": {
@@ -637,7 +697,8 @@
           "day2_floor11_corridor_check",
           "day2_enter_1102",
           "day2_collect_1102_enter_1104",
-          "day2_inspect_1104_rooms"
+          "day2_inspect_1104_rooms",
+          "day2_collect_1104_supplies"
         ],
         "building_layout": "pre-outbreak resident familiarity; floor 1 lobby and small shops, B1 parking, floors 2–35 residential; separate shopping center about 200 m away; current conditions unknown"
       },
@@ -1851,15 +1912,15 @@
       "unit_1104": {
         "observed": {
           "day": 2,
-          "time": "19:14:05",
+          "time": "19:18:05",
           "entry": "fully open, unchanged",
-          "audible": "no distinct sound during inspection",
+          "audible": "no distinct new sound during collection",
           "visible_condition": "broken picture frame and overturned chair, dried blood trail from living room toward bathroom",
           "occupancy": "one apparently deceased adult in bathroom; no other person visible during room inspection",
           "bathroom": "door opened during inspection; adult deceased person lying on bathroom floor, no movement during observation, no direct examination; dried blood trail terminates here",
           "bedroom_1": "door opened normally; room empty of visible occupants, bedding disturbed",
           "bedroom_2": "empty of visible occupants; scattered clothing",
-          "kitchen": "no visible occupant; cupboards not inventoried"
+          "kitchen": "shelf-stable supplies and portable gas stove with two sealed canisters collected; perishable food left; stove untested"
         },
         "provenance": "first exterior inspection, fixed observable condition; no identified occupants or stock",
         "layout": {
@@ -1867,6 +1928,122 @@
           "living_room": "immediately inside, kitchen visible to side",
           "bedrooms": 2,
           "bathroom": 1
+        },
+        "supplies": {
+          "initialized_at": "19:18:05",
+          "provenance": "ordinary household stocks fixed on first inventory, no reroll",
+          "items": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 0,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 0,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 0,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 0,
+              "unit": "chai 500 ml",
+              "condition": "sealed",
+              "location": "kitchen"
+            },
+            {
+              "id": "portable_gas_stove",
+              "name": "Bếp gas mini",
+              "qty": 0,
+              "unit": "cái",
+              "condition": "visually intact, not tested",
+              "location": "kitchen counter"
+            },
+            {
+              "id": "butane_canister",
+              "name": "Bình gas mini",
+              "qty": 0,
+              "unit": "bình",
+              "condition": "unused sealed, not tested",
+              "location": "kitchen cupboard"
+            }
+          ],
+          "collected": [
+            {
+              "id": "rice",
+              "name": "Gạo",
+              "qty": 2,
+              "unit": "kg",
+              "condition": "dry",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:carried_supplies",
+              "time": "19:18:05"
+            },
+            {
+              "id": "instant_noodles",
+              "name": "Mì ăn liền",
+              "qty": 5,
+              "unit": "gói",
+              "condition": "sealed",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:carried_supplies",
+              "time": "19:18:05"
+            },
+            {
+              "id": "canned_food",
+              "name": "Thực phẩm đóng hộp",
+              "qty": 2,
+              "unit": "hộp",
+              "condition": "intact",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:carried_supplies",
+              "time": "19:18:05"
+            },
+            {
+              "id": "bottled_water",
+              "name": "Nước uống",
+              "qty": 3,
+              "unit": "chai 500 ml",
+              "condition": "sealed",
+              "location": "kitchen",
+              "transferred_to": "ma_long:carried_supplies",
+              "time": "19:18:05"
+            },
+            {
+              "id": "portable_gas_stove",
+              "name": "Bếp gas mini",
+              "qty": 1,
+              "unit": "cái",
+              "condition": "visually intact, not tested",
+              "location": "kitchen counter",
+              "transferred_to": "ma_long:carried_supplies",
+              "time": "19:18:05"
+            },
+            {
+              "id": "butane_canister",
+              "name": "Bình gas mini",
+              "qty": 2,
+              "unit": "bình",
+              "condition": "unused sealed, not tested",
+              "location": "kitchen cupboard",
+              "transferred_to": "ma_long:carried_supplies",
+              "time": "19:18:05"
+            }
+          ]
         }
       },
       "unit_1105": {
@@ -4294,6 +4471,71 @@
         }
       ],
       "assumptions": "92 seconds of light movement and visual room checks; no body examination or food search implied; no combat, items acquired or hidden facts disclosed."
+    },
+    {
+      "id": "day2_collect_1104_supplies",
+      "day": 2,
+      "time": "19:18:05",
+      "elapsed_seconds": 240,
+      "player_actions": [
+        "inspect and collect supplies in 1104"
+      ],
+      "narrative": "Ma Long checks kitchen cupboards and collects shelf-stable food, sealed water, a portable gas stove and two unused canisters. Food and canisters carried in field pack, stove carried by hand. Existing 1102 supplies retained. No item used or tested, no examination of bathroom body, no departure. Main door remains open.",
+      "resource_changes": [
+        {
+          "item": "rice",
+          "qty": 2,
+          "unit": "kg",
+          "from": "1104",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "instant_noodles",
+          "qty": 5,
+          "unit": "gói",
+          "from": "1104",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "canned_food",
+          "qty": 2,
+          "unit": "hộp",
+          "from": "1104",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "bottled_water",
+          "qty": 3,
+          "unit": "chai 500 ml",
+          "from": "1104",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "portable_gas_stove",
+          "qty": 1,
+          "unit": "cái",
+          "from": "1104",
+          "to": "ma_long:carried_by_hand"
+        },
+        {
+          "item": "butane_canister",
+          "qty": 2,
+          "unit": "bình",
+          "from": "1104",
+          "to": "ma_long:field_pack"
+        },
+        {
+          "item": "headlamp",
+          "from": 91.51388888888887,
+          "to": 90.8472222222222
+        },
+        {
+          "item": "phone in 1204",
+          "from": 24.485000000000035,
+          "to": 24.41833333333337
+        }
+      ],
+      "assumptions": "Four minutes search and collection. Household stocks and equipment initialized once at inspection; no carrying-capacity formula, no automatic use, no deposit at home, no additional action or combat."
     }
   ],
   "pending_events": [
@@ -4378,7 +4620,7 @@
     {
       "id": "day2_1104_entry",
       "time": "19:12:33",
-      "status": "all rooms visually checked; apparently deceased adult in bathroom, not examined; no other occupants seen; supplies not inventoried"
+      "status": "rooms visually checked, supplies collected and carried; bathroom body remains unexamined; main door open"
     }
   ],
   "initialization": {
