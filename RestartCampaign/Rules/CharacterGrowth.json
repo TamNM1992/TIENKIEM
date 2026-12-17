@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique.",
+  "ordinary_physique": {
+    "supplemental_growth": 0,
+    "allocation_weights_only": true
+  },
+  "special_physique": "Only explicit established physique grants additional growth coefficients; never infer from combat style or desired opponent strength.",
+  "growth_order": "Initialize at 1.1; natural realm growth, then allocate new points by independent profile; save each level.",
+  "allocation_rounding": "Integer points assigned by cumulative weighted deficit; unlock points excluded from allocations.",
+  "han_thiet_son": {
+    "agility_share": 0.2,
+    "other_shares": "Previous relative weights rescaled to total 80%; preserve aptitude and earned point ledger."
+  }
+}
