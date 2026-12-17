@@ -371,57 +371,45 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "elapsed_seconds": 4.020250413984348,
+    "elapsed_seconds": 5.020250413984348,
     "hp_current": 632068.9783656151,
     "hp_damage_received": 4095.7568622889703,
-    "linh_current": 13563.74205018599,
-    "stamina_current": 27969.53396522682,
-    "action": "Né ngang kiếm khí, không phản công trong cửa sổ này",
-    "status": "đã phân xử hành động tầm xa",
+    "linh_current": 10970.605241121975,
+    "stamina_current": 27938.73396522682,
+    "action": "Áp sát, thi triển một kiếm súc lực",
+    "status": "đã phân xử cửa sổ 1 giây",
     "weapon_linh_stored": 0
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
-    "elapsed_seconds": 4.020250413984348,
-    "player": "ma_long",
+    "elapsed_seconds": 5.020250413984348,
+    "actor": "han_thiet_son",
     "opponent": "han_thiet_son",
-    "actor": "ma_long",
-    "attack": "Hỗn Nguyên Phá Diệt",
-    "skill_parameters": {
-      "id": "hon_nguyen_pha_diet",
-      "name": "Hỗn Nguyên Phá Diệt",
-      "grade": "2 cực phẩm",
-      "mastery": 17.23502177798338,
-      "base_k": 2.1,
-      "mastery_effect": 0.75,
-      "base_projectile_speed": 160,
-      "base_decay_per_second": 0.1,
-      "min_linh": 100,
-      "damage_type": "spiritual ranged"
-    },
-    "player_movement_m": 20,
-    "estimated_distance_m": 22,
-    "projectile_flight_seconds": 0.18333333333333332,
-    "landed": false,
-    "critical": false,
-    "linh_spent": 846.198701,
-    "spiritual_damage": 0,
-    "npc_hp_after": 632068.9783656151,
-    "player_hp": 330669.81622420385,
-    "player_hp_pill_recovery": 134.12051736,
+    "player": "ma_long",
+    "attack": "Thái Nhạc Thập Tam Kiếm",
+    "landed": true,
+    "critical": true,
+    "linh_charged": 2593.136809064016,
+    "linh_spent": 2593.136809064016,
+    "physical_damage": 18762.590636414097,
+    "linh_damage": 145201.6834559085,
+    "player_hp": 166839.66264924122,
     "player_linh": 0,
-    "player_stamina": 9705.056607,
+    "player_stamina": 9695.056607,
     "player_defense": {
       "armor": 4190.649247547976,
       "spirit": 6056.59485753251
     },
-    "npc_action": "Né ngang kiếm khí, không phản công trong cửa sổ này",
+    "player_hp_pill_recovery": 134.12051736,
+    "player_movement_m": 20,
+    "npc_movement_m": 40,
+    "estimated_distance_m": 2,
+    "npc_action": "Áp sát, thi triển một kiếm súc lực",
     "assumptions": [
-      "Retreat 20 m from approximately 2 m separation, remaining on arena; exact arena geometry was not established.",
-      "Ranged skill newly initialized at 160 m/s, 10% decay/s, minimum 100 Linh; 75% mastery scales positive projectile speed and attack multiplier, not decay.",
-      "One second movement and attack window; use all remaining Linh below Phát, per resource cap; projectile arrival within window.",
-      "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
-      "No automatic pill consumption; Ngọc Huyết recovery continues."
+      "Continue the previously declared retreat 20m for this step; no ranged cast since player Linh is zero, no newly selected action.",
+      "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
+      "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
+      "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
     ]
   },
   "combat_events": [
@@ -543,6 +531,37 @@
         "One second movement and attack window; use all remaining Linh below Phát, per resource cap; projectile arrival within window.",
         "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
         "No automatic pill consumption; Ngọc Huyết recovery continues."
+      ]
+    },
+    {
+      "elapsed_seconds": 5.020250413984348,
+      "actor": "han_thiet_son",
+      "opponent": "han_thiet_son",
+      "player": "ma_long",
+      "attack": "Thái Nhạc Thập Tam Kiếm",
+      "landed": true,
+      "critical": true,
+      "linh_charged": 2593.136809064016,
+      "linh_spent": 2593.136809064016,
+      "physical_damage": 18762.590636414097,
+      "linh_damage": 145201.6834559085,
+      "player_hp": 166839.66264924122,
+      "player_linh": 0,
+      "player_stamina": 9695.056607,
+      "player_defense": {
+        "armor": 4190.649247547976,
+        "spirit": 6056.59485753251
+      },
+      "player_hp_pill_recovery": 134.12051736,
+      "player_movement_m": 20,
+      "npc_movement_m": 40,
+      "estimated_distance_m": 2,
+      "npc_action": "Áp sát, thi triển một kiếm súc lực",
+      "assumptions": [
+        "Continue the previously declared retreat 20m for this step; no ranged cast since player Linh is zero, no newly selected action.",
+        "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
+        "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
+        "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
       ]
     }
   ]
