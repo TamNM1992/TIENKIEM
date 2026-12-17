@@ -332,11 +332,13 @@
     "magic_defense": 0
   },
   "defense": {
-    "armor_effective": 22633.649712915238,
-    "spirit_effective": 5586.560230011484,
+    "armor_effective": 26448.309776889717,
+    "spirit_effective": 8246.82700620743,
     "magic_effective": 0,
     "physical_points": 51,
-    "armor_points": 38
+    "armor_points": 38,
+    "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+    "calculation_revision": 2
   },
   "equipment": [
     {
