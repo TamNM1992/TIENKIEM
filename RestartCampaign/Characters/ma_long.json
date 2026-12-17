@@ -564,9 +564,11 @@
     "magic_defense": 0
   },
   "defense": {
-    "armor_effective": 0,
-    "spirit_effective": 6402.222649917116,
-    "magic_effective": 0
+    "armor_effective": 2214.114073343794,
+    "spirit_effective": 8231.429121322006,
+    "magic_effective": 0,
+    "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+    "calculation_revision": 2
   },
   "training": {
     "reassigned_from": "Vô Cực Trọng Kiếm",
@@ -681,6 +683,6 @@
     "Ma unlock removed and 10 points reclaimed; latent Ma baseline retained in initial_stats only.",
     "Do not rerun historical cultivation, alchemy or contracts: keep resources except explicit cancelled purchase and refunded duel consumables. Preserve preduel Linh rather than refill.",
     "Exact prior intermediate ages not available; age normalization equivalent for linear age factors and proportional increments.",
-    "Effective Giáp zero without physical or armor point allocations under confirmed defense formula. Thủ linh uses root points to both Linh công and Thủ linh."
+    "Effective Giáp equals base Giáp without physical or armor allocation; effective Thủ linh includes base Thủ linh and point-derived bonus."
   ]
 }
