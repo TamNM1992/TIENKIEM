@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player confirmed Ngọc Huyết Đan II duration 30 seconds.",
+  "authority": "Ngọc Huyết duration 30 seconds confirmed by player; player rejected combat-only vs normal recovery distinction and pointed out Tụ Nguyên already swallowed must recover.",
   "ngoc_huyet_dan_2": {
     "hp_fraction_per_dose": 0.3,
     "duration_seconds": 30,
     "rate": "hp_max * 0.3 / 30",
     "same_effect_doses": "queue, no rate stacking",
     "cap": "hp_max",
-    "timing": "gradual during combat"
+    "timing": "gradual in all activity states"
   },
   "hoi_linh_dan_2": {
     "linh_per_dose": 2000,
@@ -18,11 +18,19 @@
   },
   "tu_nguyen_dan_2": {
     "linh_per_dose": 5000,
-    "meditation_only": true,
-    "paused_in_combat": true,
-    "duration_seconds": null,
-    "proposed_meditation_seconds": 3600,
-    "proposal_confirmed": false
+    "duration_seconds": 3600,
+    "duration_status": "provisional GM value from previously proposed 60 minutes; not explicitly confirmed by player",
+    "linh_per_second": 1.3888888888888888,
+    "meditation_only": false,
+    "paused_in_combat": false
   },
-  "notes": "Only Ngọc Huyết duration is changed by this confirmation; Linh pill duration proposals are not active. Preserve current campaign pill magnitudes. Do not import old campaign quantities."
+  "notes": "No old campaign restriction on meditation-only or combat pause. Hồi Linh duration unchanged until confirmed. Tụ Nguyên duration provisional; may correct retrospectively when player confirms different duration.",
+  "common_rules": {
+    "applies_in_all_activity_states": true,
+    "automatic_after_consumption": true,
+    "same_effect_doses": "queue without rate stacking",
+    "different_effects": "simultaneous",
+    "cap": "resource max",
+    "environment_independent": true
+  }
 }
