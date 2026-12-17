@@ -2572,13 +2572,19 @@
           "fear": null,
           "resentment": null,
           "obligation": null,
-          "last_contact": null,
-          "evidence": "Chưa gặp trực tiếp."
+          "last_contact": "61-07-32 at street stall",
+          "evidence": "Saw sign and sample bottles, asked for medicine and price; no identity or realm known."
         }
       },
       "knowledge": {
         "verified_history": "Biết nhu cầu cá nhân; chưa biết danh tính, cảnh giới, nguồn hàng, số lượng hoặc giá sạp Ma Long.",
-        "beliefs": [],
+        "beliefs": [
+          {
+            "claim": "Sạp treo biển bán đan dược; loại và phẩm chất chưa biết.",
+            "source": "Quan sát trực tiếp",
+            "certainty": "sign confirmed, inventory unknown"
+          }
+        ],
         "unknowns": "Không có thông tin ngoài quan sát tại phố."
       },
       "emotion": {
@@ -2586,8 +2592,8 @@
         "cause": "Đang tìm mua đan dược"
       },
       "obligations": [],
-      "independent_plan": "Đi qua Nam nhai, xem hàng và hỏi giá nếu có sạp phù hợp; không quyết định mua trước khi nghe trả lời.",
-      "last_update": "61-07-32 before first encounter",
+      "independent_plan": "Chờ câu trả lời về Hồi Linh Đan nhị giai và giá; chỉ mua nếu phù hợp.",
+      "last_update": "61-07-32, two minutes after street stall setup",
       "provenance": "New local minor NPC under NPC runtime; no hidden past canon invented.",
       "last_observed_location": {
         "location": "Nam nhai, Vạn Lĩnh phủ"

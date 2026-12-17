@@ -1,0 +1,31 @@
+{
+  "type": "street_stall_first_inquiry",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "first_customer_after_stall_setup",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-32-van-linh-street-stall.json",
+  "location": "Nam nhai — Vạn Lĩnh phủ",
+  "actors": [
+    "ma_long",
+    "van_linh_south_market_customer_01"
+  ],
+  "elapsed_seconds": 120,
+  "narrative": "Phố Nam nhai tấp nập, người bán vật liệu yêu thú và dược liệu rao hàng. Một nam tu sĩ mặc áo vải xanh, mang túi hành trang cũ, dừng trước sạp. Hắn nhìn qua mấy bình đan, không tự tiện cầm lên, hỏi: 'Đạo hữu, có Hồi Linh Đan nhị giai không? Bao nhiêu linh thạch một viên?' Chưa mua, chưa báo giá, chưa xác lập số lượng. Không thêm hành động Ma Long.",
+  "ledger": {
+    "pills_sold": 0,
+    "linh_stone_delta": 0,
+    "linh_spent": 0,
+    "stall_fee": "unknown",
+    "exact_hour": null
+  },
+  "preflight": {
+    "runtime": "1.1",
+    "profile_initialized_and_verified_before_scene": true,
+    "master_checkpoint": "61-07-20; latest story 61-07-32",
+    "resolution": "Local dialogue only; no retroactive global resource/time reconciliation; no named avatar introduced."
+  }
+}
