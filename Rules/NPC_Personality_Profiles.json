@@ -2573,7 +2573,7 @@
           "resentment": null,
           "obligation": null,
           "last_contact": "61-07-32 at street stall",
-          "evidence": "Saw sign and sample bottles, asked for medicine and price; no identity or realm known."
+          "evidence": "Saw sign and sample bottles, asked for medicine and price; no identity or realm known. Người bán xác nhận có hàng, mời ra giá."
         }
       },
       "knowledge": {
@@ -2583,6 +2583,11 @@
             "claim": "Sạp treo biển bán đan dược; loại và phẩm chất chưa biết.",
             "source": "Quan sát trực tiếp",
             "certainty": "sign confirmed, inventory unknown"
+          },
+          {
+            "claim": "Người bán xác nhận có Hồi Linh Đan, mời tự ra giá.",
+            "source": "Đối thoại trực tiếp",
+            "certainty": "availability reported; quality untested"
           }
         ],
         "unknowns": "Không có thông tin ngoài quan sát tại phố."
@@ -2592,13 +2597,23 @@
         "cause": "Đang tìm mua đan dược"
       },
       "obligations": [],
-      "independent_plan": "Chờ câu trả lời về Hồi Linh Đan nhị giai và giá; chỉ mua nếu phù hợp.",
-      "last_update": "61-07-32, two minutes after street stall setup",
+      "independent_plan": "Đề nghị mua 5 viên Hồi Linh Đan nhị giai với giá 50 hạ phẩm linh thạch/viên, có điều kiện xem phẩm chất; chưa trả tiền.",
+      "last_update": "61-07-32, first customer negotiation",
       "provenance": "New local minor NPC under NPC runtime; no hidden past canon invented.",
       "last_observed_location": {
         "location": "Nam nhai, Vạn Lĩnh phủ"
       },
-      "requires_completion": false
+      "requires_completion": false,
+      "purchase_context": {
+        "item": "hoi_linh_dan",
+        "grade": 2,
+        "quantity_requested": 5,
+        "offer_per_unit_low_stone": 50,
+        "offer_total": 250,
+        "condition": "xem đan trước",
+        "wallet_low_stone": 340,
+        "provenance": "New individual budget and offer initialized for this local scene; not a market-wide price. Prior bulk quote 43 is context for simulation, not NPC knowledge."
+      }
     }
   }
 }

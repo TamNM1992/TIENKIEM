@@ -1,0 +1,37 @@
+{
+  "type": "street_stall_customer_offer",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "first_customer_negotiation",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-32-van-linh-street-stall-first-customer.json",
+  "location": "Nam nhai — Vạn Lĩnh phủ",
+  "actors": [
+    "ma_long",
+    "van_linh_south_market_customer_01"
+  ],
+  "player_dialogue": "Hồi Linh Đan ta có, đạo hữu cứ ra giá.",
+  "elapsed_seconds": 15,
+  "narrative": "Nam tu sĩ suy tính một lát, nói: 'Năm mươi hạ phẩm linh thạch một viên. Tại hạ muốn mua năm viên. Nếu đan dược đạt phẩm chất nhị giai tiêu chuẩn, giá đó có được không?' Hắn đề nghị xem một viên trước khi giao dịch. Không tự cầm hàng, chưa thanh toán.",
+  "offer": {
+    "item": "hoi_linh_dan",
+    "grade": 2,
+    "quantity": 5,
+    "unit_price_low_stone": 50,
+    "total_low_stone": 250,
+    "conditional": true
+  },
+  "ledger": {
+    "pills_sold": 0,
+    "linh_stone_delta": 0,
+    "linh_spent": 0,
+    "exact_hour": null
+  },
+  "preflight": {
+    "profile": "existing verified profile",
+    "resolution": "Independent bargaining offer, not confirmed retail market price; no retroactive global ledger reconciliation."
+  }
+}
