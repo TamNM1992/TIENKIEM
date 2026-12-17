@@ -393,14 +393,14 @@
     "linh_spent": 2593.136809064016,
     "physical_damage": 18762.590636414097,
     "linh_damage": 145201.6834559085,
-    "player_hp": 166839.66264924122,
+    "player_hp": 182531.7631803613,
     "player_linh": 0,
     "player_stamina": 9695.056607,
     "player_defense": {
       "armor": 4190.649247547976,
       "spirit": 6056.59485753251
     },
-    "player_hp_pill_recovery": 134.12051736,
+    "player_hp_pill_recovery": 5364.820694399999,
     "player_movement_m": 20,
     "npc_movement_m": 40,
     "estimated_distance_m": 2,
@@ -410,7 +410,8 @@
       "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
       "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
       "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
-    ]
+    ],
+    "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
   },
   "combat_events": [
     {
@@ -475,20 +476,21 @@
       "linh_spent": 2593.136809064016,
       "physical_damage": 15052.293510061321,
       "linh_damage": 119991.97040366831,
-      "player_hp": 330535.69570684386,
+      "player_hp": 335766.3958838839,
       "player_linh": 846.198701,
       "player_stamina": 9715.056607,
       "player_defense": {
         "armor": 4190.649247547976,
         "spirit": 6056.59485753251
       },
-      "player_hp_pill_recovery": 134.12051735999998,
+      "player_hp_pill_recovery": 5364.820694399999,
       "assumptions": [
         "One 1-second resolution window; opponent uses one deliberate charged strike rather than maximum Liên due to examination objective.",
         "No new protagonist attack or active block/dodge ordered.",
         "Ngọc Huyết recovery 30% max HP per dose over 1200 s, sequential doses, one second credited before impact; Tụ Nguyên paused.",
         "Keep previous validated combat defense and resource states unchanged."
-      ]
+      ],
+      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
     },
     {
       "elapsed_seconds": 4.020250413984348,
@@ -516,8 +518,8 @@
       "linh_spent": 846.198701,
       "spiritual_damage": 0,
       "npc_hp_after": 632068.9783656151,
-      "player_hp": 330669.81622420385,
-      "player_hp_pill_recovery": 134.12051736,
+      "player_hp": 341131.2165782839,
+      "player_hp_pill_recovery": 5364.820694399999,
       "player_linh": 0,
       "player_stamina": 9705.056607,
       "player_defense": {
@@ -531,7 +533,8 @@
         "One second movement and attack window; use all remaining Linh below Phát, per resource cap; projectile arrival within window.",
         "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
         "No automatic pill consumption; Ngọc Huyết recovery continues."
-      ]
+      ],
+      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
     },
     {
       "elapsed_seconds": 5.020250413984348,
@@ -545,14 +548,14 @@
       "linh_spent": 2593.136809064016,
       "physical_damage": 18762.590636414097,
       "linh_damage": 145201.6834559085,
-      "player_hp": 166839.66264924122,
+      "player_hp": 182531.7631803613,
       "player_linh": 0,
       "player_stamina": 9695.056607,
       "player_defense": {
         "armor": 4190.649247547976,
         "spirit": 6056.59485753251
       },
-      "player_hp_pill_recovery": 134.12051736,
+      "player_hp_pill_recovery": 5364.820694399999,
       "player_movement_m": 20,
       "npc_movement_m": 40,
       "estimated_distance_m": 2,
@@ -562,7 +565,38 @@
         "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
         "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
         "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
-      ]
+      ],
+      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
+    }
+  ],
+  "combat_corrections": [
+    {
+      "reason": "Player confirmed 30-second health pill duration",
+      "audit": [
+        {
+          "t": 3.020250413984348,
+          "old_hp": 330535.69570684386,
+          "new_hp": 335766.3958838839,
+          "old_heal": 134.12051735999998,
+          "new_heal": 5364.820694399999
+        },
+        {
+          "t": 4.020250413984348,
+          "old_hp": 330669.81622420385,
+          "new_hp": 341131.2165782839,
+          "old_heal": 134.12051736,
+          "new_heal": 5364.820694399999
+        },
+        {
+          "t": 5.020250413984348,
+          "old_hp": 166839.66264924122,
+          "new_hp": 182531.7631803613,
+          "old_heal": 134.12051736,
+          "new_heal": 5364.820694399999
+        }
+      ],
+      "additional_hp_recovered": 15692.100531119999,
+      "elapsed_seconds": 5.020250413984348
     }
   ]
 }
