@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "scope": "Only restarted xianxia campaign; legacy main checkpoint is not this campaign state.",
+  "character_path": "RestartCampaign/Characters/{character_id}.json",
+  "mandatory": true,
+  "trigger": "When a new character is introduced, create an individual persistent identity/profile file immediately. Before combat, complete all relevant stats and combat parameters.",
+  "initialization": "Initialize at Luyện Khí 1.1 (or pre-cultivation for non-cultivators); simulate each realm transition to current realm, allocate points according to individual style, lock results; never scale NPC to protagonist.",
+  "required_fields": [
+    "stable ID",
+    "name",
+    "age",
+    "realm",
+    "affiliation",
+    "personality and objectives when established",
+    "initial stats",
+    "growth coefficients",
+    "point allocation history",
+    "current base stats",
+    "effective defenses",
+    "equipment",
+    "skills",
+    "current resources and injuries when established",
+    "provenance"
+  ],
+  "unknown_values": "Use null for unestablished fields; never silently guess previously existing data. Resolve relevant unknowns before adjudication.",
+  "update_policy": "Read existing profile before use; update realm, stat changes, skill mastery, resources, injuries and other actual changes; verify write by fetching file after commit. Never regenerate established values. On write failure report and suspend affected adjudication.",
+  "visibility": "Only disclose observable information or information explicitly requested by player; internal profiles separate from narration.",
+  "legacy_policy": "Do not overwrite main or import old campaign state. Reuse old rules only if compatible with latest player-confirmed rules."
+}
