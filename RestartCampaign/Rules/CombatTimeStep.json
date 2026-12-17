@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player instruction: sau này trò chơi giao chiến sẽ là hành động trong 1s, tài nguyên xuất ra ít nhất là 1s, trừ các hành động dạng thăm dò, biểu diễn.",
+  "effective": "Future combat adjudications, no retroactive recalculation unless requested.",
+  "combat_step_seconds": 1,
+  "normal_action": {
+    "resolution_window_seconds": 1,
+    "minimum_resource_release_window_seconds": 1,
+    "interpretation": "Resolve simultaneous actions of participants within a one-second window. For normal energy-powered attacks use at least one second's available output at the relevant release rate, limited by remaining resources, storage capacity and skill constraints. Longer charging may be used when applicable; do not create resources or debit the same storage twice.",
+    "physical_skill": "Fixed stamina cost per execution remains in force, with established cost modifiers; do not substitute Linh/second or arbitrarily increase cost.",
+    "combo": "Liên remains attack-frequency capacity within a resolution window; do not advance the public combat clock by individual subsecond strike intervals or multiply total available energy by number of strikes.",
+    "agency": "Only player controls protagonist actions; NPCs act independently and concurrently. Do not automatically choose additional protagonist attacks."
+  },
+  "exceptions": {
+    "actions": [
+      "thăm dò",
+      "biểu diễn"
+    ],
+    "rule": "May use less than one second of output; actual resource amount and duration depend on action."
+  },
+  "unresolved": "Distribution of output among multiple strikes and handling of fractional Liên across one-second windows not newly specified; retain established mechanics where compatible, do not invent an override.",
+  "current_checkpoint": {
+    "date": "06-04-30",
+    "elapsed_seconds": 2.020250413984348,
+    "note": "Preserve previously resolved attack and resources; apply new windows prospectively."
+  }
+}
