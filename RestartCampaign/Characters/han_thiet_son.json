@@ -394,7 +394,7 @@
     "physical_damage": 18762.590636414097,
     "linh_damage": 145201.6834559085,
     "player_hp": 182531.7631803613,
-    "player_linh": 0,
+    "player_linh": 1.3888888888888888,
     "player_stamina": 9695.056607,
     "player_defense": {
       "armor": 4190.649247547976,
@@ -411,7 +411,9 @@
       "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
       "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
     ],
-    "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
+    "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+    "player_linh_pill_recovery": 1.3888888888888888,
+    "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
   },
   "combat_events": [
     {
@@ -426,7 +428,7 @@
       "physical_damage": 0,
       "linh_damage": 0,
       "player_hp": 536482.06944,
-      "player_linh": 846.198701,
+      "player_linh": 848.9764787777779,
       "player_stamina": 9715.056607,
       "player_defense": {
         "armor": 4190.649247547976,
@@ -438,7 +440,9 @@
         "No active player dodge/block ordered; passive accuracy vs dodge.",
         "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
         "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
-      ]
+      ],
+      "player_linh_pill_recovery": 2.7777777777777777,
+      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
     },
     {
       "elapsed_seconds": 2.020250413984348,
@@ -452,7 +456,7 @@
       "physical_damage": 18762.590636414097,
       "linh_damage": 52273.63970037235,
       "player_hp": 465445.8391032135,
-      "player_linh": 846.198701,
+      "player_linh": 849.0046043527561,
       "player_stamina": 9715.056607,
       "player_defense": {
         "armor": 4190.649247547976,
@@ -463,7 +467,9 @@
         "NPC attack interval 1/Liên seconds; no additional charge; preserve previous storage on miss.",
         "No new HP recovery before impact at full HP; Tụ Nguyên remains paused.",
         "Use combat_state.weapon_linh_stored as authoritative, synchronize duplicate weapon field."
-      ]
+      ],
+      "player_linh_pill_recovery": 0.02812557497826113,
+      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
     },
     {
       "elapsed_seconds": 3.020250413984348,
@@ -477,7 +483,7 @@
       "physical_damage": 15052.293510061321,
       "linh_damage": 119991.97040366831,
       "player_hp": 335766.3958838839,
-      "player_linh": 846.198701,
+      "player_linh": 850.393493241645,
       "player_stamina": 9715.056607,
       "player_defense": {
         "armor": 4190.649247547976,
@@ -490,7 +496,9 @@
         "Ngọc Huyết recovery 30% max HP per dose over 1200 s, sequential doses, one second credited before impact; Tụ Nguyên paused.",
         "Keep previous validated combat defense and resource states unchanged."
       ],
-      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
+      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+      "player_linh_pill_recovery": 1.3888888888888888,
+      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
     },
     {
       "elapsed_seconds": 4.020250413984348,
@@ -515,7 +523,7 @@
       "projectile_flight_seconds": 0.18333333333333332,
       "landed": false,
       "critical": false,
-      "linh_spent": 846.198701,
+      "linh_spent": 851.782382130534,
       "spiritual_damage": 0,
       "npc_hp_after": 632068.9783656151,
       "player_hp": 341131.2165782839,
@@ -534,7 +542,9 @@
         "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
         "No automatic pill consumption; Ngọc Huyết recovery continues."
       ],
-      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
+      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+      "player_linh_pill_recovery": 1.3888888888888888,
+      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
     },
     {
       "elapsed_seconds": 5.020250413984348,
@@ -549,7 +559,7 @@
       "physical_damage": 18762.590636414097,
       "linh_damage": 145201.6834559085,
       "player_hp": 182531.7631803613,
-      "player_linh": 0,
+      "player_linh": 1.3888888888888888,
       "player_stamina": 9695.056607,
       "player_defense": {
         "armor": 4190.649247547976,
@@ -566,7 +576,9 @@
         "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
         "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
       ],
-      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources."
+      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+      "player_linh_pill_recovery": 1.3888888888888888,
+      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
     }
   ],
   "combat_corrections": [
@@ -597,6 +609,55 @@
       ],
       "additional_hp_recovered": 15692.100531119999,
       "elapsed_seconds": 5.020250413984348
+    },
+    {
+      "reason": "Remove invalid combat pause for Tụ Nguyên; duration provisional 3600s per dose",
+      "audit": [
+        {
+          "t": 2,
+          "old_linh": 846.198701,
+          "new_linh": 848.9764787777779,
+          "restored": 2.7777777777777777
+        },
+        {
+          "t": 2.020250413984348,
+          "old_linh": 846.198701,
+          "new_linh": 849.0046043527561,
+          "restored": 0.02812557497826113
+        },
+        {
+          "t": 3.020250413984348,
+          "old_linh": 846.198701,
+          "new_linh": 850.393493241645,
+          "restored": 1.3888888888888888
+        },
+        {
+          "t": 4.020250413984348,
+          "old_linh": 0,
+          "new_linh": 0,
+          "restored": 1.3888888888888888
+        },
+        {
+          "t": 5.020250413984348,
+          "old_linh": 0,
+          "new_linh": 1.3888888888888888,
+          "restored": 1.3888888888888888
+        }
+      ],
+      "total_linh_recovered": 6.972570019422706,
+      "corrected_player_cast_linh": 851.782382130534
     }
-  ]
+  ],
+  "player_active_pills": {
+    "tu_nguyen_dan_2": {
+      "doses_consumed": 3,
+      "consumed_at_elapsed_seconds": 0,
+      "rate_linh_per_second": 1.3888888888888888,
+      "total_linh": 15000,
+      "recovered": 6.972570019422706,
+      "remaining_linh": 14993.027429980577,
+      "remaining_seconds": 10794.979749586015,
+      "duration_status": "provisional"
+    }
+  }
 }
