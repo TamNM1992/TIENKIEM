@@ -371,281 +371,93 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "elapsed_seconds": 5.020250413984348,
+    "elapsed_seconds": 2,
     "hp_current": 632068.9783656151,
-    "hp_damage_received": 4095.7568622889703,
-    "linh_current": 10970.605241121975,
-    "stamina_current": 27938.73396522682,
-    "action": "Áp sát, thi triển một kiếm súc lực",
-    "status": "đã phân xử cửa sổ 1 giây",
+    "hp_damage_received": 4095.75686228897,
+    "linh_current": 14563.74205018599,
+    "stamina_current": 27997.133965226818,
+    "action": "Phản công trúng",
+    "status": "đã phân xử lại theo Chuẩn − Né",
     "weapon_linh_stored": 0
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
-    "elapsed_seconds": 5.020250413984348,
+    "elapsed_seconds": 2,
     "actor": "han_thiet_son",
     "opponent": "han_thiet_son",
     "player": "ma_long",
     "attack": "Thái Nhạc Thập Tam Kiếm",
     "landed": true,
     "critical": true,
+    "hit_audit": {
+      "accuracy": 6547.997683244837,
+      "dodge": 885.5237500489671,
+      "probability_percent": 100,
+      "roll_percent": 58.943644462666,
+      "critical_probability_percent": 57.13187757595589,
+      "critical_roll_percent": 15.583313122903864
+    },
     "linh_charged": 2593.136809064016,
     "linh_spent": 2593.136809064016,
     "physical_damage": 18762.590636414097,
     "linh_damage": 145201.6834559085,
-    "player_hp": 182531.7631803613,
-    "player_linh": 1.3888888888888888,
-    "player_stamina": 9695.056607,
+    "player_hp": 372517.79534767737,
+    "player_linh": 848.9764787777779,
+    "player_stamina": 9715.056607,
     "player_defense": {
       "armor": 4190.649247547976,
       "spirit": 6056.59485753251
     },
-    "player_hp_pill_recovery": 5364.820694399999,
-    "player_movement_m": 20,
-    "npc_movement_m": 40,
-    "estimated_distance_m": 2,
-    "npc_action": "Áp sát, thi triển một kiếm súc lực",
-    "assumptions": [
-      "Continue the previously declared retreat 20m for this step; no ranged cast since player Linh is zero, no newly selected action.",
-      "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
-      "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
-      "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
-    ],
-    "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+    "player_hp_pill_recovery": 0,
     "player_linh_pill_recovery": 1.3888888888888888,
-    "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+    "assumptions": [
+      "Rollback to before first incorrect hit at t=1; retain first player critical hit and NPC damage already confirmed. Restore NPC resources to full less previous block 4 and movement 1.",
+      "One deliberate charged attack over 1 second, no new player attack or active defense declared.",
+      "Full HP before impact so no health recovery credited this step; Ngọc Huyết continues at 30s per dose.",
+      "Tụ Nguyên provisional 3600s per dose, sequential; recover from t=0. New rolls stored; no fabricated old rolls."
+    ]
   },
   "combat_events": [
     {
       "elapsed_seconds": 2,
-      "opponent": "han_thiet_son",
-      "player": "ma_long",
-      "attack": "Thái Nhạc Thập Tam Kiếm",
-      "landed": false,
-      "critical": false,
-      "linh_charged": 1000,
-      "linh_spent": 0,
-      "physical_damage": 0,
-      "linh_damage": 0,
-      "player_hp": 536482.06944,
-      "player_linh": 848.9764787777779,
-      "player_stamina": 9715.056607,
-      "player_defense": {
-        "armor": 4190.649247547976,
-        "spirit": 6056.59485753251
-      },
-      "assumptions": [
-        "NPC starts full Linh and Thể, subtract previous block 4 Thể and 2m movement 1 Thể.",
-        "NPC weapon realm 2.8 and stats established here; mastery 85% established here.",
-        "No active player dodge/block ordered; passive accuracy vs dodge.",
-        "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
-        "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
-      ],
-      "player_linh_pill_recovery": 2.7777777777777777,
-      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
-    },
-    {
-      "elapsed_seconds": 2.020250413984348,
-      "opponent": "han_thiet_son",
-      "player": "ma_long",
-      "attack": "Thái Nhạc Thập Tam Kiếm",
-      "landed": true,
-      "critical": true,
-      "linh_charged": 0,
-      "linh_spent": 1000,
-      "physical_damage": 18762.590636414097,
-      "linh_damage": 52273.63970037235,
-      "player_hp": 465445.8391032135,
-      "player_linh": 849.0046043527561,
-      "player_stamina": 9715.056607,
-      "player_defense": {
-        "armor": 4190.649247547976,
-        "spirit": 6056.59485753251
-      },
-      "assumptions": [
-        "Resolve NPC follow-up already announced, no new player attack or active block/dodge ordered.",
-        "NPC attack interval 1/Liên seconds; no additional charge; preserve previous storage on miss.",
-        "No new HP recovery before impact at full HP; Tụ Nguyên remains paused.",
-        "Use combat_state.weapon_linh_stored as authoritative, synchronize duplicate weapon field."
-      ],
-      "player_linh_pill_recovery": 0.02812557497826113,
-      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
-    },
-    {
-      "elapsed_seconds": 3.020250413984348,
-      "opponent": "han_thiet_son",
-      "player": "ma_long",
-      "attack": "Thái Nhạc Thập Tam Kiếm",
-      "landed": true,
-      "critical": false,
-      "linh_charged": 2593.136809064016,
-      "linh_spent": 2593.136809064016,
-      "physical_damage": 15052.293510061321,
-      "linh_damage": 119991.97040366831,
-      "player_hp": 335766.3958838839,
-      "player_linh": 850.393493241645,
-      "player_stamina": 9715.056607,
-      "player_defense": {
-        "armor": 4190.649247547976,
-        "spirit": 6056.59485753251
-      },
-      "player_hp_pill_recovery": 5364.820694399999,
-      "assumptions": [
-        "One 1-second resolution window; opponent uses one deliberate charged strike rather than maximum Liên due to examination objective.",
-        "No new protagonist attack or active block/dodge ordered.",
-        "Ngọc Huyết recovery 30% max HP per dose over 1200 s, sequential doses, one second credited before impact; Tụ Nguyên paused.",
-        "Keep previous validated combat defense and resource states unchanged."
-      ],
-      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
-      "player_linh_pill_recovery": 1.3888888888888888,
-      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
-    },
-    {
-      "elapsed_seconds": 4.020250413984348,
-      "player": "ma_long",
-      "opponent": "han_thiet_son",
-      "actor": "ma_long",
-      "attack": "Hỗn Nguyên Phá Diệt",
-      "skill_parameters": {
-        "id": "hon_nguyen_pha_diet",
-        "name": "Hỗn Nguyên Phá Diệt",
-        "grade": "2 cực phẩm",
-        "mastery": 17.23502177798338,
-        "base_k": 2.1,
-        "mastery_effect": 0.75,
-        "base_projectile_speed": 160,
-        "base_decay_per_second": 0.1,
-        "min_linh": 100,
-        "damage_type": "spiritual ranged"
-      },
-      "player_movement_m": 20,
-      "estimated_distance_m": 22,
-      "projectile_flight_seconds": 0.18333333333333332,
-      "landed": false,
-      "critical": false,
-      "linh_spent": 851.782382130534,
-      "spiritual_damage": 0,
-      "npc_hp_after": 632068.9783656151,
-      "player_hp": 341131.2165782839,
-      "player_hp_pill_recovery": 5364.820694399999,
-      "player_linh": 0,
-      "player_stamina": 9705.056607,
-      "player_defense": {
-        "armor": 4190.649247547976,
-        "spirit": 6056.59485753251
-      },
-      "npc_action": "Né ngang kiếm khí, không phản công trong cửa sổ này",
-      "assumptions": [
-        "Retreat 20 m from approximately 2 m separation, remaining on arena; exact arena geometry was not established.",
-        "Ranged skill newly initialized at 160 m/s, 10% decay/s, minimum 100 Linh; 75% mastery scales positive projectile speed and attack multiplier, not decay.",
-        "One second movement and attack window; use all remaining Linh below Phát, per resource cap; projectile arrival within window.",
-        "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
-        "No automatic pill consumption; Ngọc Huyết recovery continues."
-      ],
-      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
-      "player_linh_pill_recovery": 1.3888888888888888,
-      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
-    },
-    {
-      "elapsed_seconds": 5.020250413984348,
       "actor": "han_thiet_son",
       "opponent": "han_thiet_son",
       "player": "ma_long",
       "attack": "Thái Nhạc Thập Tam Kiếm",
       "landed": true,
       "critical": true,
+      "hit_audit": {
+        "accuracy": 6547.997683244837,
+        "dodge": 885.5237500489671,
+        "probability_percent": 100,
+        "roll_percent": 58.943644462666,
+        "critical_probability_percent": 57.13187757595589,
+        "critical_roll_percent": 15.583313122903864
+      },
       "linh_charged": 2593.136809064016,
       "linh_spent": 2593.136809064016,
       "physical_damage": 18762.590636414097,
       "linh_damage": 145201.6834559085,
-      "player_hp": 182531.7631803613,
-      "player_linh": 1.3888888888888888,
-      "player_stamina": 9695.056607,
+      "player_hp": 372517.79534767737,
+      "player_linh": 848.9764787777779,
+      "player_stamina": 9715.056607,
       "player_defense": {
         "armor": 4190.649247547976,
         "spirit": 6056.59485753251
       },
-      "player_hp_pill_recovery": 5364.820694399999,
-      "player_movement_m": 20,
-      "npc_movement_m": 40,
-      "estimated_distance_m": 2,
-      "npc_action": "Áp sát, thi triển một kiếm súc lực",
-      "assumptions": [
-        "Continue the previously declared retreat 20m for this step; no ranged cast since player Linh is zero, no newly selected action.",
-        "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
-        "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
-        "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
-      ],
-      "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+      "player_hp_pill_recovery": 0,
       "player_linh_pill_recovery": 1.3888888888888888,
-      "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+      "assumptions": [
+        "Rollback to before first incorrect hit at t=1; retain first player critical hit and NPC damage already confirmed. Restore NPC resources to full less previous block 4 and movement 1.",
+        "One deliberate charged attack over 1 second, no new player attack or active defense declared.",
+        "Full HP before impact so no health recovery credited this step; Ngọc Huyết continues at 30s per dose.",
+        "Tụ Nguyên provisional 3600s per dose, sequential; recover from t=0. New rolls stored; no fabricated old rolls."
+      ]
     }
   ],
   "combat_corrections": [
     {
-      "reason": "Player confirmed 30-second health pill duration",
-      "audit": [
-        {
-          "t": 3.020250413984348,
-          "old_hp": 330535.69570684386,
-          "new_hp": 335766.3958838839,
-          "old_heal": 134.12051735999998,
-          "new_heal": 5364.820694399999
-        },
-        {
-          "t": 4.020250413984348,
-          "old_hp": 330669.81622420385,
-          "new_hp": 341131.2165782839,
-          "old_heal": 134.12051736,
-          "new_heal": 5364.820694399999
-        },
-        {
-          "t": 5.020250413984348,
-          "old_hp": 166839.66264924122,
-          "new_hp": 182531.7631803613,
-          "old_heal": 134.12051736,
-          "new_heal": 5364.820694399999
-        }
-      ],
-      "additional_hp_recovered": 15692.100531119999,
-      "elapsed_seconds": 5.020250413984348
-    },
-    {
-      "reason": "Remove invalid combat pause for Tụ Nguyên; duration provisional 3600s per dose",
-      "audit": [
-        {
-          "t": 2,
-          "old_linh": 846.198701,
-          "new_linh": 848.9764787777779,
-          "restored": 2.7777777777777777
-        },
-        {
-          "t": 2.020250413984348,
-          "old_linh": 846.198701,
-          "new_linh": 849.0046043527561,
-          "restored": 0.02812557497826113
-        },
-        {
-          "t": 3.020250413984348,
-          "old_linh": 846.198701,
-          "new_linh": 850.393493241645,
-          "restored": 1.3888888888888888
-        },
-        {
-          "t": 4.020250413984348,
-          "old_linh": 0,
-          "new_linh": 0,
-          "restored": 1.3888888888888888
-        },
-        {
-          "t": 5.020250413984348,
-          "old_linh": 0,
-          "new_linh": 1.3888888888888888,
-          "restored": 1.3888888888888888
-        }
-      ],
-      "total_linh_recovered": 6.972570019422706,
-      "corrected_player_cast_linh": 851.782382130534
+      "reason": "Replay from first incorrect hit; preserve first Ma Long strike damage 4095.75686228897 and prior consumptions"
     }
   ],
   "player_active_pills": {
@@ -654,10 +466,279 @@
       "consumed_at_elapsed_seconds": 0,
       "rate_linh_per_second": 1.3888888888888888,
       "total_linh": 15000,
-      "recovered": 6.972570019422706,
-      "remaining_linh": 14993.027429980577,
-      "remaining_seconds": 10794.979749586015,
+      "recovered": 2.7777777777777777,
+      "remaining_linh": 14997.222222222223,
+      "remaining_seconds": 10798,
       "duration_status": "provisional"
+    },
+    "ngoc_huyet_dan_2": {
+      "doses_consumed": 2,
+      "consumed_at_elapsed_seconds": 0,
+      "duration_seconds_per_dose": 30,
+      "rate_hp_per_second": 5364.8206944,
+      "remaining_seconds": 58,
+      "actual_hp_recovered": 0
     }
-  }
+  },
+  "superseded_combat_history": [
+    {
+      "reason": "Player reconfirmed accuracy minus dodge; rollback at t=1",
+      "old_state": {
+        "date": "06-04-30",
+        "elapsed_seconds": 5.020250413984348,
+        "hp_current": 632068.9783656151,
+        "hp_damage_received": 4095.7568622889703,
+        "linh_current": 10970.605241121975,
+        "stamina_current": 27938.73396522682,
+        "action": "Áp sát, thi triển một kiếm súc lực",
+        "status": "đã phân xử cửa sổ 1 giây",
+        "weapon_linh_stored": 0
+      },
+      "old_events": [
+        {
+          "elapsed_seconds": 2,
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": false,
+          "critical": false,
+          "linh_charged": 1000,
+          "linh_spent": 0,
+          "physical_damage": 0,
+          "linh_damage": 0,
+          "player_hp": 536482.06944,
+          "player_linh": 848.9764787777779,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "assumptions": [
+            "NPC starts full Linh and Thể, subtract previous block 4 Thể and 2m movement 1 Thể.",
+            "NPC weapon realm 2.8 and stats established here; mastery 85% established here.",
+            "No active player dodge/block ordered; passive accuracy vs dodge.",
+            "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
+            "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
+          ],
+          "player_linh_pill_recovery": 2.7777777777777777,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 2.020250413984348,
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": true,
+          "linh_charged": 0,
+          "linh_spent": 1000,
+          "physical_damage": 18762.590636414097,
+          "linh_damage": 52273.63970037235,
+          "player_hp": 465445.8391032135,
+          "player_linh": 849.0046043527561,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "assumptions": [
+            "Resolve NPC follow-up already announced, no new player attack or active block/dodge ordered.",
+            "NPC attack interval 1/Liên seconds; no additional charge; preserve previous storage on miss.",
+            "No new HP recovery before impact at full HP; Tụ Nguyên remains paused.",
+            "Use combat_state.weapon_linh_stored as authoritative, synchronize duplicate weapon field."
+          ],
+          "player_linh_pill_recovery": 0.02812557497826113,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 3.020250413984348,
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": false,
+          "linh_charged": 2593.136809064016,
+          "linh_spent": 2593.136809064016,
+          "physical_damage": 15052.293510061321,
+          "linh_damage": 119991.97040366831,
+          "player_hp": 335766.3958838839,
+          "player_linh": 850.393493241645,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "player_hp_pill_recovery": 5364.820694399999,
+          "assumptions": [
+            "One 1-second resolution window; opponent uses one deliberate charged strike rather than maximum Liên due to examination objective.",
+            "No new protagonist attack or active block/dodge ordered.",
+            "Ngọc Huyết recovery 30% max HP per dose over 1200 s, sequential doses, one second credited before impact; Tụ Nguyên paused.",
+            "Keep previous validated combat defense and resource states unchanged."
+          ],
+          "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 4.020250413984348,
+          "player": "ma_long",
+          "opponent": "han_thiet_son",
+          "actor": "ma_long",
+          "attack": "Hỗn Nguyên Phá Diệt",
+          "skill_parameters": {
+            "id": "hon_nguyen_pha_diet",
+            "name": "Hỗn Nguyên Phá Diệt",
+            "grade": "2 cực phẩm",
+            "mastery": 17.23502177798338,
+            "base_k": 2.1,
+            "mastery_effect": 0.75,
+            "base_projectile_speed": 160,
+            "base_decay_per_second": 0.1,
+            "min_linh": 100,
+            "damage_type": "spiritual ranged"
+          },
+          "player_movement_m": 20,
+          "estimated_distance_m": 22,
+          "projectile_flight_seconds": 0.18333333333333332,
+          "landed": false,
+          "critical": false,
+          "linh_spent": 851.782382130534,
+          "spiritual_damage": 0,
+          "npc_hp_after": 632068.9783656151,
+          "player_hp": 341131.2165782839,
+          "player_hp_pill_recovery": 5364.820694399999,
+          "player_linh": 0,
+          "player_stamina": 9705.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "npc_action": "Né ngang kiếm khí, không phản công trong cửa sổ này",
+          "assumptions": [
+            "Retreat 20 m from approximately 2 m separation, remaining on arena; exact arena geometry was not established.",
+            "Ranged skill newly initialized at 160 m/s, 10% decay/s, minimum 100 Linh; 75% mastery scales positive projectile speed and attack multiplier, not decay.",
+            "One second movement and attack window; use all remaining Linh below Phát, per resource cap; projectile arrival within window.",
+            "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
+            "No automatic pill consumption; Ngọc Huyết recovery continues."
+          ],
+          "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 5.020250413984348,
+          "actor": "han_thiet_son",
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": true,
+          "linh_charged": 2593.136809064016,
+          "linh_spent": 2593.136809064016,
+          "physical_damage": 18762.590636414097,
+          "linh_damage": 145201.6834559085,
+          "player_hp": 182531.7631803613,
+          "player_linh": 1.3888888888888888,
+          "player_stamina": 9695.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "player_hp_pill_recovery": 5364.820694399999,
+          "player_movement_m": 20,
+          "npc_movement_m": 40,
+          "estimated_distance_m": 2,
+          "npc_action": "Áp sát, thi triển một kiếm súc lực",
+          "assumptions": [
+            "Continue the previously declared retreat 20m for this step; no ranged cast since player Linh is zero, no newly selected action.",
+            "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
+            "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
+            "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
+          ],
+          "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        }
+      ],
+      "old_corrections": [
+        {
+          "reason": "Player confirmed 30-second health pill duration",
+          "audit": [
+            {
+              "t": 3.020250413984348,
+              "old_hp": 330535.69570684386,
+              "new_hp": 335766.3958838839,
+              "old_heal": 134.12051735999998,
+              "new_heal": 5364.820694399999
+            },
+            {
+              "t": 4.020250413984348,
+              "old_hp": 330669.81622420385,
+              "new_hp": 341131.2165782839,
+              "old_heal": 134.12051736,
+              "new_heal": 5364.820694399999
+            },
+            {
+              "t": 5.020250413984348,
+              "old_hp": 166839.66264924122,
+              "new_hp": 182531.7631803613,
+              "old_heal": 134.12051736,
+              "new_heal": 5364.820694399999
+            }
+          ],
+          "additional_hp_recovered": 15692.100531119999,
+          "elapsed_seconds": 5.020250413984348
+        },
+        {
+          "reason": "Remove invalid combat pause for Tụ Nguyên; duration provisional 3600s per dose",
+          "audit": [
+            {
+              "t": 2,
+              "old_linh": 846.198701,
+              "new_linh": 848.9764787777779,
+              "restored": 2.7777777777777777
+            },
+            {
+              "t": 2.020250413984348,
+              "old_linh": 846.198701,
+              "new_linh": 849.0046043527561,
+              "restored": 0.02812557497826113
+            },
+            {
+              "t": 3.020250413984348,
+              "old_linh": 846.198701,
+              "new_linh": 850.393493241645,
+              "restored": 1.3888888888888888
+            },
+            {
+              "t": 4.020250413984348,
+              "old_linh": 0,
+              "new_linh": 0,
+              "restored": 1.3888888888888888
+            },
+            {
+              "t": 5.020250413984348,
+              "old_linh": 0,
+              "new_linh": 1.3888888888888888,
+              "restored": 1.3888888888888888
+            }
+          ],
+          "total_linh_recovered": 6.972570019422706,
+          "corrected_player_cast_linh": 851.782382130534
+        }
+      ],
+      "old_pills": {
+        "tu_nguyen_dan_2": {
+          "doses_consumed": 3,
+          "consumed_at_elapsed_seconds": 0,
+          "rate_linh_per_second": 1.3888888888888888,
+          "total_linh": 15000,
+          "recovered": 6.972570019422706,
+          "remaining_linh": 14993.027429980577,
+          "remaining_seconds": 10794.979749586015,
+          "duration_status": "provisional"
+        }
+      }
+    }
+  ]
 }
