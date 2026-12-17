@@ -371,115 +371,21 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "elapsed_seconds": 2,
-    "hp_current": 632068.9783656151,
-    "hp_damage_received": 4095.75686228897,
-    "linh_current": 14563.74205018599,
-    "stamina_current": 27997.133965226818,
-    "action": "Phản công trúng",
-    "status": "đã phân xử lại theo Chuẩn − Né",
-    "weapon_linh_stored": 0
+    "elapsed_seconds": 0,
+    "hp_current": 636164.735227904,
+    "hp_damage_received": 0,
+    "linh_current": 17156.878859250006,
+    "stamina_current": 28012.933965226817,
+    "action": "Đứng tại vị trí bắt đầu khảo hạch",
+    "status": "Khảo hạch khởi động lại, chưa có hành động",
+    "weapon_linh_stored": 0,
+    "distance_m": 30
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
-  "last_combat_event": {
-    "elapsed_seconds": 2,
-    "actor": "han_thiet_son",
-    "opponent": "han_thiet_son",
-    "player": "ma_long",
-    "attack": "Thái Nhạc Thập Tam Kiếm",
-    "landed": true,
-    "critical": true,
-    "hit_audit": {
-      "accuracy": 6547.997683244837,
-      "dodge": 885.5237500489671,
-      "probability_percent": 100,
-      "roll_percent": 58.943644462666,
-      "critical_probability_percent": 57.13187757595589,
-      "critical_roll_percent": 15.583313122903864
-    },
-    "linh_charged": 2593.136809064016,
-    "linh_spent": 2593.136809064016,
-    "physical_damage": 18762.590636414097,
-    "linh_damage": 145201.6834559085,
-    "player_hp": 372517.79534767737,
-    "player_linh": 848.9764787777779,
-    "player_stamina": 9715.056607,
-    "player_defense": {
-      "armor": 4190.649247547976,
-      "spirit": 6056.59485753251
-    },
-    "player_hp_pill_recovery": 0,
-    "player_linh_pill_recovery": 1.3888888888888888,
-    "assumptions": [
-      "Rollback to before first incorrect hit at t=1; retain first player critical hit and NPC damage already confirmed. Restore NPC resources to full less previous block 4 and movement 1.",
-      "One deliberate charged attack over 1 second, no new player attack or active defense declared.",
-      "Full HP before impact so no health recovery credited this step; Ngọc Huyết continues at 30s per dose.",
-      "Tụ Nguyên provisional 3600s per dose, sequential; recover from t=0. New rolls stored; no fabricated old rolls."
-    ]
-  },
-  "combat_events": [
-    {
-      "elapsed_seconds": 2,
-      "actor": "han_thiet_son",
-      "opponent": "han_thiet_son",
-      "player": "ma_long",
-      "attack": "Thái Nhạc Thập Tam Kiếm",
-      "landed": true,
-      "critical": true,
-      "hit_audit": {
-        "accuracy": 6547.997683244837,
-        "dodge": 885.5237500489671,
-        "probability_percent": 100,
-        "roll_percent": 58.943644462666,
-        "critical_probability_percent": 57.13187757595589,
-        "critical_roll_percent": 15.583313122903864
-      },
-      "linh_charged": 2593.136809064016,
-      "linh_spent": 2593.136809064016,
-      "physical_damage": 18762.590636414097,
-      "linh_damage": 145201.6834559085,
-      "player_hp": 372517.79534767737,
-      "player_linh": 848.9764787777779,
-      "player_stamina": 9715.056607,
-      "player_defense": {
-        "armor": 4190.649247547976,
-        "spirit": 6056.59485753251
-      },
-      "player_hp_pill_recovery": 0,
-      "player_linh_pill_recovery": 1.3888888888888888,
-      "assumptions": [
-        "Rollback to before first incorrect hit at t=1; retain first player critical hit and NPC damage already confirmed. Restore NPC resources to full less previous block 4 and movement 1.",
-        "One deliberate charged attack over 1 second, no new player attack or active defense declared.",
-        "Full HP before impact so no health recovery credited this step; Ngọc Huyết continues at 30s per dose.",
-        "Tụ Nguyên provisional 3600s per dose, sequential; recover from t=0. New rolls stored; no fabricated old rolls."
-      ]
-    }
-  ],
-  "combat_corrections": [
-    {
-      "reason": "Replay from first incorrect hit; preserve first Ma Long strike damage 4095.75686228897 and prior consumptions"
-    }
-  ],
-  "player_active_pills": {
-    "tu_nguyen_dan_2": {
-      "doses_consumed": 3,
-      "consumed_at_elapsed_seconds": 0,
-      "rate_linh_per_second": 1.3888888888888888,
-      "total_linh": 15000,
-      "recovered": 2.7777777777777777,
-      "remaining_linh": 14997.222222222223,
-      "remaining_seconds": 10798,
-      "duration_status": "provisional"
-    },
-    "ngoc_huyet_dan_2": {
-      "doses_consumed": 2,
-      "consumed_at_elapsed_seconds": 0,
-      "duration_seconds_per_dose": 30,
-      "rate_hp_per_second": 5364.8206944,
-      "remaining_seconds": 58,
-      "actual_hp_recovered": 0
-    }
-  },
+  "last_combat_event": null,
+  "combat_events": [],
+  "combat_corrections": [],
+  "player_active_pills": {},
   "superseded_combat_history": [
     {
       "reason": "Player reconfirmed accuracy minus dodge; rollback at t=1",
@@ -737,6 +643,83 @@
           "remaining_linh": 14993.027429980577,
           "remaining_seconds": 10794.979749586015,
           "duration_status": "provisional"
+        }
+      }
+    },
+    {
+      "reason": "Player requested Ma Long stat and equipment rebuild; duel reset to start",
+      "old_state": {
+        "date": "06-04-30",
+        "elapsed_seconds": 2,
+        "hp_current": 632068.9783656151,
+        "hp_damage_received": 4095.75686228897,
+        "linh_current": 14563.74205018599,
+        "stamina_current": 27997.133965226818,
+        "action": "Phản công trúng",
+        "status": "đã phân xử lại theo Chuẩn − Né",
+        "weapon_linh_stored": 0
+      },
+      "old_events": [
+        {
+          "elapsed_seconds": 2,
+          "actor": "han_thiet_son",
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": true,
+          "hit_audit": {
+            "accuracy": 6547.997683244837,
+            "dodge": 885.5237500489671,
+            "probability_percent": 100,
+            "roll_percent": 58.943644462666,
+            "critical_probability_percent": 57.13187757595589,
+            "critical_roll_percent": 15.583313122903864
+          },
+          "linh_charged": 2593.136809064016,
+          "linh_spent": 2593.136809064016,
+          "physical_damage": 18762.590636414097,
+          "linh_damage": 145201.6834559085,
+          "player_hp": 372517.79534767737,
+          "player_linh": 848.9764787777779,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "player_hp_pill_recovery": 0,
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "assumptions": [
+            "Rollback to before first incorrect hit at t=1; retain first player critical hit and NPC damage already confirmed. Restore NPC resources to full less previous block 4 and movement 1.",
+            "One deliberate charged attack over 1 second, no new player attack or active defense declared.",
+            "Full HP before impact so no health recovery credited this step; Ngọc Huyết continues at 30s per dose.",
+            "Tụ Nguyên provisional 3600s per dose, sequential; recover from t=0. New rolls stored; no fabricated old rolls."
+          ]
+        }
+      ],
+      "old_corrections": [
+        {
+          "reason": "Replay from first incorrect hit; preserve first Ma Long strike damage 4095.75686228897 and prior consumptions"
+        }
+      ],
+      "old_pills": {
+        "tu_nguyen_dan_2": {
+          "doses_consumed": 3,
+          "consumed_at_elapsed_seconds": 0,
+          "rate_linh_per_second": 1.3888888888888888,
+          "total_linh": 15000,
+          "recovered": 2.7777777777777777,
+          "remaining_linh": 14997.222222222223,
+          "remaining_seconds": 10798,
+          "duration_status": "provisional"
+        },
+        "ngoc_huyet_dan_2": {
+          "doses_consumed": 2,
+          "consumed_at_elapsed_seconds": 0,
+          "duration_seconds_per_dose": 30,
+          "rate_hp_per_second": 5364.8206944,
+          "remaining_seconds": 58,
+          "actual_hp_recovered": 0
         }
       }
     }
