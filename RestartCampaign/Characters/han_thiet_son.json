@@ -340,23 +340,71 @@
   },
   "equipment": [
     {
+      "name": "Thanh Cương Kiếm",
       "type": "Trường kiếm",
       "quality": "Nhị giai thượng phẩm",
-      "stats": null,
-      "status": "chưa khởi tạo thông số chi tiết"
+      "realm": "2.8",
+      "physical_bonus": 80,
+      "suc": 4000,
+      "penetration": 0,
+      "efficiency": 0.8928571428571429,
+      "linh_stored": 0
     }
   ],
-  "skills": null,
-  "personality": null,
+  "skills": [
+    {
+      "name": "Thái Nhạc Thập Tam Kiếm",
+      "mastery_percent": 85,
+      "mastery_effect": 1.1,
+      "base_k_percent": 190,
+      "base_armor_penetration": 0.15,
+      "base_accuracy_bonus": 0.2,
+      "base_stamina_cost": 12,
+      "mastery_cost_factor": 0.9,
+      "damage_type": "physical with independent linh component"
+    }
+  ],
+  "personality": {
+    "style": "thực dụng, tự trọng, tuân thủ quy chế khảo hạch",
+    "objective": "thử năng lực sinh tồn, không cố ý giết đối thủ",
+    "address": "đạo hữu"
+  },
   "combat_state": {
     "date": "06-04-30",
-    "elapsed_seconds": 1,
+    "elapsed_seconds": 2,
     "hp_current": 632068.9783656151,
     "hp_damage_received": 4095.7568622889703,
-    "linh_current": null,
-    "stamina_current": null,
-    "action": "Chuyển kiếm thế, bắt đầu súc tích linh lực",
-    "status": "khảo hạch đang diễn ra, chưa phân xử phản công"
+    "linh_current": 16156.878859250006,
+    "stamina_current": 27997.133965226818,
+    "action": "Kiếm phản công hụt",
+    "status": "đã phân xử phản công",
+    "weapon_linh_stored": 1000
   },
-  "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ."
+  "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
+  "last_combat_event": {
+    "elapsed_seconds": 2,
+    "opponent": "han_thiet_son",
+    "player": "ma_long",
+    "attack": "Thái Nhạc Thập Tam Kiếm",
+    "landed": false,
+    "critical": false,
+    "linh_charged": 1000,
+    "linh_spent": 0,
+    "physical_damage": 0,
+    "linh_damage": 0,
+    "player_hp": 536482.06944,
+    "player_linh": 846.198701,
+    "player_stamina": 9715.056607,
+    "player_defense": {
+      "armor": 4190.649247547976,
+      "spirit": 6056.59485753251
+    },
+    "assumptions": [
+      "NPC starts full Linh and Thể, subtract previous block 4 Thể and 2m movement 1 Thể.",
+      "NPC weapon realm 2.8 and stats established here; mastery 85% established here.",
+      "No active player dodge/block ordered; passive accuracy vs dodge.",
+      "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
+      "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
+    ]
+  }
 }
