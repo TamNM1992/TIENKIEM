@@ -371,28 +371,28 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "elapsed_seconds": 2,
+    "elapsed_seconds": 2.020250413984348,
     "hp_current": 632068.9783656151,
     "hp_damage_received": 4095.7568622889703,
     "linh_current": 16156.878859250006,
-    "stamina_current": 27997.133965226818,
-    "action": "Kiếm phản công hụt",
-    "status": "đã phân xử phản công",
-    "weapon_linh_stored": 1000
+    "stamina_current": 27986.33396522682,
+    "action": "Kiếm thứ hai trúng mục tiêu",
+    "status": "đã phân xử kiếm thứ hai",
+    "weapon_linh_stored": 0
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
-    "elapsed_seconds": 2,
+    "elapsed_seconds": 2.020250413984348,
     "opponent": "han_thiet_son",
     "player": "ma_long",
     "attack": "Thái Nhạc Thập Tam Kiếm",
-    "landed": false,
-    "critical": false,
-    "linh_charged": 1000,
-    "linh_spent": 0,
-    "physical_damage": 0,
-    "linh_damage": 0,
-    "player_hp": 536482.06944,
+    "landed": true,
+    "critical": true,
+    "linh_charged": 0,
+    "linh_spent": 1000,
+    "physical_damage": 18762.590636414097,
+    "linh_damage": 52273.63970037235,
+    "player_hp": 465445.8391032135,
     "player_linh": 846.198701,
     "player_stamina": 9715.056607,
     "player_defense": {
@@ -400,11 +400,63 @@
       "spirit": 6056.59485753251
     },
     "assumptions": [
-      "NPC starts full Linh and Thể, subtract previous block 4 Thể and 2m movement 1 Thể.",
-      "NPC weapon realm 2.8 and stats established here; mastery 85% established here.",
-      "No active player dodge/block ordered; passive accuracy vs dodge.",
-      "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
-      "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
+      "Resolve NPC follow-up already announced, no new player attack or active block/dodge ordered.",
+      "NPC attack interval 1/Liên seconds; no additional charge; preserve previous storage on miss.",
+      "No new HP recovery before impact at full HP; Tụ Nguyên remains paused.",
+      "Use combat_state.weapon_linh_stored as authoritative, synchronize duplicate weapon field."
     ]
-  }
+  },
+  "combat_events": [
+    {
+      "elapsed_seconds": 2,
+      "opponent": "han_thiet_son",
+      "player": "ma_long",
+      "attack": "Thái Nhạc Thập Tam Kiếm",
+      "landed": false,
+      "critical": false,
+      "linh_charged": 1000,
+      "linh_spent": 0,
+      "physical_damage": 0,
+      "linh_damage": 0,
+      "player_hp": 536482.06944,
+      "player_linh": 846.198701,
+      "player_stamina": 9715.056607,
+      "player_defense": {
+        "armor": 4190.649247547976,
+        "spirit": 6056.59485753251
+      },
+      "assumptions": [
+        "NPC starts full Linh and Thể, subtract previous block 4 Thể and 2m movement 1 Thể.",
+        "NPC weapon realm 2.8 and stats established here; mastery 85% established here.",
+        "No active player dodge/block ordered; passive accuracy vs dodge.",
+        "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
+        "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
+      ]
+    },
+    {
+      "elapsed_seconds": 2.020250413984348,
+      "opponent": "han_thiet_son",
+      "player": "ma_long",
+      "attack": "Thái Nhạc Thập Tam Kiếm",
+      "landed": true,
+      "critical": true,
+      "linh_charged": 0,
+      "linh_spent": 1000,
+      "physical_damage": 18762.590636414097,
+      "linh_damage": 52273.63970037235,
+      "player_hp": 465445.8391032135,
+      "player_linh": 846.198701,
+      "player_stamina": 9715.056607,
+      "player_defense": {
+        "armor": 4190.649247547976,
+        "spirit": 6056.59485753251
+      },
+      "assumptions": [
+        "Resolve NPC follow-up already announced, no new player attack or active block/dodge ordered.",
+        "NPC attack interval 1/Liên seconds; no additional charge; preserve previous storage on miss.",
+        "No new HP recovery before impact at full HP; Tụ Nguyên remains paused.",
+        "Use combat_state.weapon_linh_stored as authoritative, synchronize duplicate weapon field."
+      ]
+    }
+  ]
 }
