@@ -1,0 +1,31 @@
+{
+  "type": "street_stall_customer_inspection",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "first_customer_sample_inspection",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-32-van-linh-street-stall-customer-offer.json",
+  "location": "Nam nhai — Vạn Lĩnh phủ",
+  "actors": [
+    "ma_long",
+    "van_linh_south_market_customer_01"
+  ],
+  "player_action": "Cho khách xem Hồi Linh Đan nhị giai.",
+  "elapsed_seconds": 25,
+  "narrative": "Nam tu sĩ quan sát mẫu đan, khẽ ngửi dược hương rồi gật đầu. Hắn nhận xét phù hợp với nhị giai hạ phẩm, nói: 'Đan dược không tệ. Vậy năm viên, hai trăm năm mươi hạ phẩm linh thạch. Đạo hữu thấy thế nào?' Hắn chờ người bán đồng ý trước khi giao nhận. Không tự dùng đan, không xác nhận hiệu lực định lượng.",
+  "ledger": {
+    "pills_sold": 0,
+    "linh_stone_delta": 0,
+    "linh_spent": 0,
+    "stock_hoi_linh_dan": 404,
+    "exact_hour": null
+  },
+  "preflight": {
+    "profile": "existing verified profile",
+    "quality_basis": "Ma Long's recorded grade-2 lower-grade recipe, sample assessment only; no claim all mixed stock identical.",
+    "resolution": "Conditional offer retained; player permitted inspection, not explicitly accepted price."
+  }
+}
