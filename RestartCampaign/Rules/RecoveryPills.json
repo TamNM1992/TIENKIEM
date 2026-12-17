@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player confirmed Ngọc Huyết Đan II duration 30 seconds.",
+  "ngoc_huyet_dan_2": {
+    "hp_fraction_per_dose": 0.3,
+    "duration_seconds": 30,
+    "rate": "hp_max * 0.3 / 30",
+    "same_effect_doses": "queue, no rate stacking",
+    "cap": "hp_max",
+    "timing": "gradual during combat"
+  },
+  "hoi_linh_dan_2": {
+    "linh_per_dose": 2000,
+    "previous_refinement_seconds": 3600,
+    "proposed_combat_duration_seconds": 30,
+    "proposal_confirmed": false
+  },
+  "tu_nguyen_dan_2": {
+    "linh_per_dose": 5000,
+    "meditation_only": true,
+    "paused_in_combat": true,
+    "duration_seconds": null,
+    "proposed_meditation_seconds": 3600,
+    "proposal_confirmed": false
+  },
+  "notes": "Only Ngọc Huyết duration is changed by this confirmation; Linh pill duration proposals are not active. Preserve current campaign pill magnitudes. Do not import old campaign quantities."
+}
