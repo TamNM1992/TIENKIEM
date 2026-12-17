@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "id": "han_thiet_son",
+  "name": "Hàn Thiết Sơn",
+  "age": 42,
+  "realm": "2.5",
+  "affiliation": "Nội môn Hoa Sơn",
+  "style": "Kiếm tu cận chiến",
+  "physique": "Phổ thông",
+  "aptitude": 6,
+  "initial_age": 15,
+  "initial_realm": "1.1",
+  "magic_unlocked": false,
+  "initial_stats": {
+    "hp": 580,
+    "linh": 480,
+    "linh_attack": 0.55,
+    "suc": 135,
+    "phat": 30,
+    "spirit_defense": 33,
+    "physical": 9.2,
+    "stamina": 300,
+    "combo": 0.62,
+    "armor": 34,
+    "control": 90,
+    "conceal": 55,
+    "accuracy": 95,
+    "crit_percent": 1,
+    "speed_m_s": 9.3,
+    "dodge": 48,
+    "stamina_recovery_percent_per_min": 0.45,
+    "crit_damage_percent": 120,
+    "magic_attack": 0,
+    "mana": 0,
+    "tu": 0,
+    "magic_defense": 0
+  },
+  "growth_bonus": {
+    "root": 0.2,
+    "physique": 0.25,
+    "spirit": 0.15,
+    "agility": 0.2
+  },
+  "allocation_weights": {
+    "hp": 0.12,
+    "root": 0.17,
+    "physique": 0.31,
+    "spirit": 0.12,
+    "agility": 0.16,
+    "physical": 0.07,
+    "armor": 0.05
+  },
+  "progression": [
+    {
+      "realm": "1.1",
+      "age": 15,
+      "points": 10,
+      "allocation": {
+        "hp": 0,
+        "root": 0,
+        "physique": 0,
+        "spirit": 0,
+        "agility": 0,
+        "physical": 0,
+        "armor": 0
+      },
+      "root_unlock_cost": 10,
+      "linh_max": 480
+    },
+    {
+      "realm": "1.2",
+      "age": 16,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 552
+    },
+    {
+      "realm": "1.3",
+      "age": 17,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 634.8
+    },
+    {
+      "realm": "1.4",
+      "age": 18,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 761.76
+    },
+    {
+      "realm": "1.5",
+      "age": 19,
+      "points": 8,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 3,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 914.112
+    },
+    {
+      "realm": "1.6",
+      "age": 20,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 1096.9344
+    },
+    {
+      "realm": "1.7",
+      "age": 22,
+      "points": 9,
+      "allocation": {
+        "hp": 1,
+        "root": 2,
+        "physique": 3,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 1371.168
+    },
+    {
+      "realm": "1.8",
+      "age": 24,
+      "points": 11,
+      "allocation": {
+        "hp": 1,
+        "root": 2,
+        "physique": 3,
+        "spirit": 1,
+        "agility": 2,
+        "physical": 1,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 1713.96
+    },
+    {
+      "realm": "1.9",
+      "age": 26,
+      "points": 10,
+      "allocation": {
+        "hp": 1,
+        "root": 2,
+        "physique": 3,
+        "spirit": 1,
+        "agility": 2,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 2142.45
+    },
+    {
+      "realm": "1.10",
+      "age": 28,
+      "points": 14,
+      "allocation": {
+        "hp": 2,
+        "root": 2,
+        "physique": 4,
+        "spirit": 2,
+        "agility": 2,
+        "physical": 1,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 2785.185
+    },
+    {
+      "realm": "2.1",
+      "age": 32,
+      "points": 40,
+      "allocation": {
+        "hp": 5,
+        "root": 7,
+        "physique": 12,
+        "spirit": 5,
+        "agility": 6,
+        "physical": 3,
+        "armor": 2
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 5570.37
+    },
+    {
+      "realm": "2.2",
+      "age": 35,
+      "points": 24,
+      "allocation": {
+        "hp": 3,
+        "root": 4,
+        "physique": 7,
+        "spirit": 3,
+        "agility": 4,
+        "physical": 2,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 7241.481
+    },
+    {
+      "realm": "2.3",
+      "age": 38,
+      "points": 29,
+      "allocation": {
+        "hp": 4,
+        "root": 5,
+        "physique": 9,
+        "spirit": 3,
+        "agility": 5,
+        "physical": 2,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 9413.9253
+    },
+    {
+      "realm": "2.4",
+      "age": 40,
+      "points": 40,
+      "allocation": {
+        "hp": 5,
+        "root": 7,
+        "physique": 12,
+        "spirit": 5,
+        "agility": 6,
+        "physical": 3,
+        "armor": 2
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 12708.799155
+    },
+    {
+      "realm": "2.5",
+      "age": 42,
+      "points": 51,
+      "allocation": {
+        "hp": 6,
+        "root": 9,
+        "physique": 16,
+        "spirit": 6,
+        "agility": 8,
+        "physical": 4,
+        "armor": 2
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 17156.87885925
+    }
+  ],
+  "points": {
+    "total": 274,
+    "root_unlock": 10,
+    "allocation": {
+      "hp": 33,
+      "root": 45,
+      "physique": 80,
+      "spirit": 32,
+      "agility": 41,
+      "physical": 23,
+      "armor": 10
+    },
+    "fractional_carry": 0.8
+  },
+  "stats": {
+    "hp": 636164.735227904,
+    "linh": 17156.878859250006,
+    "linh_attack": 48.60852879825405,
+    "suc": 11348.809451163952,
+    "phat": 2593.136809064016,
+    "spirit_defense": 2660.266776195945,
+    "physical": 750.4518836380544,
+    "stamina": 28012.933965226817,
+    "combo": 49.38170650599662,
+    "armor": 3814.660063974478,
+    "control": 5084.726414944222,
+    "conceal": 3107.332809132578,
+    "accuracy": 5367.211215774457,
+    "crit_percent": 57.13187757595589,
+    "speed_m_s": 612.9563416134424,
+    "dodge": 3152.9761378053013,
+    "stamina_recovery_percent_per_min": 44.63540318834321,
+    "crit_damage_percent": 120,
+    "magic_attack": 0,
+    "mana": 0,
+    "tu": 0,
+    "magic_defense": 0
+  },
+  "defense": {
+    "armor_effective": 22633.649712915238,
+    "spirit_effective": 5586.560230011484,
+    "magic_effective": 0,
+    "physical_points": 51,
+    "armor_points": 38
+  },
+  "equipment": [
+    {
+      "type": "Trường kiếm",
+      "quality": "Nhị giai thượng phẩm",
+      "stats": null,
+      "status": "chưa khởi tạo thông số chi tiết"
+    }
+  ],
+  "skills": null,
+  "personality": null,
+  "combat_state": {
+    "date": "06-04-30",
+    "elapsed_seconds": 1,
+    "hp_current": 632068.9783656151,
+    "hp_damage_received": 4095.7568622889703,
+    "linh_current": null,
+    "stamina_current": null,
+    "action": "Chuyển kiếm thế, bắt đầu súc tích linh lực",
+    "status": "khảo hạch đang diễn ra, chưa phân xử phản công"
+  },
+  "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ."
+}
