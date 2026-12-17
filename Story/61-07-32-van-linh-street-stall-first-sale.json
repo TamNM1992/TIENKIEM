@@ -1,0 +1,37 @@
+{
+  "type": "street_stall_sale",
+  "date": {
+    "year": 61,
+    "month": 7,
+    "day": 32,
+    "phase": "first_stall_sale_completed",
+    "exact_hour": null
+  },
+  "previous_scene": "Story/61-07-32-van-linh-street-stall-customer-inspection.json",
+  "location": "Nam nhai — Vạn Lĩnh phủ",
+  "actors": [
+    "ma_long",
+    "van_linh_south_market_customer_01"
+  ],
+  "player_action": "Đồng ý giao dịch 5 viên với giá đã thỏa thuận.",
+  "elapsed_seconds": 20,
+  "narrative": "Nam tu sĩ đếm đủ 250 hạ phẩm linh thạch, giao nhận năm viên Hồi Linh Đan nhị giai rồi cất bình đan. Hắn chắp tay nói: 'Đa tạ đạo hữu. Nếu còn cần đan dược, tại hạ sẽ lại ghé.' Hắn rời sạp, không có giao dịch khác.",
+  "ledger": {
+    "item": "hoi_linh_dan",
+    "grade": 2,
+    "quantity": 5,
+    "unit_price_low_stone": 50,
+    "linh_stone_delta": 250,
+    "before": {
+      "hoi_linh_dan": 404,
+      "low_spirit_stone": 195349.75799999997
+    },
+    "after": {
+      "hoi_linh_dan": 399,
+      "low_spirit_stone": 195599.758
+    },
+    "customer_wallet_after": 90,
+    "stall_fee": "unknown"
+  },
+  "notes": "Apply confirmed sale only to latest master inventory; master date 61-07-20 remains historical accounting anchor pending reconciliation of unquantified intervening travel and expenses; current narrative checkpoint separately recorded. No fee inferred, no duplicate credit."
+}

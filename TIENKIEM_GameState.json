@@ -74,7 +74,7 @@
         "cuu_u_hoa_linh_quyet": 100
       },
       "inventory": {
-        "low_spirit_stone": 195349.75799999997,
+        "low_spirit_stone": 195599.758,
         "cuong_cot_tan": 0,
         "cash_wen": null,
         "disciple_uniform": 1,
@@ -100,7 +100,7 @@
         "huyen_kim_trong_kiem": 1,
         "huyen_kim_trong_kiem_scabbard": 1,
         "tu_linh_chien_giap": 1,
-        "hoi_linh_dan": 404,
+        "hoi_linh_dan": 399,
         "bat_hoang_tran_nhac_kiem_manual": 1,
         "bich_doc_dan": 3128,
         "lam_clan_cracked_jade": 0,
@@ -91222,6 +91222,28 @@
         "tieu_bach": "One Cửu U Âm Châu received upfront by Tiểu Bạch in prior scene; use/disposition not quantified, do not count as available to Ma Long",
         "huyet_hon_dan": "One allocated to Thanh Nhi; purification result pending"
       }
+    },
+    {
+      "type": "street_stall_sale",
+      "date": {
+        "year": 61,
+        "month": 7,
+        "day": 32,
+        "phase": "first_stall_sale_completed",
+        "exact_hour": null
+      },
+      "checkpoint": "Story/61-07-32-van-linh-street-stall-first-sale.json",
+      "quantity": 5,
+      "unit_price_low_stone": 50,
+      "linh_stone_delta": 250,
+      "before": {
+        "hoi_linh_dan": 404,
+        "low_spirit_stone": 195349.75799999997
+      },
+      "after": {
+        "hoi_linh_dan": 399,
+        "low_spirit_stone": 195599.758
+      }
     }
   ],
   "reconstruction": {
@@ -97575,5 +97597,24 @@
     "retain_automatic_monthly_git_settlement": true,
     "no_forced_dialogue_at_month_end": true,
     "npc_personality_preflight_required": true
+  },
+  "narrative_checkpoint": {
+    "date": {
+      "year": 61,
+      "month": 7,
+      "day": 32,
+      "phase": "first_stall_sale_completed",
+      "exact_hour": null
+    },
+    "location": "Nam nhai — Vạn Lĩnh phủ",
+    "checkpoint": "Story/61-07-32-van-linh-street-stall-first-sale.json",
+    "accounting_anchor": {
+      "year": 61,
+      "month": 7,
+      "day": 20,
+      "hours_into_cultivation_day": 18.48197094758507,
+      "phase": "arrival_at_huashan_gate"
+    },
+    "unresolved": "Intervening unquantified travel and lodging not settled."
   }
 }

@@ -2536,14 +2536,14 @@
           "goal": "Mua đan hồi phục để chuẩn bị chuyến đi",
           "priority": 85,
           "horizon": "immediate",
-          "progress": null,
+          "progress": "Đã mua đủ 5 viên Hồi Linh Đan nhị giai",
           "conditions": null
         },
         {
           "goal": "Tránh mua nhầm đan kém chất lượng hoặc bị ép giá",
           "priority": 90,
           "horizon": "immediate",
-          "progress": null,
+          "progress": "Đã xem mẫu, chấp nhận giá và hoàn tất",
           "conditions": null
         }
       ],
@@ -2573,7 +2573,7 @@
           "resentment": null,
           "obligation": null,
           "last_contact": "61-07-32 at street stall",
-          "evidence": "Saw sign and sample bottles, asked for medicine and price; no identity or realm known. Người bán xác nhận có hàng, mời ra giá. Người bán cho xem mẫu đan dược."
+          "evidence": "Saw sign and sample bottles, asked for medicine and price; no identity or realm known. Người bán xác nhận có hàng, mời ra giá. Người bán cho xem mẫu đan dược. Hoàn tất mua 5 viên với giá 250 hạ phẩm linh thạch."
         }
       },
       "knowledge": {
@@ -2593,6 +2593,11 @@
             "claim": "Đã xem mẫu Hồi Linh Đan, màu sắc và dược hương phù hợp với nhị giai hạ phẩm thông thường; chưa thử hiệu lực.",
             "source": "Quan sát mẫu trực tiếp",
             "certainty": "visual and scent assessment only"
+          },
+          {
+            "claim": "Người bán đã giao đủ năm viên theo giá thỏa thuận.",
+            "source": "Giao dịch trực tiếp",
+            "certainty": "confirmed"
           }
         ],
         "unknowns": "Không có thông tin ngoài quan sát tại phố."
@@ -2602,8 +2607,8 @@
         "cause": "Đang tìm mua đan dược"
       },
       "obligations": [],
-      "independent_plan": "Chấp nhận mẫu về mặt quan sát, giữ đề nghị 5 viên giá 250 hạ phẩm linh thạch, chờ người bán đồng ý.",
-      "last_update": "61-07-32 after sample inspection",
+      "independent_plan": "Cất đan dược vào hành trang, tiếp tục việc chuẩn bị chuyến đi; không mua thêm ngay.",
+      "last_update": "61-07-32 after first completed purchase",
       "provenance": "New local minor NPC under NPC runtime; no hidden past canon invented.",
       "last_observed_location": {
         "location": "Nam nhai, Vạn Lĩnh phủ"
@@ -2615,9 +2620,11 @@
         "quantity_requested": 5,
         "offer_per_unit_low_stone": 50,
         "offer_total": 250,
-        "condition": "Đã xem mẫu, chấp nhận sơ bộ; chưa thống nhất giá với người bán",
-        "wallet_low_stone": 340,
-        "provenance": "New individual budget and offer initialized for this local scene; not a market-wide price. Prior bulk quote 43 is context for simulation, not NPC knowledge."
+        "condition": "Accepted and exchanged",
+        "wallet_low_stone": 90,
+        "provenance": "New individual budget and offer initialized for this local scene; not a market-wide price. Prior bulk quote 43 is context for simulation, not NPC knowledge.",
+        "completed": true,
+        "pills_received": 5
       }
     }
   }
