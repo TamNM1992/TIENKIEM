@@ -2503,6 +2503,96 @@
       "last_update": "61-07-32; Story/61-07-32-van-linh-pill-purchase-quote.json",
       "provenance": "New procurement role initialized under world faction rules; no earlier acquaintance.",
       "requires_completion": false
+    },
+    "van_linh_south_market_customer_01": {
+      "id": "van_linh_south_market_customer_01",
+      "name": "Nam tu sĩ áo vải xanh",
+      "traits": {
+        "ambition": 42,
+        "self_respect": 65,
+        "arrogance": 25,
+        "suspicion": 76,
+        "greed": 58,
+        "compassion": 38,
+        "cruelty": 20,
+        "deliberation": 72,
+        "temper": 35,
+        "patience": 65,
+        "promise_keeping": 60,
+        "attachment": 48,
+        "vengefulness": 30,
+        "survival": 88,
+        "risk_taking": 40,
+        "autonomy": 77,
+        "obsession": 25,
+        "discretion": 70,
+        "adaptability": 72,
+        "loyalty": 50
+      },
+      "confidence": "provisional; new local minor NPC",
+      "initialization": "New individual, no established past acquaintance; parameters locked independently before action.",
+      "goals": [
+        {
+          "goal": "Mua đan hồi phục để chuẩn bị chuyến đi",
+          "priority": 85,
+          "horizon": "immediate",
+          "progress": null,
+          "conditions": null
+        },
+        {
+          "goal": "Tránh mua nhầm đan kém chất lượng hoặc bị ép giá",
+          "priority": 90,
+          "horizon": "immediate",
+          "progress": null,
+          "conditions": null
+        }
+      ],
+      "values": [
+        "Tiền hàng rõ ràng, ưu tiên kiểm tra trước khi mua"
+      ],
+      "red_lines": [
+        "Không cam kết mua nếu phẩm chất và giá chưa rõ"
+      ],
+      "speech": {
+        "register": "Ngắn, lịch sự với người lạ, thực dụng",
+        "address_pairs": {
+          "ma_long": {
+            "self": "tại hạ",
+            "other": "đạo hữu",
+            "context": "giao dịch với người lạ"
+          }
+        }
+      },
+      "relationships": {
+        "ma_long": {
+          "role": "người bán chưa quen",
+          "trust": null,
+          "affection": null,
+          "respect": null,
+          "fear": null,
+          "resentment": null,
+          "obligation": null,
+          "last_contact": null,
+          "evidence": "Chưa gặp trực tiếp."
+        }
+      },
+      "knowledge": {
+        "verified_history": "Biết nhu cầu cá nhân; chưa biết danh tính, cảnh giới, nguồn hàng, số lượng hoặc giá sạp Ma Long.",
+        "beliefs": [],
+        "unknowns": "Không có thông tin ngoài quan sát tại phố."
+      },
+      "emotion": {
+        "state": "cảnh giác thông thường",
+        "cause": "Đang tìm mua đan dược"
+      },
+      "obligations": [],
+      "independent_plan": "Đi qua Nam nhai, xem hàng và hỏi giá nếu có sạp phù hợp; không quyết định mua trước khi nghe trả lời.",
+      "last_update": "61-07-32 before first encounter",
+      "provenance": "New local minor NPC under NPC runtime; no hidden past canon invented.",
+      "last_observed_location": {
+        "location": "Nam nhai, Vạn Lĩnh phủ"
+      },
+      "requires_completion": false
     }
   }
 }
