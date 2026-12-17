@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player: Công thức tính thủ hiệu dụng + thêm thủ gốc vào sau nữa.",
+  "formula": "D_eff = D_base * (P_attack + P_defense) * V_C * G / (1+G) + D_base",
+  "scope": [
+    "Giáp",
+    "Thủ linh",
+    "Kháng ma"
+  ],
+  "scope_interpretation": "Apply uniformly to the three corresponding defense channels; preserve other coefficients and point definitions.",
+  "G": "major realm integer",
+  "V_C": "established corresponding direct attack point increment",
+  "points": "cumulative effective allocated points, direct plus core-derived, excluding unlocks",
+  "block_and_penetration": "apply to final effective defense after adding base; retain existing modifiers",
+  "zero_points": "D_eff = D_base",
+  "effective": "immediate; no combat time advancement"
+}
