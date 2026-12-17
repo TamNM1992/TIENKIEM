@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player reconfirmed: chỉ lấy Chuẩn - Né là ra xác suất trúng.",
+  "hit_probability_percent": "max(0,min(100,attacker_accuracy-target_dodge))",
+  "miss_probability_percent": "100-hit_probability_percent",
+  "separate_speed_check": false,
+  "ratio_formula_prohibited": true,
+  "accuracy_modifier_policy": "Only established explicit accuracy/dodge modifiers; no invented Vận or speed multiplier to hit probability.",
+  "critical": "Separate roll only after successful hit.",
+  "audit": "Store probability, relevant effective stats and random roll for each adjudicated attack; do not fabricate past rolls.",
+  "current_combat_review": {
+    "status": "invalid prior hit formula; suspend further combat pending replay from first affected attack",
+    "note": "Preserve existing event history as audit, do not silently overwrite resolved outcomes."
+  }
+}
