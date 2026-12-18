@@ -10257,15 +10257,15 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:29",
+    "time": "11:00:33",
     "age": 15,
     "realm": "2.1",
-    "location": "Bí cảnh Ngũ Nhạc — rừng Thạch Vụ, lối đến chân vách đá",
-    "location_id": "thach_vu_rock_approach_01",
+    "location": "Bí cảnh Ngũ Nhạc — chân vách đá, rừng Thạch Vụ",
+    "location_id": "thach_vu_rock_base_aura_01",
     "status": "exploring",
     "hp_current": 12832.047883533394,
-    "linh_current": 4216.860327010841,
-    "stamina_current": 728.9643291857035,
+    "linh_current": 4136.860327010841,
+    "stamina_current": 695.4013476727162,
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
     "closing": {
       "date": "06-04-34",
@@ -10288,18 +10288,25 @@
     "spiritual_sense": {
       "range_m": 75.21440477314817,
       "base_range_m": 62.32939910274206,
-      "last_scan_time": "11:00:29",
+      "last_scan_time": "11:00:33",
       "observations": [
         {
           "id": "thach_vu_rock_base_aura_01",
-          "distance_m_approx": 67.12596302597461,
-          "direction": "đông nam",
-          "signal": "Vùng linh khí tụ đậm và tĩnh tại ở chân vách đá, trải rộng hơn một cây linh thảo; linh khí dày hơn ở trung tâm, nguồn gốc chưa xác định.",
+          "distance_m_approx": 0,
+          "direction": "trước mặt",
+          "signal": "Linh khí rỉ ra cùng một dòng nước từ khe đá, tích tụ trong một vũng nước nông rộng khoảng 3 m. Nguồn sâu hơn chưa rõ.",
+          "verification": "visual and spiritual sense; no sample taken"
+        },
+        {
+          "id": "thach_vu_rock_fissure_pulse_01",
+          "distance_m_approx": 18,
+          "direction": "phía sâu trong khe đá",
+          "signal": "Một luồng khí tức yếu hơn, dao động không đều phía sau khe đá, có lúc biến mất. Chưa phân biệt được sinh vật hay linh vật.",
           "verification": "spiritual sense only"
         }
       ],
       "last_scan_range_m": 75.21440477314817,
-      "observations_status": "Fresh scan of previously detected concentration; identity unverified."
+      "observations_status": "Fresh scan; water and fissure visually verified, deeper signal unverified."
     },
     "completed_pills": [
       {
@@ -10649,6 +10656,52 @@
       ],
       "assumptions": [
         "Ground route through sparse forest and passable ground; move at current Tốc, scanning each second. Approach the already known feature as a default exploration direction, not a player-stated destination. Stop at first reacquisition at distance within current sense radius. No new resource, monster identity, or loot asserted."
+      ]
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:29",
+      "time_end": "11:00:33",
+      "actions": [
+        {
+          "type": "ground_exploration_with_spiritual_sense",
+          "direction": "đông nam tới chân vách đá",
+          "distance_m": 67.12596302597461,
+          "speed_m_s": 19.28740369740254,
+          "duration_seconds": 3.480300618948239,
+          "stamina_spent": 33.56298151298731,
+          "sense_range_m": 75.21440477314817
+        },
+        {
+          "type": "stationary_sense_and_visual_inspection",
+          "duration_seconds": 0.519699381051761,
+          "sense_range_m": 75.21440477314817
+        }
+      ],
+      "conceal_linh_spent": 80,
+      "location": "thach_vu_rock_base_aura_01",
+      "observations": [
+        {
+          "id": "thach_vu_rock_base_aura_01",
+          "distance_m_approx": 0,
+          "direction": "trước mặt",
+          "signal": "Linh khí rỉ ra cùng một dòng nước từ khe đá, tích tụ trong một vũng nước nông rộng khoảng 3 m. Nguồn sâu hơn chưa rõ.",
+          "verification": "visual and spiritual sense; no sample taken"
+        },
+        {
+          "id": "thach_vu_rock_fissure_pulse_01",
+          "distance_m_approx": 18,
+          "direction": "phía sâu trong khe đá",
+          "signal": "Một luồng khí tức yếu hơn, dao động không đều phía sau khe đá, có lúc biến mất. Chưa phân biệt được sinh vật hay linh vật.",
+          "verification": "spiritual sense only"
+        }
+      ],
+      "visible_observations": [
+        "Dây leo phủ vách đá; dưới chân vách có khe nứt rộng khoảng 1 m, dòng nước trong chảy ra tạo vũng nông khoảng 3 m ngang.",
+        "Rêu xanh sẫm mọc quanh mép nước; không có yêu thú hay tu sĩ lộ diện."
+      ],
+      "assumptions": [
+        "Existing aura source terrain initialized on arrival. Separate intermittent signal at 18 m inside fissure was beyond previous scan radius. Neither origin nor identity confirmed. No entry, sample, harvesting or combat. No separate sense cost."
       ]
     }
   ],
