@@ -35,11 +35,12 @@
     "mana": 558,
     "tu": 129,
     "magic_defense": 0.15,
-    "block_points": 1.088432352323076,
-    "counterattack_points": 2.6065207721195964,
     "armor_penetration_percent": 0,
     "magic_penetration_percent": 0,
-    "spirit_penetration_percent": 0
+    "spirit_penetration_percent": 0,
+    "block_percent": 0,
+    "critical_resist_percent": 0,
+    "counterattack_per_second": 0
   },
   "initial_age_factor": 0.5,
   "initial_age_adjusted_stats": [
@@ -129,11 +130,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 1.106432352323076,
-        "counterattack_points": 2.6245207721195962,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.027,
+        "counterattack_per_second": 0.036000000000000004
       },
       "latent_magic_stats": {
         "magic_attack": 0.42,
@@ -180,11 +182,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 1.3368673639691064,
-        "counterattack_points": 3.1464287603665584,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.059184,
+        "counterattack_per_second": 0.07891200000000001
       },
       "latent_magic_stats": {
         "magic_attack": 0.50568,
@@ -231,11 +234,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 1.6115458978511747,
-        "counterattack_points": 3.768543082356937,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.09754732799999999,
+        "counterattack_per_second": 0.130063104
       },
       "latent_magic_stats": {
         "magic_attack": 0.60883872,
@@ -282,11 +286,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 2.0466016477010753,
-        "counterattack_points": 4.755790111440313,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.156269443968,
+        "counterattack_per_second": 0.208359258624
       },
       "latent_magic_stats": {
         "magic_attack": 0.7744428518400001,
@@ -333,11 +338,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 2.5930316695125506,
-        "counterattack_points": 5.995772379969034,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.23002442162380798,
+        "counterattack_per_second": 0.306699228831744
       },
       "latent_magic_stats": {
         "magic_attack": 0.9850913075404801,
@@ -384,11 +390,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 3.2793477769077635,
-        "counterattack_points": 7.553190109241107,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.32266067355950284,
+        "counterattack_per_second": 0.43021423141267046
       },
       "latent_magic_stats": {
         "magic_attack": 1.2530361431914907,
@@ -435,11 +442,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 4.351239065518248,
-        "counterattack_points": 9.992710944198262,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.4596620890985438,
+        "counterattack_per_second": 0.6128827854647251
       },
       "latent_magic_stats": {
         "magic_attack": 1.6790684318765974,
@@ -486,11 +494,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 5.775135566484089,
-        "counterattack_points": 13.221878446341705,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.6540039576100778,
+        "counterattack_per_second": 0.8720052768134372
       },
       "latent_magic_stats": {
         "magic_attack": 2.24995169871464,
@@ -537,11 +546,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 7.650178947758998,
-        "counterattack_points": 17.479879549171052,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 0.9037852240453027,
+        "counterattack_per_second": 1.2050469653937372
       },
       "latent_magic_stats": {
         "magic_attack": 3.0149352762776176,
@@ -588,11 +598,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 10.623847663698452,
-        "counterattack_points": 24.228153296052735,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 1.3048387500786989,
+        "counterattack_per_second": 1.7397850001049322
       },
       "latent_magic_stats": {
         "magic_attack": 4.245028868998886,
@@ -639,11 +650,12 @@
         "mana": 0,
         "tu": 0,
         "magic_defense": 0,
-        "block_points": 24.321372673232474,
-        "counterattack_points": 55.339189515000236,
         "armor_penetration_percent": 0,
         "magic_penetration_percent": 0,
-        "spirit_penetration_percent": 0
+        "spirit_penetration_percent": 0,
+        "block_percent": 0,
+        "critical_resist_percent": 3.1235323501794334,
+        "counterattack_per_second": 4.164709800239246
       },
       "latent_magic_stats": {
         "magic_attack": 10.01826813083737,
@@ -675,11 +687,12 @@
     "mana": 0,
     "tu": 0,
     "magic_defense": 0,
-    "block_points": 24.321372673232474,
-    "counterattack_points": 55.339189515000236,
     "armor_penetration_percent": 0,
     "magic_penetration_percent": 0,
-    "spirit_penetration_percent": 0
+    "spirit_penetration_percent": 0,
+    "block_percent": 0,
+    "critical_resist_percent": 3.1235323501794334,
+    "counterattack_per_second": 4.164709800239246
   },
   "defense": {
     "armor_effective": 21241.36953985383,
@@ -1216,18 +1229,6 @@
       ],
       "new_value": 0.15
     },
-    "block_points": {
-      "old_value": null,
-      "old_range": null,
-      "fraction": 0.044216176161537946,
-      "method": "new independent random draw"
-    },
-    "counterattack_points": {
-      "old_value": null,
-      "old_range": null,
-      "fraction": 0.8032603860597982,
-      "method": "new independent random draw"
-    },
     "armor_penetration_percent": {
       "method": "new table fixed zero",
       "new_range": [
@@ -1246,6 +1247,30 @@
     },
     "spirit_penetration_percent": {
       "method": "new table fixed zero",
+      "new_range": [
+        0,
+        0
+      ],
+      "new_value": 0
+    },
+    "block_percent": {
+      "method": "player-specified fixed zero baseline",
+      "new_range": [
+        0,
+        0
+      ],
+      "new_value": 0
+    },
+    "critical_resist_percent": {
+      "method": "player-specified fixed zero baseline",
+      "new_range": [
+        0,
+        0
+      ],
+      "new_value": 0
+    },
+    "counterattack_per_second": {
+      "method": "player-specified fixed zero baseline",
       "new_range": [
         0,
         0
@@ -1275,11 +1300,12 @@
     "mana": 558,
     "tu": 129,
     "magic_defense": 0.15,
-    "block_points": 1.088432352323076,
-    "counterattack_points": 2.6065207721195964,
     "armor_penetration_percent": 0,
     "magic_penetration_percent": 0,
-    "spirit_penetration_percent": 0
+    "spirit_penetration_percent": 0,
+    "block_percent": 0,
+    "critical_resist_percent": 0,
+    "counterattack_per_second": 0
   },
   "latent_magic_stats": {
     "magic_attack": 10.01826813083737,
@@ -1288,7 +1314,7 @@
     "magic_defense": 3.577952903870488
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 6,
+  "stat_table_version": 7,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -2201,13 +2227,123 @@
       },
       "penetration_initialization": 0,
       "combat_policy": "No replay, no time advancement, no change to current HP/Linh/Thể amounts."
+    },
+    {
+      "reason": "Player's 27-row table: equipment-only Đỡ, new Chặn, Phản ordinary attacks/s; rebuild from 1.1",
+      "previous": {
+        "initial_stats": {
+          "block_points": 1.088432352323076,
+          "counterattack_points": 2.6065207721195964
+        },
+        "initial_stat_basis": {
+          "block_points": {
+            "old_value": null,
+            "old_range": null,
+            "fraction": 0.044216176161537946,
+            "method": "new independent random draw"
+          },
+          "counterattack_points": {
+            "old_value": null,
+            "old_range": null,
+            "fraction": 0.8032603860597982,
+            "method": "new independent random draw"
+          }
+        },
+        "stats": {
+          "block_points": 24.321372673232474,
+          "counterattack_points": 55.339189515000236
+        },
+        "effective_combat_rates": {
+          "block_fraction": 0.023743888707271177,
+          "counterattack_probability": 0.052437349114678795,
+          "source": "RestartCampaign/Rules/BaseStats.json",
+          "conversion_revision": 3
+        },
+        "progression": [
+          {
+            "realm": "1.1",
+            "block_points": 1.106432352323076,
+            "counterattack_points": 2.6245207721195962,
+            "agility_multiplier": 1
+          },
+          {
+            "realm": "1.2",
+            "block_points": 1.3368673639691064,
+            "counterattack_points": 3.1464287603665584,
+            "agility_multiplier": 1.192
+          },
+          {
+            "realm": "1.3",
+            "block_points": 1.6115458978511747,
+            "counterattack_points": 3.768543082356937,
+            "agility_multiplier": 1.192
+          },
+          {
+            "realm": "1.4",
+            "block_points": 2.0466016477010753,
+            "counterattack_points": 4.755790111440313,
+            "agility_multiplier": 1.256
+          },
+          {
+            "realm": "1.5",
+            "block_points": 2.5930316695125506,
+            "counterattack_points": 5.995772379969034,
+            "agility_multiplier": 1.256
+          },
+          {
+            "realm": "1.6",
+            "block_points": 3.2793477769077635,
+            "counterattack_points": 7.553190109241107,
+            "agility_multiplier": 1.256
+          },
+          {
+            "realm": "1.7",
+            "block_points": 4.351239065518248,
+            "counterattack_points": 9.992710944198262,
+            "agility_multiplier": 1.32
+          },
+          {
+            "realm": "1.8",
+            "block_points": 5.775135566484089,
+            "counterattack_points": 13.221878446341705,
+            "agility_multiplier": 1.32
+          },
+          {
+            "realm": "1.9",
+            "block_points": 7.650178947758998,
+            "counterattack_points": 17.479879549171052,
+            "agility_multiplier": 1.32
+          },
+          {
+            "realm": "1.10",
+            "block_points": 10.623847663698452,
+            "counterattack_points": 24.228153296052735,
+            "agility_multiplier": 1.384
+          },
+          {
+            "realm": "2.1",
+            "block_points": 24.321372673232474,
+            "counterattack_points": 55.339189515000236,
+            "agility_multiplier": 2.2800000000000002
+          }
+        ]
+      },
+      "new_stats": {
+        "block_percent": 0,
+        "critical_resist_percent": 3.1235323501794334,
+        "counterattack_per_second": 4.164709800239246
+      },
+      "policy": "Existing allocated agility points and growth audit retained. No combat replay or time advancement. No new equipment bonus invented."
     }
   ],
   "effective_combat_rates": {
-    "block_fraction": 0.023743888707271177,
-    "counterattack_probability": 0.052437349114678795,
+    "block_fraction": 0,
+    "critical_resist_percent": 3.1235323501794334,
+    "counterattack_per_second": 4.164709800239246,
+    "counterattack_guaranteed_per_eligible_opponent_turn": 4,
+    "counterattack_extra_probability": 0.16470980023924575,
     "source": "RestartCampaign/Rules/BaseStats.json",
-    "conversion_revision": 3
+    "conversion_revision": 4
   },
   "stat_conversions": [
     {
@@ -2224,6 +2360,23 @@
       "counterattack_points": 55.339189515000236,
       "unchanged_raw_and_allocations": true,
       "round": 4,
+      "applies_prospectively": true
+    },
+    {
+      "reason": "Latest table replaces the two retired point-conversion stats, adds Chặn",
+      "old_stats": {
+        "block_points": 24.321372673232474,
+        "counterattack_points": 55.339189515000236
+      },
+      "new_stats": {
+        "block_fraction": 0,
+        "critical_resist_percent": 3.1235323501794334,
+        "counterattack_per_second": 4.164709800239246,
+        "counterattack_guaranteed_per_eligible_opponent_turn": 4,
+        "counterattack_extra_probability": 0.16470980023924575,
+        "source": "RestartCampaign/Rules/BaseStats.json",
+        "conversion_revision": 4
+      },
       "applies_prospectively": true
     }
   ],
