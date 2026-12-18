@@ -913,32 +913,24 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "time": "08:00:34",
-    "elapsed_seconds": 34,
-    "round": 34,
+    "time": "08:01:00",
+    "elapsed_seconds": 60,
+    "round": 60,
     "distance_m": 30,
-    "status": "resolved",
+    "status": "duel_ended_by_npc",
     "hp_current": 824019.2967680001,
     "linh_current": 0,
     "stamina_current": 13813.27690803126,
     "hp_damage_received": 0,
     "weapon_linh_stored": 0,
-    "action": "Phòng thủ, quan sát",
-    "active_defense": {
-      "type": "phòng thủ",
-      "multiplier": 1.3,
-      "activated_in_round": 34,
-      "expires_before_own_turn_in_round": 35,
-      "armor_effective": 61366.645581075456,
-      "spirit_effective": 29385.843553227212,
-      "magic_effective": 0
-    }
+    "action": "Thu kiếm, kết thúc giao đấu",
+    "active_defense": null
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
     "date": "06-04-30",
-    "round": 34,
-    "elapsed_seconds": 34,
+    "round": 60,
+    "elapsed_seconds": 60,
     "round_duration_seconds": 1,
     "initiative": [
       "han_thiet_son",
@@ -951,13 +943,13 @@
         "actor": "han_thiet_son",
         "type": "phòng thủ",
         "multiplier": 1.3,
-        "activated_in_round": 34,
-        "expires_before_own_turn_in_round": 35,
+        "activated_in_round": 60,
+        "expires_before_own_turn_in_round": 61,
         "armor_effective": 61366.645581075456,
         "spirit_effective": 29385.843553227212,
         "magic_effective": 0,
         "action_cost": 1,
-        "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
       },
       {
         "actor": "ma_long",
@@ -969,8 +961,8 @@
         "actor": "ma_long",
         "type": "phòng thủ",
         "multiplier": 1.3,
-        "activated_in_round": 34,
-        "expires_before_own_turn_in_round": 35,
+        "activated_in_round": 60,
+        "expires_before_own_turn_in_round": 61,
         "armor_effective": 27613.780401809978,
         "spirit_effective": 39528.73017203711,
         "magic_effective": 0,
@@ -981,13 +973,18 @@
         "type": "hồi phục",
         "hp_recovered": 0,
         "linh_recovered": 0,
-        "hp_overflow": 3851.7121232000004,
-        "linh_overflow": 356.2644624969923
+        "hp_overflow": 3851.712123199774,
+        "linh_overflow": 0
+      },
+      {
+        "actor": "han_thiet_son",
+        "type": "end_duel",
+        "reason": "Player's stated one-minute survival goal reached; NPC voluntarily ceases the examination instead of inventing an official reward.",
+        "speech": "Đủ một phút rồi. Đạo hữu đã giữ được."
       }
     ],
     "player_counter_audit": {
       "enabled": false,
-      "multiplier": 4.164709800239246,
       "executed": false,
       "resource_spent": 0
     },
@@ -1003,63 +1000,7 @@
         "stamina": 13813.27690803126
       }
     },
-    "status": "resolved",
-    "batch_summary": {
-      "from": 5,
-      "to": 34,
-      "attackCount": 5,
-      "critCount": 0,
-      "totalDamage": 25389.834464599524,
-      "totalHeal": 53670.07284912196,
-      "totalRec": 9961.486711348389,
-      "wastedHp": 61881.29084687802,
-      "wastedLinh": 726.4471635613818,
-      "oldHP": 356890.9739354776,
-      "oldLinh": 1202.4631636516067,
-      "nlinhStart": 8941.86634535938,
-      "nstaStart": 13881.276908031256,
-      "end": {
-        "hp": 385171.21232000005,
-        "linh": 11163.949874999997,
-        "nhp": 824019.2967680001,
-        "nlinh": 0,
-        "nsta": 13813.27690803126,
-        "distance": 30
-      },
-      "pills": [
-        {
-          "id": "ngoc_huyet_dan_2",
-          "doses_consumed": 2,
-          "consumed_in_round": 1,
-          "duration_seconds_per_dose": 30,
-          "rate_hp_per_second": 3851.7121232000004,
-          "total_hp": 231102.72739200003,
-          "recovered_hp": 69076.92134192196,
-          "remaining_hp": 100144.51520319982,
-          "remaining_seconds": 26,
-          "wasted_hp": 61881.29084687802
-        },
-        {
-          "id": "tu_nguyen_dan_2",
-          "doses_consumed": 3,
-          "consumed_in_round": 1,
-          "duration_seconds_per_dose": 14.034517967231189,
-          "rate_linh_per_second": 356.2644624969923,
-          "total_linh": 15000,
-          "recovered_linh": 11386.544561336359,
-          "remaining_linh": 2887.0082751022546,
-          "remaining_seconds": 8.103553901693543,
-          "remaining_rounds": 9,
-          "rate_basis": "10% Phát",
-          "phat": 3562.6446249699225,
-          "wasted_linh": 726.4471635613818
-        }
-      ],
-      "assumptions": [
-        "Same initial NPC tactics through last Linh expenditure in round 9. NPC then opts to withdraw and maintain defense while watching Ma Long, no arbitrary end-condition or replenishment.",
-        "Pill effects keep running on elapsed time even when resource max is reached; overflow healing is wasted rather than extending fixed recovery duration."
-      ]
-    }
+    "status": "duel_ended_by_npc"
   },
   "combat_events": [
     {
@@ -3793,38 +3734,1820 @@
           "Pill effects keep running on elapsed time even when resource max is reached; overflow healing is wasted rather than extending fixed recovery duration."
         ]
       }
+    },
+    {
+      "date": "06-04-30",
+      "round": 35,
+      "elapsed_seconds": 35,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "ma_long",
+          "type": "speech",
+          "text": "Ta chỉ cần thủ một phút, tấn công không có ý nghĩa."
+        },
+        {
+          "actor": "han_thiet_son",
+          "type": "speech",
+          "text": "Vậy thì ta xem đạo hữu có giữ được đến hết một phút hay không."
+        },
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 35,
+          "expires_before_own_turn_in_round": 36,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 35,
+          "expires_before_own_turn_in_round": 36,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 36,
+      "elapsed_seconds": 36,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 36,
+          "expires_before_own_turn_in_round": 37,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 36,
+          "expires_before_own_turn_in_round": 37,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 37,
+      "elapsed_seconds": 37,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 37,
+          "expires_before_own_turn_in_round": 38,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 37,
+          "expires_before_own_turn_in_round": 38,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 38,
+      "elapsed_seconds": 38,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 38,
+          "expires_before_own_turn_in_round": 39,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 38,
+          "expires_before_own_turn_in_round": 39,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 39,
+      "elapsed_seconds": 39,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 39,
+          "expires_before_own_turn_in_round": 40,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 39,
+          "expires_before_own_turn_in_round": 40,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 40,
+      "elapsed_seconds": 40,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 40,
+          "expires_before_own_turn_in_round": 41,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 40,
+          "expires_before_own_turn_in_round": 41,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 41,
+      "elapsed_seconds": 41,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 41,
+          "expires_before_own_turn_in_round": 42,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 41,
+          "expires_before_own_turn_in_round": 42,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 42,
+      "elapsed_seconds": 42,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 42,
+          "expires_before_own_turn_in_round": 43,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 42,
+          "expires_before_own_turn_in_round": 43,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 43,
+      "elapsed_seconds": 43,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 43,
+          "expires_before_own_turn_in_round": 44,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 43,
+          "expires_before_own_turn_in_round": 44,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 36.8925751263165
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 44,
+      "elapsed_seconds": 44,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 44,
+          "expires_before_own_turn_in_round": 45,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 44,
+          "expires_before_own_turn_in_round": 45,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 45,
+      "elapsed_seconds": 45,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 45,
+          "expires_before_own_turn_in_round": 46,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 45,
+          "expires_before_own_turn_in_round": 46,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 46,
+      "elapsed_seconds": 46,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 46,
+          "expires_before_own_turn_in_round": 47,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 46,
+          "expires_before_own_turn_in_round": 47,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 47,
+      "elapsed_seconds": 47,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 47,
+          "expires_before_own_turn_in_round": 48,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 47,
+          "expires_before_own_turn_in_round": 48,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 48,
+      "elapsed_seconds": 48,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 48,
+          "expires_before_own_turn_in_round": 49,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 48,
+          "expires_before_own_turn_in_round": 49,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 49,
+      "elapsed_seconds": 49,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 49,
+          "expires_before_own_turn_in_round": 50,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 49,
+          "expires_before_own_turn_in_round": 50,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 50,
+      "elapsed_seconds": 50,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 50,
+          "expires_before_own_turn_in_round": 51,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 50,
+          "expires_before_own_turn_in_round": 51,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 51,
+      "elapsed_seconds": 51,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 51,
+          "expires_before_own_turn_in_round": 52,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 51,
+          "expires_before_own_turn_in_round": 52,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 52,
+      "elapsed_seconds": 52,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 52,
+          "expires_before_own_turn_in_round": 53,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 52,
+          "expires_before_own_turn_in_round": 53,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 53,
+      "elapsed_seconds": 53,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 53,
+          "expires_before_own_turn_in_round": 54,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 53,
+          "expires_before_own_turn_in_round": 54,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 54,
+      "elapsed_seconds": 54,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 54,
+          "expires_before_own_turn_in_round": 55,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 54,
+          "expires_before_own_turn_in_round": 55,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 55,
+      "elapsed_seconds": 55,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 55,
+          "expires_before_own_turn_in_round": 56,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 55,
+          "expires_before_own_turn_in_round": 56,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 56,
+      "elapsed_seconds": 56,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 56,
+          "expires_before_own_turn_in_round": 57,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 56,
+          "expires_before_own_turn_in_round": 57,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 57,
+      "elapsed_seconds": 57,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 57,
+          "expires_before_own_turn_in_round": 58,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 57,
+          "expires_before_own_turn_in_round": 58,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 58,
+      "elapsed_seconds": 58,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 58,
+          "expires_before_own_turn_in_round": 59,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 58,
+          "expires_before_own_turn_in_round": 59,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 59,
+      "elapsed_seconds": 59,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 59,
+          "expires_before_own_turn_in_round": 60,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 59,
+          "expires_before_own_turn_in_round": 60,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 60,
+      "elapsed_seconds": 60,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 60,
+          "expires_before_own_turn_in_round": 61,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Exhausted Linh; remaining at range, observing defensive endurance."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 60,
+          "expires_before_own_turn_in_round": 61,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.712123199774,
+          "linh_overflow": 0
+        },
+        {
+          "actor": "han_thiet_son",
+          "type": "end_duel",
+          "reason": "Player's stated one-minute survival goal reached; NPC voluntarily ceases the examination instead of inventing an official reward.",
+          "speech": "Đủ một phút rồi. Đạo hữu đã giữ được."
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "duel_ended_by_npc"
     }
   ],
   "combat_corrections": [],
-  "player_active_pills": [
-    {
-      "id": "ngoc_huyet_dan_2",
-      "doses_consumed": 2,
-      "consumed_in_round": 1,
-      "duration_seconds_per_dose": 30,
-      "rate_hp_per_second": 3851.7121232000004,
-      "total_hp": 231102.72739200003,
-      "recovered_hp": 69076.92134192196,
-      "remaining_hp": 100144.51520319982,
-      "remaining_seconds": 26,
-      "wasted_hp": 61881.29084687802
-    },
-    {
-      "id": "tu_nguyen_dan_2",
-      "doses_consumed": 3,
-      "consumed_in_round": 1,
-      "duration_seconds_per_dose": 14.034517967231189,
-      "rate_linh_per_second": 356.2644624969923,
-      "total_linh": 15000,
-      "recovered_linh": 11386.544561336359,
-      "remaining_linh": 2887.0082751022546,
-      "remaining_seconds": 8.103553901693543,
-      "remaining_rounds": 9,
-      "rate_basis": "10% Phát",
-      "phat": 3562.6446249699225,
-      "wasted_linh": 726.4471635613818
-    }
-  ],
+  "player_active_pills": [],
   "superseded_combat_history": [
     {
       "reason": "Player reconfirmed accuracy minus dodge; rollback at t=1",
