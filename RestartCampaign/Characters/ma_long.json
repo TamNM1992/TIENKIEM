@@ -7658,7 +7658,7 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:12",
+    "time": "11:00:13",
     "age": 15,
     "realm": "2.1",
     "location": "Bí cảnh Ngũ Nhạc — lối xuống suối, rìa rừng Thạch Vụ",
@@ -7682,11 +7682,11 @@
         },
         "total_linh": 5000,
         "rate_linh_per_second": 356.2644624969923,
-        "recovered_linh": 240,
-        "wasted_linh": 4035.173549963907,
-        "remaining_linh": 724.8264500360929,
-        "remaining_seconds": 2.034517967231189,
-        "remaining_rounds": 3
+        "recovered_linh": 260,
+        "wasted_linh": 4371.4380124609,
+        "remaining_linh": 368.5619875391006,
+        "remaining_seconds": 1.0345179672311888,
+        "remaining_rounds": 2
       }
     ],
     "held_pill": {
@@ -7701,7 +7701,28 @@
       "inventory_location": "held separately; not consumed"
     },
     "conceal_active": true,
-    "conceal_effective": 3813.496727303817
+    "conceal_effective": 3813.496727303817,
+    "spiritual_sense": {
+      "range_m": 356.0921385525636,
+      "base_range_m": 295.7159053800045,
+      "last_scan_time": "11:00:13",
+      "observations": [
+        {
+          "id": "thach_vu_stream_moving_aura_01",
+          "distance_m_approx": 85,
+          "direction": "đông bắc, thượng nguồn suối",
+          "signal": "Một luồng khí tức sinh vật đang di chuyển chậm giữa các gốc cây; chưa xác định loài, cảnh giới hay liên hệ với dấu chân.",
+          "verification": "spiritual sense only"
+        },
+        {
+          "id": "thach_vu_stream_static_aura_01",
+          "distance_m_approx": 170,
+          "direction": "đông nam, bên kia suối",
+          "signal": "Một điểm linh khí yếu, tĩnh tại dưới tán cây; chưa xác định nguồn gốc.",
+          "verification": "spiritual sense only; not verified as resource"
+        }
+      ]
+    }
   },
   "campaign_history": [
     {
@@ -7836,6 +7857,48 @@
       "assumptions": [
         "Short exploratory sweep at chosen walking pace of 2 m/s for 12 seconds, movement cost budgeted using established 0.5 Thể/m. No additional attack or stealth test without an observed opponent.",
         "Use established provisional concealment cost 20 Linh/s and mastery effect 0.75; pill overflow is lost, not extending duration. Held pill remains inactive until swallowed."
+      ]
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:12",
+      "time_end": "11:00:13",
+      "actions": [
+        {
+          "type": "spiritual_sense_scan",
+          "duration_seconds": 1,
+          "range_m": 356.0921385525636,
+          "base_range_m": 295.7159053800045,
+          "giai": 2,
+          "control": 2906.1057075412027,
+          "conceal_effective": 3813.496727303817,
+          "conceal_active": true,
+          "movement_m": 0
+        }
+      ],
+      "location": "thach_vu_edge_near_stream",
+      "observations": [
+        {
+          "id": "thach_vu_stream_moving_aura_01",
+          "distance_m_approx": 85,
+          "direction": "đông bắc, thượng nguồn suối",
+          "signal": "Một luồng khí tức sinh vật đang di chuyển chậm giữa các gốc cây; chưa xác định loài, cảnh giới hay liên hệ với dấu chân.",
+          "verification": "spiritual sense only"
+        },
+        {
+          "id": "thach_vu_stream_static_aura_01",
+          "distance_m_approx": 170,
+          "direction": "đông nam, bên kia suối",
+          "signal": "Một điểm linh khí yếu, tĩnh tại dưới tán cây; chưa xác định nguồn gốc.",
+          "verification": "spiritual sense only; not verified as resource"
+        }
+      ],
+      "conceal_linh_spent": 20,
+      "pill_linh_recovered": 20,
+      "pill_linh_wasted": 336.2644624969923,
+      "assumptions": [
+        "Giai = đại cảnh giới. Current effective Khống and Ẩn are used, including active liễm tức bonus. One stationary second for this scan, no separate sense cost defined; no extra cost invented.",
+        "New GM observations in previously uninitialized surrounding area, no exact monster identity or resource yield assumed. Previous resolved 24m segment retained; future movement uses actual speed rather than arbitrary human walking pace."
       ]
     }
   ]
