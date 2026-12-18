@@ -733,20 +733,20 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "elapsed_seconds": 3,
+    "elapsed_seconds": 4,
     "hp_current": 543595.0389045597,
     "hp_damage_received": 46985.520963344214,
-    "linh_current": 12604.076866886726,
-    "stamina_current": 13892.076908031253,
+    "linh_current": 11086.476202765632,
+    "stamina_current": 13881.276908031254,
     "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
-    "status": "third round resolved",
+    "status": "fourth round resolved",
     "weapon_linh_stored": 0,
     "distance_m": 2
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
     "date": "06-04-30",
-    "elapsed_seconds": 3,
+    "elapsed_seconds": 4,
     "round_duration_seconds": 1,
     "initiative": [
       "han_thiet_son",
@@ -760,10 +760,10 @@
         "accuracy": 4164.470707162337,
         "dodge": 893.5168965834127,
         "probability_percent": 100,
-        "roll_percent": 53.99737617504326,
+        "roll_percent": 53.42215943237727,
         "landed": true,
         "critical_probability_percent": 36.343891568648424,
-        "critical_roll_percent": 30.180977599760283,
+        "critical_roll_percent": 8.684153314011201,
         "critical": true
       },
       "linh_spent": 1517.600664121094,
@@ -776,25 +776,25 @@
       "spiritual_damage": 41319.16341617989,
       "damage": 50480.542912705714,
       "hp_current": 543595.0389045597,
-      "linh_current": 12604.076866886726,
-      "stamina_current": 13892.076908031253
+      "linh_current": 11086.476202765632,
+      "stamina_current": 13881.276908031254
     },
     "player": {
       "actions": [
         "phòng thủ"
       ],
-      "hp_before": 411762.4981814501,
-      "hp_after_npc_attack": 361281.9552687444,
+      "hp_before": 366418.3088591444,
+      "hp_after_npc_attack": 315937.76594643865,
       "hp_recovered": 5136.3535904,
       "linh_recovered": 356.26446249699217,
-      "hp_current": 366418.3088591444,
-      "linh_current": 712.5289249939843,
+      "hp_current": 321074.11953683867,
+      "linh_current": 1068.7933874909766,
       "stamina_current": 7981.108869029953,
       "defense_during_npc_attack": {
         "type": "phòng thủ",
         "multiplier": 1.3,
-        "activated_in_round": 2,
-        "expires_before_own_turn_in_round": 3,
+        "activated_in_round": 3,
+        "expires_before_own_turn_in_round": 4,
         "armor_effective": 2878.3482953469324,
         "spirit_effective": 10700.857857718607,
         "magic_effective": 0
@@ -802,8 +802,8 @@
       "active_defense": {
         "type": "phòng thủ",
         "multiplier": 1.3,
-        "activated_in_round": 3,
-        "expires_before_own_turn_in_round": 4,
+        "activated_in_round": 4,
+        "expires_before_own_turn_in_round": 5,
         "armor_effective": 2878.3482953469324,
         "spirit_effective": 10700.857857718607,
         "magic_effective": 0
@@ -815,8 +815,8 @@
           "duration_seconds_per_dose": 30,
           "rate_hp_per_second": 5136.3535904,
           "total_hp": 308181.215424,
-          "recovered_hp": 10272.7071808,
-          "remaining_seconds": 58
+          "recovered_hp": 15409.0607712,
+          "remaining_seconds": 57
         },
         "tu_nguyen_dan_2": {
           "doses_consumed": 3,
@@ -824,22 +824,18 @@
           "duration_seconds_per_dose": 14.034517967231192,
           "rate_linh_per_second": 356.26446249699217,
           "total_linh": 15000,
-          "recovered_linh": 712.5289249939843,
-          "remaining_linh": 14287.471075006015,
-          "remaining_seconds": 40.10355390169357,
+          "recovered_linh": 1068.7933874909766,
+          "remaining_linh": 13931.206612509022,
+          "remaining_seconds": 39.10355390169357,
           "rate_basis": "10% Phát",
           "phat": 3562.6446249699216
         }
       }
     },
     "assumptions": [
-      "NPC chooses one deliberate charged strike consistent with assessment objective; same Vận and skill as prior round, no movement at 2m. New hit and critical rolls.",
-      "Previous defensive action remains active during the earlier NPC turn; renew without stacking during player turn. No added action or defense cost.",
-      "Apply gradual pill recovery once at round settlement; no extra pill doses. Tụ Nguyên duration remains provisional.",
-      "No unrequested extra regeneration or active dodge."
-    ],
-    "corrections": [
-      "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
+      "NPC chooses one deliberate charged strike consistent with assessment objective, same Vận and skills as prior round, no movement at 2m. New hit and critical rolls.",
+      "Earlier defense applies to NPC attack; renew without stacking, no additional player action or defense cost.",
+      "One recovery tick at round settlement; updated Linh pill rate = 10% Phát, no extra doses."
     ]
   },
   "combat_events": [
@@ -1095,6 +1091,100 @@
       "corrections": [
         "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
       ]
+    },
+    {
+      "date": "06-04-30",
+      "elapsed_seconds": 4,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "npc": {
+        "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
+        "hit_audit": {
+          "accuracy": 4164.470707162337,
+          "dodge": 893.5168965834127,
+          "probability_percent": 100,
+          "roll_percent": 53.42215943237727,
+          "landed": true,
+          "critical_probability_percent": 36.343891568648424,
+          "critical_roll_percent": 8.684153314011201,
+          "critical": true
+        },
+        "linh_spent": 1517.600664121094,
+        "stamina_spent": 10.8,
+        "raw_physical": 11564.800323140513,
+        "raw_spiritual": 52020.02127389849,
+        "armor_blocked": 2403.4208266146884,
+        "spiritual_blocked": 10700.857857718607,
+        "physical_damage": 9161.379496525824,
+        "spiritual_damage": 41319.16341617989,
+        "damage": 50480.542912705714,
+        "hp_current": 543595.0389045597,
+        "linh_current": 11086.476202765632,
+        "stamina_current": 13881.276908031254
+      },
+      "player": {
+        "actions": [
+          "phòng thủ"
+        ],
+        "hp_before": 366418.3088591444,
+        "hp_after_npc_attack": 315937.76594643865,
+        "hp_recovered": 5136.3535904,
+        "linh_recovered": 356.26446249699217,
+        "hp_current": 321074.11953683867,
+        "linh_current": 1068.7933874909766,
+        "stamina_current": 7981.108869029953,
+        "defense_during_npc_attack": {
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 3,
+          "expires_before_own_turn_in_round": 4,
+          "armor_effective": 2878.3482953469324,
+          "spirit_effective": 10700.857857718607,
+          "magic_effective": 0
+        },
+        "active_defense": {
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 4,
+          "expires_before_own_turn_in_round": 5,
+          "armor_effective": 2878.3482953469324,
+          "spirit_effective": 10700.857857718607,
+          "magic_effective": 0
+        },
+        "active_pills": {
+          "ngoc_huyet_dan_2": {
+            "doses_consumed": 2,
+            "consumed_in_round": 2,
+            "duration_seconds_per_dose": 30,
+            "rate_hp_per_second": 5136.3535904,
+            "total_hp": 308181.215424,
+            "recovered_hp": 15409.0607712,
+            "remaining_seconds": 57
+          },
+          "tu_nguyen_dan_2": {
+            "doses_consumed": 3,
+            "consumed_in_round": 2,
+            "duration_seconds_per_dose": 14.034517967231192,
+            "rate_linh_per_second": 356.26446249699217,
+            "total_linh": 15000,
+            "recovered_linh": 1068.7933874909766,
+            "remaining_linh": 13931.206612509022,
+            "remaining_seconds": 39.10355390169357,
+            "rate_basis": "10% Phát",
+            "phat": 3562.6446249699216
+          }
+        }
+      },
+      "assumptions": [
+        "NPC chooses one deliberate charged strike consistent with assessment objective, same Vận and skills as prior round, no movement at 2m. New hit and critical rolls.",
+        "Earlier defense applies to NPC attack; renew without stacking, no additional player action or defense cost.",
+        "One recovery tick at round settlement; updated Linh pill rate = 10% Phát, no extra doses."
+      ]
     }
   ],
   "combat_corrections": [
@@ -1134,8 +1224,8 @@
       "duration_seconds_per_dose": 30,
       "rate_hp_per_second": 5136.3535904,
       "total_hp": 308181.215424,
-      "recovered_hp": 10272.7071808,
-      "remaining_seconds": 58
+      "recovered_hp": 15409.0607712,
+      "remaining_seconds": 57
     },
     "tu_nguyen_dan_2": {
       "doses_consumed": 3,
@@ -1143,9 +1233,9 @@
       "duration_seconds_per_dose": 14.034517967231192,
       "rate_linh_per_second": 356.26446249699217,
       "total_linh": 15000,
-      "recovered_linh": 712.5289249939843,
-      "remaining_linh": 14287.471075006015,
-      "remaining_seconds": 40.10355390169357,
+      "recovered_linh": 1068.7933874909766,
+      "remaining_linh": 13931.206612509022,
+      "remaining_seconds": 39.10355390169357,
       "rate_basis": "10% Phát",
       "phat": 3562.6446249699216
     }
