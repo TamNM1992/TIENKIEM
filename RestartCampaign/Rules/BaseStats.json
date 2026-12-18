@@ -1,7 +1,7 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.",
   "rows": [
     {
       "id": "linh",
@@ -61,9 +61,9 @@
       "id": "spirit_defense",
       "name": "Thủ linh",
       "unit": "",
-      "minimum": 4,
-      "maximum": 8,
-      "per_point": 2,
+      "minimum": 0.4,
+      "maximum": 0.8,
+      "per_point": 0.01,
       "cluster": "LINH_CAN"
     },
     {
@@ -239,6 +239,7 @@
     ],
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
-    "point_conversion": "Keep raw initial rolls, growth, per_point values and point allocations; rename two stats without recalculating raw numbers. Apply effective rates from next unresolved combat round."
+    "point_conversion": "Keep raw initial rolls, growth, per_point values and point allocations; rename two stats without recalculating raw numbers. Apply effective rates from next unresolved combat round.",
+    "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công."
   }
 }
