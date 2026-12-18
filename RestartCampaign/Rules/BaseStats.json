@@ -1,7 +1,7 @@
 {
-  "schema_version": 11,
+  "schema_version": 12,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO. Player redefines Phản as multiplier of a single ordinary counterattack's strength; no multi-strike or fractional chance. Player confirms Phản multiplies resource cost. Player makes Phản opt-in per round.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO. Player redefines Phản as multiplier of a single ordinary counterattack's strength; no multi-strike or fractional chance. Player confirms Phản multiplies resource cost. Player makes Phản opt-in per round. Latest player table: 2026-12-18, Công/Thủ linh/Ma công/Kháng ma 1–2; Vật lý/Giáp 2–4; Bạo thương PerPoint 0. All remaining values as supplied.",
   "rows": [
     {
       "id": "block_percent",
@@ -77,7 +77,7 @@
       "unit": "%",
       "minimum": 120,
       "maximum": 130,
-      "per_point": 0.1,
+      "per_point": 0,
       "cluster": null,
       "code": "BAO_THUONG",
       "display_order": 3
@@ -86,8 +86,8 @@
       "id": "linh_attack",
       "name": "Linh công",
       "unit": "/Linh",
-      "minimum": 0.4,
-      "maximum": 0.8,
+      "minimum": 1,
+      "maximum": 2,
       "per_point": 0.01,
       "cluster": "LINH_CAN",
       "code": "CONG",
@@ -119,8 +119,8 @@
       "id": "spirit_defense",
       "name": "Thủ linh",
       "unit": "",
-      "minimum": 0.4,
-      "maximum": 0.8,
+      "minimum": 1,
+      "maximum": 2,
       "per_point": 0.01,
       "cluster": "LINH_CAN",
       "code": "THU",
@@ -130,8 +130,8 @@
       "id": "physical",
       "name": "Vật lý",
       "unit": "/Thể",
-      "minimum": 4,
-      "maximum": 8,
+      "minimum": 2,
+      "maximum": 4,
       "per_point": 0.01,
       "cluster": "THE_CHAT",
       "code": "VAT_LY",
@@ -163,7 +163,7 @@
       "id": "armor",
       "name": "Giáp",
       "unit": "",
-      "minimum": 1,
+      "minimum": 2,
       "maximum": 4,
       "per_point": 0.01,
       "cluster": "THE_CHAT",
@@ -262,8 +262,8 @@
       "id": "magic_attack",
       "name": "Ma công",
       "unit": "/Mana",
-      "minimum": 0.4,
-      "maximum": 0.8,
+      "minimum": 1,
+      "maximum": 2,
       "per_point": 0.01,
       "cluster": "MA_LUC",
       "code": "MA_CONG",
@@ -295,8 +295,8 @@
       "id": "magic_defense",
       "name": "Kháng ma",
       "unit": "",
-      "minimum": 0,
-      "maximum": 0.5,
+      "minimum": 1,
+      "maximum": 2,
       "per_point": 0.01,
       "cluster": "MA_LUC",
       "code": "KHANG_MA",
@@ -314,7 +314,7 @@
     "hp_point_effect": 2,
     "direct_point_effect": 1,
     "per_point_unit": "Absolute table units; percent rows add percentage points; Phản adds to the dimensionless damage multiplier (×). Linh capacity and Đỡ cannot be directly purchased; Đỡ has no natural growth and is equipment-only. Core/direct allocation coefficients unchanged.",
-    "crit_damage_growth": "No realm or core growth; direct allocations only."
+    "crit_damage_growth": "No realm/core growth; PerPoint=0 in current table. Equipment or explicit effects only."
   },
   "defense": {
     "block_percent": "Đỡ is a literal damage-reduction percentage, sourced exclusively from equipped items with an explicit Đỡ bonus; base 0, no realm growth and no point allocation. Convert displayed percent to fraction by dividing by 100 (clamp effective percent to 0–100); apply after flat effective defense and penetration. Distinct from +30% active defense.",
@@ -331,6 +331,7 @@
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
     "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công.",
     "latest_table": "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
-    "counterattack_multiplier": "Rename active field counterattack_per_second to counterattack_multiplier, retain numeric values and all historical records; apply from next unresolved action."
+    "counterattack_multiplier": "Rename active field counterattack_per_second to counterattack_multiplier, retain numeric values and all historical records; apply from next unresolved action.",
+    "latest_base_table": "2026-12-18 27-row player table; retain original roll percentiles upon explicitly requested character rebuild."
   }
 }
