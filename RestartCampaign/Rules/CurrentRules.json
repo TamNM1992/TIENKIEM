@@ -181,8 +181,8 @@
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:13",
-    "location": "Bí cảnh Ngũ Nhạc — lối xuống suối, rìa rừng Thạch Vụ",
+    "time": "11:00:14",
+    "location": "Bí cảnh Ngũ Nhạc — dưới cổ thụ bên kia suối",
     "status": "exploring",
     "player": "ma_long",
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
@@ -190,6 +190,6 @@
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "Spiritual sense scan resolved; concealment, Tụ Nguyên and held Ngọc Huyết continue; no combat."
+    "note": "Reached static aura via self-flight, plant located but unharvested; concealment and pills tracked; no combat."
   }
 }
