@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "campaign": "xianxia-restart-year6",
   "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
   "scope": "Current campaign and active combatants",
@@ -53,7 +53,40 @@
     ],
     "linh_recovery": "0.10 * Phát per second, total recovery limited by actual pill capacity and max Linh; same effect pills queue.",
     "health_recovery": "Ngọc Huyết Đan II = 0.30 * max HP over 30 seconds per dose.",
-    "counterattack_count": "floor(Phản) + Bernoulli(frac(Phản)) per eligible opposing 1-second turn; ordinary attacks only"
+    "counterattack_count": "floor(Phản) + Bernoulli(frac(Phản)) per eligible opposing 1-second turn; ordinary attacks only",
+    "ordinary_attacks": {
+      "authority": "Player: normal attacks have three channels with per-strike resource costs and ranged damage decay of 1% compounded per meter.",
+      "types": {
+        "physical": {
+          "name": "Vật lý",
+          "cost": "10 * Giai",
+          "resource": "Thể",
+          "raw_damage": "spent_The * effective_Vat_ly * Van * critical_multiplier",
+          "defense": "Giáp thực"
+        },
+        "spirit": {
+          "name": "Linh công",
+          "cost": "0.10 * Phát",
+          "resource": "Linh lực",
+          "raw_damage": "spent_Linh * Linh_cong * Van * critical_multiplier",
+          "defense": "Thủ thực"
+        },
+        "magic": {
+          "name": "Ma pháp",
+          "cost": "0.08 * Tụ",
+          "resource": "Mana",
+          "raw_damage": "spent_Mana * Ma_cong * Van * critical_multiplier",
+          "defense": "Kháng thực; unavailable when Ma lực locked"
+        }
+      },
+      "execution": "Cost is per ordinary strike and distinct from skill costs. Ordinary attacks use skill multiplier 1; retain explicit equipment bonuses/efficiency and established penetration only where applicable. Follow standard hit/critical, defenses and Đỡ. A full-cost ordinary strike requires sufficient remaining resource and budget; do not create resources. Ordinary spirit and magic costs explicitly exempt these strikes from the one-second minimum output per strike; aggregate output limits for the round still apply. Liên governs active normal attacks; Phản governs reaction counts.",
+      "ranged_decay": {
+        "scope": "Ordinary attacks delivered at range in any applicable channel; existing ranged skills keep their own decay rules.",
+        "formula": "D_arrival = D_raw * 0.99^distance_m",
+        "interpretation": "Each additional meter loses 1% of remaining damage (multiplicative cumulative decay), not 1 percentage point of original damage. Fractional meters use continuous exponent; apply before flat defense. This is the interpretation of 'lũy tiến 1m', subject to player correction.",
+        "distance": "Actual projectile travel distance; no arbitrary projectile speed or range added."
+      }
+    }
   },
   "round": {
     "seconds": 1,
@@ -69,7 +102,7 @@
     ],
     "player_control": "Never choose further actions for the protagonist without instruction.",
     "reaction": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. For the player, if the ordinary attack type is not established, pause for player instruction rather than selecting it.",
-    "resource_cap": "One second Phát output budget per participant per round, capped by remaining actual Linh and Súc/weapon constraints; no additional output budget for reaction."
+    "resource_cap": "Aggregate one-second Phát (Linh) and Tụ (Mana) output budgets per participant per round, capped by actual remaining resources and applicable storage/weapon constraints; no additional output budget for reactions. Ordinary strikes debit only their specified per-strike cost."
   },
   "replay": {
     "reason": "Player explicitly restarted the duel; latest 27-stat rules and Tốc initiative",
@@ -120,6 +153,7 @@
     "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
     "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification.",
     "New replay: wait for protagonist's explicit normal counterattack type; old opening actions are not automatically repeated.",
-    "Chặn PerPoint 0.03, equal to Bạo; rebuild from 1.1, apply prospectively to unresolved attacks. Previously resolved hits and pending reaction remain unchanged."
+    "Chặn PerPoint 0.03, equal to Bạo; rebuild from 1.1, apply prospectively to unresolved attacks. Previously resolved hits and pending reaction remain unchanged.",
+    "Ordinary attack types and cost/range decay now explicitly defined; no default attack type chosen for Ma Long. Preserve current pending four counterattack opportunities and do not advance time."
   ]
 }
