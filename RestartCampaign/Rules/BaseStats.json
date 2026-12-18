@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.",
   "rows": [
     {
       "id": "linh",
@@ -128,7 +128,7 @@
       "maximum": 3,
       "per_point": 0.01,
       "cluster": "NHANH_NHAY",
-      "effective_rate": "block_points/(100+block_points)"
+      "effective_rate": "block_points/(block_points+1000)"
     },
     {
       "id": "counterattack_points",
@@ -138,7 +138,7 @@
       "maximum": 3,
       "per_point": 0.01,
       "cluster": "NHANH_NHAY",
-      "effective_rate": "counterattack_points/(100+counterattack_points)"
+      "effective_rate": "counterattack_points/(counterattack_points+1000)"
     },
     {
       "id": "control",
@@ -227,9 +227,9 @@
     "crit_damage_growth": "No realm or core growth; direct allocations only."
   },
   "defense": {
-    "block_points": "Đỡ is a nonnegative point stat x; convert to passive damage reduction fraction x/(100+x) after flat effective defense and penetration, not a percentage point stat. Distinct from +30% active defense.",
-    "counterattack_points": "Phản kích is a nonnegative point stat x; chance = x/(100+x) to retaliate with one selected attack on a successful incoming hit. Preserve normal skill eligibility, cost, player choice, immediate reaction, and no recursive retaliations.",
-    "conversion": "rate = x / (100 + x); displayed percentage = 100 * rate"
+    "block_points": "Đỡ is a nonnegative point stat x; convert to passive damage reduction fraction x/(x+1000) after flat effective defense and penetration, not a percentage point stat. Distinct from +30% active defense.",
+    "counterattack_points": "Phản kích is a nonnegative point stat x; chance = x/(x+1000) to retaliate with one selected attack on a successful incoming hit. Preserve normal skill eligibility, cost, player choice, immediate reaction, and no recursive retaliations.",
+    "conversion": "rate = x / (1000 + x); displayed percentage = 100 * rate"
   },
   "migration": {
     "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
