@@ -1,25 +1,30 @@
 {
-  "schema_version": 4,
+  "schema_version": 5,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player: Công thức tính thủ hiệu dụng + thêm thủ gốc vào sau nữa.",
-  "formula": "D_eff = D_base * (P_attack + P_defense) * V_C * G / (1+G) + D_base",
+  "authority": "Player: Công thức tính thủ hiệu dụng + thêm thủ gốc vào sau nữa.; player replaces Thủ linh formula: Thủ × Phát × G/(1+G).",
+  "formula": "Thủ linh thực = Thủ linh gốc * defender.Phat * G/(1+G)",
   "scope": [
     "Giáp",
     "Thủ linh",
     "Kháng ma"
   ],
-  "scope_interpretation": "Apply uniformly to the three corresponding defense channels; preserve other coefficients and point definitions.",
+  "scope_interpretation": "The new formula applies to Thủ linh because Phát is the spiritual output stat. Existing effective armor and magic defense formulas remain unchanged until explicitly revised.",
   "G": "major realm integer",
   "V_C": "established corresponding direct attack point increment",
-  "points": "cumulative effective allocated points, direct plus core-derived, excluding unlocks",
-  "block_and_penetration": "apply to final effective defense after adding base; retain existing modifiers",
-  "zero_points": "D_eff = D_base",
-  "effective": "immediate; no combat time advancement",
+  "points": "Cumulative effective allocated points, direct plus core-derived, excluding unlocks; used only for remaining armor and magic defense formulas. Thủ linh uses already-grown and allocated base Thủ.",
+  "block_and_penetration": "Apply active defense multiplier and attack-specific penetration to final effective defense, subtract from damage with floor zero, then apply Đỡ.",
+  "zero_points": "Thủ linh still follows its new formula with no allocated points; armor and magic defense retain D_eff = D_base when no allocated points.",
+  "effective": "Apply to future unresolved attacks; no combat time advancement or automatic replay.",
   "direct_attack_per_point": {
     "physical": 0.01,
     "linh_attack": 0.01,
     "magic_attack": 0.01
   },
   "base_stats_table": "RestartCampaign/Rules/BaseStats.json",
-  "damage_reduction": "Compute existing channel defenses, including active defense and penetration; subtract from damage to minimum zero. Apply Đỡ point reduction fraction x/(x+1000) to damage remaining: D_received = D_remaining * 1000/(x+1000)."
+  "damage_reduction": "Compute existing channel defenses, including active defense and penetration; subtract from damage to minimum zero. Apply Đỡ point reduction fraction x/(x+1000) to damage remaining: D_received = D_remaining * 1000/(x+1000).",
+  "formulas": {
+    "spirit": "D_eff = D_base * defender.Phat * G/(1+G)",
+    "armor": "D_eff = D_base * (1 + (P_attack + P_defense) * V_C * G/(1+G))",
+    "magic": "D_eff = D_base * (1 + (P_attack + P_defense) * V_C * G/(1+G))"
+  }
 }
