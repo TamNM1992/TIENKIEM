@@ -149,7 +149,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.00675,
+        "critical_resist_percent": 0.0135,
         "counterattack_per_second": 0.009000000000000001
       },
       "latent_magic_stats": {
@@ -200,7 +200,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.0212625,
+        "critical_resist_percent": 0.042525,
         "counterattack_per_second": 0.02835
       },
       "latent_magic_stats": {
@@ -251,7 +251,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.032265,
+        "critical_resist_percent": 0.06453,
         "counterattack_per_second": 0.04302
       },
       "latent_magic_stats": {
@@ -302,7 +302,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.052218,
+        "critical_resist_percent": 0.104436,
         "counterattack_per_second": 0.069624
       },
       "latent_magic_stats": {
@@ -353,7 +353,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.0694116,
+        "critical_resist_percent": 0.1388232,
         "counterattack_per_second": 0.09254880000000001
       },
       "latent_magic_stats": {
@@ -404,7 +404,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.1002645,
+        "critical_resist_percent": 0.200529,
         "counterattack_per_second": 0.13368600000000003
       },
       "latent_magic_stats": {
@@ -455,7 +455,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.138830625,
+        "critical_resist_percent": 0.27766125,
         "counterattack_per_second": 0.18510750000000004
       },
       "latent_magic_stats": {
@@ -506,7 +506,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.18703828125000002,
+        "critical_resist_percent": 0.37407656250000004,
         "counterattack_per_second": 0.24938437500000005
       },
       "latent_magic_stats": {
@@ -557,7 +557,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.26339976562500006,
+        "critical_resist_percent": 0.5267995312500001,
         "counterattack_per_second": 0.3511996875000001
       },
       "latent_magic_stats": {
@@ -608,7 +608,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.5807995312500002,
+        "critical_resist_percent": 1.1615990625000003,
         "counterattack_per_second": 0.7743993750000002
       },
       "latent_magic_stats": {
@@ -659,7 +659,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.7887893906250003,
+        "critical_resist_percent": 1.5775787812500006,
         "counterattack_per_second": 1.0517191875000003
       },
       "latent_magic_stats": {
@@ -710,7 +710,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 1.0659262078125005,
+        "critical_resist_percent": 2.131852415625001,
         "counterattack_per_second": 1.4212349437500005
       },
       "latent_magic_stats": {
@@ -761,7 +761,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 1.4930003805468757,
+        "critical_resist_percent": 2.9860007610937513,
         "counterattack_per_second": 1.9906671740625008
       },
       "latent_magic_stats": {
@@ -812,7 +812,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 2.0830505137382826,
+        "critical_resist_percent": 4.166101027476565,
         "counterattack_per_second": 2.7774006849843764
       },
       "latent_magic_stats": {
@@ -863,7 +863,7 @@
     "magic_penetration_percent": 0,
     "spirit_penetration_percent": 0,
     "block_percent": 0,
-    "critical_resist_percent": 2.0830505137382826,
+    "critical_resist_percent": 4.166101027476565,
     "counterattack_per_second": 2.7774006849843764
   },
   "defense": {
@@ -2030,7 +2030,7 @@
     "magic_defense": 17.39426552284037
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 7,
+  "stat_table_version": 8,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -3212,11 +3212,17 @@
         "counterattack_per_second": 2.7774006849843764
       },
       "policy": "Existing allocated agility points and growth audit retained. No combat replay or time advancement. No new equipment bonus invented."
+    },
+    {
+      "reason": "Player CHAN PerPoint change from 0.015 to 0.03, preserve zero baseline and growth and existing allocation",
+      "previous_critical_resist_percent": 2.0830505137382826,
+      "new_critical_resist_percent": 4.166101027476565,
+      "combat_policy": "Do not replay resolved hit or reroll pending reactions."
     }
   ],
   "effective_combat_rates": {
     "block_fraction": 0,
-    "critical_resist_percent": 2.0830505137382826,
+    "critical_resist_percent": 4.166101027476565,
     "counterattack_per_second": 2.7774006849843764,
     "counterattack_guaranteed_per_eligible_opponent_turn": 2,
     "counterattack_extra_probability": 0.7774006849843764,
