@@ -1,0 +1,72 @@
+{
+  "schema_version": 8,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round.",
+  "effective": "Apply prospectively from the next unresolved combat round; do not recalculate previous results unless requested.",
+  "combat_step_seconds": 1,
+  "normal_action": {
+    "resolution_window_seconds": 1,
+    "minimum_resource_release_window_seconds": 1,
+    "interpretation": "Within each participant's one-second turn, resolve at most two chosen actions of different listed types. For normal energy-powered attacks use at least one second's available output at the relevant release rate, limited by remaining resources, storage capacity and skill constraints. Longer charging may be used when applicable; do not create resources or debit the same storage twice.",
+    "physical_skill": "Fixed stamina cost per execution remains in force, with established cost modifiers; do not substitute Linh/second or arbitrarily increase cost.",
+    "combo": "Liên remains established attack-frequency capacity within the single attack action in a one-second window; do not treat individual strikes of that action as extra action selections, multiply total available energy by number of strikes, or advance the public combat clock by individual subsecond strike intervals.",
+    "agency": "Only player controls protagonist actions; NPCs act independently in initiative order. Do not automatically choose additional protagonist actions."
+  },
+  "exceptions": {
+    "actions": [
+      "thăm dò",
+      "biểu diễn"
+    ],
+    "rule": "May use less than one second of output; actual resource amount and duration depend on action. This does not grant additional combat actions or bypass the turn order."
+  },
+  "unresolved": "Distribution of output among multiple strikes, fractional Liên across windows, exact Tốc ties, and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
+  "current_checkpoint": {
+    "date": "06-04-30",
+    "elapsed_seconds": 1,
+    "note": "Current duel replay started from 30m under latest rules; authoritative tactical state in character files."
+  },
+  "round": {
+    "duration_seconds": 1,
+    "participant_turn_seconds": 1,
+    "initiative_stat": "Tốc",
+    "initiative_order": "descending",
+    "resolution": "At the start of each combat round, order participating characters by current Tốc, highest first. Resolve each participant's turn in order, and resolve that participant's chosen actions sequentially against current state before the next participant acts. All turns belong to the same one-second combat round; advance the global combat clock once by one second after all eligible turns have resolved. A participant who is unable to act after an earlier turn cannot take actions.",
+    "max_actions_per_participant": 2,
+    "distinct_action_types_required": true,
+    "action_types": [
+      "tấn công",
+      "di chuyển",
+      "dùng đan",
+      "dùng trận",
+      "dùng phù",
+      "phòng thủ"
+    ],
+    "tie_break": "Not specified by player; do not invent a hidden speed-based advantage or permanent tie-break rule."
+  },
+  "defend_action": {
+    "action_type": "phòng thủ",
+    "effective_defense_multiplier": 1.3,
+    "scope": [
+      "Giáp hiệu dụng",
+      "Thủ linh hiệu dụng",
+      "Kháng ma hiệu dụng"
+    ],
+    "duration_rounds": 1,
+    "timing": "Activates when the participant resolves the defense action, not retroactively. Expires immediately before this participant's next turn, so all subsequent incoming attacks within the one-round duration benefit, regardless of initiative order.",
+    "calculation": "Multiply already-computed effective defense by 1.30 before attack-specific penetration. Does not increase base stats.",
+    "stacking": "No duplicate defense action in the same turn and no automatic additional block multiplier.",
+    "cost": "No separate resource cost specified for this new action; do not invent a charge."
+  },
+  "pill_action": {
+    "action_type": "dùng đan",
+    "interpretation": "Taking multiple pills explicitly declared together counts as one use-pill action. Deduct each actual dose. Preserve RecoveryPills.json rates, queues, and caps."
+  },
+  "passive_combat_stats": {
+    "source": "RestartCampaign/Rules/BaseStats.json",
+    "counterattack_resolution": "After successful incoming hit and damage, if recipient is able to act, roll Phản once; on success return one ordinary attack only, not a chosen võ kỹ/pháp kỹ. Use established ordinary-attack rules and costs. No recursive counterattack chain. Does not consume another regular chosen turn action; if player must specify ordinary attack type and none is determined, pause rather than choosing for them.",
+    "block_points": "Đỡ is a nonnegative point stat x; convert to passive damage reduction fraction x/(x+1000) after flat effective defense and penetration, not a percentage point stat. Distinct from +30% active defense.",
+    "counterattack_points": "Phản: nonnegative point stat x, chance x/(1000+x) on eligible incoming hit to retaliate with one ordinary attack, not a skill. No repeated counter chain. Standard ordinary-attack resource costs apply; no invented resource consumption.",
+    "conversion": "rate = x / (1000 + x); displayed percentage = 100 * rate"
+  },
+  "authoritative_rules_index": "RestartCampaign/Rules/CurrentRules.json"
+}
