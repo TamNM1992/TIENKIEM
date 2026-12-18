@@ -913,14 +913,14 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "time": "08:00:03",
-    "elapsed_seconds": 3,
-    "round": 3,
+    "time": "08:00:04",
+    "elapsed_seconds": 4,
+    "round": 4,
     "distance_m": 2,
     "status": "resolved",
     "hp_current": 824019.2967680001,
-    "linh_current": 11174.336961949224,
-    "stamina_current": 13892.076908031255,
+    "linh_current": 8941.86634535938,
+    "stamina_current": 13881.276908031256,
     "hp_damage_received": 0,
     "weapon_linh_stored": 0,
     "action": "Thái Nhạc Thập Tam Kiếm"
@@ -928,8 +928,8 @@
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
     "date": "06-04-30",
-    "round": 3,
-    "elapsed_seconds": 3,
+    "round": 4,
+    "elapsed_seconds": 4,
     "round_duration_seconds": 1,
     "initiative": [
       "han_thiet_son",
@@ -946,10 +946,10 @@
           "accuracy": 4368.031516190948,
           "dodge": 899.4061841119938,
           "probability_percent": 100,
-          "roll_percent": 84.88115651656727,
+          "roll_percent": 68.8107349862589,
           "landed": true,
           "critical_probability_percent": 31.29761475871147,
-          "critical_roll_percent": 62.30156594173422,
+          "critical_roll_percent": 84.01017533908608,
           "critical": false
         },
         "van": 1,
@@ -963,7 +963,7 @@
         "spiritual_blocked": 39528.73017203711,
         "block_percent": 0,
         "damage": 6347.458616149881,
-        "player_hp_after": 355535.0083052275
+        "player_hp_after": 353039.2618122776
       },
       {
         "actor": "ma_long",
@@ -975,8 +975,8 @@
         "actor": "ma_long",
         "type": "phòng thủ",
         "multiplier": 1.3,
-        "activated_in_round": 3,
-        "expires_before_own_turn_in_round": 4,
+        "activated_in_round": 4,
+        "expires_before_own_turn_in_round": 5,
         "armor_effective": 27613.780401809978,
         "spirit_effective": 39528.73017203711,
         "magic_effective": 0,
@@ -992,25 +992,24 @@
     "player_counter_audit": {
       "enabled": false,
       "multiplier": 4.164709800239246,
-      "reason": "explicit player chooses no counterattack this round",
       "executed": false,
       "resource_spent": 0
     },
     "end_state": {
       "player": {
-        "hp": 359386.7204284275,
-        "linh": 846.1987011546145,
+        "hp": 356890.9739354776,
+        "linh": 1202.4631636516067,
         "stamina": 7981.108869029953
       },
       "npc": {
         "hp": 824019.2967680001,
-        "linh": 11174.336961949224,
-        "stamina": 13892.076908031255
+        "linh": 8941.86634535938,
+        "stamina": 13881.276908031256
       }
     },
     "status": "resolved",
     "assumptions": [
-      "Hàn Thiết Sơn keeps the same deliberate charged strike as he tests the defensive stance. Previous defense is active when the faster opponent strikes; Ma Long renews it afterward. No counterattack at player's explicit instruction."
+      "NPC uses one concentrated skill strike to continue the examination; no additional action. Prior defense applies during faster opponent's turn; Ma Long renews it afterward."
     ]
   },
   "combat_events": [
@@ -1426,6 +1425,92 @@
       "assumptions": [
         "Hàn Thiết Sơn keeps the same deliberate charged strike as he tests the defensive stance. Previous defense is active when the faster opponent strikes; Ma Long renews it afterward. No counterattack at player's explicit instruction."
       ]
+    },
+    {
+      "date": "06-04-30",
+      "round": 4,
+      "elapsed_seconds": 4,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 68.8107349862589,
+            "landed": true,
+            "critical_probability_percent": 31.29761475871147,
+            "critical_roll_percent": 84.01017533908608,
+            "critical": false
+          },
+          "van": 1,
+          "linh_spent": 2232.470616589844,
+          "stamina_spent": 10.8,
+          "raw_physical": 8126.950279880972,
+          "raw_spiritual": 45876.18878818699,
+          "effective_armor_after_penetration": 23057.50663551133,
+          "effective_spirit_defense": 39528.73017203711,
+          "armor_blocked": 8126.950279880972,
+          "spiritual_blocked": 39528.73017203711,
+          "block_percent": 0,
+          "damage": 6347.458616149881,
+          "player_hp_after": 353039.2618122776
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 4,
+          "expires_before_own_turn_in_round": 5,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 356890.9739354776,
+          "linh": 1202.4631636516067,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 8941.86634535938,
+          "stamina": 13881.276908031256
+        }
+      },
+      "status": "resolved",
+      "assumptions": [
+        "NPC uses one concentrated skill strike to continue the examination; no additional action. Prior defense applies during faster opponent's turn; Ma Long renews it afterward."
+      ]
     }
   ],
   "combat_corrections": [],
@@ -1437,9 +1522,9 @@
       "duration_seconds_per_dose": 30,
       "rate_hp_per_second": 3851.7121232000004,
       "total_hp": 231102.72739200003,
-      "recovered_hp": 11555.1363696,
-      "remaining_hp": 219547.5910224,
-      "remaining_seconds": 57
+      "recovered_hp": 15406.848492800002,
+      "remaining_hp": 215695.8788992,
+      "remaining_seconds": 56
     },
     {
       "id": "tu_nguyen_dan_2",
@@ -1448,10 +1533,10 @@
       "duration_seconds_per_dose": 14.034517967231189,
       "rate_linh_per_second": 356.2644624969923,
       "total_linh": 15000,
-      "recovered_linh": 1068.7933874909768,
-      "remaining_linh": 13931.206612509022,
-      "remaining_seconds": 39.103553901693566,
-      "remaining_rounds": 40,
+      "recovered_linh": 1425.0578499879691,
+      "remaining_linh": 13574.94215001203,
+      "remaining_seconds": 38.10355390169356,
+      "remaining_rounds": 39,
       "rate_basis": "10% Phát",
       "phat": 3562.6446249699225
     }
