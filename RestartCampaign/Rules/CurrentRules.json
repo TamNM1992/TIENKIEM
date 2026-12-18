@@ -202,8 +202,8 @@
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:33",
-    "location": "Bí cảnh Ngũ Nhạc — chân vách đá, rừng Thạch Vụ",
+    "time": "11:00:37",
+    "location": "Bí cảnh Ngũ Nhạc — hốc đá sâu, rừng Thạch Vụ",
     "status": "exploring",
     "player": "ma_long",
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
@@ -211,6 +211,6 @@
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "Arrived at the concentrated aura; visually verified a small pool fed by a rock fissure, sensed an unidentified intermittent aura deeper within; concealment active, no combat or harvest."
+    "note": "Inside the rock fissure, Ma Long visually confirmed the intermittent aura originates from an unidentified intact egg-like object with detectable life force. Concealment maintained; neither touched nor collected."
   }
 }
