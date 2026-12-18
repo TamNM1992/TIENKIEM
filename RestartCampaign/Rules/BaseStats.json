@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1.",
+  "rows": [
+    {
+      "id": "linh",
+      "name": "Linh lực",
+      "unit": "",
+      "minimum": 500,
+      "maximum": 1000,
+      "per_point": 0,
+      "cluster": null
+    },
+    {
+      "id": "hp",
+      "name": "Máu",
+      "unit": "",
+      "minimum": 1000,
+      "maximum": 2000,
+      "per_point": 100,
+      "cluster": null
+    },
+    {
+      "id": "crit_damage_percent",
+      "name": "Bạo thương",
+      "unit": "%",
+      "minimum": 120,
+      "maximum": 130,
+      "per_point": 0.1,
+      "cluster": null
+    },
+    {
+      "id": "linh_attack",
+      "name": "Linh công",
+      "unit": "/Linh",
+      "minimum": 0.4,
+      "maximum": 0.8,
+      "per_point": 0.01,
+      "cluster": "LINH_CAN"
+    },
+    {
+      "id": "suc",
+      "name": "Súc",
+      "unit": "",
+      "minimum": 200,
+      "maximum": 500,
+      "per_point": 20,
+      "cluster": "LINH_CAN"
+    },
+    {
+      "id": "phat",
+      "name": "Phát",
+      "unit": "Linh/s",
+      "minimum": 70,
+      "maximum": 150,
+      "per_point": 5,
+      "cluster": "LINH_CAN"
+    },
+    {
+      "id": "spirit_defense",
+      "name": "Thủ linh",
+      "unit": "",
+      "minimum": 4,
+      "maximum": 8,
+      "per_point": 2,
+      "cluster": "LINH_CAN"
+    },
+    {
+      "id": "physical",
+      "name": "Vật lý",
+      "unit": "/Thể",
+      "minimum": 4,
+      "maximum": 8,
+      "per_point": 0.01,
+      "cluster": "THE_CHAT"
+    },
+    {
+      "id": "stamina",
+      "name": "Thể",
+      "unit": "",
+      "minimum": 200,
+      "maximum": 400,
+      "per_point": 20,
+      "cluster": "THE_CHAT"
+    },
+    {
+      "id": "combo",
+      "name": "Liên",
+      "unit": "đòn/s",
+      "minimum": 0.5,
+      "maximum": 0.7,
+      "per_point": 0.02,
+      "cluster": "THE_CHAT"
+    },
+    {
+      "id": "armor",
+      "name": "Giáp",
+      "unit": "",
+      "minimum": 20,
+      "maximum": 40,
+      "per_point": 2,
+      "cluster": "THE_CHAT"
+    },
+    {
+      "id": "speed_m_s",
+      "name": "Tốc",
+      "unit": "m/s",
+      "minimum": 10,
+      "maximum": 12,
+      "per_point": 0.05,
+      "cluster": "NHANH_NHAY"
+    },
+    {
+      "id": "dodge",
+      "name": "Né",
+      "unit": "%",
+      "minimum": 20,
+      "maximum": 50,
+      "per_point": 0.1,
+      "cluster": "NHANH_NHAY"
+    },
+    {
+      "id": "block_percent",
+      "name": "Đỡ",
+      "unit": "%",
+      "minimum": 1,
+      "maximum": 3,
+      "per_point": 0.01,
+      "cluster": "NHANH_NHAY"
+    },
+    {
+      "id": "counterattack_percent",
+      "name": "Phản kích",
+      "unit": "%",
+      "minimum": 1,
+      "maximum": 3,
+      "per_point": 0.01,
+      "cluster": "NHANH_NHAY"
+    },
+    {
+      "id": "control",
+      "name": "Khống",
+      "unit": "",
+      "minimum": 100,
+      "maximum": 150,
+      "per_point": 1,
+      "cluster": "TINH_THAN"
+    },
+    {
+      "id": "conceal",
+      "name": "Ẩn",
+      "unit": "",
+      "minimum": 100,
+      "maximum": 150,
+      "per_point": 1,
+      "cluster": "TINH_THAN"
+    },
+    {
+      "id": "accuracy",
+      "name": "Chuẩn",
+      "unit": "",
+      "minimum": 100,
+      "maximum": 150,
+      "per_point": 0.1,
+      "cluster": "TINH_THAN"
+    },
+    {
+      "id": "crit_percent",
+      "name": "Bạo kích",
+      "unit": "%",
+      "minimum": 1,
+      "maximum": 2,
+      "per_point": 0.03,
+      "cluster": "TINH_THAN"
+    },
+    {
+      "id": "magic_attack",
+      "name": "Ma công",
+      "unit": "/Mana",
+      "minimum": 0.4,
+      "maximum": 0.8,
+      "per_point": 0.01,
+      "cluster": "MA_LUC"
+    },
+    {
+      "id": "mana",
+      "name": "Mana",
+      "unit": "",
+      "minimum": 300,
+      "maximum": 600,
+      "per_point": 30,
+      "cluster": "MA_LUC"
+    },
+    {
+      "id": "tu",
+      "name": "Tụ",
+      "unit": "Mana/s",
+      "minimum": 50,
+      "maximum": 200,
+      "per_point": 5,
+      "cluster": "MA_LUC"
+    },
+    {
+      "id": "magic_defense",
+      "name": "Kháng ma",
+      "unit": "",
+      "minimum": 3,
+      "maximum": 7,
+      "per_point": 2,
+      "cluster": "MA_LUC"
+    }
+  ],
+  "allocation": {
+    "core_effect": {
+      "LINH_CAN": 0.35,
+      "THE_CHAT": 0.35,
+      "NHANH_NHAY": 0.45,
+      "TINH_THAN": 0.35,
+      "MA_LUC": 0.35
+    },
+    "hp_point_effect": 2,
+    "direct_point_effect": 1,
+    "per_point_unit": "Absolute amount in table's unit; percentage rows add percentage points, no old relative 0.05% multiplier. Linh capacity cannot be directly purchased.",
+    "crit_damage_growth": "No realm or core growth; direct allocations only."
+  },
+  "defense": {
+    "block_percent": "Passive percent reduction of remaining incoming damage after effective defenses and penetration; clamp applied percentage to 0–100 without altering stored stat. Distinct from +30% active defensive action.",
+    "counterattack_percent": "Percent chance to retaliate with one selected attack on successful incoming hit. Clamp applied probability to 0–100. Player chooses protagonist's counterattack, NPC chooses own; normal skill eligibility and resource cost apply. Immediate reactive attack, not an additional normal chosen turn action; no recursive retaliations. Timing, standard costs, and anti-recursion are GM implementation conventions pending any player revision."
+  },
+  "migration": {
+    "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
+    "growth": "Retain established per-character realm-growth ratios and special physique growth coefficients; preserve earned and assigned points, unchanged at every realm. New stat increments supersede old table increments. No growth bonus for ordinary NPC.",
+    "removed": [
+      "stamina_recovery_percent_per_min"
+    ],
+    "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
+    "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively."
+  }
+}
