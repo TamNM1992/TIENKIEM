@@ -1,7 +1,7 @@
 {
-  "schema_version": 13,
+  "schema_version": 14,
   "campaign": "xianxia-restart-year6",
-  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope. Latest 2026-12-18 player tables replace prior BaseStats and realm growth inputs. Latest player 90-row realm revision replaces LINH and AptitudePoints; all other input columns preserved.",
+  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope. Latest 2026-12-18 player tables replace prior BaseStats and realm growth inputs. Latest player 90-row realm revision replaces LINH and AptitudePoints; all other input columns preserved. Latest player BaseStat image supersedes all older base/per-point values.",
   "scope": "Current campaign and active combatants",
   "rules": {
     "base_stats": "BaseStats.json",
@@ -181,7 +181,8 @@
     "Ma Long explicitly disabled Phản in round 3; no resource spent. Per-round opt-in precedes initiative; toggle is not a selected main action.",
     "2026-12-18: BaseStats schema 12, CharacterGrowth schema 7 with 90 exact realm rows. Use explicit MAU growth, never double it again; ×2 remains the allocation effect for direct HP points. SpiritCostPercent is breakthrough cost, not LINH growth. Fresh simulation uses new AptitudePoints and LINH thresholds. Current character checkpoint is not rebuilt by rule update.",
     "Potential source anomalies retained: 6.7 MAU=2, 8.7 BreakthroughChance=11, 1.2 and 1.3 THE_CHAT=20 and TINH_THAN=5.",
-    "Latest realm revision: LINH grows by 11–100% per row (10×Stage+Tier). AptitudePoints equals LINH/10. In fresh-character 1.1 initialization retain base stats and initial aptitude award; rows 1.2 onward model actual transitions. The 1.1 row's nonzero values are stored, not double counted."
+    "Latest realm revision: LINH grows by 11–100% per row (10×Stage+Tier). AptitudePoints equals LINH/10. In fresh-character 1.1 initialization retain base stats and initial aptitude award; rows 1.2 onward model actual transitions. The 1.1 row's nonzero values are stored, not double counted.",
+    "BaseStats v13: Súc 5/point; Phát 10–40, 2/point; Thể 5/point; Liên 0.005/point; Chặn and Bạo 0.001/point; Phản 0.005/point; Mana 6/point; Tụ 10–40, 2/point. CharacterGrowth realm table unchanged. All previous numeric notes are historical where inconsistent."
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
