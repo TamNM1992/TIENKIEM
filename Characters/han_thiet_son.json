@@ -799,18 +799,16 @@
     "counterattack_points": 67.78732378416228
   },
   "defense": {
-    "armor_effective": 1469663.7373036728,
+    "armor_effective": 1863.1130509814004,
     "spirit_effective": 29842.78708179669,
     "magic_effective": 0,
     "physical_points": 45.3,
     "armor_points": 40.3,
     "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-    "calculation_revision": 7,
+    "calculation_revision": 6,
     "linh_attack_points": 14.7,
     "spirit_defense_points": 14.7,
-    "spirit_formula_revision": 6,
-    "armor_formula_revision": 6,
-    "magic_formula_revision": 6
+    "spirit_formula_revision": 5
   },
   "equipment": [
     {
@@ -2113,7 +2111,7 @@
     "magic_defense": 246.38461705303556
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 5,
+  "stat_table_version": 4,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -3636,39 +3634,6 @@
           "spirit_defense": 321.09228466093754
         }
       ],
-      "round": 1,
-      "preserve_historical_combat": true
-    },
-    {
-      "reason": "New per-channel defense formulas",
-      "old_defense": {
-        "armor_effective": 1863.1130509814004,
-        "spirit_effective": 29842.78708179669,
-        "magic_effective": 0,
-        "physical_points": 45.3,
-        "armor_points": 40.3,
-        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-        "calculation_revision": 6,
-        "linh_attack_points": 14.7,
-        "spirit_defense_points": 14.7,
-        "spirit_formula_revision": 5
-      },
-      "new_defense": {
-        "armor_effective": 1469663.7373036728,
-        "spirit_effective": 29842.78708179669,
-        "magic_effective": 0,
-        "physical_points": 45.3,
-        "armor_points": 40.3,
-        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-        "calculation_revision": 7,
-        "linh_attack_points": 14.7,
-        "spirit_defense_points": 14.7,
-        "spirit_formula_revision": 6,
-        "armor_formula_revision": 6,
-        "magic_formula_revision": 6
-      },
-      "G": 2,
-      "R": 2.5,
       "round": 1,
       "preserve_historical_combat": true
     }
