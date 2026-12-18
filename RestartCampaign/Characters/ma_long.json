@@ -811,15 +811,24 @@
   },
   "combat_checkpoint": {
     "date": "06-04-30",
-    "time": "08:00:01",
-    "elapsed_seconds": 1,
-    "hp_current": 305774.6044923932,
-    "linh_current": 0,
+    "time": "08:00:00",
+    "elapsed_seconds": 0,
+    "round": 1,
+    "distance_m": 2,
+    "status": "await_player_counterattack_type",
+    "pending_counterattack": {
+      "actor": "ma_long",
+      "target": "han_thiet_son",
+      "count": 4,
+      "resolved": 0,
+      "requires": "ordinary attack type",
+      "source": "Phản in Hàn Thiết Sơn's first turn"
+    },
+    "hp_current": 360526.5012911273,
+    "linh_current": 846.1987011546145,
     "stamina_current": 7981.108869029953,
     "active_pills": [],
     "active_defense": null,
-    "status": "resolved",
-    "distance_m": 2,
     "conceal_active": false,
     "conceal_effective": 2179.1409870307525
   },
@@ -833,14 +842,14 @@
   ],
   "combat_events": [
     {
-      "date": "06-04-30",
-      "elapsed_seconds": 1,
-      "round_duration_seconds": 1,
+      "round": 1,
       "initiative": [
         "han_thiet_son",
         "ma_long"
       ],
+      "clock_elapsed_seconds": 0,
       "starting_distance_m": 30,
+      "ending_distance_m": 2,
       "actions": [
         {
           "actor": "han_thiet_son",
@@ -853,165 +862,57 @@
           "actor": "han_thiet_son",
           "type": "tấn công",
           "action": "Thái Nhạc Thập Tam Kiếm",
-          "reactive": false,
           "hit_audit": {
             "accuracy": 4368.031516190948,
             "dodge": 899.4061841119938,
             "probability_percent": 100,
-            "roll_percent": 62.53449215094549,
+            "roll_percent": 26.149506700545977,
             "landed": true,
-            "critical_probability_percent": 37.54467945907034,
-            "critical_roll_percent": 12.449524775066367,
+            "critical_probability_percent": 34.42114710889091,
+            "critical_roll_percent": 19.09925979070859,
             "critical": true
           },
           "van": 1,
-          "linh_spent": 2947.340569058594,
+          "linh_spent": 2232.470616589844,
           "stamina_spent": 10.8,
           "raw_physical": 9752.340335857165,
-          "raw_spiritual": 72679.70365984326,
-          "armor_blocked": 462.19631281051704,
-          "spiritual_blocked": 642.2053673173483,
-          "block_rate": 0.023743888707271177,
-          "block_damage_reduced": 1931.034487965713,
-          "physical_damage": 9069.559877288908,
-          "spiritual_damage": 70327.04795031794,
-          "damage": 79396.60782760686,
-          "player_hp_after": 305774.6044923932,
-          "npc_linh_after": 14924.408242660164,
-          "npc_stamina_after": 13913.676908031253
-        },
-        {
-          "actor": "ma_long",
-          "type": "chuẩn bị",
-          "skill": "Vô Tướng Liễm Tức Quyết",
-          "linh_spent": 20,
-          "conceal_effective": 3813.496727303817,
-          "visual_invisibility": false
-        },
-        {
-          "actor": "ma_long",
-          "type": "tấn công",
-          "action": "Hỗn Nguyên Phá Diệt",
-          "conceal_linh_spent": 20,
-          "linh_spent": 826.1987011546145,
-          "suc": 826.1987011546145,
-          "phat": 3748.6981759711875,
-          "attack_coefficient": 18.527032503607128,
-          "skill_multiplier": 1.785,
-          "van": 1,
-          "hit_audit": {
-            "accuracy": 2884.1063304130207,
-            "dodge": 1729.5748893499222,
-            "probability_percent": 100,
-            "roll_percent": 2.0222100922770214,
-            "landed": true,
-            "critical_probability_percent": 27.84713187646425,
-            "critical_roll_percent": 60.37203011909921,
-            "critical": false
-          },
-          "projectile_speed": 136,
-          "flight_seconds": 0.014705882352941176,
-          "raw_damage": 27323.013190452217,
-          "arrival_damage": 27282.832288701553,
-          "defense": 384.0263724544813,
-          "block_rate": 0.08215050026637508,
-          "block_damage_reduced": 2209.7503625878267,
-          "damage": 24689.055553659244,
-          "npc_hp_after": 799330.2412143409,
-          "player_linh_after": 0,
-          "conceal_active": false
+          "raw_spiritual": 55051.42654582439,
+          "effective_armor_after_penetration": 17736.543565777945,
+          "effective_spirit_defense": 30406.715516951623,
+          "armor_blocked": 9752.340335857165,
+          "spiritual_blocked": 30406.715516951623,
+          "block_percent": 0,
+          "physical_damage": 0,
+          "spiritual_damage": 24644.711028872767,
+          "damage": 24644.711028872767,
+          "player_hp_after": 360526.5012911273
         }
       ],
-      "assumptions": [
-        "Replay original player opening order (Vô Tướng Liễm Tức Quyết toggle then Hỗn Nguyên Phá Diệt); aura concealment is not invisibility. Treat previously declared toggle as preparation within the player turn, not a new offensive action; standalone classification is unconfirmed.",
-        "Retain preduel Linh from first archived action, no auto-refill; refund pills used in superseded duel; restore full HP and Thể at the original start.",
-        "NPC chooses movement + one deliberate charged strike, consistent with examination objective. Apply one-second Phát budget, distinct action types, and per-hit counter checks; no extra energy from a reactive attack. Fresh rolls, no outcome carryover.",
-        "Vận scales damage output, not accuracy, using HP at that attack. Ranged projectile damage decay is linear per flight second, established by the prior 2m shot. Preserve existing provisional conceal cost, 20 Linh/s."
-      ],
-      "npc": {
-        "action": "Thái Nhạc Thập Tam Kiếm",
-        "reactive": false,
-        "hit_audit": {
-          "accuracy": 4368.031516190948,
-          "dodge": 899.4061841119938,
-          "probability_percent": 100,
-          "roll_percent": 62.53449215094549,
-          "landed": true,
-          "critical_probability_percent": 37.54467945907034,
-          "critical_roll_percent": 12.449524775066367,
-          "critical": true
-        },
-        "van": 1,
-        "linh_spent": 2947.340569058594,
-        "stamina_spent": 10.8,
-        "raw_physical": 9752.340335857165,
-        "raw_spiritual": 72679.70365984326,
-        "armor_blocked": 462.19631281051704,
-        "spiritual_blocked": 642.2053673173483,
-        "block_rate": 0.023743888707271177,
-        "block_damage_reduced": 1931.034487965713,
-        "physical_damage": 9069.559877288908,
-        "spiritual_damage": 70327.04795031794,
-        "damage": 79396.60782760686,
-        "player_hp_after": 305774.6044923932,
-        "npc_linh_after": 14924.408242660164,
-        "npc_stamina_after": 13913.676908031253
-      },
       "player_counter_audit": {
-        "probability_percent": 5.24373491146788,
-        "roll_percent": 83.68089992928088,
-        "triggered": false
+        "rate": 4.164709800239246,
+        "guaranteed": 4,
+        "fractional_probability": 0.16470980023924575,
+        "roll": 0.7949287295820245,
+        "count": 4,
+        "resolved": 0,
+        "status": "await_player_ordinary_attack_type"
       },
+      "status": "await_player_counterattack_type",
       "player": {
-        "action": "Hỗn Nguyên Phá Diệt",
-        "conceal_linh_spent": 20,
-        "linh_spent": 826.1987011546145,
-        "suc": 826.1987011546145,
-        "phat": 3748.6981759711875,
-        "attack_coefficient": 18.527032503607128,
-        "skill_multiplier": 1.785,
-        "van": 1,
-        "hit_audit": {
-          "accuracy": 2884.1063304130207,
-          "dodge": 1729.5748893499222,
-          "probability_percent": 100,
-          "roll_percent": 2.0222100922770214,
-          "landed": true,
-          "critical_probability_percent": 27.84713187646425,
-          "critical_roll_percent": 60.37203011909921,
-          "critical": false
-        },
-        "projectile_speed": 136,
-        "flight_seconds": 0.014705882352941176,
-        "raw_damage": 27323.013190452217,
-        "arrival_damage": 27282.832288701553,
-        "defense": 384.0263724544813,
-        "block_rate": 0.08215050026637508,
-        "block_damage_reduced": 2209.7503625878267,
-        "damage": 24689.055553659244,
-        "npc_hp_after": 799330.2412143409,
-        "player_linh_after": 0,
-        "conceal_active": false
+        "hp": 360526.5012911273,
+        "linh": 846.1987011546145,
+        "stamina": 7981.108869029953
       },
-      "npc_counter_audit": {
-        "probability_percent": 6.348391882376804,
-        "roll_percent": 36.885558944911814,
-        "triggered": false
+      "npc": {
+        "hp": 824019.2967680001,
+        "linh": 15639.278195128913,
+        "stamina": 13913.676908031253
       },
-      "ending_distance_m": 2,
-      "status": "resolved",
-      "end_state": {
-        "player": {
-          "hp": 305774.6044923932,
-          "linh": 0,
-          "stamina": 7981.108869029953
-        },
-        "npc": {
-          "hp": 799330.2412143409,
-          "linh": 14924.408242660164,
-          "stamina": 13913.676908031253
-        }
-      }
+      "assumptions": [
+        "NPC uses established examination opener: approach 28m to 2m and attack once with a charged Thái Nhạc Thập Tam Kiếm; does not expend additional strikes because testing rather than killing.",
+        "One second Phát output budget, equipment Súc cap, prior mastery formula, no player action chosen. New random rolls drawn.",
+        "Existing rules require ordinary counterattack type to be specified if not established; player has no defined ordinary attack profile. Do not resolve pending counters or advance global clock."
+      ]
     }
   ],
   "combat_corrections": [],
@@ -2827,6 +2728,228 @@
           "Ngoc_Huyet": 2,
           "Tu_Nguyen": 3
         }
+      }
+    },
+    {
+      "reason": "Player requested duel restart under latest Đỡ/Chặn/Phản rules; initiative Tốc descending",
+      "old_checkpoint": {
+        "date": "06-04-30",
+        "time": "08:00:01",
+        "elapsed_seconds": 1,
+        "hp_current": 305774.6044923932,
+        "linh_current": 0,
+        "stamina_current": 7981.108869029953,
+        "active_pills": [],
+        "active_defense": null,
+        "status": "resolved",
+        "distance_m": 2,
+        "conceal_active": false,
+        "conceal_effective": 2179.1409870307525
+      },
+      "old_events": [
+        {
+          "date": "06-04-30",
+          "elapsed_seconds": 1,
+          "round_duration_seconds": 1,
+          "initiative": [
+            "han_thiet_son",
+            "ma_long"
+          ],
+          "starting_distance_m": 30,
+          "actions": [
+            {
+              "actor": "han_thiet_son",
+              "type": "di chuyển",
+              "distance_m": 28,
+              "stamina_spent": 14,
+              "ending_distance_m": 2
+            },
+            {
+              "actor": "han_thiet_son",
+              "type": "tấn công",
+              "action": "Thái Nhạc Thập Tam Kiếm",
+              "reactive": false,
+              "hit_audit": {
+                "accuracy": 4368.031516190948,
+                "dodge": 899.4061841119938,
+                "probability_percent": 100,
+                "roll_percent": 62.53449215094549,
+                "landed": true,
+                "critical_probability_percent": 37.54467945907034,
+                "critical_roll_percent": 12.449524775066367,
+                "critical": true
+              },
+              "van": 1,
+              "linh_spent": 2947.340569058594,
+              "stamina_spent": 10.8,
+              "raw_physical": 9752.340335857165,
+              "raw_spiritual": 72679.70365984326,
+              "armor_blocked": 462.19631281051704,
+              "spiritual_blocked": 642.2053673173483,
+              "block_rate": 0.023743888707271177,
+              "block_damage_reduced": 1931.034487965713,
+              "physical_damage": 9069.559877288908,
+              "spiritual_damage": 70327.04795031794,
+              "damage": 79396.60782760686,
+              "player_hp_after": 305774.6044923932,
+              "npc_linh_after": 14924.408242660164,
+              "npc_stamina_after": 13913.676908031253
+            },
+            {
+              "actor": "ma_long",
+              "type": "chuẩn bị",
+              "skill": "Vô Tướng Liễm Tức Quyết",
+              "linh_spent": 20,
+              "conceal_effective": 3813.496727303817,
+              "visual_invisibility": false
+            },
+            {
+              "actor": "ma_long",
+              "type": "tấn công",
+              "action": "Hỗn Nguyên Phá Diệt",
+              "conceal_linh_spent": 20,
+              "linh_spent": 826.1987011546145,
+              "suc": 826.1987011546145,
+              "phat": 3748.6981759711875,
+              "attack_coefficient": 18.527032503607128,
+              "skill_multiplier": 1.785,
+              "van": 1,
+              "hit_audit": {
+                "accuracy": 2884.1063304130207,
+                "dodge": 1729.5748893499222,
+                "probability_percent": 100,
+                "roll_percent": 2.0222100922770214,
+                "landed": true,
+                "critical_probability_percent": 27.84713187646425,
+                "critical_roll_percent": 60.37203011909921,
+                "critical": false
+              },
+              "projectile_speed": 136,
+              "flight_seconds": 0.014705882352941176,
+              "raw_damage": 27323.013190452217,
+              "arrival_damage": 27282.832288701553,
+              "defense": 384.0263724544813,
+              "block_rate": 0.08215050026637508,
+              "block_damage_reduced": 2209.7503625878267,
+              "damage": 24689.055553659244,
+              "npc_hp_after": 799330.2412143409,
+              "player_linh_after": 0,
+              "conceal_active": false
+            }
+          ],
+          "assumptions": [
+            "Replay original player opening order (Vô Tướng Liễm Tức Quyết toggle then Hỗn Nguyên Phá Diệt); aura concealment is not invisibility. Treat previously declared toggle as preparation within the player turn, not a new offensive action; standalone classification is unconfirmed.",
+            "Retain preduel Linh from first archived action, no auto-refill; refund pills used in superseded duel; restore full HP and Thể at the original start.",
+            "NPC chooses movement + one deliberate charged strike, consistent with examination objective. Apply one-second Phát budget, distinct action types, and per-hit counter checks; no extra energy from a reactive attack. Fresh rolls, no outcome carryover.",
+            "Vận scales damage output, not accuracy, using HP at that attack. Ranged projectile damage decay is linear per flight second, established by the prior 2m shot. Preserve existing provisional conceal cost, 20 Linh/s."
+          ],
+          "npc": {
+            "action": "Thái Nhạc Thập Tam Kiếm",
+            "reactive": false,
+            "hit_audit": {
+              "accuracy": 4368.031516190948,
+              "dodge": 899.4061841119938,
+              "probability_percent": 100,
+              "roll_percent": 62.53449215094549,
+              "landed": true,
+              "critical_probability_percent": 37.54467945907034,
+              "critical_roll_percent": 12.449524775066367,
+              "critical": true
+            },
+            "van": 1,
+            "linh_spent": 2947.340569058594,
+            "stamina_spent": 10.8,
+            "raw_physical": 9752.340335857165,
+            "raw_spiritual": 72679.70365984326,
+            "armor_blocked": 462.19631281051704,
+            "spiritual_blocked": 642.2053673173483,
+            "block_rate": 0.023743888707271177,
+            "block_damage_reduced": 1931.034487965713,
+            "physical_damage": 9069.559877288908,
+            "spiritual_damage": 70327.04795031794,
+            "damage": 79396.60782760686,
+            "player_hp_after": 305774.6044923932,
+            "npc_linh_after": 14924.408242660164,
+            "npc_stamina_after": 13913.676908031253
+          },
+          "player_counter_audit": {
+            "probability_percent": 5.24373491146788,
+            "roll_percent": 83.68089992928088,
+            "triggered": false
+          },
+          "player": {
+            "action": "Hỗn Nguyên Phá Diệt",
+            "conceal_linh_spent": 20,
+            "linh_spent": 826.1987011546145,
+            "suc": 826.1987011546145,
+            "phat": 3748.6981759711875,
+            "attack_coefficient": 18.527032503607128,
+            "skill_multiplier": 1.785,
+            "van": 1,
+            "hit_audit": {
+              "accuracy": 2884.1063304130207,
+              "dodge": 1729.5748893499222,
+              "probability_percent": 100,
+              "roll_percent": 2.0222100922770214,
+              "landed": true,
+              "critical_probability_percent": 27.84713187646425,
+              "critical_roll_percent": 60.37203011909921,
+              "critical": false
+            },
+            "projectile_speed": 136,
+            "flight_seconds": 0.014705882352941176,
+            "raw_damage": 27323.013190452217,
+            "arrival_damage": 27282.832288701553,
+            "defense": 384.0263724544813,
+            "block_rate": 0.08215050026637508,
+            "block_damage_reduced": 2209.7503625878267,
+            "damage": 24689.055553659244,
+            "npc_hp_after": 799330.2412143409,
+            "player_linh_after": 0,
+            "conceal_active": false
+          },
+          "npc_counter_audit": {
+            "probability_percent": 6.348391882376804,
+            "roll_percent": 36.885558944911814,
+            "triggered": false
+          },
+          "ending_distance_m": 2,
+          "status": "resolved",
+          "end_state": {
+            "player": {
+              "hp": 305774.6044923932,
+              "linh": 0,
+              "stamina": 7981.108869029953
+            },
+            "npc": {
+              "hp": 799330.2412143409,
+              "linh": 14924.408242660164,
+              "stamina": 13913.676908031253
+            }
+          }
+        }
+      ],
+      "old_corrections": [],
+      "reset": {
+        "date": "06-04-30",
+        "time": "08:00:00",
+        "elapsed_seconds": 0,
+        "distance_m": 30,
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 846.1987011546145,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 17871.748811718757,
+          "stamina": 13938.476908031253
+        },
+        "refunded_pills_grade2": {
+          "Ngoc_Huyet": 0,
+          "Tu_Nguyen": 0
+        },
+        "refund_reason": "No doses consumed in just-superseded first-round replay; do not duplicate earlier refunds."
       }
     }
   ],
