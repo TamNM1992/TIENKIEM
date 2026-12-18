@@ -1,5 +1,5 @@
 {
-  "schema_version": 9,
+  "schema_version": 10,
   "campaign": "xianxia-restart-year6",
   "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
   "scope": "Current campaign and active combatants",
@@ -53,7 +53,6 @@
     ],
     "linh_recovery": "0.10 * Phát per second, total recovery limited by actual pill capacity and max Linh; same effect pills queue.",
     "health_recovery": "Ngọc Huyết Đan II = 0.30 * max HP over 30 seconds per dose.",
-    "counterattack_count": "floor(Phản) + Bernoulli(frac(Phản)) per eligible opposing 1-second turn; ordinary attacks only",
     "ordinary_attacks": {
       "authority": "Player: normal attacks have three channels with per-strike resource costs and ranged damage decay of 1% compounded per meter.",
       "types": {
@@ -79,14 +78,15 @@
           "defense": "Kháng thực; unavailable when Ma lực locked"
         }
       },
-      "execution": "Cost is per ordinary strike and distinct from skill costs. Ordinary attacks use skill multiplier 1; retain explicit equipment bonuses/efficiency and established penetration only where applicable. Follow standard hit/critical, defenses and Đỡ. A full-cost ordinary strike requires sufficient remaining resource and budget; do not create resources. Ordinary spirit and magic costs explicitly exempt these strikes from the one-second minimum output per strike; aggregate output limits for the round still apply. Liên governs active normal attacks; Phản governs reaction counts.",
+      "execution": "Cost is per ordinary strike and distinct from skill costs. Ordinary attacks use skill multiplier 1; retain explicit equipment bonuses/efficiency and established penetration only where applicable. Follow standard hit/critical, defenses and Đỡ. A full-cost ordinary strike requires sufficient remaining resource and budget; do not create resources. Ordinary spirit and magic costs explicitly exempt these strikes from the one-second minimum output per strike; aggregate output limits for the round still apply. Liên governs active normal attacks; Phản scales the raw damage of a single automatic reaction.",
       "ranged_decay": {
         "scope": "Ordinary attacks delivered at range in any applicable channel; existing ranged skills keep their own decay rules.",
         "formula": "D_arrival = D_raw * 0.99^distance_m",
         "interpretation": "Each additional meter loses 1% of remaining damage (multiplicative cumulative decay), not 1 percentage point of original damage. Fractional meters use continuous exponent; apply before flat defense. This is the interpretation of 'lũy tiến 1m', subject to player correction.",
         "distance": "Actual projectile travel distance; no arbitrary projectile speed or range added."
       }
-    }
+    },
+    "counterattack_multiplier": "If Phản>0 on eligible trigger: raw_counter_damage = ordinary_raw_damage * Phản; one strike, one normal strike cost, one hit/crit roll, one flat defense subtraction."
   },
   "round": {
     "seconds": 1,
@@ -101,7 +101,7 @@
       "phòng thủ"
     ],
     "player_control": "Never choose further actions for the protagonist without instruction.",
-    "reaction": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. Phản triggers automatically from the stat, outside chosen actions, without asking player to select an attack on every trigger. Select an established default ordinary attack channel based on the character's combat style (Ma Long: ranged Linh công; Hàn Thiết Sơn: physical sword). If resources insufficient for that ordinary strike, skip it; no arbitrary switch between channels or extra resource creation. Player may explicitly set or change a default. Retain once-per-eligible-opponent-turn trigger, no recursive reactions, ordinary costs and reach/accuracy/critical/defense rules.",
+    "reaction": "Once per eligible opposing participant's turn after a successful incoming non-reaction hit, if the defender can act and Phản>0, automatically resolve exactly one normal attack using their established default channel (Ma Long: Linh công; Hàn Thiết Sơn: physical sword). Multiply pre-defense ordinary attack damage by Phản, including fractional values. This is one strike with one hit/crit roll; no fractional chance roll, no chained reactions, no chosen action or additional seconds. Retain ordinary per-strike resource cost and existing resource/output limits; because only damage was changed, cost is for one ordinary strike, not multiplied by Phản (implementation interpretation subject to player correction). Skip if the normal strike is unavailable or cannot be paid; no arbitrary channel switch.",
     "resource_cap": "Aggregate one-second Phát (Linh) and Tụ (Mana) output budgets per participant per round, capped by actual remaining resources and applicable storage/weapon constraints; no additional output budget for reactions. Ordinary strikes debit only their specified per-strike cost.",
     "pill_timing": "Player-declared pill consumption at the start of a round is activated at the starting instant, before attacks, counts as one use-pill action for that round, and has no instantaneous healing. Apply recovery for the elapsed second at the end of the round, with existing queues, rates and cap. Other actions follow Tốc initiative."
   },
@@ -145,6 +145,7 @@
     "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
     "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification.",
     "Chặn PerPoint 0.03, equal to Bạo; rebuild from 1.1, apply prospectively to unresolved attacks. Previously resolved hits and pending reaction remain unchanged.",
-    "Player confirms automatic Phản and start-of-round declared pill intake; current duel first round resolved."
+    "Player confirms automatic Phản and start-of-round declared pill intake; current duel first round resolved.",
+    "Latest Phản rule supersedes multi-attack count and fractional chance. Numeric growth unchanged, normal strike cost retained as interpretation because player changes strength only. No retroactive combat replay."
   ]
 }
