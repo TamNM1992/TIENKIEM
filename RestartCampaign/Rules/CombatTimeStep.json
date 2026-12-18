@@ -22,10 +22,10 @@
   "unresolved": "Distribution of output among multiple strikes, fractional Liên across windows, exact Tốc ties, and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
   "current_checkpoint": {
     "date": "06-04-30",
-    "elapsed_seconds": 1,
-    "round": 1,
+    "elapsed_seconds": 2,
+    "round": 2,
     "status": "resolved",
-    "note": "Round 1 resolved; Ma Long has queued Linh and HP recovery and active defense through before Ma Long's next turn."
+    "note": "Round 2 completed with active Ma Long defense and queued recovery effects."
   },
   "round": {
     "duration_seconds": 1,
