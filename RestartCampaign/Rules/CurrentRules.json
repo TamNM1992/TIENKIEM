@@ -1,7 +1,7 @@
 {
-  "schema_version": 16,
+  "schema_version": 17,
   "campaign": "xianxia-restart-year6",
-  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope. Latest 2026-12-18 player tables replace prior BaseStats and realm growth inputs. Latest player 90-row realm revision replaces LINH and AptitudePoints; all other input columns preserved. Latest player BaseStat image supersedes all older base/per-point values. Player: Liên thực = 0.5 + Liên; multiply physical damage output by Liên thực. Latest confirmed Máu 500–1000, PerPoint 50 (BaseStats v15). Existing character stats rebuilt from 1.1 against final realm table v9.",
+  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope. Latest 2026-12-18 player tables replace prior BaseStats and realm growth inputs. Latest player 90-row realm revision replaces LINH and AptitudePoints; all other input columns preserved. Latest player BaseStat image supersedes all older base/per-point values. Player: Liên thực = 0.5 + Liên; multiply physical damage output by Liên thực. Latest confirmed Máu 500–1000, PerPoint 50 (BaseStats v15). Existing character stats rebuilt from 1.1 against final realm table v9. Latest BaseStats v16 applies Liên 0.001, Né 0.010, Phản 0.001, Chuẩn 0.010 PerPoint; Offset=0 for all rows.",
   "scope": "Current campaign and active combatants",
   "rules": {
     "base_stats": "BaseStats.json",
@@ -20,7 +20,8 @@
       "speed": "use character's actual Tốc (m/s); reduce only for terrain, effects, or deliberate player choice",
       "resolved_segments": "do not automatically rewrite prior resolved movement"
     },
-    "realm_growth_table": "CharacterGrowth.json#realm_table"
+    "realm_growth_table": "CharacterGrowth.json#realm_table",
+    "point_split_simulation": "RestartCampaign/Rules/Simulations/PointSplit_ThreeBuilds.md"
   },
   "characters": [
     "RestartCampaign/Characters/ma_long.json",
@@ -101,7 +102,7 @@
         "scope": "Physical damage output only, before defense; apply once to normal strikes, physical skill components, and physical counterattacks. Spiritual and magic damage components do not receive the multiplier.",
         "interpretation": "Physical attack output is consolidated into one resolved attack using this multiplier, not extra strikes or fractional rolls from Liên; do not double-count Liên. Other channels receive no Liên damage multiplier; their existing non-Liên costs, caps, and resolution rules remain unchanged. Liên is no longer treated as an independent attack-count multiplier.",
         "resource_cost": "Liên does not multiply resource cost unless player adds a rule. Phản still scales its own cost.",
-        "base_stats": "Raw Liên remains in THE_CHAT with BaseStats range and PerPoint unchanged. Liên thực is derived, not independently grown."
+        "base_stats": "Raw Liên remains in THE_CHAT; range and PerPoint follow the active BaseStats. Liên thực is derived, not independently grown."
       }
     },
     "counterattack_multiplier": "When enabled for this round: If Phản>0 on eligible trigger: raw_counter_damage = ordinary_raw_damage * Phản; counter_cost = ordinary_strike_cost * Phản; single strike, one hit/crit roll, one flat defense subtraction. Do not multiply damage twice. If full scaled cost cannot be paid, skip.",
@@ -110,7 +111,7 @@
       "scope": "Physical damage output only, before defense; apply once to normal strikes, physical skill components, and physical counterattacks. Spiritual and magic damage components do not receive the multiplier.",
       "interpretation": "Physical attack output is consolidated into one resolved attack using this multiplier, not extra strikes or fractional rolls from Liên; do not double-count Liên. Other channels receive no Liên damage multiplier; their existing non-Liên costs, caps, and resolution rules remain unchanged. Liên is no longer treated as an independent attack-count multiplier.",
       "resource_cost": "Liên does not multiply resource cost unless player adds a rule. Phản still scales its own cost.",
-      "base_stats": "Raw Liên remains in THE_CHAT with BaseStats range and PerPoint unchanged. Liên thực is derived, not independently grown."
+      "base_stats": "Raw Liên remains in THE_CHAT; range and PerPoint follow the active BaseStats. Liên thực is derived, not independently grown."
     }
   },
   "round": {
@@ -198,7 +199,8 @@
     "Latest realm revision: LINH grows by 11–100% per row (10×Stage+Tier). AptitudePoints equals LINH/10. In fresh-character 1.1 initialization retain base stats and initial aptitude award; rows 1.2 onward model actual transitions. The 1.1 row's nonzero values are stored, not double counted.",
     "BaseStats v13: Súc 5/point; Phát 10–40, 2/point; Thể 5/point; Liên 0.005/point; Chặn and Bạo 0.001/point; Phản 0.005/point; Mana 6/point; Tụ 10–40, 2/point. CharacterGrowth realm table unchanged. All previous numeric notes are historical where inconsistent.",
     "Latest Liên policy supersedes old attack-frequency and fractional Liên rules. Liên thực multiplies only physical damage, not resource costs or Linh/Mana components; apply once before defenses including a physical counterattack. No additional strikes.",
-    "Final character stat migration: BaseStats v15 and CharacterGrowth v9. Rebuild both characters from their original init roll percentiles, retaining historical per-level allocated points, unlock costs, confirmed special physique coefficients, current campaign time and resolved events. Ma Long 311 earned / 301 allocated; Hàn Thiết Sơn 274 earned / 264 allocated. Fresh-formula totals are not retroactive point awards. Future Linh threshold accrual starts at new maxima."
+    "Final character stat migration: BaseStats v15 and CharacterGrowth v9. Rebuild both characters from their original init roll percentiles, retaining historical per-level allocated points, unlock costs, confirmed special physique coefficients, current campaign time and resolved events. Ma Long 311 earned / 301 allocated; Hàn Thiết Sơn 274 earned / 264 allocated. Fresh-formula totals are not retroactive point awards. Future Linh threshold accrual starts at new maxima.",
+    "BaseStats v16: update Liên 0.001, Né 0.010, Phản 0.001, Chuẩn 0.010 PerPoint; all Offset values 0. All other current values and CharacterGrowth v9 unchanged. Recompute fresh-character three-direction simulation, not a retroactive campaign checkpoint migration."
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
