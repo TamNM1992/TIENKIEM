@@ -786,9 +786,9 @@
       "hp_before": 411762.4981814501,
       "hp_after_npc_attack": 361281.9552687444,
       "hp_recovered": 5136.3535904,
-      "linh_recovered": 1.3888888888888888,
+      "linh_recovered": 356.26446249699217,
       "hp_current": 366418.3088591444,
-      "linh_current": 2.7777777777777777,
+      "linh_current": 712.5289249939843,
       "stamina_current": 7981.108869029953,
       "defense_during_npc_attack": {
         "type": "phòng thủ",
@@ -821,13 +821,14 @@
         "tu_nguyen_dan_2": {
           "doses_consumed": 3,
           "consumed_in_round": 2,
-          "duration_seconds_per_dose": 3600,
-          "rate_linh_per_second": 1.3888888888888888,
+          "duration_seconds_per_dose": 14.034517967231192,
+          "rate_linh_per_second": 356.26446249699217,
           "total_linh": 15000,
-          "recovered_linh": 2.7777777777777777,
-          "remaining_linh": 14997.222222222223,
-          "remaining_seconds": 10798,
-          "duration_status": "provisional GM value from previously proposed 60 minutes; not explicitly confirmed by player"
+          "recovered_linh": 712.5289249939843,
+          "remaining_linh": 14287.471075006015,
+          "remaining_seconds": 40.10355390169357,
+          "rate_basis": "10% Phát",
+          "phat": 3562.6446249699216
         }
       }
     },
@@ -836,6 +837,9 @@
       "Previous defensive action remains active during the earlier NPC turn; renew without stacking during player turn. No added action or defense cost.",
       "Apply gradual pill recovery once at round settlement; no extra pill doses. Tụ Nguyên duration remains provisional.",
       "No unrequested extra regeneration or active dodge."
+    ],
+    "corrections": [
+      "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
     ]
   },
   "combat_events": [
@@ -947,9 +951,9 @@
           "Tu_Nguyen_2": 3
         },
         "hp_recovered": 5136.3535904,
-        "linh_recovered": 1.3888888888888888,
+        "linh_recovered": 356.26446249699217,
         "hp_current": 411762.4981814501,
-        "linh_current": 1.3888888888888888,
+        "linh_current": 356.26446249699217,
         "stamina_current": 7981.108869029953,
         "active_defense": {
           "type": "phòng thủ",
@@ -973,13 +977,14 @@
           "tu_nguyen_dan_2": {
             "doses_consumed": 3,
             "consumed_in_round": 2,
-            "duration_seconds_per_dose": 3600,
-            "rate_linh_per_second": 1.3888888888888888,
+            "duration_seconds_per_dose": 14.034517967231192,
+            "rate_linh_per_second": 356.26446249699217,
             "total_linh": 15000,
-            "recovered_linh": 1.3888888888888888,
-            "remaining_linh": 14998.611111111111,
-            "remaining_seconds": 10799,
-            "duration_status": "provisional GM value from previously proposed 60 minutes; not explicitly confirmed by player"
+            "recovered_linh": 356.26446249699217,
+            "remaining_linh": 14643.735537503007,
+            "remaining_seconds": 41.10355390169358,
+            "rate_basis": "10% Phát",
+            "phat": 3562.6446249699216
           }
         }
       },
@@ -988,6 +993,9 @@
         "NPC acts first; player defense is not retroactive. Defense lasts until immediately before next own turn; no separately specified defense resource charge. Multiple declared doses together count as one pill action.",
         "Use first recovery tick at round settlement; same-effect doses queue without rate stacking. Tụ Nguyên duration remains provisional.",
         "No extra attacks, implicit active evasions, or added resource regeneration beyond recorded pill effect."
+      ],
+      "corrections": [
+        "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
       ]
     },
     {
@@ -1032,9 +1040,9 @@
         "hp_before": 411762.4981814501,
         "hp_after_npc_attack": 361281.9552687444,
         "hp_recovered": 5136.3535904,
-        "linh_recovered": 1.3888888888888888,
+        "linh_recovered": 356.26446249699217,
         "hp_current": 366418.3088591444,
-        "linh_current": 2.7777777777777777,
+        "linh_current": 712.5289249939843,
         "stamina_current": 7981.108869029953,
         "defense_during_npc_attack": {
           "type": "phòng thủ",
@@ -1067,13 +1075,14 @@
           "tu_nguyen_dan_2": {
             "doses_consumed": 3,
             "consumed_in_round": 2,
-            "duration_seconds_per_dose": 3600,
-            "rate_linh_per_second": 1.3888888888888888,
+            "duration_seconds_per_dose": 14.034517967231192,
+            "rate_linh_per_second": 356.26446249699217,
             "total_linh": 15000,
-            "recovered_linh": 2.7777777777777777,
-            "remaining_linh": 14997.222222222223,
-            "remaining_seconds": 10798,
-            "duration_status": "provisional GM value from previously proposed 60 minutes; not explicitly confirmed by player"
+            "recovered_linh": 712.5289249939843,
+            "remaining_linh": 14287.471075006015,
+            "remaining_seconds": 40.10355390169357,
+            "rate_basis": "10% Phát",
+            "phat": 3562.6446249699216
           }
         }
       },
@@ -1082,10 +1091,42 @@
         "Previous defensive action remains active during the earlier NPC turn; renew without stacking during player turn. No added action or defense cost.",
         "Apply gradual pill recovery once at round settlement; no extra pill doses. Tụ Nguyên duration remains provisional.",
         "No unrequested extra regeneration or active dodge."
+      ],
+      "corrections": [
+        "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
       ]
     }
   ],
-  "combat_corrections": [],
+  "combat_corrections": [
+    {
+      "reason": "Player confirmed Linh pill recovery = 10% Phát per second, excluding Ngọc Huyết",
+      "rate_linh_per_second": 356.26446249699217,
+      "corrections": [
+        {
+          "t": 2,
+          "old_linh_current": 1.3888888888888888,
+          "new_linh_current": 356.26446249699217,
+          "old_linh_recovered": 1.3888888888888888,
+          "new_linh_recovered": 356.26446249699217,
+          "old_remaining_seconds": 10799,
+          "new_remaining_seconds": 41.10355390169358
+        },
+        {
+          "t": 3,
+          "old_linh_current": 2.7777777777777777,
+          "new_linh_current": 712.5289249939843,
+          "old_linh_recovered": 1.3888888888888888,
+          "new_linh_recovered": 356.26446249699217,
+          "old_remaining_seconds": 10798,
+          "new_remaining_seconds": 40.10355390169357
+        }
+      ],
+      "elapsed_seconds": 3,
+      "old_linh_current": 2.7777777777777777,
+      "new_linh_current": 712.5289249939843,
+      "additional_linh": 709.7511472162065
+    }
+  ],
   "player_active_pills": {
     "ngoc_huyet_dan_2": {
       "doses_consumed": 2,
@@ -1099,13 +1140,14 @@
     "tu_nguyen_dan_2": {
       "doses_consumed": 3,
       "consumed_in_round": 2,
-      "duration_seconds_per_dose": 3600,
-      "rate_linh_per_second": 1.3888888888888888,
+      "duration_seconds_per_dose": 14.034517967231192,
+      "rate_linh_per_second": 356.26446249699217,
       "total_linh": 15000,
-      "recovered_linh": 2.7777777777777777,
-      "remaining_linh": 14997.222222222223,
-      "remaining_seconds": 10798,
-      "duration_status": "provisional GM value from previously proposed 60 minutes; not explicitly confirmed by player"
+      "recovered_linh": 712.5289249939843,
+      "remaining_linh": 14287.471075006015,
+      "remaining_seconds": 40.10355390169357,
+      "rate_basis": "10% Phát",
+      "phat": 3562.6446249699216
     }
   },
   "superseded_combat_history": [
