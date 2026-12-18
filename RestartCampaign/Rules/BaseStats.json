@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent.",
   "rows": [
     {
       "id": "linh",
@@ -121,22 +121,24 @@
       "cluster": "NHANH_NHAY"
     },
     {
-      "id": "block_percent",
+      "id": "block_points",
       "name": "Đỡ",
-      "unit": "%",
+      "unit": "điểm",
       "minimum": 1,
       "maximum": 3,
       "per_point": 0.01,
-      "cluster": "NHANH_NHAY"
+      "cluster": "NHANH_NHAY",
+      "effective_rate": "block_points/(100+block_points)"
     },
     {
-      "id": "counterattack_percent",
+      "id": "counterattack_points",
       "name": "Phản kích",
-      "unit": "%",
+      "unit": "điểm",
       "minimum": 1,
       "maximum": 3,
       "per_point": 0.01,
-      "cluster": "NHANH_NHAY"
+      "cluster": "NHANH_NHAY",
+      "effective_rate": "counterattack_points/(100+counterattack_points)"
     },
     {
       "id": "control",
@@ -221,12 +223,13 @@
     },
     "hp_point_effect": 2,
     "direct_point_effect": 1,
-    "per_point_unit": "Absolute amount in table's unit; percentage rows add percentage points, no old relative 0.05% multiplier. Linh capacity cannot be directly purchased.",
+    "per_point_unit": "Absolute amount in table's unit; percentage rows add percentage points, no old relative 0.05% multiplier. Linh capacity cannot be directly purchased. Đỡ and Phản kích add raw points; convert only for effective rates.",
     "crit_damage_growth": "No realm or core growth; direct allocations only."
   },
   "defense": {
-    "block_percent": "Passive percent reduction of remaining incoming damage after effective defenses and penetration; clamp applied percentage to 0–100 without altering stored stat. Distinct from +30% active defensive action.",
-    "counterattack_percent": "Percent chance to retaliate with one selected attack on successful incoming hit. Clamp applied probability to 0–100. Player chooses protagonist's counterattack, NPC chooses own; normal skill eligibility and resource cost apply. Immediate reactive attack, not an additional normal chosen turn action; no recursive retaliations. Timing, standard costs, and anti-recursion are GM implementation conventions pending any player revision."
+    "block_points": "Đỡ is a nonnegative point stat x; convert to passive damage reduction fraction x/(100+x) after flat effective defense and penetration, not a percentage point stat. Distinct from +30% active defense.",
+    "counterattack_points": "Phản kích is a nonnegative point stat x; chance = x/(100+x) to retaliate with one selected attack on a successful incoming hit. Preserve normal skill eligibility, cost, player choice, immediate reaction, and no recursive retaliations.",
+    "conversion": "rate = x / (100 + x); displayed percentage = 100 * rate"
   },
   "migration": {
     "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
@@ -235,6 +238,7 @@
       "stamina_recovery_percent_per_min"
     ],
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
-    "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively."
+    "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
+    "point_conversion": "Keep raw initial rolls, growth, per_point values and point allocations; rename two stats without recalculating raw numbers. Apply effective rates from next unresolved combat round."
   }
 }
