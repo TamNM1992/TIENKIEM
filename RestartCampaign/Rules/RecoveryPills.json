@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "campaign": "xianxia-restart-year6",
-  "authority": "Ngọc Huyết duration 30 seconds confirmed by player; player rejected combat-only vs normal recovery distinction and pointed out Tụ Nguyên already swallowed must recover.",
+  "authority": "Ngọc Huyết duration 30 seconds confirmed by player; player rejected combat-only vs normal recovery distinction and pointed out Tụ Nguyên already swallowed must recover. Player confirms: spiritual-energy recovery pills restore 10% of the character's Phát per second; health pills retain the existing mechanism.",
   "ngoc_huyet_dan_2": {
     "hp_fraction_per_dose": 0.3,
     "duration_seconds": 30,
@@ -12,19 +12,17 @@
   },
   "hoi_linh_dan_2": {
     "linh_per_dose": 2000,
-    "previous_refinement_seconds": 3600,
-    "proposed_combat_duration_seconds": 30,
-    "proposal_confirmed": false
+    "rate": "0.10 * character.Phat",
+    "duration_seconds": "linh_per_dose / (0.10 * character.Phat)"
   },
   "tu_nguyen_dan_2": {
     "linh_per_dose": 5000,
-    "duration_seconds": 3600,
-    "duration_status": "provisional GM value from previously proposed 60 minutes; not explicitly confirmed by player",
-    "linh_per_second": 1.3888888888888888,
+    "rate": "0.10 * character.Phat",
+    "duration_seconds": "linh_per_dose / (0.10 * character.Phat)",
     "meditation_only": false,
     "paused_in_combat": false
   },
-  "notes": "No old campaign restriction on meditation-only or combat pause. Hồi Linh duration unchanged until confirmed. Tụ Nguyên duration provisional; may correct retrospectively when player confirms different duration.",
+  "notes": "Player confirmed only Linh-restoring pills are affected by the Phát-based rate; Ngọc Huyết Đan remains 30% of maximum HP over 30 seconds per dose. Supersedes all earlier fixed-duration Linh pill values. No distinction between combat and normal recovery.",
   "common_rules": {
     "applies_in_all_activity_states": true,
     "automatic_after_consumption": true,
@@ -32,5 +30,13 @@
     "different_effects": "simultaneous",
     "cap": "resource max",
     "environment_independent": true
+  },
+  "linh_recovery_rule": {
+    "rate_linh_per_second": "0.10 * character.Phat",
+    "scope": "All pills restoring Linh, including Hồi Linh and Tụ Nguyên",
+    "duration_seconds": "Remaining Linh recovery capacity / current rate; exact with constant Phát",
+    "rate_per_combat_round": "0.10 * character.Phat (1-second rounds)",
+    "same_effect_doses": "Queue without rate stacking; unused per-second rate can continue into the next queued dose, capped by remaining total capacity and Linh maximum.",
+    "calculation": "Use character's Phát stat; recalculate rate if Phát changes; do not multiply by pill count or add another combat multiplier."
   }
 }
