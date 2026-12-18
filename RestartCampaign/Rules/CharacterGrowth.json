@@ -1,13 +1,13 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet.",
+  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet. Latest 27-row table redefines Đỡ and Phản and adds Chặn; previous conversions no longer apply.",
   "ordinary_physique": {
     "supplemental_growth": 0,
     "allocation_weights_only": true
   },
   "special_physique": "Only explicit established physique grants additional growth coefficients; never infer from combat style or desired opponent strength.",
-  "growth_order": "Initialize from current BaseStats.json at 1.1; grow previous stats at recorded realm rates, then allocate existing level's points at new PerPoint. Retain special physique growth bonuses; Linh and HP use independent growth as established, Bạo thương does not grow. Track latent magic stats even while magic is locked; active stats zero.",
+  "growth_order": "Initialize from current BaseStats.json at 1.1; grow previous stats at recorded realm rates, then allocate existing level's points at new PerPoint. Retain special physique growth bonuses; Linh and HP use independent growth as established, Bạo thương does not grow. Track latent magic stats even while magic is locked; active stats zero. Đỡ has no growth; Chặn and Phản use existing Nhanh nhạy growth, including only explicitly established physique modifiers.",
   "allocation_rounding": "Integer points assigned by cumulative weighted deficit; unlock points excluded from allocations.",
   "han_thiet_son": {
     "agility_share": 0.2,
@@ -24,7 +24,7 @@
     },
     "hp_point_effect": 2,
     "direct_point_effect": 1,
-    "per_point_unit": "Absolute amount in table's unit; percentage rows add percentage points, no old relative 0.05% multiplier. Linh capacity cannot be directly purchased.",
+    "per_point_unit": "Absolute units in table: percentage rows add percentage points; Phản adds ordinary attacks per second. Linh capacity and Đỡ cannot be directly purchased; Đỡ has no natural growth and is equipment-only. Core/direct allocation coefficients unchanged.",
     "crit_damage_growth": "No realm or core growth; direct allocations only."
   },
   "migration": {
@@ -35,7 +35,7 @@
     ],
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
-    "latest_table": "Maintain recorded raw-roll percentile, allocation ledger, realm growth, age normalization and all resolved combat events. Recompute affected stats and effective defenses from 1.1. New penetration stats always initialize at zero and are not buyable from this table."
+    "latest_table": "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.015 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events."
   },
   "point_ledger_migration": "For this rebuild only, preserve all previously earned and assigned points (including individual realm allocations) even if a new initialization value changes Linh threshold counts."
 }
