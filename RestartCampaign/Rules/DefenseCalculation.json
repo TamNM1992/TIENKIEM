@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "campaign": "xianxia-restart-year6",
   "authority": "Player: Công thức tính thủ hiệu dụng + thêm thủ gốc vào sau nữa.",
   "formula": "D_eff = D_base * (P_attack + P_defense) * V_C * G / (1+G) + D_base",
@@ -14,5 +14,12 @@
   "points": "cumulative effective allocated points, direct plus core-derived, excluding unlocks",
   "block_and_penetration": "apply to final effective defense after adding base; retain existing modifiers",
   "zero_points": "D_eff = D_base",
-  "effective": "immediate; no combat time advancement"
+  "effective": "immediate; no combat time advancement",
+  "direct_attack_per_point": {
+    "physical": 0.01,
+    "linh_attack": 0.01,
+    "magic_attack": 0.01
+  },
+  "base_stats_table": "RestartCampaign/Rules/BaseStats.json",
+  "damage_reduction": "Compute effective defense, apply any active defense and penetration, subtract effective channel defenses from their damage channels with minimum zero; apply Đỡ as percentage reduction to remaining incoming damage. Đỡ is not an extra flat defense or +30% active defense action."
 }
