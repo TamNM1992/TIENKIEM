@@ -1,8 +1,41 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal.",
   "rows": [
+    {
+      "id": "armor_penetration_percent",
+      "code": "XUYEN_GIAP",
+      "name": "Xuyên giáp",
+      "unit": "%",
+      "minimum": 0,
+      "maximum": 0,
+      "per_point": 0,
+      "display_order": 0,
+      "cluster": null
+    },
+    {
+      "id": "magic_penetration_percent",
+      "code": "XUYEN_KHANG",
+      "name": "Xuyên kháng",
+      "unit": "%",
+      "minimum": 0,
+      "maximum": 0,
+      "per_point": 0,
+      "display_order": 0,
+      "cluster": null
+    },
+    {
+      "id": "spirit_penetration_percent",
+      "code": "XUYEN_THU",
+      "name": "Xuyên thủ",
+      "unit": "%",
+      "minimum": 0,
+      "maximum": 0,
+      "per_point": 0,
+      "display_order": 0,
+      "cluster": null
+    },
     {
       "id": "linh",
       "name": "Linh lực",
@@ -10,7 +43,9 @@
       "minimum": 500,
       "maximum": 1000,
       "per_point": 0,
-      "cluster": null
+      "cluster": null,
+      "code": "LINH",
+      "display_order": 1
     },
     {
       "id": "hp",
@@ -19,7 +54,9 @@
       "minimum": 1000,
       "maximum": 2000,
       "per_point": 100,
-      "cluster": null
+      "cluster": null,
+      "code": "MAU",
+      "display_order": 2
     },
     {
       "id": "crit_damage_percent",
@@ -28,7 +65,9 @@
       "minimum": 120,
       "maximum": 130,
       "per_point": 0.1,
-      "cluster": null
+      "cluster": null,
+      "code": "BAO_THUONG",
+      "display_order": 3
     },
     {
       "id": "linh_attack",
@@ -37,7 +76,9 @@
       "minimum": 0.4,
       "maximum": 0.8,
       "per_point": 0.01,
-      "cluster": "LINH_CAN"
+      "cluster": "LINH_CAN",
+      "code": "CONG",
+      "display_order": 31
     },
     {
       "id": "suc",
@@ -46,16 +87,20 @@
       "minimum": 200,
       "maximum": 500,
       "per_point": 20,
-      "cluster": "LINH_CAN"
+      "cluster": "LINH_CAN",
+      "code": "SUC",
+      "display_order": 32
     },
     {
       "id": "phat",
       "name": "Phát",
       "unit": "Linh/s",
-      "minimum": 70,
+      "minimum": 50,
       "maximum": 150,
       "per_point": 5,
-      "cluster": "LINH_CAN"
+      "cluster": "LINH_CAN",
+      "code": "PHAT",
+      "display_order": 33
     },
     {
       "id": "spirit_defense",
@@ -64,7 +109,9 @@
       "minimum": 0.4,
       "maximum": 0.8,
       "per_point": 0.01,
-      "cluster": "LINH_CAN"
+      "cluster": "LINH_CAN",
+      "code": "THU",
+      "display_order": 34
     },
     {
       "id": "physical",
@@ -73,7 +120,9 @@
       "minimum": 4,
       "maximum": 8,
       "per_point": 0.01,
-      "cluster": "THE_CHAT"
+      "cluster": "THE_CHAT",
+      "code": "VAT_LY",
+      "display_order": 41
     },
     {
       "id": "stamina",
@@ -82,7 +131,9 @@
       "minimum": 200,
       "maximum": 400,
       "per_point": 20,
-      "cluster": "THE_CHAT"
+      "cluster": "THE_CHAT",
+      "code": "THE",
+      "display_order": 42
     },
     {
       "id": "combo",
@@ -91,16 +142,20 @@
       "minimum": 0.5,
       "maximum": 0.7,
       "per_point": 0.02,
-      "cluster": "THE_CHAT"
+      "cluster": "THE_CHAT",
+      "code": "LIEN",
+      "display_order": 43
     },
     {
       "id": "armor",
       "name": "Giáp",
       "unit": "",
-      "minimum": 20,
-      "maximum": 40,
-      "per_point": 2,
-      "cluster": "THE_CHAT"
+      "minimum": 1,
+      "maximum": 4,
+      "per_point": 0.01,
+      "cluster": "THE_CHAT",
+      "code": "THU_VAT_LY",
+      "display_order": 44
     },
     {
       "id": "speed_m_s",
@@ -109,7 +164,9 @@
       "minimum": 10,
       "maximum": 12,
       "per_point": 0.05,
-      "cluster": "NHANH_NHAY"
+      "cluster": "NHANH_NHAY",
+      "code": "TOC",
+      "display_order": 51
     },
     {
       "id": "dodge",
@@ -118,7 +175,9 @@
       "minimum": 20,
       "maximum": 50,
       "per_point": 0.1,
-      "cluster": "NHANH_NHAY"
+      "cluster": "NHANH_NHAY",
+      "code": "NE",
+      "display_order": 52
     },
     {
       "id": "block_points",
@@ -128,7 +187,9 @@
       "maximum": 3,
       "per_point": 0.01,
       "cluster": "NHANH_NHAY",
-      "effective_rate": "block_points/(block_points+1000)"
+      "effective_rate": "block_points/(block_points+1000)",
+      "code": "DO",
+      "display_order": 53
     },
     {
       "id": "counterattack_points",
@@ -138,7 +199,9 @@
       "maximum": 3,
       "per_point": 0.01,
       "cluster": "NHANH_NHAY",
-      "effective_rate": "counterattack_points/(counterattack_points+1000)"
+      "effective_rate": "counterattack_points/(counterattack_points+1000)",
+      "code": "PHAN",
+      "display_order": 54
     },
     {
       "id": "control",
@@ -147,7 +210,9 @@
       "minimum": 100,
       "maximum": 150,
       "per_point": 1,
-      "cluster": "TINH_THAN"
+      "cluster": "TINH_THAN",
+      "code": "KHONG",
+      "display_order": 61
     },
     {
       "id": "conceal",
@@ -156,7 +221,9 @@
       "minimum": 100,
       "maximum": 150,
       "per_point": 1,
-      "cluster": "TINH_THAN"
+      "cluster": "TINH_THAN",
+      "code": "AN",
+      "display_order": 62
     },
     {
       "id": "accuracy",
@@ -165,7 +232,9 @@
       "minimum": 100,
       "maximum": 150,
       "per_point": 0.1,
-      "cluster": "TINH_THAN"
+      "cluster": "TINH_THAN",
+      "code": "CHUAN",
+      "display_order": 63
     },
     {
       "id": "crit_percent",
@@ -174,7 +243,9 @@
       "minimum": 1,
       "maximum": 2,
       "per_point": 0.03,
-      "cluster": "TINH_THAN"
+      "cluster": "TINH_THAN",
+      "code": "BAO",
+      "display_order": 64
     },
     {
       "id": "magic_attack",
@@ -183,7 +254,9 @@
       "minimum": 0.4,
       "maximum": 0.8,
       "per_point": 0.01,
-      "cluster": "MA_LUC"
+      "cluster": "MA_LUC",
+      "code": "MA_CONG",
+      "display_order": 71
     },
     {
       "id": "mana",
@@ -192,7 +265,9 @@
       "minimum": 300,
       "maximum": 600,
       "per_point": 30,
-      "cluster": "MA_LUC"
+      "cluster": "MA_LUC",
+      "code": "MANA",
+      "display_order": 72
     },
     {
       "id": "tu",
@@ -201,16 +276,20 @@
       "minimum": 50,
       "maximum": 200,
       "per_point": 5,
-      "cluster": "MA_LUC"
+      "cluster": "MA_LUC",
+      "code": "TU",
+      "display_order": 73
     },
     {
       "id": "magic_defense",
       "name": "Kháng ma",
       "unit": "",
-      "minimum": 3,
-      "maximum": 7,
-      "per_point": 2,
-      "cluster": "MA_LUC"
+      "minimum": 0,
+      "maximum": 0.5,
+      "per_point": 0.01,
+      "cluster": "MA_LUC",
+      "code": "KHANG_MA",
+      "display_order": 74
     }
   ],
   "allocation": {
@@ -240,6 +319,7 @@
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
     "point_conversion": "Keep raw initial rolls, growth, per_point values and point allocations; rename two stats without recalculating raw numbers. Apply effective rates from next unresolved combat round.",
-    "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công."
+    "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công.",
+    "latest_table": "Maintain recorded raw-roll percentile, allocation ledger, realm growth, age normalization and all resolved combat events. Recompute affected stats and effective defenses from 1.1. New penetration stats always initialize at zero and are not buyable from this table."
   }
 }
