@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "campaign": "xianxia-restart-year6",
   "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique.",
   "ordinary_physique": {
@@ -7,10 +7,34 @@
     "allocation_weights_only": true
   },
   "special_physique": "Only explicit established physique grants additional growth coefficients; never infer from combat style or desired opponent strength.",
-  "growth_order": "Initialize at 1.1; natural realm growth, then allocate new points by independent profile; save each level.",
+  "growth_order": "Initialize from current BaseStats.json at 1.1; grow previous stats at recorded realm rates, then allocate existing level's points at new PerPoint. Retain special physique growth bonuses; Linh and HP use independent growth as established, Bạo thương does not grow. Track latent magic stats even while magic is locked; active stats zero.",
   "allocation_rounding": "Integer points assigned by cumulative weighted deficit; unlock points excluded from allocations.",
   "han_thiet_son": {
     "agility_share": 0.2,
     "other_shares": "Previous relative weights rescaled to total 80%; preserve aptitude and earned point ledger."
-  }
+  },
+  "base_stat_table": "RestartCampaign/Rules/BaseStats.json",
+  "allocation_rules": {
+    "core_effect": {
+      "LINH_CAN": 0.35,
+      "THE_CHAT": 0.35,
+      "NHANH_NHAY": 0.45,
+      "TINH_THAN": 0.35,
+      "MA_LUC": 0.35
+    },
+    "hp_point_effect": 2,
+    "direct_point_effect": 1,
+    "per_point_unit": "Absolute amount in table's unit; percentage rows add percentage points, no old relative 0.05% multiplier. Linh capacity cannot be directly purchased.",
+    "crit_damage_growth": "No realm or core growth; direct allocations only."
+  },
+  "migration": {
+    "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
+    "growth": "Retain established per-character realm-growth ratios and special physique growth coefficients; preserve earned and assigned points, unchanged at every realm. New stat increments supersede old table increments. No growth bonus for ordinary NPC.",
+    "removed": [
+      "stamina_recovery_percent_per_min"
+    ],
+    "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
+    "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively."
+  },
+  "point_ledger_migration": "For this rebuild only, preserve all previously earned and assigned points (including individual realm allocations) even if a new initialization value changes Linh threshold counts."
 }
