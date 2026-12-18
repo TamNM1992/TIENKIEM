@@ -22,10 +22,10 @@
   "unresolved": "Distribution of output among multiple strikes, fractional Liên across windows, exact Tốc ties, and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
   "current_checkpoint": {
     "date": "06-04-30",
-    "elapsed_seconds": 34,
-    "round": 34,
-    "status": "resolved",
-    "note": "30 more rounds resolved. Ma Long kept defense, no counterattack. Hàn exhausted Linh at round 9, withdrew to 30m and defended without declaring duel ended."
+    "elapsed_seconds": 60,
+    "round": 60,
+    "status": "duel_ended_by_npc",
+    "note": "Player survived the stated one-minute defense objective; NPC ceased combat voluntarily without awarding unverified formal examination rewards."
   },
   "round": {
     "duration_seconds": 1,
