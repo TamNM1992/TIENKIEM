@@ -168,5 +168,20 @@
     "Player confirms automatic Phản and start-of-round declared pill intake; current duel first round resolved.",
     "Latest Phản rule supersedes multi-attack count and fractional chance. Numeric growth unchanged, scaled cost confirmed by player: ordinary cost * Phản. No retroactive combat replay.",
     "Ma Long explicitly disabled Phản in round 3; no resource spent. Per-round opt-in precedes initiative; toggle is not a selected main action."
-  ]
+  ],
+  "campaign_checkpoint": {
+    "date": "06-04-31",
+    "time": "08:00:00",
+    "location": "Diễn võ trường nội môn Hoa Sơn",
+    "upcoming_event": {
+      "date": "06-04-31",
+      "time": "08:00:00",
+      "name": "Tập trung tham gia bí cảnh Ngũ Nhạc",
+      "place": "Diễn võ trường nội môn Hoa Sơn",
+      "status": "scheduled_and_reached",
+      "source": "New in-world notice by Đan đường after survival test; prior exact departure date not established. Date 31/04/N6 newly established as next-day assembly, not claimed as previously confirmed opening time."
+    },
+    "player": "ma_long",
+    "note": "Combat checkpoint remains the historical completed survival examination. Next-day assembly date is newly established in the story, not an inferred old deadline."
+  }
 }
