@@ -1,20 +1,22 @@
 {
-  "schema_version": 15,
+  "schema_version": 16,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO. Player redefines Phản as multiplier of a single ordinary counterattack's strength; no multi-strike or fractional chance. Player confirms Phản multiplies resource cost. Player makes Phản opt-in per round. Latest player table: 2026-12-18, Công/Thủ linh/Ma công/Kháng ma 1–2; Vật lý/Giáp 2–4; Bạo thương PerPoint 0. All remaining values as supplied. Latest player 27-row BaseStat image: SUC pp5; PHAT 10–40 pp2; THE pp5; LIEN pp0.005; CHAN pp0.001; PHAN pp0.005; BAO pp0.001; MANA pp6; TU 10–40 pp2. Table supersedes earlier numerical values. Player: Liên thực = 0.5 + Liên; only physical damage output is multiplied; previous attack-frequency use superseded. Latest confirmed HP base Min 500 Max 1000 PerPoint 50; 200% HP point effectiveness unchanged.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO. Player redefines Phản as multiplier of a single ordinary counterattack's strength; no multi-strike or fractional chance. Player confirms Phản multiplies resource cost. Player makes Phản opt-in per round. Latest player table: 2026-12-18, Công/Thủ linh/Ma công/Kháng ma 1–2; Vật lý/Giáp 2–4; Bạo thương PerPoint 0. All remaining values as supplied. Latest player 27-row BaseStat image: SUC pp5; PHAT 10–40 pp2; THE pp5; LIEN pp0.005; CHAN pp0.001; PHAN pp0.005; BAO pp0.001; MANA pp6; TU 10–40 pp2. Table supersedes earlier numerical values. Player: Liên thực = 0.5 + Liên; only physical damage output is multiplied; previous attack-frequency use superseded. Latest confirmed HP base Min 500 Max 1000 PerPoint 50; 200% HP point effectiveness unchanged. Latest player-provided base table with Offset=0 all rows; LIEN 0.001, NE 0.010, PHAN 0.001, CHUAN 0.010 PerPoint. Other inputs unchanged. Blank displayed units on DO and PHAN do not override the combat semantics.",
   "rows": [
     {
       "id": "block_percent",
       "code": "DO",
       "name": "Đỡ",
-      "unit": "%",
+      "unit": "",
       "minimum": 0,
       "maximum": 0,
       "per_point": 0,
       "display_order": 0,
       "cluster": null,
       "source": "equipment_only",
-      "realm_growth": false
+      "realm_growth": false,
+      "offset": 0,
+      "effective_unit": "%"
     },
     {
       "id": "armor_penetration_percent",
@@ -25,7 +27,8 @@
       "maximum": 0,
       "per_point": 0,
       "display_order": 0,
-      "cluster": null
+      "cluster": null,
+      "offset": 0
     },
     {
       "id": "magic_penetration_percent",
@@ -36,7 +39,8 @@
       "maximum": 0,
       "per_point": 0,
       "display_order": 0,
-      "cluster": null
+      "cluster": null,
+      "offset": 0
     },
     {
       "id": "spirit_penetration_percent",
@@ -47,7 +51,8 @@
       "maximum": 0,
       "per_point": 0,
       "display_order": 0,
-      "cluster": null
+      "cluster": null,
+      "offset": 0
     },
     {
       "id": "linh",
@@ -58,7 +63,8 @@
       "per_point": 0,
       "cluster": null,
       "code": "LINH",
-      "display_order": 1
+      "display_order": 1,
+      "offset": 0
     },
     {
       "id": "hp",
@@ -69,7 +75,8 @@
       "per_point": 50,
       "cluster": null,
       "code": "MAU",
-      "display_order": 2
+      "display_order": 2,
+      "offset": 0
     },
     {
       "id": "crit_damage_percent",
@@ -80,7 +87,8 @@
       "per_point": 0,
       "cluster": null,
       "code": "BAO_THUONG",
-      "display_order": 3
+      "display_order": 3,
+      "offset": 0
     },
     {
       "id": "linh_attack",
@@ -91,7 +99,8 @@
       "per_point": 0.01,
       "cluster": "LINH_CAN",
       "code": "CONG",
-      "display_order": 31
+      "display_order": 31,
+      "offset": 0
     },
     {
       "id": "suc",
@@ -102,7 +111,8 @@
       "per_point": 5,
       "cluster": "LINH_CAN",
       "code": "SUC",
-      "display_order": 32
+      "display_order": 32,
+      "offset": 0
     },
     {
       "id": "phat",
@@ -113,7 +123,8 @@
       "per_point": 2,
       "cluster": "LINH_CAN",
       "code": "PHAT",
-      "display_order": 33
+      "display_order": 33,
+      "offset": 0
     },
     {
       "id": "spirit_defense",
@@ -124,7 +135,8 @@
       "per_point": 0.01,
       "cluster": "LINH_CAN",
       "code": "THU",
-      "display_order": 34
+      "display_order": 34,
+      "offset": 0
     },
     {
       "id": "physical",
@@ -135,7 +147,8 @@
       "per_point": 0.01,
       "cluster": "THE_CHAT",
       "code": "VAT_LY",
-      "display_order": 41
+      "display_order": 41,
+      "offset": 0
     },
     {
       "id": "stamina",
@@ -146,7 +159,8 @@
       "per_point": 5,
       "cluster": "THE_CHAT",
       "code": "THE",
-      "display_order": 42
+      "display_order": 42,
+      "offset": 0
     },
     {
       "id": "combo",
@@ -154,12 +168,13 @@
       "unit": "đòn/s",
       "minimum": 0.5,
       "maximum": 0.7,
-      "per_point": 0.005,
+      "per_point": 0.001,
       "cluster": "THE_CHAT",
       "code": "LIEN",
       "display_order": 43,
       "effective_formula": "0.5 + Lien",
-      "effect": "Physical damage multiplier, applied once. Raw base range, PerPoint and display unit retained; no independent strike frequency."
+      "effect": "Physical damage multiplier, applied once. Raw base range and display unit retained; use active BaseStats PerPoint; no independent strike frequency.",
+      "offset": 0
     },
     {
       "id": "armor",
@@ -170,7 +185,8 @@
       "per_point": 0.01,
       "cluster": "THE_CHAT",
       "code": "THU_VAT_LY",
-      "display_order": 44
+      "display_order": 44,
+      "offset": 0
     },
     {
       "id": "speed_m_s",
@@ -181,7 +197,8 @@
       "per_point": 0.05,
       "cluster": "NHANH_NHAY",
       "code": "TOC",
-      "display_order": 51
+      "display_order": 51,
+      "offset": 0
     },
     {
       "id": "dodge",
@@ -189,10 +206,11 @@
       "unit": "%",
       "minimum": 20,
       "maximum": 50,
-      "per_point": 0.1,
+      "per_point": 0.01,
       "cluster": "NHANH_NHAY",
       "code": "NE",
-      "display_order": 52
+      "display_order": 52,
+      "offset": 0
     },
     {
       "id": "critical_resist_percent",
@@ -203,18 +221,21 @@
       "maximum": 0,
       "per_point": 0.001,
       "display_order": 53,
-      "cluster": "NHANH_NHAY"
+      "cluster": "NHANH_NHAY",
+      "offset": 0
     },
     {
       "id": "counterattack_multiplier",
       "code": "PHAN",
       "name": "Phản kích",
-      "unit": "lần",
+      "unit": "",
       "minimum": 0,
       "maximum": 0,
-      "per_point": 0.005,
+      "per_point": 0.001,
       "display_order": 54,
-      "cluster": "NHANH_NHAY"
+      "cluster": "NHANH_NHAY",
+      "offset": 0,
+      "effective_unit": "×"
     },
     {
       "id": "control",
@@ -225,7 +246,8 @@
       "per_point": 1,
       "cluster": "TINH_THAN",
       "code": "KHONG",
-      "display_order": 61
+      "display_order": 61,
+      "offset": 0
     },
     {
       "id": "conceal",
@@ -236,7 +258,8 @@
       "per_point": 1,
       "cluster": "TINH_THAN",
       "code": "AN",
-      "display_order": 62
+      "display_order": 62,
+      "offset": 0
     },
     {
       "id": "accuracy",
@@ -244,10 +267,11 @@
       "unit": "",
       "minimum": 100,
       "maximum": 150,
-      "per_point": 0.1,
+      "per_point": 0.01,
       "cluster": "TINH_THAN",
       "code": "CHUAN",
-      "display_order": 63
+      "display_order": 63,
+      "offset": 0
     },
     {
       "id": "crit_percent",
@@ -258,7 +282,8 @@
       "per_point": 0.001,
       "cluster": "TINH_THAN",
       "code": "BAO",
-      "display_order": 64
+      "display_order": 64,
+      "offset": 0
     },
     {
       "id": "magic_attack",
@@ -269,7 +294,8 @@
       "per_point": 0.01,
       "cluster": "MA_LUC",
       "code": "MA_CONG",
-      "display_order": 71
+      "display_order": 71,
+      "offset": 0
     },
     {
       "id": "mana",
@@ -280,7 +306,8 @@
       "per_point": 6,
       "cluster": "MA_LUC",
       "code": "MANA",
-      "display_order": 72
+      "display_order": 72,
+      "offset": 0
     },
     {
       "id": "tu",
@@ -291,7 +318,8 @@
       "per_point": 2,
       "cluster": "MA_LUC",
       "code": "TU",
-      "display_order": 73
+      "display_order": 73,
+      "offset": 0
     },
     {
       "id": "magic_defense",
@@ -302,7 +330,8 @@
       "per_point": 0.01,
       "cluster": "MA_LUC",
       "code": "KHANG_MA",
-      "display_order": 74
+      "display_order": 74,
+      "offset": 0
     }
   ],
   "allocation": {
@@ -321,7 +350,7 @@
   "defense": {
     "block_percent": "Đỡ is a literal damage-reduction percentage, sourced exclusively from equipped items with an explicit Đỡ bonus; base 0, no realm growth and no point allocation. Convert displayed percent to fraction by dividing by 100 (clamp effective percent to 0–100); apply after flat effective defense and penetration. Distinct from +30% active defense.",
     "critical_resist_percent": "Chặn is a percentage-point stat. P_crit_percent = clamp(attacker.Bao - defender.Chan, 0, 100); separate critical roll only after a successful hit. Bạo thương multiplier unchanged.",
-    "counterattack_multiplier": "Counterattack is an explicit enable/disable choice for each combat round. Resolve the choice before initiative. If disabled, no counterattack, no resource payment. If enabled, the single automatic reaction below uses the stat and the default channel. Player choice required; NPC chooses independently. The toggle does not count among two chosen main actions (prior rule retained, subject to player correction). Phản is a nonnegative ordinary-attack damage multiplier (×), not attack count or probability. On eligible trigger with Phản>0, make exactly one automatic ordinary attack with raw damage equal to ordinary raw damage * Phản (including fractional values). No rounding, no Bernoulli fractional extra strike. Resolve one hit and one critical roll; apply ranged decay if applicable, then matching flat defense once and Đỡ. If Phản=0 no attack. Base and realm growth unchanged; latest Phản PerPoint is 0.005. Player confirms resource cost scales by Phản as well: counter_cost = ordinary_strike_cost * Phản. Pay the full scaled cost once for the single attack, subject to available resource and round output budget. If insufficient, skip the reaction; no partial strike or channel switch. Calculate ordinary raw damage from unscaled ordinary cost, then multiply by Phản once (do not multiply damage twice)."
+    "counterattack_multiplier": "Counterattack is an explicit enable/disable choice for each combat round. Resolve the choice before initiative. If disabled, no counterattack, no resource payment. If enabled, the single automatic reaction below uses the stat and the default channel. Player choice required; NPC chooses independently. The toggle does not count among two chosen main actions (prior rule retained, subject to player correction). Phản is a nonnegative ordinary-attack damage multiplier (×), not attack count or probability. On eligible trigger with Phản>0, make exactly one automatic ordinary attack with raw damage equal to ordinary raw damage * Phản (including fractional values). No rounding, no Bernoulli fractional extra strike. Resolve one hit and one critical roll; apply ranged decay if applicable, then matching flat defense once and Đỡ. If Phản=0 no attack. Base and realm growth unchanged; latest Phản PerPoint is 0.001. Player confirms resource cost scales by Phản as well: counter_cost = ordinary_strike_cost * Phản. Pay the full scaled cost once for the single attack, subject to available resource and round output budget. If insufficient, skip the reaction; no partial strike or channel switch. Calculate ordinary raw damage from unscaled ordinary cost, then multiply by Phản once (do not multiply damage twice)."
   },
   "migration": {
     "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
@@ -332,8 +361,8 @@
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
     "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công.",
-    "latest_table": "Đỡ remains equipment-only. Use current BaseStats values and named clusters; Chặn and Bạo PerPoint 0.001, Phản 0.005. Preserve historical point ledgers and resolved combat events.",
+    "latest_table": "Use current 27 rows. Đỡ equipment-only, Chặn and Bạo 0.001, Phản 0.001, Liên 0.001, Né and Chuẩn 0.010 PerPoint. All Offset inputs are zero. Historical records unchanged.",
     "counterattack_multiplier": "Rename active field counterattack_per_second to counterattack_multiplier, retain numeric values and all historical records; apply from next unresolved action.",
-    "latest_base_table": "Latest confirmed 27-row BaseStats plus Máu 500–1000, PerPoint 50. Rebuild existing characters using their original roll percentiles."
+    "latest_base_table": "Player's latest BaseStats v16: all Offset=0; Liên 0.001, Né 0.010, Phản 0.001, Chuẩn 0.010. No realm table change."
   }
 }
