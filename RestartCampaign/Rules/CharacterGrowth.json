@@ -1,7 +1,7 @@
 {
   "schema_version": 9,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet. Latest 27-row table redefines Đỡ and Phản and adds Chặn; previous conversions no longer apply. Player update: Chặn PerPoint 0.03; all growth and allocation coefficients unchanged. Player redefines Phản as damage multiplier, no stat growth or allocation changes. Player supplies full 90-row realm table (1.1–9.10) on 2026-12-18; overrides earlier realm rates, including distinct LINH and MAU columns and each named cluster. Latest 90-row player revision: LINH=10*Stage+Tier, AptitudePoints=LINH/10 across 1.1–9.10, replaces earlier LINH and AptitudePoints values. Other columns unchanged. Latest BaseStats v13 per-point values supersede historical Chặn/Phản/Bạo and other allocation increments. Realm table unchanged.",
+  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet. Latest 27-row table redefines Đỡ and Phản and adds Chặn; previous conversions no longer apply. Player update: Chặn PerPoint 0.03; all growth and allocation coefficients unchanged. Player redefines Phản as damage multiplier, no stat growth or allocation changes. Player supplies full 90-row realm table (1.1–9.10) on 2026-12-18; overrides earlier realm rates, including distinct LINH and MAU columns and each named cluster. Latest 90-row player revision: LINH=10*Stage+Tier, AptitudePoints=LINH/10 across 1.1–9.10, replaces earlier LINH and AptitudePoints values. Other columns unchanged. Latest BaseStats v13 per-point values supersede historical Chặn/Phản/Bạo and other allocation increments. Realm table unchanged. Existing Ma Long and Hàn Thiết Sơn have been rebuilt using BaseStats v15 and this unchanged realm table.",
   "ordinary_physique": {
     "supplemental_growth": 0,
     "allocation_weights_only": true
@@ -29,7 +29,7 @@
   },
   "migration": {
     "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
-    "growth": "New realm table replaces old growth rates. Existing recorded character ledgers and checkpoints are not retroactively altered by this rule-table update. Explicit character rebuild must reconcile points and resource balances before the next combat using the new stats.",
+    "growth": "Existing Ma Long and Hàn Thiết Sơn rebuilt from 1.1 using the new realm rates; retain confirmed historical per-stage point allocations, root unlock costs and original stat roll percentiles. Resolved combat events remain historical.",
     "removed": [
       "stamina_recovery_percent_per_min"
     ],
@@ -38,7 +38,7 @@
     "latest_table": "Đỡ stays equipment-only, Chặn and Phản initialized at zero and grow with NHANH_NHAY. Use active BaseStats rows: Chặn 0.001, Phản 0.005, Bạo 0.001 per effective allocation point. Earlier numeric values are superseded. Preserve historical point ledgers, resources, and resolved combat events until character migration.",
     "counterattack_multiplier": "Numeric values unchanged; rename active Phản stat to counterattack_multiplier. No combat replay."
   },
-  "point_ledger_migration": "For simulation of a fresh character use initial aptitude + floor(Linhmax/100), then each destination's AptitudePoints × aptitude with cumulative fractional carry and newly crossed 100-Linh boundaries. Subtract the 10-point unlock for Linh căn and another 10 if Ma lực activated. Existing character's assigned points and historical snapshots remain until migration is explicitly adjudicated.",
+  "point_ledger_migration": "For simulation of a fresh character use initial aptitude + floor(Linhmax/100), then each destination's AptitudePoints × aptitude with cumulative fractional carry and newly crossed 100-Linh boundaries. Subtract the 10-point unlock for Linh căn and another 10 if Ma lực activated. Existing character's assigned points and historical snapshots remain until migration is explicitly adjudicated. For Ma Long and Hàn Thiết Sơn, the explicit character rebuild preserves the historical allocated ledger rather than retroactively adding or removing points. Fresh-formula comparison totals are diagnostic only; future Linh threshold accrual starts at the rebuilt maximum.",
   "realm_table": {
     "source": "Player-provided Stage/Tier TSV, latest revision: LINH 11–100%, AptitudePoints 1.1–10.0.",
     "units": {
