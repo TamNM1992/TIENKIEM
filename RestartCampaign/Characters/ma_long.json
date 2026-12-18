@@ -716,17 +716,69 @@
     "to": "Hỗn Nguyên Phá Diệt",
     "to_difficulty": 1200,
     "previous_mastery": 17.23502177798338,
-    "new_mastery": 34.470043555966754
+    "new_mastery": 34.470043555966754,
+    "sessions": [
+      {
+        "start": {
+          "date": "06-04-30",
+          "time": "08:01:00"
+        },
+        "end": {
+          "date": "06-04-31",
+          "time": "08:00:00"
+        },
+        "calendar": "30 hours/day, 35 days/month",
+        "location": "Động phủ nhị giai Hoa Sơn",
+        "total_hours": 29.983333333333334,
+        "rest_hours": 2,
+        "return_and_preparation_hours": 0.9833333333333333,
+        "training_hours": 27,
+        "mastery_formula": "65 * hours / difficulty percentage points, inferred from prior matching mastery-hour records",
+        "mastery_updates": [
+          {
+            "name": "Hỗn Nguyên Vô Cực Công",
+            "hours": 6.75,
+            "before_percent": 5.895138888889,
+            "delta_percent": 0.365625,
+            "after_percent": 6.260763888889
+          },
+          {
+            "name": "Hỗn Nguyên Phá Diệt",
+            "hours": 13.5,
+            "before_percent": 34.470043555966754,
+            "delta_percent": 0.73125,
+            "after_percent": 35.20129355596676
+          },
+          {
+            "name": "Vô Tướng Liễm Tức Quyết",
+            "hours": 6.75,
+            "before_percent": 18.80184193961823,
+            "delta_percent": 0.39886363636363636,
+            "after_percent": 19.200705575981868
+          }
+        ],
+        "allocation": "Historical four equal shares, with former Vô Cực Trọng Kiếm share reassigned to Hỗn Nguyên Phá Diệt",
+        "contract_policy": "Prior plan completed 20 pills each of six types by examination date; no additional batches, deliveries, payments or resources invented in this interval. Delivery deadline day 35 unchanged.",
+        "new_event": {
+          "date": "06-04-31",
+          "time": "08:00:00",
+          "name": "Tập trung tham gia bí cảnh Ngũ Nhạc",
+          "place": "Diễn võ trường nội môn Hoa Sơn",
+          "status": "scheduled_and_reached",
+          "source": "New in-world notice by Đan đường after survival test; prior exact departure date not established. Date 31/04/N6 newly established as next-day assembly, not claimed as previously confirmed opening time."
+        }
+      }
+    ]
   },
   "skills": [
     {
       "name": "Hỗn Nguyên Vô Cực Công",
-      "mastery_percent": 5.895138888889,
+      "mastery_percent": 6.260763888889,
       "difficulty": 1200
     },
     {
       "name": "Hỗn Nguyên Phá Diệt",
-      "mastery_percent": 34.470043555966754,
+      "mastery_percent": 35.20129355596676,
       "difficulty": 1200,
       "base_k_percent": 210,
       "base_projectile_speed": 160,
@@ -735,7 +787,7 @@
     },
     {
       "name": "Vô Tướng Liễm Tức Quyết",
-      "mastery_percent": 18.80184193961823,
+      "mastery_percent": 19.200705575981868,
       "difficulty": 1100,
       "base_conceal_bonus_percent": 100,
       "mastery_effect": 0.75,
@@ -7603,5 +7655,74 @@
   "default_ordinary_counterattack": {
     "channel": "spirit",
     "source": "automatic default from established ranged Linh công combat style; player may override"
+  },
+  "campaign_checkpoint": {
+    "date": "06-04-31",
+    "time": "08:00:00",
+    "age": 15,
+    "realm": "2.1",
+    "location": "Diễn võ trường nội môn Hoa Sơn",
+    "status": "awaiting_departure_for_Ngu_Nhac_secret_realm",
+    "hp_current": 385171.21232000005,
+    "linh_current": 11163.949874999997,
+    "stamina_current": 7981.108869029953,
+    "event": {
+      "date": "06-04-31",
+      "time": "08:00:00",
+      "name": "Tập trung tham gia bí cảnh Ngũ Nhạc",
+      "place": "Diễn võ trường nội môn Hoa Sơn",
+      "status": "scheduled_and_reached",
+      "source": "New in-world notice by Đan đường after survival test; prior exact departure date not established. Date 31/04/N6 newly established as next-day assembly, not claimed as previously confirmed opening time."
+    },
+    "training_session": {
+      "start": {
+        "date": "06-04-30",
+        "time": "08:01:00"
+      },
+      "end": {
+        "date": "06-04-31",
+        "time": "08:00:00"
+      },
+      "calendar": "30 hours/day, 35 days/month",
+      "location": "Động phủ nhị giai Hoa Sơn",
+      "total_hours": 29.983333333333334,
+      "rest_hours": 2,
+      "return_and_preparation_hours": 0.9833333333333333,
+      "training_hours": 27,
+      "mastery_formula": "65 * hours / difficulty percentage points, inferred from prior matching mastery-hour records",
+      "mastery_updates": [
+        {
+          "name": "Hỗn Nguyên Vô Cực Công",
+          "hours": 6.75,
+          "before_percent": 5.895138888889,
+          "delta_percent": 0.365625,
+          "after_percent": 6.260763888889
+        },
+        {
+          "name": "Hỗn Nguyên Phá Diệt",
+          "hours": 13.5,
+          "before_percent": 34.470043555966754,
+          "delta_percent": 0.73125,
+          "after_percent": 35.20129355596676
+        },
+        {
+          "name": "Vô Tướng Liễm Tức Quyết",
+          "hours": 6.75,
+          "before_percent": 18.80184193961823,
+          "delta_percent": 0.39886363636363636,
+          "after_percent": 19.200705575981868
+        }
+      ],
+      "allocation": "Historical four equal shares, with former Vô Cực Trọng Kiếm share reassigned to Hỗn Nguyên Phá Diệt",
+      "contract_policy": "Prior plan completed 20 pills each of six types by examination date; no additional batches, deliveries, payments or resources invented in this interval. Delivery deadline day 35 unchanged.",
+      "new_event": {
+        "date": "06-04-31",
+        "time": "08:00:00",
+        "name": "Tập trung tham gia bí cảnh Ngũ Nhạc",
+        "place": "Diễn võ trường nội môn Hoa Sơn",
+        "status": "scheduled_and_reached",
+        "source": "New in-world notice by Đan đường after survival test; prior exact departure date not established. Date 31/04/N6 newly established as next-day assembly, not claimed as previously confirmed opening time."
+      }
+    }
   }
 }
