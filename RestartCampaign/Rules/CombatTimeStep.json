@@ -1,7 +1,7 @@
 {
-  "schema_version": 10,
+  "schema_version": 11,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round. Player redefines Phản as ordinary counterattacks per opposing 1s turn and fractional chance for an extra strike; Đỡ equipment-only percent; Chặn reduces critical chance. Player adds three normal attack types with fixed per-strike costs and 1% compounded distance decay per meter.",
+  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round. Player redefines Phản as ordinary counterattacks per opposing 1s turn and fractional chance for an extra strike; Đỡ equipment-only percent; Chặn reduces critical chance. Player adds three normal attack types with fixed per-strike costs and 1% compounded distance decay per meter. Player confirms automatic stat-based Phản, not a selected action, and declares pill intake at round start.",
   "effective": "Apply prospectively to next unresolved action, including currently pending ordinary counterattacks; no retroactive recalculation.",
   "combat_step_seconds": 1,
   "normal_action": {
@@ -22,10 +22,10 @@
   "unresolved": "Distribution of output among multiple strikes, fractional Liên across windows, exact Tốc ties, and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
   "current_checkpoint": {
     "date": "06-04-30",
-    "elapsed_seconds": 0,
+    "elapsed_seconds": 1,
     "round": 1,
-    "status": "await_player_counterattack_type",
-    "note": "NPC completed movement and initial charged hit. Clock remains 0 while Ma Long's reaction and turn are pending."
+    "status": "resolved",
+    "note": "Round 1 resolved; Ma Long has queued Linh and HP recovery and active defense through before Ma Long's next turn."
   },
   "round": {
     "duration_seconds": 1,
@@ -61,11 +61,12 @@
   },
   "pill_action": {
     "action_type": "dùng đan",
-    "interpretation": "Taking multiple pills explicitly declared together counts as one use-pill action. Deduct each actual dose. Preserve RecoveryPills.json rates, queues, and caps."
+    "interpretation": "Taking multiple pills explicitly declared together counts as one use-pill action. Deduct each actual dose. Preserve RecoveryPills.json rates, queues, and caps.",
+    "timing": "Player-declared pill consumption at the start of a round is activated at the starting instant, before attacks, counts as one use-pill action for that round, and has no instantaneous healing. Apply recovery for the elapsed second at the end of the round, with existing queues, rates and cap. Other actions follow Tốc initiative."
   },
   "passive_combat_stats": {
     "source": "RestartCampaign/Rules/BaseStats.json",
-    "counterattack_resolution": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. For the player, if the ordinary attack type is not established, pause for player instruction rather than selecting it.",
+    "counterattack_resolution": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. Phản triggers automatically from the stat, outside chosen actions, without asking player to select an attack on every trigger. Select an established default ordinary attack channel based on the character's combat style (Ma Long: ranged Linh công; Hàn Thiết Sơn: physical sword). If resources insufficient for that ordinary strike, skip it; no arbitrary switch between channels or extra resource creation. Player may explicitly set or change a default. Retain once-per-eligible-opponent-turn trigger, no recursive reactions, ordinary costs and reach/accuracy/critical/defense rules.",
     "block_percent": "Đỡ is a literal damage-reduction percentage, sourced exclusively from equipped items with an explicit Đỡ bonus; base 0, no realm growth and no point allocation. Convert displayed percent to fraction by dividing by 100 (clamp effective percent to 0–100); apply after flat effective defense and penetration. Distinct from +30% active defense.",
     "critical_resist_percent": "Chặn is a percentage-point stat. P_crit_percent = clamp(attacker.Bao - defender.Chan, 0, 100); separate critical roll only after a successful hit. Bạo thương multiplier unchanged.",
     "counterattack_per_second": "Phản is ordinary counterattacks per second, not percentage probability or points. In an opposing participant's 1-second turn, resolve floor(Phan) ordinary attack opportunities and a single Bernoulli trial with chance Phan-floor(Phan) for one additional ordinary attack."
