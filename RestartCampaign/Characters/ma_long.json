@@ -7658,11 +7658,11 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:13",
+    "time": "11:00:14",
     "age": 15,
     "realm": "2.1",
-    "location": "Bí cảnh Ngũ Nhạc — lối xuống suối, rìa rừng Thạch Vụ",
-    "location_id": "thach_vu_edge_near_stream",
+    "location": "Bí cảnh Ngũ Nhạc — dưới cổ thụ bên kia suối",
+    "location_id": "thach_vu_stream_static_aura_01",
     "status": "exploring",
     "hp_current": 385171.21232000005,
     "linh_current": 11163.949874999997,
@@ -7682,11 +7682,11 @@
         },
         "total_linh": 5000,
         "rate_linh_per_second": 356.2644624969923,
-        "recovered_linh": 260,
-        "wasted_linh": 4371.4380124609,
-        "remaining_linh": 368.5619875391006,
-        "remaining_seconds": 1.0345179672311888,
-        "remaining_rounds": 2
+        "recovered_linh": 450,
+        "wasted_linh": 4537.702474957892,
+        "remaining_linh": 12.297525042108305,
+        "remaining_seconds": 0.0345179672311889,
+        "remaining_rounds": 1
       }
     ],
     "held_pill": {
@@ -7718,8 +7718,8 @@
           "id": "thach_vu_stream_static_aura_01",
           "distance_m_approx": 170,
           "direction": "đông nam, bên kia suối",
-          "signal": "Một điểm linh khí yếu, tĩnh tại dưới tán cây; chưa xác định nguồn gốc.",
-          "verification": "spiritual sense only; not verified as resource"
+          "signal": "Một cây linh thảo mọc trong khe rễ cổ thụ, lá dài xanh nhạt, gân lá ánh bạc; linh khí yếu tập trung ở gốc. Chưa xác định dược tính, phẩm cấp hoặc trữ lượng thu hoạch. Chưa hái.",
+          "verification": "visual source located; plant identity and grade unverified"
         }
       ]
     }
@@ -7899,6 +7899,36 @@
       "assumptions": [
         "Giai = đại cảnh giới. Current effective Khống and Ẩn are used, including active liễm tức bonus. One stationary second for this scan, no separate sense cost defined; no extra cost invented.",
         "New GM observations in previously uninitialized surrounding area, no exact monster identity or resource yield assumed. Previous resolved 24m segment retained; future movement uses actual speed rather than arbitrary human walking pace."
+      ]
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:13",
+      "time_end": "11:00:14",
+      "actions": [
+        {
+          "type": "self_flight",
+          "distance_m": 170,
+          "speed_m_s": 223.9277869868269,
+          "duration_seconds": 0.7591733133592781,
+          "linh_spent": 170,
+          "direction": "đông nam",
+          "flight_rule": "Rules/FlightAndTerrainCanon.json"
+        },
+        {
+          "type": "land_and_observe",
+          "duration_seconds": 0.24082668664072193
+        }
+      ],
+      "conceal_linh_spent": 20,
+      "pill_linh_recovered": 190,
+      "pill_linh_wasted": 166.26446249699228,
+      "location": "thach_vu_stream_static_aura_01",
+      "observations": [
+        "Một cây linh thảo mọc trong khe rễ cổ thụ, lá dài xanh nhạt, gân lá ánh bạc; linh khí yếu tập trung ở gốc. Chưa xác định dược tính, phẩm cấp hoặc trữ lượng thu hoạch. Chưa hái."
+      ],
+      "assumptions": [
+        "Self-flight used for ordinary stream crossing within declared movement; no stamina debit. One-second total includes flight and arrival observation. New plant placed at previously established static aura; identity and grade unverified; no harvest."
       ]
     }
   ]
