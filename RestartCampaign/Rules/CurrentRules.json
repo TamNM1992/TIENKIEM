@@ -127,14 +127,20 @@
         "Tu_Nguyen": 0
       }
     },
-    "current_elapsed_seconds": 34,
-    "current_round": 34,
-    "current_status": "resolved",
+    "current_elapsed_seconds": 60,
+    "current_round": 60,
+    "current_status": "duel_ended_by_npc",
     "initiative": [
       "han_thiet_son",
       "ma_long"
     ],
-    "archive": "Superseded duel retained in character files; no duplicate pill refund."
+    "archive": "Superseded duel retained in character files; no duplicate pill refund.",
+    "outcome": {
+      "player_goal": "survive one minute",
+      "achieved": true,
+      "formal_reward_not_adjudicated": true,
+      "reason": "NPC voluntarily stopped after minute requested by player; no additional examination authority or reward invented."
+    }
   },
   "implementation_notes": [
     "Use the established attack formulas and mastery effects from skill profiles. Vận scales attack damage; no invented accuracy/speed multiplier. Exact fractional Liên and tie-breaking still unresolved as in CombatTimeStep.json.",
