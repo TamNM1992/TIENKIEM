@@ -26,8 +26,6 @@
     "armor": 20,
     "speed_m_s": 11.65,
     "dodge": 48,
-    "block_percent": 2.465190632831508,
-    "counterattack_percent": 1.8576420288016684,
     "control": 100,
     "conceal": 100,
     "accuracy": 100,
@@ -35,7 +33,9 @@
     "magic_attack": 0.7011169780239255,
     "mana": 580.4123617930431,
     "tu": 195.6269758134028,
-    "magic_defense": 6.8931311548950855
+    "magic_defense": 6.8931311548950855,
+    "block_points": 2.465190632831508,
+    "counterattack_points": 1.8576420288016684
   },
   "growth_bonus": {
     "root": 0,
@@ -82,8 +82,6 @@
         "armor": 20,
         "speed_m_s": 11.65,
         "dodge": 48,
-        "block_percent": 2.465190632831508,
-        "counterattack_percent": 1.8576420288016684,
         "control": 100,
         "conceal": 100,
         "accuracy": 100,
@@ -91,7 +89,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 2.465190632831508,
+        "counterattack_points": 1.8576420288016684
       },
       "latent_magic_stats": {
         "magic_attack": 0.7011169780239255,
@@ -129,8 +129,6 @@
         "armor": 24.4,
         "speed_m_s": 13.42,
         "dodge": 55.245,
-        "block_percent": 2.839469227756234,
-        "counterattack_percent": 2.1407883331219186,
         "control": 115.34999999999998,
         "conceal": 115.34999999999998,
         "accuracy": 115.03499999999998,
@@ -138,7 +136,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 2.839469227756234,
+        "counterattack_points": 2.1407883331219186
       },
       "latent_magic_stats": {
         "magic_attack": 0.8062845247275142,
@@ -176,8 +176,6 @@
         "armor": 31.459999999999994,
         "speed_m_s": 15.477999999999998,
         "dodge": 63.62175,
-        "block_percent": 3.274389611919669,
-        "counterattack_percent": 2.470906583090206,
         "control": 132.65249999999997,
         "conceal": 132.65249999999997,
         "accuracy": 132.29024999999996,
@@ -185,7 +183,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 3.274389611919669,
+        "counterattack_points": 2.470906583090206
       },
       "latent_magic_stats": {
         "magic_attack": 0.9272272034366413,
@@ -223,8 +223,6 @@
         "armor": 39.15199999999999,
         "speed_m_s": 18.596099999999996,
         "dodge": 76.3911,
-        "block_percent": 3.9337675343036027,
-        "counterattack_percent": 2.9695878997082477,
         "control": 159.53299999999996,
         "conceal": 159.53299999999996,
         "accuracy": 158.78329999999994,
@@ -232,7 +230,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 3.9337675343036027,
+        "counterattack_points": 2.9695878997082477
       },
       "latent_magic_stats": {
         "magic_attack": 1.1126726441239696,
@@ -270,8 +270,6 @@
         "armor": 49.082399999999986,
         "speed_m_s": 22.360319999999998,
         "dodge": 91.75931999999999,
-        "block_percent": 4.729521041164324,
-        "counterattack_percent": 3.572505479649897,
         "control": 191.78959999999995,
         "conceal": 191.78959999999995,
         "accuracy": 190.57495999999992,
@@ -279,7 +277,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 4.729521041164324,
+        "counterattack_points": 3.572505479649897
       },
       "latent_magic_stats": {
         "magic_attack": 1.3352071729487636,
@@ -317,8 +317,6 @@
         "armor": 62.298879999999976,
         "speed_m_s": 26.854884,
         "dodge": 110.15618399999998,
-        "block_percent": 5.679925249397188,
-        "counterattack_percent": 4.291506575579876,
         "control": 230.49751999999992,
         "conceal": 230.49751999999992,
         "accuracy": 228.7249519999999,
@@ -326,7 +324,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 5.679925249397188,
+        "counterattack_points": 4.291506575579876
       },
       "latent_magic_stats": {
         "magic_attack": 1.6022486075385163,
@@ -364,8 +364,6 @@
         "armor": 79.27359999999997,
         "speed_m_s": 33.613605,
         "dodge": 137.78522999999998,
-        "block_percent": 7.108906561746485,
-        "counterattack_percent": 5.373383219474846,
         "control": 288.47189999999995,
         "conceal": 288.47189999999995,
         "accuracy": 285.9411899999999,
@@ -373,7 +371,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 7.108906561746485,
+        "counterattack_points": 5.373383219474846
       },
       "latent_magic_stats": {
         "magic_attack": 2.0028107594231455,
@@ -411,8 +411,6 @@
         "armor": 103.89199999999997,
         "speed_m_s": 42.06200625,
         "dodge": 172.32153749999998,
-        "block_percent": 8.895133202183107,
-        "counterattack_percent": 6.725729024343558,
         "control": 360.939875,
         "conceal": 360.939875,
         "accuracy": 357.4614874999999,
@@ -420,7 +418,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 8.895133202183107,
+        "counterattack_points": 6.725729024343558
       },
       "latent_magic_stats": {
         "magic_attack": 2.5035134492789317,
@@ -458,8 +458,6 @@
         "armor": 131.26499999999996,
         "speed_m_s": 52.622507812500004,
         "dodge": 215.49192187499997,
-        "block_percent": 11.127916502728883,
-        "counterattack_percent": 8.416161280429447,
         "control": 451.87484374999997,
         "conceal": 451.87484374999997,
         "accuracy": 446.8968593749999,
@@ -467,7 +465,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 11.127916502728883,
+        "counterattack_points": 8.416161280429447
       },
       "latent_magic_stats": {
         "magic_attack": 3.1293918115986648,
@@ -505,8 +505,6 @@
         "armor": 176.14449999999997,
         "speed_m_s": 68.47676015625001,
         "dodge": 280.2744984375,
-        "block_percent": 14.479791453547548,
-        "counterattack_percent": 10.954509664558282,
         "control": 587.787296875,
         "conceal": 587.787296875,
         "accuracy": 581.0009171874999,
@@ -514,7 +512,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 14.479791453547548,
+        "counterattack_points": 10.954509664558282
       },
       "latent_magic_stats": {
         "magic_attack": 4.068209355078264,
@@ -552,8 +552,6 @@
         "armor": 363.9889999999999,
         "speed_m_s": 137.13352031250002,
         "dodge": 560.908996875,
-        "block_percent": 28.9955829070951,
-        "counterattack_percent": 21.945019329116565,
         "control": 1177.32459375,
         "conceal": 1177.32459375,
         "accuracy": 1162.1768343749998,
@@ -561,7 +559,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 28.9955829070951,
+        "counterattack_points": 21.945019329116565
       },
       "latent_magic_stats": {
         "magic_attack": 8.136418710156528,
@@ -599,8 +599,6 @@
         "armor": 480.7856999999999,
         "speed_m_s": 178.38607640625006,
         "dodge": 729.4066959375,
-        "block_percent": 37.71675777922363,
-        "counterattack_percent": 28.55102512785154,
         "control": 1531.2219718750002,
         "conceal": 1531.2219718750002,
         "accuracy": 1510.8998846874997,
@@ -608,7 +606,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 37.71675777922363,
+        "counterattack_points": 28.55102512785154
       },
       "latent_magic_stats": {
         "magic_attack": 10.577344323203487,
@@ -646,8 +646,6 @@
         "armor": 632.62141,
         "speed_m_s": 232.03689932812506,
         "dodge": 948.49870471875,
-        "block_percent": 49.05878511299072,
-        "counterattack_percent": 37.143332666207,
         "control": 1991.9885634375005,
         "conceal": 1991.9885634375005,
         "accuracy": 1964.3098500937497,
@@ -655,7 +653,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 49.05878511299072,
+        "counterattack_points": 37.143332666207
       },
       "latent_magic_stats": {
         "magic_attack": 13.750547620164534,
@@ -693,8 +693,6 @@
         "armor": 866.4389035,
         "speed_m_s": 313.42981409296885,
         "dodge": 1280.8332513703124,
-        "block_percent": 66.26535990253748,
-        "counterattack_percent": 50.179499099379456,
         "control": 2690.584560640626,
         "conceal": 2690.584560640626,
         "accuracy": 2651.958297626562,
@@ -702,7 +700,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 66.26535990253748,
+        "counterattack_points": 50.179499099379456
       },
       "latent_magic_stats": {
         "magic_attack": 18.56323928722212,
@@ -740,8 +740,6 @@
         "armor": 1186.1925197250002,
         "speed_m_s": 423.3552490255081,
         "dodge": 1729.5748893499222,
-        "block_percent": 89.50323586842562,
-        "counterattack_percent": 67.78732378416228,
         "control": 3634.389156864846,
         "conceal": 3634.389156864846,
         "accuracy": 3580.3537017958597,
@@ -749,7 +747,9 @@
         "magic_attack": 0,
         "mana": 0,
         "tu": 0,
-        "magic_defense": 0
+        "magic_defense": 0,
+        "block_points": 89.50323586842562,
+        "counterattack_points": 67.78732378416228
       },
       "latent_magic_stats": {
         "magic_attack": 25.06037303774987,
@@ -787,8 +787,6 @@
     "armor": 1186.1925197250002,
     "speed_m_s": 423.3552490255081,
     "dodge": 1729.5748893499222,
-    "block_percent": 89.50323586842562,
-    "counterattack_percent": 67.78732378416228,
     "control": 3634.389156864846,
     "conceal": 3634.389156864846,
     "accuracy": 3580.3537017958597,
@@ -796,7 +794,9 @@
     "magic_attack": 0,
     "mana": 0,
     "tu": 0,
-    "magic_defense": 0
+    "magic_defense": 0,
+    "block_points": 89.50323586842562,
+    "counterattack_points": 67.78732378416228
   },
   "defense": {
     "armor_effective": 1863.1130509814004,
@@ -2114,18 +2114,6 @@
       "fraction": 0.9333333333333333,
       "method": "retain old relative position"
     },
-    "block_percent": {
-      "old_value": null,
-      "old_range": null,
-      "fraction": 0.7325953164157538,
-      "method": "new independent random draw"
-    },
-    "counterattack_percent": {
-      "old_value": null,
-      "old_range": null,
-      "fraction": 0.4288210144008342,
-      "method": "new independent random draw"
-    },
     "control": {
       "old_value": 90,
       "old_range": [
@@ -2197,6 +2185,18 @@
       ],
       "fraction": 0.9732827887237713,
       "method": "new independent random draw"
+    },
+    "block_points": {
+      "old_value": null,
+      "old_range": null,
+      "fraction": 0.7325953164157538,
+      "method": "new independent random draw"
+    },
+    "counterattack_points": {
+      "old_value": null,
+      "old_range": null,
+      "fraction": 0.4288210144008342,
+      "method": "new independent random draw"
     }
   },
   "initial_stats_age_adjusted": {
@@ -2213,8 +2213,6 @@
     "armor": 20,
     "speed_m_s": 11.65,
     "dodge": 48,
-    "block_percent": 2.465190632831508,
-    "counterattack_percent": 1.8576420288016684,
     "control": 100,
     "conceal": 100,
     "accuracy": 100,
@@ -2222,7 +2220,9 @@
     "magic_attack": 0.7011169780239255,
     "mana": 580.4123617930431,
     "tu": 195.6269758134028,
-    "magic_defense": 6.8931311548950855
+    "magic_defense": 6.8931311548950855,
+    "block_points": 2.465190632831508,
+    "counterattack_points": 1.8576420288016684
   },
   "latent_magic_stats": {
     "magic_attack": 25.06037303774987,
@@ -2231,7 +2231,7 @@
     "magic_defense": 246.38461705303556
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 1,
+  "stat_table_version": 2,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -3231,6 +3231,22 @@
       "age_policy": "New initial adult values derive from old raw draws; apply age factor once, not old double normalization. At age 15+ adult factor 1.",
       "combat_policy": "Keep existing round and historical rolls; rescale current HP proportionally, no full-heal; preserve absolute current Linh and stamina capped at new maxima. Update currently active pill effects and defense.",
       "earned_points_policy": "Historical ledger authoritative; no extra points from changed Linh baseline."
+    }
+  ],
+  "effective_combat_rates": {
+    "block_fraction": 0.47230452534630485,
+    "counterattack_probability": 0.4040074199607732,
+    "source": "RestartCampaign/Rules/BaseStats.json",
+    "conversion_revision": 2
+  },
+  "stat_conversions": [
+    {
+      "reason": "Player changed Đỡ and Phản kích to point-based conversion",
+      "block_points": 89.50323586842562,
+      "counterattack_points": 67.78732378416228,
+      "unchanged_raw_and_allocations": true,
+      "round": 4,
+      "applies_prospectively": true
     }
   ]
 }
