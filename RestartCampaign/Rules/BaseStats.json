@@ -1,7 +1,7 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO.",
   "rows": [
     {
       "id": "block_percent",
@@ -199,7 +199,7 @@
       "unit": "%",
       "minimum": 0,
       "maximum": 0,
-      "per_point": 0.015,
+      "per_point": 0.03,
       "display_order": 53,
       "cluster": "NHANH_NHAY"
     },
@@ -330,6 +330,6 @@
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
     "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công.",
-    "latest_table": "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.015 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events."
+    "latest_table": "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events."
   }
 }
