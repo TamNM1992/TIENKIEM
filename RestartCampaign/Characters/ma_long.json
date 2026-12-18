@@ -1422,7 +1422,7 @@
     "magic_defense": 100.18268130837367
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 2,
+  "stat_table_version": 3,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -2287,14 +2287,22 @@
     }
   ],
   "effective_combat_rates": {
-    "block_fraction": 0.19563307700244761,
-    "counterattack_probability": 0.3562474459135532,
+    "block_fraction": 0.023743888707271177,
+    "counterattack_probability": 0.052437349114678795,
     "source": "RestartCampaign/Rules/BaseStats.json",
-    "conversion_revision": 2
+    "conversion_revision": 3
   },
   "stat_conversions": [
     {
       "reason": "Player changed Đỡ and Phản kích to point-based conversion",
+      "block_points": 24.321372673232474,
+      "counterattack_points": 55.339189515000236,
+      "unchanged_raw_and_allocations": true,
+      "round": 4,
+      "applies_prospectively": true
+    },
+    {
+      "reason": "Player increased denominator constant to 1000",
       "block_points": 24.321372673232474,
       "counterattack_points": 55.339189515000236,
       "unchanged_raw_and_allocations": true,
