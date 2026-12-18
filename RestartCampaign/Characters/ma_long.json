@@ -19,12 +19,12 @@
     "crit_damage_percent": 127,
     "linh_attack": 0.7,
     "suc": 357,
-    "phat": 118.8,
+    "phat": 111,
     "spirit_defense": 0.46,
     "physical": 5.99,
     "stamina": 310,
     "combo": 0.56,
-    "armor": 21.5,
+    "armor": 1.225,
     "speed_m_s": 10.45,
     "dodge": 43,
     "control": 140,
@@ -34,9 +34,12 @@
     "magic_attack": 0.42,
     "mana": 558,
     "tu": 129,
-    "magic_defense": 4.2,
+    "magic_defense": 0.15,
     "block_points": 1.088432352323076,
-    "counterattack_points": 2.6065207721195964
+    "counterattack_points": 2.6065207721195964,
+    "armor_penetration_percent": 0,
+    "magic_penetration_percent": 0,
+    "spirit_penetration_percent": 0
   },
   "initial_age_factor": 0.5,
   "initial_age_adjusted_stats": [
@@ -110,12 +113,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 0.714,
         "suc": 385,
-        "phat": 125.8,
+        "phat": 118,
         "spirit_defense": 0.47400000000000003,
         "physical": 5.99,
         "stamina": 310,
         "combo": 0.56,
-        "armor": 21.5,
+        "armor": 1.225,
         "speed_m_s": 10.54,
         "dodge": 43.18,
         "control": 141.05,
@@ -127,13 +130,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 1.106432352323076,
-        "counterattack_points": 2.6245207721195962
+        "counterattack_points": 2.6245207721195962,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 0.42,
         "mana": 558,
         "tu": 129,
-        "magic_defense": 4.2
+        "magic_defense": 0.15
       }
     },
     {
@@ -158,12 +164,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 0.873656,
         "suc": 491.53999999999996,
-        "phat": 158.4632,
+        "phat": 149.072,
         "spirit_defense": 0.584696,
         "physical": 7.2479000000000005,
         "stamina": 375.09999999999997,
         "combo": 0.6776000000000001,
-        "armor": 26.015,
+        "armor": 1.48225,
         "speed_m_s": 12.653679999999998,
         "dodge": 51.65056,
         "control": 169.45845000000003,
@@ -175,13 +181,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 1.3368673639691064,
-        "counterattack_points": 3.1464287603665584
+        "counterattack_points": 3.1464287603665584,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 0.50568,
         "mana": 671.832,
         "tu": 155.316,
-        "magic_defense": 5.0568
+        "magic_defense": 0.18059999999999998
       }
     },
     {
@@ -206,12 +215,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 1.069381824,
         "suc": 626.8141599999999,
-        "phat": 199.53969279999998,
+        "phat": 188.232688,
         "spirit_defense": 0.721473984,
         "physical": 8.769959,
         "stamina": 453.8709999999999,
         "combo": 0.8198960000000001,
-        "armor": 31.47815,
+        "armor": 1.7935225000000001,
         "speed_m_s": 15.173186559999996,
         "dodge": 61.747467519999994,
         "control": 202.88609705000005,
@@ -223,13 +232,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 1.6115458978511747,
-        "counterattack_points": 3.768543082356937
+        "counterattack_points": 3.768543082356937,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 0.60883872,
         "mana": 808.885728,
         "tu": 187.000464,
-        "magic_defense": 6.0883872
+        "magic_defense": 0.21744239999999998
       }
     },
     {
@@ -254,12 +266,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 1.3742536801279999,
         "suc": 825.3076115199999,
-        "phat": 260.8144892416,
+        "phat": 246.431979136,
         "spirit_defense": 0.931714907648,
         "physical": 11.225547520000001,
         "stamina": 580.9548799999999,
         "combo": 1.0494668800000002,
-        "armor": 40.292032,
+        "armor": 2.2957088000000003,
         "speed_m_s": 19.170022319359997,
         "dodge": 77.77981920511999,
         "control": 255.76339350660007,
@@ -271,13 +283,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 2.0466016477010753,
-        "counterattack_points": 4.755790111440313
+        "counterattack_points": 4.755790111440313,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 0.7744428518400001,
         "mana": 1028.902646016,
         "tu": 237.864590208,
-        "magic_defense": 7.7444285183999995
+        "magic_defense": 0.27658673279999996
       }
     },
     {
@@ -302,12 +317,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 1.7655506811228159,
         "suc": 1084.7912818534398,
-        "phat": 340.5060303153152,
+        "phat": 322.211477460992,
         "spirit_defense": 1.2026413625282562,
         "physical": 14.368700825600001,
         "stamina": 743.6222463999999,
         "combo": 1.3433176064000003,
-        "armor": 51.57380096,
+        "armor": 2.9385072640000005,
         "speed_m_s": 24.190048033116156,
         "dodge": 97.91645292163071,
         "control": 321.9657686702633,
@@ -319,13 +334,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 2.5930316695125506,
-        "counterattack_points": 5.995772379969034
+        "counterattack_points": 5.995772379969034,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 0.9850913075404801,
         "mana": 1308.764165732352,
         "tu": 302.56375874457603,
-        "magic_defense": 9.850913075404799
+        "magic_defense": 0.35181832412159997
       }
     },
     {
@@ -350,12 +368,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 2.263280466388222,
         "suc": 1414.8545105175756,
-        "phat": 441.8736705610809,
+        "phat": 418.6029993303818,
         "spirit_defense": 1.5472598131359419,
         "physical": 18.391937056768,
         "stamina": 951.8364753919999,
         "combo": 1.7194465361920004,
-        "armor": 66.0144652288,
+        "armor": 3.7612892979200008,
         "speed_m_s": 30.495200329593892,
         "dodge": 123.20806486956816,
         "control": 404.5011423751696,
@@ -367,13 +385,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 3.2793477769077635,
-        "counterattack_points": 7.553190109241107
+        "counterattack_points": 7.553190109241107,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 1.2530361431914907,
         "mana": 1664.7480188115517,
         "tu": 384.8611011231007,
-        "magic_defense": 12.530361431914905
+        "magic_defense": 0.44751290828267515
       }
     },
     {
@@ -398,12 +419,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 3.0537958249602166,
         "suc": 1937.9050440935512,
-        "phat": 602.6107185518484,
+        "phat": 571.4280191027117,
         "spirit_defense": 2.0943281496021617,
         "physical": 24.829115026636803,
         "stamina": 1284.9792417792,
         "combo": 2.3212528238592007,
-        "armor": 89.11952805888001,
+        "armor": 5.077740552192002,
         "speed_m_s": 40.366164435063936,
         "dodge": 162.85964562782996,
         "control": 534.019002223348,
@@ -415,13 +436,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 4.351239065518248,
-        "counterattack_points": 9.992710944198262
+        "counterattack_points": 9.992710944198262,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 1.6790684318765974,
         "mana": 2230.762345207479,
         "tu": 515.7138755049549,
-        "magic_defense": 16.79068431876597
+        "magic_defense": 0.5996672970987845
       }
     },
     {
@@ -446,12 +470,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 4.11308640544669,
         "suc": 2638.7927590853583,
-        "phat": 817.9983628594769,
+        "phat": 776.2135455976336,
         "spirit_defense": 2.827399720466896,
         "physical": 33.51930528595969,
         "stamina": 1734.72197640192,
         "combo": 3.1336913122099213,
-        "armor": 120.31136287948802,
+        "armor": 6.854949745459203,
         "speed_m_s": 53.440837054284394,
         "dodge": 215.28973222873555,
         "control": 704.3349879237027,
@@ -463,13 +487,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 5.775135566484089,
-        "counterattack_points": 13.221878446341705
+        "counterattack_points": 13.221878446341705,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 2.24995169871464,
         "mana": 2989.2215425780214,
         "tu": 691.0565931766395,
-        "magic_defense": 22.499516987146396
+        "magic_defense": 0.8035541781123712
       }
     },
     {
@@ -494,12 +521,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 5.532535783298563,
         "suc": 3577.9822971743797,
-        "phat": 1106.617806231699,
+        "phat": 1050.626151100829,
         "spirit_defense": 3.8097156254256404,
         "physical": 45.25106213604558,
         "stamina": 2341.8746681425923,
         "combo": 4.2304832714833935,
-        "armor": 162.42033988730884,
+        "armor": 9.254182156369925,
         "speed_m_s": 70.67690491165541,
         "dodge": 284.4524465419309,
         "control": 928.650509119669,
@@ -511,13 +538,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 7.650178947758998,
-        "counterattack_points": 17.479879549171052
+        "counterattack_points": 17.479879549171052,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 3.0149352762776176,
         "mana": 4005.556867054548,
         "tu": 926.0158348566968,
-        "magic_defense": 30.149352762776168
+        "magic_defense": 1.0767625986705773
       }
     },
     {
@@ -542,12 +572,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 7.817810382884376,
         "suc": 5093.799074421527,
-        "phat": 1572.117871174232,
+        "phat": 1493.2816207499673,
         "spirit_defense": 5.392079600599301,
         "physical": 64.25650823318472,
         "stamina": 3325.4620287624807,
         "combo": 6.007286245506418,
-        "armor": 230.63688263997855,
+        "armor": 13.140938662045293,
         "speed_m_s": 97.99683639773109,
         "dodge": 394.0421860140323,
         "control": 1282.480401566904,
@@ -559,13 +589,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 10.623847663698452,
-        "counterattack_points": 24.228153296052735
+        "counterattack_points": 24.228153296052735,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 4.245028868998886,
         "mana": 5639.8240688128035,
         "tu": 1303.830295478229,
-        "magic_defense": 42.450288689988845
+        "magic_defense": 1.5160817389281729
       }
     },
     {
@@ -590,12 +623,12 @@
         "crit_damage_percent": 127,
         "linh_attack": 18.527032503607128,
         "suc": 12175.365815634803,
-        "phat": 3748.6981759711875,
+        "phat": 3562.6446249699225,
         "spirit_defense": 12.80230785741435,
         "physical": 154.21561975964332,
         "stamina": 7981.108869029953,
         "combo": 14.417486989215403,
-        "armor": 553.5285183359485,
+        "armor": 31.538252788908704,
         "speed_m_s": 223.9277869868269,
         "dodge": 899.4061841119938,
         "control": 2906.1057075412027,
@@ -607,13 +640,16 @@
         "tu": 0,
         "magic_defense": 0,
         "block_points": 24.321372673232474,
-        "counterattack_points": 55.339189515000236
+        "counterattack_points": 55.339189515000236,
+        "armor_penetration_percent": 0,
+        "magic_penetration_percent": 0,
+        "spirit_penetration_percent": 0
       },
       "latent_magic_stats": {
         "magic_attack": 10.01826813083737,
         "mana": 13309.984802398216,
         "tu": 3077.03949732862,
-        "magic_defense": 100.18268130837367
+        "magic_defense": 3.577952903870488
       }
     }
   ],
@@ -623,12 +659,12 @@
     "crit_damage_percent": 127,
     "linh_attack": 18.527032503607128,
     "suc": 12175.365815634803,
-    "phat": 3748.6981759711875,
+    "phat": 3562.6446249699225,
     "spirit_defense": 12.80230785741435,
     "physical": 154.21561975964332,
     "stamina": 7981.108869029953,
     "combo": 14.417486989215403,
-    "armor": 553.5285183359485,
+    "armor": 31.538252788908704,
     "speed_m_s": 223.9277869868269,
     "dodge": 899.4061841119938,
     "control": 2906.1057075412027,
@@ -640,14 +676,17 @@
     "tu": 0,
     "magic_defense": 0,
     "block_points": 24.321372673232474,
-    "counterattack_points": 55.339189515000236
+    "counterattack_points": 55.339189515000236,
+    "armor_penetration_percent": 0,
+    "magic_penetration_percent": 0,
+    "spirit_penetration_percent": 0
   },
   "defense": {
-    "armor_effective": 372807.71029131196,
-    "spirit_effective": 31994.658742207183,
+    "armor_effective": 21241.36953985383,
+    "spirit_effective": 30406.715516951623,
     "magic_effective": 0,
     "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-    "calculation_revision": 7,
+    "calculation_revision": 8,
     "physical_points": 0,
     "armor_points": 0,
     "linh_attack_points": 26.25,
@@ -1016,7 +1055,12 @@
         150
       ],
       "fraction": 0.61,
-      "method": "retain old relative position"
+      "method": "retain old relative position",
+      "new_range": [
+        50,
+        150
+      ],
+      "new_value": 111
     },
     "spirit_defense": {
       "old_value": 46,
@@ -1070,7 +1114,12 @@
         80
       ],
       "fraction": 0.075,
-      "method": "retain old relative position"
+      "method": "retain old relative position",
+      "new_range": [
+        1,
+        4
+      ],
+      "new_value": 1.225
     },
     "speed_m_s": {
       "old_value": 6.9,
@@ -1160,7 +1209,12 @@
         80
       ],
       "fraction": 0.3,
-      "method": "retain old relative position"
+      "method": "retain old relative position",
+      "new_range": [
+        0,
+        0.5
+      ],
+      "new_value": 0.15
     },
     "block_points": {
       "old_value": null,
@@ -1173,6 +1227,30 @@
       "old_range": null,
       "fraction": 0.8032603860597982,
       "method": "new independent random draw"
+    },
+    "armor_penetration_percent": {
+      "method": "new table fixed zero",
+      "new_range": [
+        0,
+        0
+      ],
+      "new_value": 0
+    },
+    "magic_penetration_percent": {
+      "method": "new table fixed zero",
+      "new_range": [
+        0,
+        0
+      ],
+      "new_value": 0
+    },
+    "spirit_penetration_percent": {
+      "method": "new table fixed zero",
+      "new_range": [
+        0,
+        0
+      ],
+      "new_value": 0
     }
   },
   "initial_stats_age_adjusted": {
@@ -1181,12 +1259,12 @@
     "crit_damage_percent": 127,
     "linh_attack": 0.7,
     "suc": 357,
-    "phat": 118.8,
+    "phat": 111,
     "spirit_defense": 0.46,
     "physical": 2.995,
     "stamina": 310,
     "combo": 0.56,
-    "armor": 10.75,
+    "armor": 0.6125,
     "speed_m_s": 10.45,
     "dodge": 43,
     "control": 140,
@@ -1196,18 +1274,21 @@
     "magic_attack": 0.42,
     "mana": 558,
     "tu": 129,
-    "magic_defense": 4.2,
+    "magic_defense": 0.15,
     "block_points": 1.088432352323076,
-    "counterattack_points": 2.6065207721195964
+    "counterattack_points": 2.6065207721195964,
+    "armor_penetration_percent": 0,
+    "magic_penetration_percent": 0,
+    "spirit_penetration_percent": 0
   },
   "latent_magic_stats": {
     "magic_attack": 10.01826813083737,
     "mana": 13309.984802398216,
     "tu": 3077.03949732862,
-    "magic_defense": 100.18268130837367
+    "magic_defense": 3.577952903870488
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 5,
+  "stat_table_version": 6,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -2069,6 +2150,57 @@
       "age_policy": "New initial adult values derive from old raw draws; apply age factor once, not old double normalization. At age 15+ adult factor 1.",
       "combat_policy": "Keep existing round and historical rolls; rescale current HP proportionally, no full-heal; preserve absolute current Linh and stamina capped at new maxima. Update currently active pill effects and defense.",
       "earned_points_policy": "Historical ledger authoritative; no extra points from changed Linh baseline."
+    },
+    {
+      "reason": "Player 26-row base-stat table; retain point allocations, raw-roll percentiles and all resolved combat events",
+      "previous": {
+        "stats": {
+          "phat": 3748.6981759711875,
+          "armor": 553.5285183359485,
+          "magic_defense": 0
+        },
+        "defense": {
+          "armor_effective": 372807.71029131196,
+          "spirit_effective": 31994.658742207183,
+          "magic_effective": 0,
+          "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+          "calculation_revision": 7,
+          "physical_points": 0,
+          "armor_points": 0,
+          "linh_attack_points": 26.25,
+          "spirit_defense_points": 26.25,
+          "spirit_formula_revision": 6,
+          "armor_formula_revision": 6,
+          "magic_formula_revision": 6
+        },
+        "latent_magic_defense": 100.18268130837367
+      },
+      "new_initial": {
+        "phat": 111,
+        "armor": 1.225,
+        "magic_defense": 0.15
+      },
+      "new_stats": {
+        "phat": 3562.6446249699225,
+        "armor": 31.538252788908704,
+        "magic_defense": 0
+      },
+      "new_defense": {
+        "armor_effective": 21241.36953985383,
+        "spirit_effective": 30406.715516951623,
+        "magic_effective": 0,
+        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+        "calculation_revision": 8,
+        "physical_points": 0,
+        "armor_points": 0,
+        "linh_attack_points": 26.25,
+        "spirit_defense_points": 26.25,
+        "spirit_formula_revision": 6,
+        "armor_formula_revision": 6,
+        "magic_formula_revision": 6
+      },
+      "penetration_initialization": 0,
+      "combat_policy": "No replay, no time advancement, no change to current HP/Linh/Thể amounts."
     }
   ],
   "effective_combat_rates": {
