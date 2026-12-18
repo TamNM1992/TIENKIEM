@@ -9,7 +9,17 @@
     "defense": "DefenseCalculation.json",
     "hit": "HitChance.json",
     "turn_order_and_reaction": "CombatTimeStep.json",
-    "recovery": "RecoveryPills.json"
+    "recovery": "RecoveryPills.json",
+    "spiritual_sense": {
+      "radius_m": "(Khong + An)^(Giai/(Giai+1))",
+      "giai": "major realm integer (1 for Luyen Khi; 2 for Truc Co; etc.)",
+      "stat_basis": "current effective Khong and An; active bonuses apply, including liem tuc if maintained",
+      "scope": "supersedes previous sense radius formulas in this active campaign; no separate spiritual sense resource cost defined"
+    },
+    "exploration_movement": {
+      "speed": "use character's actual Tốc (m/s); reduce only for terrain, effects, or deliberate player choice",
+      "resolved_segments": "do not automatically rewrite prior resolved movement"
+    }
   },
   "characters": [
     "RestartCampaign/Characters/ma_long.json",
@@ -171,7 +181,7 @@
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:12",
+    "time": "11:00:13",
     "location": "Bí cảnh Ngũ Nhạc — lối xuống suối, rìa rừng Thạch Vụ",
     "status": "exploring",
     "player": "ma_long",
@@ -180,6 +190,6 @@
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "No combat; active concealment and Tụ Nguyên; one Ngọc Huyết held unswallowed. Historical duel checkpoint unchanged."
+    "note": "Spiritual sense scan resolved; concealment, Tụ Nguyên and held Ngọc Huyết continue; no combat."
   }
 }
