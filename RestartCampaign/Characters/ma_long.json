@@ -7658,37 +7658,21 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:14",
+    "time": "11:00:15",
     "age": 15,
     "realm": "2.1",
     "location": "Bí cảnh Ngũ Nhạc — dưới cổ thụ bên kia suối",
     "location_id": "thach_vu_stream_static_aura_01",
     "status": "exploring",
     "hp_current": 385171.21232000005,
-    "linh_current": 11163.949874999997,
+    "linh_current": 11156.247400042104,
     "stamina_current": 7969.108869029953,
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
     "closing": {
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "active_pills": [
-      {
-        "id": "tu_nguyen_dan_2",
-        "doses_consumed": 1,
-        "consumed_at": {
-          "date": "06-04-31",
-          "time": "11:00:00"
-        },
-        "total_linh": 5000,
-        "rate_linh_per_second": 356.2644624969923,
-        "recovered_linh": 450,
-        "wasted_linh": 4537.702474957892,
-        "remaining_linh": 12.297525042108305,
-        "remaining_seconds": 0.0345179672311889,
-        "remaining_rounds": 1
-      }
-    ],
+    "active_pills": [],
     "held_pill": {
       "id": "ngoc_huyet_dan_2",
       "count": 1,
@@ -7722,7 +7706,25 @@
           "verification": "visual source located; plant identity and grade unverified"
         }
       ]
-    }
+    },
+    "completed_pills": [
+      {
+        "id": "tu_nguyen_dan_2",
+        "doses_consumed": 1,
+        "consumed_at": {
+          "date": "06-04-31",
+          "time": "11:00:00"
+        },
+        "total_linh": 5000,
+        "rate_linh_per_second": 356.2644624969923,
+        "recovered_linh": 462.2975250421083,
+        "wasted_linh": 4537.702474957892,
+        "remaining_linh": 0,
+        "remaining_seconds": 0,
+        "remaining_rounds": 0,
+        "expired_at": "11:00:15"
+      }
+    ]
   },
   "campaign_history": [
     {
@@ -7929,6 +7931,31 @@
       ],
       "assumptions": [
         "Self-flight used for ordinary stream crossing within declared movement; no stamina debit. One-second total includes flight and arrival observation. New plant placed at previously established static aura; identity and grade unverified; no harvest."
+      ]
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:14",
+      "time_end": "11:00:15",
+      "actions": [
+        {
+          "type": "identify_herb",
+          "resource_id": "thach_vu_plant_01",
+          "skill": "Bách Thảo Dược Kinh",
+          "mastery_percent": 100,
+          "duration_seconds": 1
+        }
+      ],
+      "location": "thach_vu_stream_static_aura_01",
+      "observations": [
+        "Một cây Ngân Mạch Thảo nhất giai, đã trưởng thành, chưa hái."
+      ],
+      "conceal_linh_spent": 20,
+      "pill_linh_recovered": 12.297525042108305,
+      "pill_linh_wasted": 0,
+      "assumptions": [
+        "Plant species, grade, maturity and broad medicinal property initialized as new world data; no specific recipe or valuation invented.",
+        "One-second observation; existing aggregate one-second pill accounting used."
       ]
     }
   ]
