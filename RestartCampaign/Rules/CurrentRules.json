@@ -139,7 +139,21 @@
       "player_goal": "survive one minute",
       "achieved": true,
       "formal_reward_not_adjudicated": true,
-      "reason": "NPC voluntarily stopped after minute requested by player; no additional examination authority or reward invented."
+      "reason": "NPC voluntarily stopped after minute requested by player; no additional examination authority or reward invented.",
+      "examination_evaluation": {
+        "date": "06-04-30",
+        "time": "08:01:00",
+        "assessor": "Hàn Thiết Sơn",
+        "test": "Sinh tồn trong 60 giây",
+        "criterion_source": "player stated one-minute survival objective; NPC examination style",
+        "result": "ĐẠT yêu cầu sinh tồn",
+        "elapsed_seconds": 60,
+        "player_hp_end": 385171.21232000005,
+        "player_linh_end": 11163.949874999997,
+        "opponent_linh_end": 0,
+        "verdict_scope": "Hàn Thiết Sơn's evaluation of completed survival test, not overall tournament victory or formal reward.",
+        "reward": null
+      }
     }
   },
   "implementation_notes": [
