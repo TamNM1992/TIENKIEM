@@ -858,7 +858,21 @@
         "wasted_hp": 162025.80605007795,
         "expired_in_round": 60
       }
-    ]
+    ],
+    "examination_evaluation": {
+      "date": "06-04-30",
+      "time": "08:01:00",
+      "assessor": "Hàn Thiết Sơn",
+      "test": "Sinh tồn trong 60 giây",
+      "criterion_source": "player stated one-minute survival objective; NPC examination style",
+      "result": "ĐẠT yêu cầu sinh tồn",
+      "elapsed_seconds": 60,
+      "player_hp_end": 385171.21232000005,
+      "player_linh_end": 11163.949874999997,
+      "opponent_linh_end": 0,
+      "verdict_scope": "Hàn Thiết Sơn's evaluation of completed survival test, not overall tournament victory or formal reward.",
+      "reward": null
+    }
   },
   "notes": [
     "Use recovered individual baseline and point ledger of current restart; old campaign excluded.",
@@ -5409,7 +5423,21 @@
           "stamina": 13813.27690803126
         }
       },
-      "status": "duel_ended_by_npc"
+      "status": "duel_ended_by_npc",
+      "examination_evaluation": {
+        "date": "06-04-30",
+        "time": "08:01:00",
+        "assessor": "Hàn Thiết Sơn",
+        "test": "Sinh tồn trong 60 giây",
+        "criterion_source": "player stated one-minute survival objective; NPC examination style",
+        "result": "ĐẠT yêu cầu sinh tồn",
+        "elapsed_seconds": 60,
+        "player_hp_end": 385171.21232000005,
+        "player_linh_end": 11163.949874999997,
+        "opponent_linh_end": 0,
+        "verdict_scope": "Hàn Thiết Sơn's evaluation of completed survival test, not overall tournament victory or formal reward.",
+        "reward": null
+      }
     }
   ],
   "combat_corrections": [],
