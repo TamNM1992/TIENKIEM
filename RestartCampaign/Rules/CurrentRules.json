@@ -202,8 +202,8 @@
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:37",
-    "location": "Bí cảnh Ngũ Nhạc — hốc đá sâu, rừng Thạch Vụ",
+    "time": "11:00:47",
+    "location": "Bí cảnh Ngũ Nhạc — chân vách đá phía đông",
     "status": "exploring",
     "player": "ma_long",
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
@@ -211,6 +211,6 @@
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "Inside the rock fissure, Ma Long visually confirmed the intermittent aura originates from an unidentified intact egg-like object with detectable life force. Concealment maintained; neither touched nor collected."
+    "note": "Collected unidentified living egg by hand, searched remaining chamber and exited east along cliff. Two unidentified moving aura signatures sensed at approximately 61 m northeast; no combat."
   }
 }
