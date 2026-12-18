@@ -1,5 +1,5 @@
 {
-  "schema_version": 8,
+  "schema_version": 9,
   "campaign": "xianxia-restart-year6",
   "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
   "scope": "Current campaign and active combatants",
@@ -101,8 +101,9 @@
       "phòng thủ"
     ],
     "player_control": "Never choose further actions for the protagonist without instruction.",
-    "reaction": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. For the player, if the ordinary attack type is not established, pause for player instruction rather than selecting it.",
-    "resource_cap": "Aggregate one-second Phát (Linh) and Tụ (Mana) output budgets per participant per round, capped by actual remaining resources and applicable storage/weapon constraints; no additional output budget for reactions. Ordinary strikes debit only their specified per-strike cost."
+    "reaction": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. Phản triggers automatically from the stat, outside chosen actions, without asking player to select an attack on every trigger. Select an established default ordinary attack channel based on the character's combat style (Ma Long: ranged Linh công; Hàn Thiết Sơn: physical sword). If resources insufficient for that ordinary strike, skip it; no arbitrary switch between channels or extra resource creation. Player may explicitly set or change a default. Retain once-per-eligible-opponent-turn trigger, no recursive reactions, ordinary costs and reach/accuracy/critical/defense rules.",
+    "resource_cap": "Aggregate one-second Phát (Linh) and Tụ (Mana) output budgets per participant per round, capped by actual remaining resources and applicable storage/weapon constraints; no additional output budget for reactions. Ordinary strikes debit only their specified per-strike cost.",
+    "pill_timing": "Player-declared pill consumption at the start of a round is activated at the starting instant, before attacks, counts as one use-pill action for that round, and has no instantaneous healing. Apply recovery for the elapsed second at the end of the round, with existing queues, rates and cap. Other actions follow Tốc initiative."
   },
   "replay": {
     "reason": "Player explicitly restarted the duel; latest 27-stat rules and Tốc initiative",
@@ -126,23 +127,14 @@
         "Tu_Nguyen": 0
       }
     },
-    "current_elapsed_seconds": 0,
+    "current_elapsed_seconds": 1,
     "current_round": 1,
-    "current_status": "await_player_counterattack_type",
+    "current_status": "resolved",
     "initiative": [
       "han_thiet_son",
       "ma_long"
     ],
-    "archive": "Superseded duel retained in character files; no duplicate pill refund.",
-    "pending_counterattack": {
-      "rate": 4.164709800239246,
-      "guaranteed": 4,
-      "fractional_probability": 0.16470980023924575,
-      "roll": 0.7949287295820245,
-      "count": 4,
-      "resolved": 0,
-      "status": "await_player_ordinary_attack_type"
-    }
+    "archive": "Superseded duel retained in character files; no duplicate pill refund."
   },
   "implementation_notes": [
     "Use the established attack formulas and mastery effects from skill profiles. Vận scales attack damage; no invented accuracy/speed multiplier. Exact fractional Liên and tie-breaking still unresolved as in CombatTimeStep.json.",
@@ -152,8 +144,7 @@
     "Latest 26-row table replaces previous baseline and per-point values; Phát 50–150, Giáp 1–4 with 0.01 per point, Kháng ma 0–0.5 with 0.01 per point. Xuyên giáp, Xuyên kháng, Xuyên thủ are initialized at 0; existing attack-specific penetration resolution is unchanged.",
     "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
     "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification.",
-    "New replay: wait for protagonist's explicit normal counterattack type; old opening actions are not automatically repeated.",
     "Chặn PerPoint 0.03, equal to Bạo; rebuild from 1.1, apply prospectively to unresolved attacks. Previously resolved hits and pending reaction remain unchanged.",
-    "Ordinary attack types and cost/range decay now explicitly defined; no default attack type chosen for Ma Long. Preserve current pending four counterattack opportunities and do not advance time."
+    "Player confirms automatic Phản and start-of-round declared pill intake; current duel first round resolved."
   ]
 }
