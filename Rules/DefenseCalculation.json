@@ -1,0 +1,23 @@
+{
+  "schema_version": 6,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Player: Công thức tính thủ hiệu dụng + thêm thủ gốc vào sau nữa.; player replaces Thủ linh formula: Thủ × Phát × G/(1+G).; player defines all three effective-defense formulas, confirms R is decimal realm value such as 2.5.",
+  "formula": "Use corresponding channel-specific formula in formulas.",
+  "scope": [
+    "Giáp",
+    "Thủ linh",
+    "Kháng ma"
+  ],
+  "scope_interpretation": "Applies to all three defense channels. Use defender's own base-stat values, Phát, max Thể, and Tụ. G is major realm; R = G + tier/10 (e.g. 2.5; tier 10 maps to G+1.0, preserving monotonic ordering). Max Thể and tier-10 convention are implementation interpretations, subject to player correction.",
+  "G": "major realm integer, 1–5 in current table",
+  "block_and_penetration": "Apply active defense multiplier and attack-specific penetration to final effective defense, subtract from damage with floor zero, then apply Đỡ.",
+  "effective": "Apply prospectively to all unresolved attacks. No combat time advancement or automatic replay.",
+  "base_stats_table": "RestartCampaign/Rules/BaseStats.json",
+  "damage_reduction": "Apply active defense multiplier and relevant penetration to channel-specific computed defense; subtract from respective damage with floor zero. Final damage is multiplied by 1000/(1000+Đỡ).",
+  "formulas": {
+    "spirit": "Thủ thực = Thủ * defender.Phat * G/(1+G)",
+    "armor": "Giáp thực = Giáp * defender.max_The/(10-R) * G/(1+G)",
+    "magic": "Kháng thực = Kháng * defender.Tu * G/(1+G)"
+  },
+  "R": "numeric realm G + tier/10, as clarified by player; use denominator 10-R"
+}
