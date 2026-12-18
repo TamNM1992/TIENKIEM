@@ -854,11 +854,11 @@
     },
     "grade2": {
       "Hoi_Linh": 127,
-      "Ngoc_Huyet": 147,
+      "Ngoc_Huyet": 146,
       "Bich_Doc": 118,
       "Hoi_Mach": 162,
       "Ho_Tam": 144,
-      "Tu_Nguyen": 271
+      "Tu_Nguyen": 270
     }
   },
   "combat_checkpoint": {
@@ -7658,20 +7658,50 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:00",
+    "time": "11:00:12",
     "age": 15,
     "realm": "2.1",
-    "location": "Bí cảnh Ngũ Nhạc — Rìa rừng Thạch Vụ",
-    "location_id": "thach_vu_edge",
-    "status": "entered_secret_realm",
+    "location": "Bí cảnh Ngũ Nhạc — lối xuống suối, rìa rừng Thạch Vụ",
+    "location_id": "thach_vu_edge_near_stream",
+    "status": "exploring",
     "hp_current": 385171.21232000005,
     "linh_current": 11163.949874999997,
-    "stamina_current": 7981.108869029953,
+    "stamina_current": 7969.108869029953,
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
     "closing": {
       "date": "06-04-34",
       "time": "11:00:00"
-    }
+    },
+    "active_pills": [
+      {
+        "id": "tu_nguyen_dan_2",
+        "doses_consumed": 1,
+        "consumed_at": {
+          "date": "06-04-31",
+          "time": "11:00:00"
+        },
+        "total_linh": 5000,
+        "rate_linh_per_second": 356.2644624969923,
+        "recovered_linh": 240,
+        "wasted_linh": 4035.173549963907,
+        "remaining_linh": 724.8264500360929,
+        "remaining_seconds": 2.034517967231189,
+        "remaining_rounds": 3
+      }
+    ],
+    "held_pill": {
+      "id": "ngoc_huyet_dan_2",
+      "count": 1,
+      "held_at": {
+        "date": "06-04-31",
+        "time": "11:00:00"
+      },
+      "status": "held_in_mouth_not_swallowed",
+      "active_effect": false,
+      "inventory_location": "held separately; not consumed"
+    },
+    "conceal_active": true,
+    "conceal_effective": 3813.496727303817
   },
   "campaign_history": [
     {
@@ -7761,6 +7791,52 @@
       },
       "resource_delta": 0,
       "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json"
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:00",
+      "time_end": "11:00:12",
+      "actions": [
+        {
+          "type": "swallow",
+          "pill": "Tụ Nguyên Đan",
+          "grade": 2,
+          "count": 1
+        },
+        {
+          "type": "hold_in_mouth",
+          "pill": "Ngọc Huyết Đan",
+          "grade": 2,
+          "count": 1,
+          "not_swallowed": true
+        },
+        {
+          "type": "activate_concealment",
+          "skill": "Vô Tướng Liễm Tức Quyết",
+          "physical_invisibility": false
+        },
+        {
+          "type": "exploration",
+          "duration_seconds": 12,
+          "distance_m": 24,
+          "pace_m_s": 2,
+          "stamina_spent": 12,
+          "direction": "east local scan toward stream, not distant travel"
+        }
+      ],
+      "conceal_linh_spent": 240,
+      "pill_linh_recovered": 240,
+      "pill_linh_wasted": 4035.173549963907,
+      "location": "thach_vu_edge_near_stream",
+      "observations": [
+        "Chuỗi dấu chân thú lớn in trên bùn, đi về phía bụi cây gần suối.",
+        "Một nhánh cây thấp mới bị gãy; chưa xác định loài hay số lượng sinh vật.",
+        "Không phát hiện linh dược hoặc sinh vật trực tiếp trong đoạn đã rà soát."
+      ],
+      "assumptions": [
+        "Short exploratory sweep at chosen walking pace of 2 m/s for 12 seconds, movement cost budgeted using established 0.5 Thể/m. No additional attack or stealth test without an observed opponent.",
+        "Use established provisional concealment cost 20 Linh/s and mastery effect 0.75; pill overflow is lost, not extending duration. Held pill remains inactive until swallowed."
+      ]
     }
   ]
 }
