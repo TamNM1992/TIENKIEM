@@ -2145,6 +2145,22 @@
         "grade": 1,
         "count": 1
       }
+    },
+    "unidentified_objects": {
+      "thach_vu_fissure_egg_01": {
+        "name": "Quả trứng vỏ xám vân bạc chưa rõ loài",
+        "count": 1,
+        "length_cm": 16,
+        "species": null,
+        "grade": null,
+        "life_detected": true,
+        "storage": "carried in hand; no living storage capability established",
+        "collected_at": {
+          "date": "06-04-31",
+          "time": "11:00:38",
+          "location": "thach_vu_rock_fissure_pulse_01"
+        }
+      }
     }
   },
   "combat_checkpoint": {
@@ -10257,15 +10273,15 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:37",
+    "time": "11:00:47",
     "age": 15,
     "realm": "2.1",
-    "location": "Bí cảnh Ngũ Nhạc — hốc đá sâu, rừng Thạch Vụ",
-    "location_id": "thach_vu_rock_fissure_pulse_01",
+    "location": "Bí cảnh Ngũ Nhạc — chân vách đá phía đông",
+    "location_id": "thach_vu_cliff_east_01",
     "status": "exploring",
     "hp_current": 12832.047883533394,
-    "linh_current": 4056.8603270108406,
-    "stamina_current": 686.4013476727162,
+    "linh_current": 3856.8603270108406,
+    "stamina_current": 627.2828384292098,
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
     "closing": {
       "date": "06-04-34",
@@ -10288,25 +10304,18 @@
     "spiritual_sense": {
       "range_m": 75.21440477314817,
       "base_range_m": 62.32939910274206,
-      "last_scan_time": "11:00:37",
+      "last_scan_time": "11:00:47",
       "observations": [
         {
-          "id": "thach_vu_fissure_egg_01",
-          "distance_m_approx": 0.8,
-          "direction": "trên phiến đá trước mặt",
-          "signal": "Một vật hình trứng, vỏ xám nhạt có vân bạc, dài khoảng 16 cm. Thần thức cảm nhận được sinh cơ và dao động linh khí yếu, không đều từ trong vỏ. Chưa rõ loài, phẩm cấp, tình trạng phát triển.",
-          "verification": "visual and spiritual sense; untouched"
-        },
-        {
-          "id": "thach_vu_fissure_water_01",
-          "distance_m_approx": 2,
-          "direction": "góc hốc đá",
-          "signal": "Nước thấm từ khe đá bên dưới, linh khí tập trung trong dòng nước. Nguồn ngầm sâu hơn chưa xác minh.",
-          "verification": "visual and spiritual sense"
+          "id": "thach_vu_cliff_moving_auras_01",
+          "distance_m_approx": 61,
+          "direction": "đông bắc",
+          "signal": "Hai luồng khí tức di động trong vùng cây rậm; một mạnh hơn luồng còn lại. Chưa xác định là người hay thú, không có dấu hiệu phản ứng với Ma Long.",
+          "verification": "spiritual sense only"
         }
       ],
       "last_scan_range_m": 75.21440477314817,
-      "observations_status": "Fresh scan and visual confirmation of an unidentified egg-like living object; no contact."
+      "observations_status": "Fresh scan; two moving sources not identified."
     },
     "completed_pills": [
       {
@@ -10330,7 +10339,14 @@
       "base_table_version": 15,
       "realm_table_version": 9,
       "policy": "HP fraction preserved; absolute Linh/Thể capped at new maxima; no time advancement or new action."
-    }
+    },
+    "carried_objects": [
+      {
+        "id": "thach_vu_fissure_egg_01",
+        "count": 1,
+        "location": "in hand"
+      }
+    ]
   },
   "campaign_history": [
     {
@@ -10750,6 +10766,65 @@
       ],
       "assumptions": [
         "Previously uninitialized intermittent signal is revealed as a living egg-like object. Species, grade, value and exact developmental state remain unknown; no pickup, touching, or encounter claimed."
+      ]
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:37",
+      "time_end": "11:00:47",
+      "actions": [
+        {
+          "type": "collect_living_egg",
+          "object_id": "thach_vu_fissure_egg_01",
+          "count": 1,
+          "distance_m": 0.8,
+          "duration_seconds": 1,
+          "stamina_spent": 0.4,
+          "storage": "in hand; no unverified special storage used"
+        },
+        {
+          "type": "inspect_chamber",
+          "distance_m": 3,
+          "duration_seconds": 1,
+          "stamina_spent": 1.5,
+          "result": "No other visible collectible item; water source continues through inaccessible narrow fissure."
+        },
+        {
+          "type": "exit_rock_fissure",
+          "distance_m": 18,
+          "speed_m_s": 6,
+          "duration_seconds": 3,
+          "stamina_spent": 9
+        },
+        {
+          "type": "ground_exploration_with_spiritual_sense",
+          "direction": "đông dọc chân vách đá",
+          "distance_m": 96.4370184870127,
+          "speed_m_s": 19.28740369740254,
+          "duration_seconds": 5,
+          "stamina_spent": 48.21850924350635,
+          "sense_range_m": 75.21440477314817
+        }
+      ],
+      "conceal_linh_spent": 200,
+      "location": "thach_vu_cliff_east_01",
+      "observations": [
+        {
+          "id": "thach_vu_cliff_moving_auras_01",
+          "distance_m_approx": 61,
+          "direction": "đông bắc",
+          "signal": "Hai luồng khí tức di động trong vùng cây rậm; một mạnh hơn luồng còn lại. Chưa xác định là người hay thú, không có dấu hiệu phản ứng với Ma Long.",
+          "verification": "spiritual sense only"
+        }
+      ],
+      "inventory_changes": [
+        {
+          "object_id": "thach_vu_fissure_egg_01",
+          "count": 1
+        }
+      ],
+      "assumptions": [
+        "User's collection is fulfilled by physically carrying living egg, not placing it into an unverified storage space. No species, grade, hatch state, or market value asserted. Search the remaining chamber then leave and continue east along passable cliff base. Stop at first meaningful new sensed moving signatures."
       ]
     }
   ],
