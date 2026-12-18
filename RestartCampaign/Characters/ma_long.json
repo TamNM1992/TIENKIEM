@@ -859,6 +859,13 @@
       "Hoi_Mach": 162,
       "Ho_Tam": 144,
       "Tu_Nguyen": 270
+    },
+    "herbs": {
+      "ngan_mach_thao": {
+        "name": "Ngân Mạch Thảo",
+        "grade": 1,
+        "count": 1
+      }
     }
   },
   "combat_checkpoint": {
@@ -7658,15 +7665,15 @@
   },
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:15",
+    "time": "11:00:19",
     "age": 15,
     "realm": "2.1",
-    "location": "Bí cảnh Ngũ Nhạc — dưới cổ thụ bên kia suối",
-    "location_id": "thach_vu_stream_static_aura_01",
+    "location": "Bí cảnh Ngũ Nhạc — bờ suối phía nam, rừng Thạch Vụ",
+    "location_id": "thach_vu_south_bank_01",
     "status": "exploring",
     "hp_current": 385171.21232000005,
-    "linh_current": 11156.247400042104,
-    "stamina_current": 7969.108869029953,
+    "linh_current": 11076.247400042104,
+    "stamina_current": 7633.217188549713,
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
     "closing": {
       "date": "06-04-34",
@@ -7689,21 +7696,14 @@
     "spiritual_sense": {
       "range_m": 356.0921385525636,
       "base_range_m": 295.7159053800045,
-      "last_scan_time": "11:00:13",
+      "last_scan_time": "11:00:19",
       "observations": [
         {
-          "id": "thach_vu_stream_moving_aura_01",
-          "distance_m_approx": 85,
-          "direction": "đông bắc, thượng nguồn suối",
-          "signal": "Một luồng khí tức sinh vật đang di chuyển chậm giữa các gốc cây; chưa xác định loài, cảnh giới hay liên hệ với dấu chân.",
+          "id": "thach_vu_rock_base_aura_01",
+          "distance_m_approx": 260,
+          "direction": "đông nam",
+          "signal": "Một vùng linh khí tụ đậm sát chân vách đá, có dấu hiệu tập trung trên diện rộng hơn một cây linh thảo. Chưa rõ nguồn gốc.",
           "verification": "spiritual sense only"
-        },
-        {
-          "id": "thach_vu_stream_static_aura_01",
-          "distance_m_approx": 170,
-          "direction": "đông nam, bên kia suối",
-          "signal": "Một cây linh thảo mọc trong khe rễ cổ thụ, lá dài xanh nhạt, gân lá ánh bạc; linh khí yếu tập trung ở gốc. Chưa xác định dược tính, phẩm cấp hoặc trữ lượng thu hoạch. Chưa hái.",
-          "verification": "visual source located; plant identity and grade unverified"
         }
       ]
     },
@@ -7956,6 +7956,58 @@
       "assumptions": [
         "Plant species, grade, maturity and broad medicinal property initialized as new world data; no specific recipe or valuation invented.",
         "One-second observation; existing aggregate one-second pill accounting used."
+      ]
+    },
+    {
+      "date": "06-04-31",
+      "time_start": "11:00:15",
+      "time_end": "11:00:19",
+      "actions": [
+        {
+          "type": "harvest",
+          "resource_id": "thach_vu_plant_01",
+          "name": "Ngân Mạch Thảo",
+          "grade": 1,
+          "quantity": 1,
+          "duration_seconds": 1
+        },
+        {
+          "type": "ground_exploration_with_spiritual_sense",
+          "direction": "nam dọc bờ đất rắn",
+          "duration_seconds": 3,
+          "distance_m": 671.7833609604806,
+          "speed_m_s": 223.9277869868269,
+          "stamina_spent": 335.8916804802403,
+          "sense_range_m": 356.0921385525636,
+          "scans_at": [
+            "11:00:17",
+            "11:00:18",
+            "11:00:19"
+          ]
+        }
+      ],
+      "conceal_linh_spent": 80,
+      "location": "thach_vu_south_bank_01",
+      "observations": [
+        {
+          "id": "thach_vu_rock_base_aura_01",
+          "distance_m_approx": 260,
+          "direction": "đông nam",
+          "signal": "Một vùng linh khí tụ đậm sát chân vách đá, có dấu hiệu tập trung trên diện rộng hơn một cây linh thảo. Chưa rõ nguồn gốc.",
+          "verification": "spiritual sense only"
+        }
+      ],
+      "inventory_changes": [
+        {
+          "type": "herb",
+          "id": "ngan_mach_thao",
+          "name": "Ngân Mạch Thảo",
+          "grade": 1,
+          "count": 1
+        }
+      ],
+      "assumptions": [
+        "One-second harvest, then three seconds of ground movement at actual Tốc along unobstructed bank; 0.5 Thể/m established cost. No separate spiritual sense charge. Stop at first meaningful new sensed concentration; source not confirmed and not harvested. New world point initialized at detection, no NPC action asserted."
       ]
     }
   ]
