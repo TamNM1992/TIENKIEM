@@ -1,7 +1,7 @@
 {
-  "schema_version": 14,
+  "schema_version": 15,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO. Player redefines Phản as multiplier of a single ordinary counterattack's strength; no multi-strike or fractional chance. Player confirms Phản multiplies resource cost. Player makes Phản opt-in per round. Latest player table: 2026-12-18, Công/Thủ linh/Ma công/Kháng ma 1–2; Vật lý/Giáp 2–4; Bạo thương PerPoint 0. All remaining values as supplied. Latest player 27-row BaseStat image: SUC pp5; PHAT 10–40 pp2; THE pp5; LIEN pp0.005; CHAN pp0.001; PHAN pp0.005; BAO pp0.001; MANA pp6; TU 10–40 pp2. Table supersedes earlier numerical values. Player: Liên thực = 0.5 + Liên; only physical damage output is multiplied; previous attack-frequency use superseded.",
+  "authority": "Player-provided image (23-row new base stat table) and instructions: Đỡ is percentage damage reduction, Phản kích is chance to return one chosen attack. Keep existing allocated point ledgers; rebuild from 1.1. Player correction: Đỡ and Phản kích are point stats; conversion x/(100+x), displayed as percent. Player replaces denominator constant 100 with 1000 for both point-stat conversions.; player sets Thủ linh initialization range and PerPoint equal to Linh công, because offensive Linh can accumulate up to Súc.; player reaffirms Đỡ and Phản conversion x/(1000+x), changes Phản to one ordinary attack rather than chosen skill. Latest player-provided 26-row table: use supplied codes and display order; Phát 50–150, Giáp 1–4 and 0.01 per point, Kháng ma 0–0.5 and 0.01 per point, and three penetration channels initialized at zero with zero PerPoint. Retain current Đỡ/Phản rules pending approval of separate balance proposal. Player latest 27-row table: Đỡ becomes equipment-only percentage; add Chặn as percent reduction to crit chance and redefine Phản as ordinary attacks per opposing turn, with fractional probability. All former point conversion formulas are superseded. Player update: CHAN PerPoint = 0.03, equal to BAO. Player redefines Phản as multiplier of a single ordinary counterattack's strength; no multi-strike or fractional chance. Player confirms Phản multiplies resource cost. Player makes Phản opt-in per round. Latest player table: 2026-12-18, Công/Thủ linh/Ma công/Kháng ma 1–2; Vật lý/Giáp 2–4; Bạo thương PerPoint 0. All remaining values as supplied. Latest player 27-row BaseStat image: SUC pp5; PHAT 10–40 pp2; THE pp5; LIEN pp0.005; CHAN pp0.001; PHAN pp0.005; BAO pp0.001; MANA pp6; TU 10–40 pp2. Table supersedes earlier numerical values. Player: Liên thực = 0.5 + Liên; only physical damage output is multiplied; previous attack-frequency use superseded. Latest confirmed HP base Min 500 Max 1000 PerPoint 50; 200% HP point effectiveness unchanged.",
   "rows": [
     {
       "id": "block_percent",
@@ -64,9 +64,9 @@
       "id": "hp",
       "name": "Máu",
       "unit": "",
-      "minimum": 1000,
-      "maximum": 2000,
-      "per_point": 100,
+      "minimum": 500,
+      "maximum": 1000,
+      "per_point": 50,
       "cluster": null,
       "code": "MAU",
       "display_order": 2
@@ -325,15 +325,15 @@
   },
   "migration": {
     "initialization": "Retain each existing raw 1.1 stat's relative position in its former initialization range; clamp old out-of-range values to old range at migration. Use new independent random values for new attributes or missing/locked latent values. Ranges apply before any established age adjustment.",
-    "growth": "Retain established per-character realm-growth ratios and special physique growth coefficients; preserve earned and assigned points, unchanged at every realm. New stat increments supersede old table increments. No growth bonus for ordinary NPC.",
+    "growth": "Rebuild from 1.1 with the current CharacterGrowth realm rows, applying the explicitly confirmed special physique growth coefficients only to matching core clusters. Preserve original assigned points at every realm. Ordinary NPCs receive no supplementary growth.",
     "removed": [
       "stamina_recovery_percent_per_min"
     ],
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
     "spirit_defense_rebuild": "Retain former spirit-defense roll percentile and all point allocations. Recompute from 1.1 using same cluster growth and new equal PerPoint as Linh công.",
-    "latest_table": "Đỡ stays equipment-only, Chặn and Phản initialized at zero and grow with NHANH_NHAY. Use active BaseStats rows: Chặn 0.001, Phản 0.005, Bạo 0.001 per effective allocation point. Earlier numeric values are superseded. Preserve historical point ledgers, resources, and resolved combat events until character migration.",
+    "latest_table": "Đỡ remains equipment-only. Use current BaseStats values and named clusters; Chặn and Bạo PerPoint 0.001, Phản 0.005. Preserve historical point ledgers and resolved combat events.",
     "counterattack_multiplier": "Rename active field counterattack_per_second to counterattack_multiplier, retain numeric values and all historical records; apply from next unresolved action.",
-    "latest_base_table": "Latest player 27-row table; preserve original roll percentiles for an explicitly requested rebuild."
+    "latest_base_table": "Latest confirmed 27-row BaseStats plus Máu 500–1000, PerPoint 50. Rebuild existing characters using their original roll percentiles."
   }
 }
