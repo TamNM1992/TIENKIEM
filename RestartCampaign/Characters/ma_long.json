@@ -643,16 +643,18 @@
     "counterattack_points": 55.339189515000236
   },
   "defense": {
-    "armor_effective": 553.5285183359485,
-    "spirit_effective": 31994.658742207186,
+    "armor_effective": 372807.71029131196,
+    "spirit_effective": 31994.658742207183,
     "magic_effective": 0,
     "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-    "calculation_revision": 6,
+    "calculation_revision": 7,
     "physical_points": 0,
     "armor_points": 0,
     "linh_attack_points": 26.25,
     "spirit_defense_points": 26.25,
-    "spirit_formula_revision": 5
+    "spirit_formula_revision": 6,
+    "armor_formula_revision": 6,
+    "magic_formula_revision": 6
   },
   "training": {
     "reassigned_from": "Vô Cực Trọng Kiếm",
@@ -1205,7 +1207,7 @@
     "magic_defense": 100.18268130837367
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 4,
+  "stat_table_version": 5,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -2608,6 +2610,39 @@
           "spirit_defense": 475.70767949433207
         }
       ],
+      "round": 1,
+      "preserve_historical_combat": true
+    },
+    {
+      "reason": "New per-channel defense formulas",
+      "old_defense": {
+        "armor_effective": 553.5285183359485,
+        "spirit_effective": 31994.658742207186,
+        "magic_effective": 0,
+        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+        "calculation_revision": 6,
+        "physical_points": 0,
+        "armor_points": 0,
+        "linh_attack_points": 26.25,
+        "spirit_defense_points": 26.25,
+        "spirit_formula_revision": 5
+      },
+      "new_defense": {
+        "armor_effective": 372807.71029131196,
+        "spirit_effective": 31994.658742207183,
+        "magic_effective": 0,
+        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+        "calculation_revision": 7,
+        "physical_points": 0,
+        "armor_points": 0,
+        "linh_attack_points": 26.25,
+        "spirit_defense_points": 26.25,
+        "spirit_formula_revision": 6,
+        "armor_formula_revision": 6,
+        "magic_formula_revision": 6
+      },
+      "G": 2,
+      "R": 2.1,
       "round": 1,
       "preserve_historical_combat": true
     }
