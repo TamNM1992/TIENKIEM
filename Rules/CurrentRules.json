@@ -1,0 +1,106 @@
+{
+  "schema_version": 4,
+  "campaign": "xianxia-restart-year6",
+  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
+  "scope": "Current campaign and active combatants",
+  "rules": {
+    "base_stats": "BaseStats.json",
+    "growth": "CharacterGrowth.json",
+    "defense": "DefenseCalculation.json",
+    "hit": "HitChance.json",
+    "turn_order_and_reaction": "CombatTimeStep.json",
+    "recovery": "RecoveryPills.json"
+  },
+  "characters": [
+    "RestartCampaign/Characters/ma_long.json",
+    "RestartCampaign/Characters/han_thiet_son.json"
+  ],
+  "combat_formulas": {
+    "hit_percent": "clamp(Chuẩn_effective - Né_effective, 0, 100)",
+    "critical": "Separate critical probability after successful hit; multiply damage by Bạo thương/100.",
+    "effective_defense": {
+      "spirit": "Thủ thực = Thủ * defender.Phat * G/(1+G)",
+      "armor": "Giáp thực = Giáp * defender.max_The/(10-R) * G/(1+G)",
+      "magic": "Kháng thực = Kháng * defender.Tu * G/(1+G)"
+    },
+    "defend": "Effective armor/spirit/magic defense × 1.30, for one own-turn-to-own-turn interval.",
+    "block_fraction": "Đỡ/(Đỡ+1000)",
+    "remaining_damage": "max(0, damage - corresponding effective defense) * 1000/(Đỡ+1000), after penetration modifiers.",
+    "counterattack_probability": "Phản/(Phản+1000), one ordinary attack only, no skill",
+    "physical_attack": "spent_stamina * effective_physical_attack * physical_skill_multiplier * Vận * critical_multiplier; apply weapon bonus with established weapon efficiency.",
+    "spirit_attack": "spent_Linh * Linh_công * spiritual_skill_multiplier * Vận * critical_multiplier; for physical skills with independent Linh contribution, spiritual_skill_multiplier=1; ranged decay uses established skill values.",
+    "magic_attack": "spent_Mana * Ma_công * applicable skill multiplier * Vận * critical multiplier; no Súc cap on Mana, locked current characters cannot use.",
+    "van_by_hp_fraction": [
+      {
+        "minimum": 0.75,
+        "multiplier": 1
+      },
+      {
+        "minimum": 0.5,
+        "multiplier": 0.9
+      },
+      {
+        "minimum": 0.25,
+        "multiplier": 0.75
+      },
+      {
+        "minimum": 0.1,
+        "multiplier": 0.5
+      },
+      {
+        "minimum": 0,
+        "multiplier": 0.3
+      }
+    ],
+    "linh_recovery": "0.10 * Phát per second, total recovery limited by actual pill capacity and max Linh; same effect pills queue.",
+    "health_recovery": "Ngọc Huyết Đan II = 0.30 * max HP over 30 seconds per dose."
+  },
+  "round": {
+    "seconds": 1,
+    "order": "Tốc descending",
+    "max_distinct_actions": 2,
+    "actions": [
+      "tấn công",
+      "di chuyển",
+      "dùng đan",
+      "dùng trận",
+      "dùng phù",
+      "phòng thủ"
+    ],
+    "player_control": "Never choose further actions for the protagonist without instruction.",
+    "reaction": "After successful incoming hit and damage, if recipient is able to act, roll Phản once; on success return one ordinary attack only, not a chosen võ kỹ/pháp kỹ. Use established ordinary-attack rules and costs. No recursive counterattack chain. Does not consume another regular chosen turn action; if player must specify ordinary attack type and none is determined, pause rather than choosing for them.",
+    "resource_cap": "One second Phát output budget per participant per round, capped by remaining actual Linh and Súc/weapon constraints; no additional output budget for reaction."
+  },
+  "replay": {
+    "reason": "Player requested replay after latest rules updates.",
+    "reset": {
+      "date": "06-04-30",
+      "time": "08:00:00",
+      "elapsed_seconds": 0,
+      "distance_m": 30,
+      "player": {
+        "hp": 385171.21232000005,
+        "linh": 846.1987011546145,
+        "stamina": 7981.108869029953
+      },
+      "npc": {
+        "hp": 824019.2967680001,
+        "linh": 17871.748811718757,
+        "stamina": 13938.476908031253
+      },
+      "refunded_pills_grade2": {
+        "Ngoc_Huyet": 2,
+        "Tu_Nguyen": 3
+      }
+    },
+    "current_elapsed_seconds": 1,
+    "archive": "Previous duel retained in superseded_duels arrays."
+  },
+  "implementation_notes": [
+    "For the replayed first round, repeat the original requested attack and concealment toggle; aura concealment is not physical invisibility, standalone action classification remains unconfirmed; 20 Linh/s cost is provisional from established skill profile.",
+    "Use the established attack formulas and mastery effects from skill profiles. Vận scales attack damage; no invented accuracy/speed multiplier. Exact fractional Liên and tie-breaking still unresolved as in CombatTimeStep.json.",
+    "For the new Thủ × Phát × G/(1+G) formula, interpret Phát as the defending character's current Phát and G as major realm; apply to Thủ linh only until armor/magic scope is clarified. Raw 1.1 min/max and allocation coefficients remain unchanged, no retroactive replay.",
+    "Thủ linh basic range 0.4–0.8 and PerPoint 0.01, equal to Linh công; independent baseline rolls remain. Offensive Linh can accumulate to Súc, while defense uses defender's Phát under the current formula.",
+    "All three new defensive formulas use defender's own resource stats; R is modeled as G+tier/10 as confirmed in decimal realm example, max Thể used in armor formula. Existing armor and magic stat base ranges stay unchanged pending balance review."
+  ]
+}
