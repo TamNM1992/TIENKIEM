@@ -134,7 +134,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.027,
+        "critical_resist_percent": 0.054,
         "counterattack_per_second": 0.036000000000000004
       },
       "latent_magic_stats": {
@@ -186,7 +186,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.059184,
+        "critical_resist_percent": 0.118368,
         "counterattack_per_second": 0.07891200000000001
       },
       "latent_magic_stats": {
@@ -238,7 +238,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.09754732799999999,
+        "critical_resist_percent": 0.19509465599999998,
         "counterattack_per_second": 0.130063104
       },
       "latent_magic_stats": {
@@ -290,7 +290,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.156269443968,
+        "critical_resist_percent": 0.312538887936,
         "counterattack_per_second": 0.208359258624
       },
       "latent_magic_stats": {
@@ -342,7 +342,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.23002442162380798,
+        "critical_resist_percent": 0.46004884324761597,
         "counterattack_per_second": 0.306699228831744
       },
       "latent_magic_stats": {
@@ -394,7 +394,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.32266067355950284,
+        "critical_resist_percent": 0.6453213471190057,
         "counterattack_per_second": 0.43021423141267046
       },
       "latent_magic_stats": {
@@ -446,7 +446,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.4596620890985438,
+        "critical_resist_percent": 0.9193241781970876,
         "counterattack_per_second": 0.6128827854647251
       },
       "latent_magic_stats": {
@@ -498,7 +498,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.6540039576100778,
+        "critical_resist_percent": 1.3080079152201556,
         "counterattack_per_second": 0.8720052768134372
       },
       "latent_magic_stats": {
@@ -550,7 +550,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 0.9037852240453027,
+        "critical_resist_percent": 1.8075704480906054,
         "counterattack_per_second": 1.2050469653937372
       },
       "latent_magic_stats": {
@@ -602,7 +602,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 1.3048387500786989,
+        "critical_resist_percent": 2.6096775001573977,
         "counterattack_per_second": 1.7397850001049322
       },
       "latent_magic_stats": {
@@ -654,7 +654,7 @@
         "magic_penetration_percent": 0,
         "spirit_penetration_percent": 0,
         "block_percent": 0,
-        "critical_resist_percent": 3.1235323501794334,
+        "critical_resist_percent": 6.247064700358867,
         "counterattack_per_second": 4.164709800239246
       },
       "latent_magic_stats": {
@@ -691,7 +691,7 @@
     "magic_penetration_percent": 0,
     "spirit_penetration_percent": 0,
     "block_percent": 0,
-    "critical_resist_percent": 3.1235323501794334,
+    "critical_resist_percent": 6.247064700358867,
     "counterattack_per_second": 4.164709800239246
   },
   "defense": {
@@ -1215,7 +1215,7 @@
     "magic_defense": 3.577952903870488
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 7,
+  "stat_table_version": 8,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -2235,11 +2235,17 @@
         "counterattack_per_second": 4.164709800239246
       },
       "policy": "Existing allocated agility points and growth audit retained. No combat replay or time advancement. No new equipment bonus invented."
+    },
+    {
+      "reason": "Player CHAN PerPoint change from 0.015 to 0.03, preserve zero baseline and growth and existing allocation",
+      "previous_critical_resist_percent": 3.1235323501794334,
+      "new_critical_resist_percent": 6.247064700358867,
+      "combat_policy": "Do not replay resolved hit or reroll pending reactions."
     }
   ],
   "effective_combat_rates": {
     "block_fraction": 0,
-    "critical_resist_percent": 3.1235323501794334,
+    "critical_resist_percent": 6.247064700358867,
     "counterattack_per_second": 4.164709800239246,
     "counterattack_guaranteed_per_eligible_opponent_turn": 4,
     "counterattack_extra_probability": 0.16470980023924575,
