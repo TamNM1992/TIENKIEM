@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "campaign": "xianxia-restart-year6",
-  "authority": "Ngọc Huyết duration 30 seconds confirmed by player; player rejected combat-only vs normal recovery distinction and pointed out Tụ Nguyên already swallowed must recover. Player confirms: spiritual-energy recovery pills restore 10% of the character's Phát per second; health pills retain the existing mechanism.",
+  "authority": "Ngọc Huyết duration 30 seconds confirmed by player; player rejected combat-only vs normal recovery distinction and pointed out Tụ Nguyên already swallowed must recover. Player confirms: spiritual-energy recovery pills restore 10% of the character's Phát per second; health pills retain the existing mechanism. Player directs pill intake at start, no change to gradual recovery rates.",
   "ngoc_huyet_dan_2": {
     "hp_fraction_per_dose": 0.3,
     "duration_seconds": 30,
@@ -29,7 +29,8 @@
     "same_effect_doses": "queue without rate stacking",
     "different_effects": "simultaneous",
     "cap": "resource max",
-    "environment_independent": true
+    "environment_independent": true,
+    "combat_timing": "Player-declared pill consumption at the start of a round is activated at the starting instant, before attacks, counts as one use-pill action for that round, and has no instantaneous healing. Apply recovery for the elapsed second at the end of the round, with existing queues, rates and cap. Other actions follow Tốc initiative."
   },
   "linh_recovery_rule": {
     "rate_linh_per_second": "0.10 * character.Phat",
