@@ -20,7 +20,7 @@
     "linh_attack": 0.7,
     "suc": 357,
     "phat": 118.8,
-    "spirit_defense": 4.6,
+    "spirit_defense": 0.46,
     "physical": 5.99,
     "stamina": 310,
     "combo": 0.56,
@@ -111,7 +111,7 @@
         "linh_attack": 0.714,
         "suc": 385,
         "phat": 125.8,
-        "spirit_defense": 7.3999999999999995,
+        "spirit_defense": 0.47400000000000003,
         "physical": 5.99,
         "stamina": 310,
         "combo": 0.56,
@@ -159,7 +159,7 @@
         "linh_attack": 0.873656,
         "suc": 491.53999999999996,
         "phat": 158.4632,
-        "spirit_defense": 11.709599999999998,
+        "spirit_defense": 0.584696,
         "physical": 7.2479000000000005,
         "stamina": 375.09999999999997,
         "combo": 0.6776000000000001,
@@ -207,7 +207,7 @@
         "linh_attack": 1.069381824,
         "suc": 626.8141599999999,
         "phat": 199.53969279999998,
-        "spirit_defense": 17.598358399999995,
+        "spirit_defense": 0.721473984,
         "physical": 8.769959,
         "stamina": 453.8709999999999,
         "combo": 0.8198960000000001,
@@ -255,7 +255,7 @@
         "linh_attack": 1.3742536801279999,
         "suc": 825.3076115199999,
         "phat": 260.8144892416,
-        "spirit_defense": 25.185111884799994,
+        "spirit_defense": 0.931714907648,
         "physical": 11.225547520000001,
         "stamina": 580.9548799999999,
         "combo": 1.0494668800000002,
@@ -303,7 +303,7 @@
         "linh_attack": 1.7655506811228159,
         "suc": 1084.7912818534398,
         "phat": 340.5060303153152,
-        "spirit_defense": 35.535462317465594,
+        "spirit_defense": 1.2026413625282562,
         "physical": 14.368700825600001,
         "stamina": 743.6222463999999,
         "combo": 1.3433176064000003,
@@ -351,7 +351,7 @@
         "linh_attack": 2.263280466388222,
         "suc": 1414.8545105175756,
         "phat": 441.8736705610809,
-        "spirit_defense": 48.701108067816236,
+        "spirit_defense": 1.5472598131359419,
         "physical": 18.391937056768,
         "stamina": 951.8364753919999,
         "combo": 1.7194465361920004,
@@ -399,7 +399,7 @@
         "linh_attack": 3.0537958249602166,
         "suc": 1937.9050440935512,
         "phat": 602.6107185518484,
-        "spirit_defense": 69.45948481087375,
+        "spirit_defense": 2.0943281496021617,
         "physical": 24.829115026636803,
         "stamina": 1284.9792417792,
         "combo": 2.3212528238592007,
@@ -447,7 +447,7 @@
         "linh_attack": 4.11308640544669,
         "suc": 2638.7927590853583,
         "phat": 817.9983628594769,
-        "spirit_defense": 97.27570964657082,
+        "spirit_defense": 2.827399720466896,
         "physical": 33.51930528595969,
         "stamina": 1734.72197640192,
         "combo": 3.1336913122099213,
@@ -495,7 +495,7 @@
         "linh_attack": 5.532535783298563,
         "suc": 3577.9822971743797,
         "phat": 1106.617806231699,
-        "spirit_defense": 134.54945092640486,
+        "spirit_defense": 3.8097156254256404,
         "physical": 45.25106213604558,
         "stamina": 2341.8746681425923,
         "combo": 4.2304832714833935,
@@ -543,7 +543,7 @@
         "linh_attack": 7.817810382884376,
         "suc": 5093.799074421527,
         "phat": 1572.117871174232,
-        "spirit_defense": 195.04562690437803,
+        "spirit_defense": 5.392079600599301,
         "physical": 64.25650823318472,
         "stamina": 3325.4620287624807,
         "combo": 6.007286245506418,
@@ -591,7 +591,7 @@
         "linh_attack": 18.527032503607128,
         "suc": 12175.365815634803,
         "phat": 3748.6981759711875,
-        "spirit_defense": 475.70767949433207,
+        "spirit_defense": 12.80230785741435,
         "physical": 154.21561975964332,
         "stamina": 7981.108869029953,
         "combo": 14.417486989215403,
@@ -624,7 +624,7 @@
     "linh_attack": 18.527032503607128,
     "suc": 12175.365815634803,
     "phat": 3748.6981759711875,
-    "spirit_defense": 475.70767949433207,
+    "spirit_defense": 12.80230785741435,
     "physical": 154.21561975964332,
     "stamina": 7981.108869029953,
     "combo": 14.417486989215403,
@@ -644,10 +644,10 @@
   },
   "defense": {
     "armor_effective": 553.5285183359485,
-    "spirit_effective": 1188856.3402772592,
+    "spirit_effective": 31994.658742207186,
     "magic_effective": 0,
     "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-    "calculation_revision": 5,
+    "calculation_revision": 6,
     "physical_points": 0,
     "armor_points": 0,
     "linh_attack_points": 26.25,
@@ -1023,7 +1023,16 @@
         80
       ],
       "fraction": 0.15,
-      "method": "retain old relative position"
+      "method": "preserve original relative roll; equal bounds with Linh công, not equal actual independent roll",
+      "previous_migration_value": 4.6,
+      "previous_migration_range": [
+        4,
+        8
+      ],
+      "new_range": [
+        0.4,
+        0.8
+      ]
     },
     "physical": {
       "old_value": 5.99,
@@ -1171,7 +1180,7 @@
     "linh_attack": 0.7,
     "suc": 357,
     "phat": 118.8,
-    "spirit_defense": 4.6,
+    "spirit_defense": 0.46,
     "physical": 2.995,
     "stamina": 310,
     "combo": 0.56,
@@ -1196,7 +1205,7 @@
     "magic_defense": 100.18268130837367
   },
   "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
-  "stat_table_version": 3,
+  "stat_table_version": 4,
   "stat_rebuild_history": [
     {
       "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
@@ -2542,6 +2551,63 @@
       "realm": "2.1",
       "base_spirit_defense": 475.70767949433207,
       "phat": 3748.6981759711875,
+      "round": 1,
+      "preserve_historical_combat": true
+    },
+    {
+      "reason": "Thủ linh basic and PerPoint equal Linh công, recalculate from 1.1",
+      "old_initial": 4.6,
+      "new_initial": 0.46,
+      "old_grown": 475.70767949433207,
+      "new_grown": 12.80230785741435,
+      "old_spirit_effective": 1188856.3402772592,
+      "new_spirit_effective": 31994.658742207186,
+      "previous_level_spirit_defense": [
+        {
+          "realm": "1.1",
+          "spirit_defense": 7.3999999999999995
+        },
+        {
+          "realm": "1.2",
+          "spirit_defense": 11.709599999999998
+        },
+        {
+          "realm": "1.3",
+          "spirit_defense": 17.598358399999995
+        },
+        {
+          "realm": "1.4",
+          "spirit_defense": 25.185111884799994
+        },
+        {
+          "realm": "1.5",
+          "spirit_defense": 35.535462317465594
+        },
+        {
+          "realm": "1.6",
+          "spirit_defense": 48.701108067816236
+        },
+        {
+          "realm": "1.7",
+          "spirit_defense": 69.45948481087375
+        },
+        {
+          "realm": "1.8",
+          "spirit_defense": 97.27570964657082
+        },
+        {
+          "realm": "1.9",
+          "spirit_defense": 134.54945092640486
+        },
+        {
+          "realm": "1.10",
+          "spirit_defense": 195.04562690437803
+        },
+        {
+          "realm": "2.1",
+          "spirit_defense": 475.70767949433207
+        }
+      ],
       "round": 1,
       "preserve_historical_combat": true
     }
