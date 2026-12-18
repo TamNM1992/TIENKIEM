@@ -72,7 +72,7 @@
     "resource_cap": "One second Phát output budget per participant per round, capped by remaining actual Linh and Súc/weapon constraints; no additional output budget for reaction."
   },
   "replay": {
-    "reason": "Player requested replay after latest rules updates.",
+    "reason": "Player explicitly restarted the duel; latest 27-stat rules and Tốc initiative",
     "reset": {
       "date": "06-04-30",
       "time": "08:00:00",
@@ -89,21 +89,36 @@
         "stamina": 13938.476908031253
       },
       "refunded_pills_grade2": {
-        "Ngoc_Huyet": 2,
-        "Tu_Nguyen": 3
+        "Ngoc_Huyet": 0,
+        "Tu_Nguyen": 0
       }
     },
-    "current_elapsed_seconds": 1,
-    "archive": "Previous duel retained in superseded_duels arrays."
+    "current_elapsed_seconds": 0,
+    "current_round": 1,
+    "current_status": "await_player_counterattack_type",
+    "initiative": [
+      "han_thiet_son",
+      "ma_long"
+    ],
+    "archive": "Superseded duel retained in character files; no duplicate pill refund.",
+    "pending_counterattack": {
+      "rate": 4.164709800239246,
+      "guaranteed": 4,
+      "fractional_probability": 0.16470980023924575,
+      "roll": 0.7949287295820245,
+      "count": 4,
+      "resolved": 0,
+      "status": "await_player_ordinary_attack_type"
+    }
   },
   "implementation_notes": [
-    "For the replayed first round, repeat the original requested attack and concealment toggle; aura concealment is not physical invisibility, standalone action classification remains unconfirmed; 20 Linh/s cost is provisional from established skill profile.",
     "Use the established attack formulas and mastery effects from skill profiles. Vận scales attack damage; no invented accuracy/speed multiplier. Exact fractional Liên and tie-breaking still unresolved as in CombatTimeStep.json.",
     "For the new Thủ × Phát × G/(1+G) formula, interpret Phát as the defending character's current Phát and G as major realm; apply to Thủ linh only until armor/magic scope is clarified. Raw 1.1 min/max and allocation coefficients remain unchanged, no retroactive replay.",
     "Thủ linh basic range 0.4–0.8 and PerPoint 0.01, equal to Linh công; independent baseline rolls remain. Offensive Linh can accumulate to Súc, while defense uses defender's Phát under the current formula.",
     "All three new defensive formulas use defender's own resource stats; R is modeled as G+tier/10 as confirmed in decimal realm example, max Thể used in armor formula. Existing armor and magic stat base ranges stay unchanged pending balance review.",
     "Latest 26-row table replaces previous baseline and per-point values; Phát 50–150, Giáp 1–4 with 0.01 per point, Kháng ma 0–0.5 with 0.01 per point. Xuyên giáp, Xuyên kháng, Xuyên thủ are initialized at 0; existing attack-specific penetration resolution is unchanged.",
     "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.015 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
-    "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification."
+    "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification.",
+    "New replay: wait for protagonist's explicit normal counterattack type; old opening actions are not automatically repeated."
   ]
 }
