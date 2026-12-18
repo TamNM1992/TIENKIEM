@@ -1,7 +1,7 @@
 {
-  "schema_version": 14,
+  "schema_version": 15,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round. Player redefines Phản as ordinary counterattacks per opposing 1s turn and fractional chance for an extra strike; Đỡ equipment-only percent; Chặn reduces critical chance. Player adds three normal attack types with fixed per-strike costs and 1% compounded distance decay per meter. Player confirms automatic stat-based Phản, not a selected action, and declares pill intake at round start. Player replaces Phản frequency with single strike damage multiplier. Player confirms Phản multiplies resource cost. Player makes counterattack choice per round.",
+  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round. Player redefines Phản as ordinary counterattacks per opposing 1s turn and fractional chance for an extra strike; Đỡ equipment-only percent; Chặn reduces critical chance. Player adds three normal attack types with fixed per-strike costs and 1% compounded distance decay per meter. Player confirms automatic stat-based Phản, not a selected action, and declares pill intake at round start. Player replaces Phản frequency with single strike damage multiplier. Player confirms Phản multiplies resource cost. Player makes counterattack choice per round. Player: Liên thực = 0.5 + Liên, multiplier on physical damage output.",
   "effective": "Apply prospectively to next unresolved action, including currently pending ordinary counterattacks; no retroactive recalculation.",
   "combat_step_seconds": 1,
   "normal_action": {
@@ -9,7 +9,7 @@
     "minimum_resource_release_window_seconds": 1,
     "interpretation": "Within each participant's one-second turn, resolve at most two chosen actions of different listed types. Skill-based energy release retains minimum one second of available output, limited by remaining resources, capacity and skill constraints. The player-defined ordinary per-strike energy costs are explicit exceptions, not multiplied by one-second Phát/Tụ per strike. Do not exceed aggregate output budgets.",
     "physical_skill": "Fixed stamina cost per execution remains in force, with established cost modifiers; do not substitute Linh/second or arbitrarily increase cost.",
-    "combo": "Liên remains established attack-frequency capacity within the single attack action in a one-second window; do not treat individual strikes of that action as extra action selections, multiply total available energy by number of strikes, or advance the public combat clock by individual subsecond strike intervals.",
+    "combo": "Liên thực = 0.5 + Liên; physical damage multiplier once, prior independent attack-frequency interpretation superseded. Do not use Liên to generate extra strikes, increase resource costs, or amplify spiritual/magic damage.",
     "agency": "Only player controls protagonist actions; NPCs act independently in initiative order. Do not automatically choose additional protagonist actions."
   },
   "exceptions": {
@@ -19,7 +19,7 @@
     ],
     "rule": "May use less than one second of output; actual resource amount and duration depend on action. This does not grant additional combat actions or bypass the turn order."
   },
-  "unresolved": "Distribution of output among multiple strikes, fractional Liên across windows, exact Tốc ties, and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
+  "unresolved": "Exact Tốc ties and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
   "current_checkpoint": {
     "date": "06-04-30",
     "elapsed_seconds": 60,
@@ -79,7 +79,7 @@
         "name": "Vật lý",
         "cost": "10 * Giai",
         "resource": "Thể",
-        "raw_damage": "spent_The * effective_Vat_ly * Van * critical_multiplier",
+        "raw_damage": "spent_The * effective_Vat_ly * (0.5 + Lien) * Van * critical_multiplier",
         "defense": "Giáp thực"
       },
       "spirit": {
@@ -97,12 +97,19 @@
         "defense": "Kháng thực; unavailable when Ma lực locked"
       }
     },
-    "execution": "Cost is per ordinary strike and distinct from skill costs. Ordinary attacks use skill multiplier 1; retain explicit equipment bonuses/efficiency and established penetration only where applicable. Follow standard hit/critical, defenses and Đỡ. A full-cost ordinary strike requires sufficient remaining resource and budget; do not create resources. Ordinary spirit and magic costs explicitly exempt these strikes from the one-second minimum output per strike; aggregate output limits for the round still apply. Liên governs active normal attacks; Phản scales the raw damage of a single automatic reaction.",
+    "execution": "Cost is per ordinary strike and distinct from skill costs. Ordinary attacks use skill multiplier 1; retain explicit equipment bonuses/efficiency and established penetration only where applicable. Follow standard hit/critical, defenses and Đỡ. A full-cost ordinary strike requires sufficient remaining resource and budget; do not create resources. Ordinary spirit and magic costs explicitly exempt these strikes from the one-second minimum output per strike; aggregate output limits for the round still apply. Liên thực = 0.5 + Liên multiplies physical damage output once; do not generate additional strikes from Liên. Phản scales the raw damage of a single automatic reaction.",
     "ranged_decay": {
       "scope": "Ordinary attacks delivered at range in any applicable channel; existing ranged skills keep their own decay rules.",
       "formula": "D_arrival = D_raw * 0.99^distance_m",
       "interpretation": "Each additional meter loses 1% of remaining damage (multiplicative cumulative decay), not 1 percentage point of original damage. Fractional meters use continuous exponent; apply before flat defense. This is the interpretation of 'lũy tiến 1m', subject to player correction.",
       "distance": "Actual projectile travel distance; no arbitrary projectile speed or range added."
+    },
+    "effective_combo": {
+      "formula": "Lien_thuc = 0.5 + Lien",
+      "scope": "Physical damage output only, before defense; apply once to normal strikes, physical skill components, and physical counterattacks. Spiritual and magic damage components do not receive the multiplier.",
+      "interpretation": "Physical attack output is consolidated into one resolved attack using this multiplier, not extra strikes or fractional rolls from Liên; do not double-count Liên. Other channels receive no Liên damage multiplier; their existing non-Liên costs, caps, and resolution rules remain unchanged. Liên is no longer treated as an independent attack-count multiplier.",
+      "resource_cost": "Liên does not multiply resource cost unless player adds a rule. Phản still scales its own cost.",
+      "base_stats": "Raw Liên remains in THE_CHAT with BaseStats range and PerPoint unchanged. Liên thực is derived, not independently grown."
     }
   }
 }
