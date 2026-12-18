@@ -1,7 +1,7 @@
 {
-  "schema_version": 8,
+  "schema_version": 9,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round.",
+  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round. Player redefines Phản as ordinary counterattacks per opposing 1s turn and fractional chance for an extra strike; Đỡ equipment-only percent; Chặn reduces critical chance.",
   "effective": "Apply prospectively from the next unresolved combat round; do not recalculate previous results unless requested.",
   "combat_step_seconds": 1,
   "normal_action": {
@@ -63,10 +63,10 @@
   },
   "passive_combat_stats": {
     "source": "RestartCampaign/Rules/BaseStats.json",
-    "counterattack_resolution": "After successful incoming hit and damage, if recipient is able to act, roll Phản once; on success return one ordinary attack only, not a chosen võ kỹ/pháp kỹ. Use established ordinary-attack rules and costs. No recursive counterattack chain. Does not consume another regular chosen turn action; if player must specify ordinary attack type and none is determined, pause rather than choosing for them.",
-    "block_points": "Đỡ is a nonnegative point stat x; convert to passive damage reduction fraction x/(x+1000) after flat effective defense and penetration, not a percentage point stat. Distinct from +30% active defense.",
-    "counterattack_points": "Phản: nonnegative point stat x, chance x/(1000+x) on eligible incoming hit to retaliate with one ordinary attack, not a skill. No repeated counter chain. Standard ordinary-attack resource costs apply; no invented resource consumption.",
-    "conversion": "rate = x / (1000 + x); displayed percentage = 100 * rate"
+    "counterattack_resolution": "During an opposing participant's turn, when an incoming non-reaction attack successfully hits this defender, resolve the Phản allowance at most once for this opposing turn (retain previous successful-hit eligibility until player specifies otherwise). If able to act, floor(Phan) ordinary counters plus one additional ordinary counter with probability fractional_part(Phan); no skill and no recursive counterattack chain. Each strike follows existing ordinary attack reach, hit, critical, damage and resource costs; stop if unable to act or resources exhausted; no additional Linh output budget. Does not consume a chosen action or advance an extra second. For the player, if the ordinary attack type is not established, pause for player instruction rather than selecting it.",
+    "block_percent": "Đỡ is a literal damage-reduction percentage, sourced exclusively from equipped items with an explicit Đỡ bonus; base 0, no realm growth and no point allocation. Convert displayed percent to fraction by dividing by 100 (clamp effective percent to 0–100); apply after flat effective defense and penetration. Distinct from +30% active defense.",
+    "critical_resist_percent": "Chặn is a percentage-point stat. P_crit_percent = clamp(attacker.Bao - defender.Chan, 0, 100); separate critical roll only after a successful hit. Bạo thương multiplier unchanged.",
+    "counterattack_per_second": "Phản is ordinary counterattacks per second, not percentage probability or points. In an opposing participant's 1-second turn, resolve floor(Phan) ordinary attack opportunities and a single Bernoulli trial with chance Phan-floor(Phan) for one additional ordinary attack."
   },
   "authoritative_rules_index": "RestartCampaign/Rules/CurrentRules.json"
 }
