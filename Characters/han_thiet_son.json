@@ -1,0 +1,3676 @@
+{
+  "schema_version": 1,
+  "campaign": "xianxia-restart-year6",
+  "id": "han_thiet_son",
+  "name": "Hàn Thiết Sơn",
+  "age": 42,
+  "realm": "2.5",
+  "affiliation": "Nội môn Hoa Sơn",
+  "style": "Kiếm tu cận chiến",
+  "physique": "Phổ thông",
+  "aptitude": 6,
+  "initial_age": 15,
+  "initial_realm": "1.1",
+  "magic_unlocked": false,
+  "initial_stats": {
+    "linh": 500,
+    "hp": 1000,
+    "crit_damage_percent": 120,
+    "linh_attack": 0.55,
+    "suc": 200,
+    "phat": 70,
+    "spirit_defense": 0.4,
+    "physical": 8,
+    "stamina": 300,
+    "combo": 0.62,
+    "armor": 20,
+    "speed_m_s": 11.65,
+    "dodge": 48,
+    "control": 100,
+    "conceal": 100,
+    "accuracy": 100,
+    "crit_percent": 1,
+    "magic_attack": 0.7011169780239255,
+    "mana": 580.4123617930431,
+    "tu": 195.6269758134028,
+    "magic_defense": 6.8931311548950855,
+    "block_points": 2.465190632831508,
+    "counterattack_points": 1.8576420288016684
+  },
+  "growth_bonus": {
+    "root": 0,
+    "physique": 0,
+    "spirit": 0,
+    "agility": 0
+  },
+  "allocation_weights": {
+    "hp": 0.11428571428571428,
+    "root": 0.1619047619047619,
+    "physique": 0.29523809523809524,
+    "spirit": 0.11428571428571428,
+    "agility": 0.2,
+    "physical": 0.06666666666666668,
+    "armor": 0.04761904761904762
+  },
+  "progression": [
+    {
+      "realm": "1.1",
+      "age": 15,
+      "points": 10,
+      "allocation": {
+        "hp": 0,
+        "root": 0,
+        "physique": 0,
+        "spirit": 0,
+        "agility": 0,
+        "physical": 0,
+        "armor": 0
+      },
+      "root_unlock_cost": 10,
+      "linh_max": 500,
+      "stats": {
+        "linh": 500,
+        "hp": 1000,
+        "crit_damage_percent": 120,
+        "linh_attack": 0.55,
+        "suc": 200,
+        "phat": 70,
+        "spirit_defense": 0.4,
+        "physical": 8,
+        "stamina": 300,
+        "combo": 0.62,
+        "armor": 20,
+        "speed_m_s": 11.65,
+        "dodge": 48,
+        "control": 100,
+        "conceal": 100,
+        "accuracy": 100,
+        "crit_percent": 1,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 2.465190632831508,
+        "counterattack_points": 1.8576420288016684
+      },
+      "latent_magic_stats": {
+        "magic_attack": 0.7011169780239255,
+        "mana": 580.4123617930431,
+        "tu": 195.6269758134028,
+        "magic_defense": 6.8931311548950855
+      }
+    },
+    {
+      "realm": "1.2",
+      "age": 16,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 575,
+      "stats": {
+        "linh": 575,
+        "hp": 1499.9999999999998,
+        "crit_damage_percent": 120,
+        "linh_attack": 0.6359999999999999,
+        "suc": 236.99999999999997,
+        "phat": 82.25,
+        "spirit_defense": 0.46349999999999997,
+        "physical": 9.216999999999999,
+        "stamina": 359,
+        "combo": 0.727,
+        "armor": 24.4,
+        "speed_m_s": 13.42,
+        "dodge": 55.245,
+        "control": 115.34999999999998,
+        "conceal": 115.34999999999998,
+        "accuracy": 115.03499999999998,
+        "crit_percent": 1.1604999999999999,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 2.839469227756234,
+        "counterattack_points": 2.1407883331219186
+      },
+      "latent_magic_stats": {
+        "magic_attack": 0.8062845247275142,
+        "mana": 667.4742160619995,
+        "tu": 224.9710221854132,
+        "magic_defense": 7.927100828129348
+      }
+    },
+    {
+      "realm": "1.3",
+      "age": 17,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 0,
+        "agility": 2,
+        "physical": 0,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 661.25,
+      "stats": {
+        "linh": 661.25,
+        "hp": 2149.9999999999995,
+        "crit_damage_percent": 120,
+        "linh_attack": 0.7348999999999998,
+        "suc": 279.54999999999995,
+        "phat": 96.33749999999999,
+        "spirit_defense": 0.5365249999999999,
+        "physical": 10.606549999999997,
+        "stamina": 426.84999999999997,
+        "combo": 0.85005,
+        "armor": 31.459999999999994,
+        "speed_m_s": 15.477999999999998,
+        "dodge": 63.62175,
+        "control": 132.65249999999997,
+        "conceal": 132.65249999999997,
+        "accuracy": 132.29024999999996,
+        "crit_percent": 1.3345749999999998,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 3.274389611919669,
+        "counterattack_points": 2.470906583090206
+      },
+      "latent_magic_stats": {
+        "magic_attack": 0.9272272034366413,
+        "mana": 767.5953484712994,
+        "tu": 258.71667551322514,
+        "magic_defense": 9.11616595234875
+      }
+    },
+    {
+      "realm": "1.4",
+      "age": 18,
+      "points": 7,
+      "allocation": {
+        "hp": 0,
+        "root": 2,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 793.5,
+      "stats": {
+        "linh": 793.5,
+        "hp": 3009.999999999999,
+        "crit_damage_percent": 120,
+        "linh_attack": 0.8888799999999997,
+        "suc": 349.4599999999999,
+        "phat": 119.10499999999999,
+        "spirit_defense": 0.6508299999999999,
+        "physical": 12.744859999999996,
+        "stamina": 526.2199999999999,
+        "combo": 1.03406,
+        "armor": 39.15199999999999,
+        "speed_m_s": 18.596099999999996,
+        "dodge": 76.3911,
+        "control": 159.53299999999996,
+        "conceal": 159.53299999999996,
+        "accuracy": 158.78329999999994,
+        "crit_percent": 1.6119899999999998,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 3.9337675343036027,
+        "counterattack_points": 2.9695878997082477
+      },
+      "latent_magic_stats": {
+        "magic_attack": 1.1126726441239696,
+        "mana": 921.1144181655593,
+        "tu": 310.46001061587015,
+        "magic_defense": 10.9393991428185
+      }
+    },
+    {
+      "realm": "1.5",
+      "age": 19,
+      "points": 8,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 3,
+        "spirit": 1,
+        "agility": 2,
+        "physical": 0,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 952.1999999999999,
+      "stats": {
+        "linh": 952.1999999999999,
+        "hp": 4413.999999999998,
+        "crit_damage_percent": 120,
+        "linh_attack": 1.0701559999999997,
+        "suc": 426.3519999999999,
+        "phat": 144.676,
+        "spirit_defense": 0.7844959999999999,
+        "physical": 15.304331999999995,
+        "stamina": 652.4639999999998,
+        "combo": 1.2618719999999999,
+        "armor": 49.082399999999986,
+        "speed_m_s": 22.360319999999998,
+        "dodge": 91.75931999999999,
+        "control": 191.78959999999995,
+        "conceal": 191.78959999999995,
+        "accuracy": 190.57495999999992,
+        "crit_percent": 1.9448879999999997,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 4.729521041164324,
+        "counterattack_points": 3.572505479649897
+      },
+      "latent_magic_stats": {
+        "magic_attack": 1.3352071729487636,
+        "mana": 1105.3373017986712,
+        "tu": 372.5520127390442,
+        "magic_defense": 13.1272789713822
+      }
+    },
+    {
+      "realm": "1.6",
+      "age": 20,
+      "points": 7,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 1,
+        "physical": 0,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 1142.6399999999999,
+      "stats": {
+        "linh": 1142.6399999999999,
+        "hp": 6379.599999999997,
+        "crit_damage_percent": 120,
+        "linh_attack": 1.2876871999999997,
+        "suc": 518.6223999999999,
+        "phat": 175.36119999999997,
+        "spirit_defense": 0.9448951999999997,
+        "physical": 18.372198399999995,
+        "stamina": 796.9567999999998,
+        "combo": 1.5282463999999998,
+        "armor": 62.298879999999976,
+        "speed_m_s": 26.854884,
+        "dodge": 110.15618399999998,
+        "control": 230.49751999999992,
+        "conceal": 230.49751999999992,
+        "accuracy": 228.7249519999999,
+        "crit_percent": 2.3443655999999997,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 5.679925249397188,
+        "counterattack_points": 4.291506575579876
+      },
+      "latent_magic_stats": {
+        "magic_attack": 1.6022486075385163,
+        "mana": 1326.4047621584054,
+        "tu": 447.062415286853,
+        "magic_defense": 15.752734765658639
+      }
+    },
+    {
+      "realm": "1.7",
+      "age": 22,
+      "points": 9,
+      "allocation": {
+        "hp": 1,
+        "root": 2,
+        "physique": 2,
+        "spirit": 1,
+        "agility": 2,
+        "physical": 1,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 1428.2999999999997,
+      "stats": {
+        "linh": 1428.2999999999997,
+        "hp": 9769.399999999994,
+        "crit_damage_percent": 120,
+        "linh_attack": 1.6166089999999995,
+        "suc": 662.2779999999998,
+        "phat": 222.70149999999995,
+        "spirit_defense": 1.1881189999999995,
+        "physical": 22.982247999999995,
+        "stamina": 1010.1959999999998,
+        "combo": 1.9243079999999997,
+        "armor": 79.27359999999997,
+        "speed_m_s": 33.613605,
+        "dodge": 137.78522999999998,
+        "control": 288.47189999999995,
+        "conceal": 288.47189999999995,
+        "accuracy": 285.9411899999999,
+        "crit_percent": 2.9409569999999996,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 7.108906561746485,
+        "counterattack_points": 5.373383219474846
+      },
+      "latent_magic_stats": {
+        "magic_attack": 2.0028107594231455,
+        "mana": 1658.0059526980067,
+        "tu": 558.8280191085663,
+        "magic_defense": 19.6909184570733
+      }
+    },
+    {
+      "realm": "1.8",
+      "age": 24,
+      "points": 11,
+      "allocation": {
+        "hp": 1,
+        "root": 1,
+        "physique": 4,
+        "spirit": 1,
+        "agility": 2,
+        "physical": 1,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 1785.3749999999995,
+      "stats": {
+        "linh": 1785.3749999999995,
+        "hp": 14854.099999999991,
+        "crit_damage_percent": 120,
+        "linh_attack": 2.0242612499999995,
+        "suc": 834.8474999999997,
+        "phat": 280.1268749999999,
+        "spirit_defense": 1.4886487499999994,
+        "physical": 28.751809999999995,
+        "stamina": 1290.7449999999997,
+        "combo": 2.4333849999999995,
+        "armor": 103.89199999999997,
+        "speed_m_s": 42.06200625,
+        "dodge": 172.32153749999998,
+        "control": 360.939875,
+        "conceal": 360.939875,
+        "accuracy": 357.4614874999999,
+        "crit_percent": 3.6866962499999993,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 8.895133202183107,
+        "counterattack_points": 6.725729024343558
+      },
+      "latent_magic_stats": {
+        "magic_attack": 2.5035134492789317,
+        "mana": 2072.5074408725086,
+        "tu": 698.5350238857079,
+        "magic_defense": 24.613648071341622
+      }
+    },
+    {
+      "realm": "1.9",
+      "age": 26,
+      "points": 10,
+      "allocation": {
+        "hp": 2,
+        "root": 2,
+        "physique": 2,
+        "spirit": 2,
+        "agility": 2,
+        "physical": 0,
+        "armor": 0
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 2231.7187499999995,
+      "stats": {
+        "linh": 2231.7187499999995,
+        "hp": 22681.149999999987,
+        "crit_damage_percent": 120,
+        "linh_attack": 2.537326562499999,
+        "suc": 1057.5593749999996,
+        "phat": 353.6585937499999,
+        "spirit_defense": 1.8678109374999992,
+        "physical": 35.94676249999999,
+        "stamina": 1627.4312499999996,
+        "combo": 3.055731249999999,
+        "armor": 131.26499999999996,
+        "speed_m_s": 52.622507812500004,
+        "dodge": 215.49192187499997,
+        "control": 451.87484374999997,
+        "conceal": 451.87484374999997,
+        "accuracy": 446.8968593749999,
+        "crit_percent": 4.629370312499999,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 11.127916502728883,
+        "counterattack_points": 8.416161280429447
+      },
+      "latent_magic_stats": {
+        "magic_attack": 3.1293918115986648,
+        "mana": 2590.6343010906357,
+        "tu": 873.168779857135,
+        "magic_defense": 30.76706008917703
+      }
+    },
+    {
+      "realm": "1.10",
+      "age": 28,
+      "points": 14,
+      "allocation": {
+        "hp": 1,
+        "root": 2,
+        "physique": 5,
+        "spirit": 1,
+        "agility": 3,
+        "physical": 1,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 2901.2343749999995,
+      "stats": {
+        "linh": 2901.2343749999995,
+        "hp": 36489.83999999998,
+        "crit_damage_percent": 120,
+        "linh_attack": 3.3055245312499992,
+        "suc": 1388.8271874999996,
+        "phat": 463.2561718749999,
+        "spirit_defense": 2.4351542187499993,
+        "physical": 46.75829124999999,
+        "stamina": 2150.6606249999995,
+        "combo": 4.007450624999999,
+        "armor": 176.14449999999997,
+        "speed_m_s": 68.47676015625001,
+        "dodge": 280.2744984375,
+        "control": 587.787296875,
+        "conceal": 587.787296875,
+        "accuracy": 581.0009171874999,
+        "crit_percent": 6.02868140625,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 14.479791453547548,
+        "counterattack_points": 10.954509664558282
+      },
+      "latent_magic_stats": {
+        "magic_attack": 4.068209355078264,
+        "mana": 3367.8245914178265,
+        "tu": 1135.1194138142755,
+        "magic_defense": 39.99717811593014
+      }
+    },
+    {
+      "realm": "2.1",
+      "age": 32,
+      "points": 40,
+      "allocation": {
+        "hp": 5,
+        "root": 6,
+        "physique": 11,
+        "spirit": 5,
+        "agility": 8,
+        "physical": 3,
+        "armor": 2
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 5802.468749999999,
+      "stats": {
+        "linh": 5802.468749999999,
+        "hp": 110469.51999999995,
+        "crit_damage_percent": 120,
+        "linh_attack": 6.632049062499998,
+        "suc": 2819.654374999999,
+        "phat": 937.0123437499998,
+        "spirit_defense": 4.891308437499998,
+        "physical": 93.58508249999998,
+        "stamina": 4378.321249999999,
+        "combo": 8.091901249999998,
+        "armor": 363.9889999999999,
+        "speed_m_s": 137.13352031250002,
+        "dodge": 560.908996875,
+        "control": 1177.32459375,
+        "conceal": 1177.32459375,
+        "accuracy": 1162.1768343749998,
+        "crit_percent": 12.1098628125,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 28.9955829070951,
+        "counterattack_points": 21.945019329116565
+      },
+      "latent_magic_stats": {
+        "magic_attack": 8.136418710156528,
+        "mana": 6735.649182835653,
+        "tu": 2270.238827628551,
+        "magic_defense": 79.99435623186028
+      }
+    },
+    {
+      "realm": "2.2",
+      "age": 35,
+      "points": 24,
+      "allocation": {
+        "hp": 2,
+        "root": 4,
+        "physique": 8,
+        "spirit": 2,
+        "agility": 5,
+        "physical": 2,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 7543.209374999999,
+      "stats": {
+        "linh": 7543.209374999999,
+        "hp": 177151.23199999993,
+        "crit_damage_percent": 120,
+        "linh_attack": 8.635663781249997,
+        "suc": 3693.550687499999,
+        "phat": 1225.1160468749997,
+        "spirit_defense": 6.3727009687499985,
+        "physical": 121.70860724999999,
+        "stamina": 5747.817624999999,
+        "combo": 10.575471624999997,
+        "armor": 480.7856999999999,
+        "speed_m_s": 178.38607640625006,
+        "dodge": 729.4066959375,
+        "control": 1531.2219718750002,
+        "conceal": 1531.2219718750002,
+        "accuracy": 1510.8998846874997,
+        "crit_percent": 15.76382165625,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 37.71675777922363,
+        "counterattack_points": 28.55102512785154
+      },
+      "latent_magic_stats": {
+        "magic_attack": 10.577344323203487,
+        "mana": 8756.34393768635,
+        "tu": 2951.3104759171165,
+        "magic_defense": 103.99266310141837
+      }
+    },
+    {
+      "realm": "2.3",
+      "age": 38,
+      "points": 29,
+      "allocation": {
+        "hp": 4,
+        "root": 5,
+        "physique": 8,
+        "spirit": 4,
+        "agility": 6,
+        "physical": 1,
+        "armor": 1
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 9806.1721875,
+      "stats": {
+        "linh": 9806.1721875,
+        "hp": 284241.9711999999,
+        "crit_damage_percent": 120,
+        "linh_attack": 11.243862915624996,
+        "suc": 4836.6158937499995,
+        "phat": 1601.4008609374996,
+        "spirit_defense": 8.302011259374998,
+        "physical": 158.259189425,
+        "stamina": 7528.162912499999,
+        "combo": 13.804113112499996,
+        "armor": 632.62141,
+        "speed_m_s": 232.03689932812506,
+        "dodge": 948.49870471875,
+        "control": 1991.9885634375005,
+        "conceal": 1991.9885634375005,
+        "accuracy": 1964.3098500937497,
+        "crit_percent": 20.534968153125003,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 49.05878511299072,
+        "counterattack_points": 37.143332666207
+      },
+      "latent_magic_stats": {
+        "magic_attack": 13.750547620164534,
+        "mana": 11383.247118992254,
+        "tu": 3836.7036186922514,
+        "magic_defense": 135.19046203184388
+      }
+    },
+    {
+      "realm": "2.4",
+      "age": 40,
+      "points": 40,
+      "allocation": {
+        "hp": 4,
+        "root": 7,
+        "physique": 12,
+        "spirit": 4,
+        "agility": 8,
+        "physical": 3,
+        "armor": 2
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 13238.332453125002,
+      "stats": {
+        "linh": 13238.332453125002,
+        "hp": 484011.3510399999,
+        "crit_damage_percent": 120,
+        "linh_attack": 15.203714936093746,
+        "suc": 6578.4314565625,
+        "phat": 2174.1411622656246,
+        "spirit_defense": 11.232215200156247,
+        "physical": 213.72190572375,
+        "stamina": 10247.019931875,
+        "combo": 18.719552701874996,
+        "armor": 866.4389035,
+        "speed_m_s": 313.42981409296885,
+        "dodge": 1280.8332513703124,
+        "control": 2690.584560640626,
+        "conceal": 2690.584560640626,
+        "accuracy": 2651.958297626562,
+        "crit_percent": 27.76420700671876,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 66.26535990253748,
+        "counterattack_points": 50.179499099379456
+      },
+      "latent_magic_stats": {
+        "magic_attack": 18.56323928722212,
+        "mana": 15367.383610639545,
+        "tu": 5179.54988523454,
+        "magic_defense": 182.50712374298925
+      }
+    },
+    {
+      "realm": "2.5",
+      "age": 42,
+      "points": 51,
+      "allocation": {
+        "hp": 6,
+        "root": 7,
+        "physique": 15,
+        "spirit": 6,
+        "agility": 10,
+        "physical": 4,
+        "armor": 3
+      },
+      "root_unlock_cost": 0,
+      "linh_max": 17871.748811718757,
+      "stats": {
+        "linh": 17871.748811718757,
+        "hp": 824019.2967680001,
+        "crit_damage_percent": 120,
+        "linh_attack": 20.54951516372656,
+        "suc": 8929.882466359377,
+        "phat": 2947.340569058594,
+        "spirit_defense": 15.187990520210937,
+        "physical": 288.6170727270626,
+        "stamina": 13938.476908031253,
+        "combo": 25.37639614753125,
+        "armor": 1186.1925197250002,
+        "speed_m_s": 423.3552490255081,
+        "dodge": 1729.5748893499222,
+        "control": 3634.389156864846,
+        "conceal": 3634.389156864846,
+        "accuracy": 3580.3537017958597,
+        "crit_percent": 37.54467945907034,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0,
+        "block_points": 89.50323586842562,
+        "counterattack_points": 67.78732378416228
+      },
+      "latent_magic_stats": {
+        "magic_attack": 25.06037303774987,
+        "mana": 20745.96787436339,
+        "tu": 6992.392345066631,
+        "magic_defense": 246.38461705303556
+      }
+    }
+  ],
+  "points": {
+    "total": 274,
+    "root_unlock": 10,
+    "allocation": {
+      "hp": 30,
+      "root": 42,
+      "physique": 78,
+      "spirit": 30,
+      "agility": 53,
+      "physical": 18,
+      "armor": 13
+    },
+    "fractional_carry": 0.8
+  },
+  "stats": {
+    "linh": 17871.748811718757,
+    "hp": 824019.2967680001,
+    "crit_damage_percent": 120,
+    "linh_attack": 20.54951516372656,
+    "suc": 8929.882466359377,
+    "phat": 2947.340569058594,
+    "spirit_defense": 15.187990520210937,
+    "physical": 288.6170727270626,
+    "stamina": 13938.476908031253,
+    "combo": 25.37639614753125,
+    "armor": 1186.1925197250002,
+    "speed_m_s": 423.3552490255081,
+    "dodge": 1729.5748893499222,
+    "control": 3634.389156864846,
+    "conceal": 3634.389156864846,
+    "accuracy": 3580.3537017958597,
+    "crit_percent": 37.54467945907034,
+    "magic_attack": 0,
+    "mana": 0,
+    "tu": 0,
+    "magic_defense": 0,
+    "block_points": 89.50323586842562,
+    "counterattack_points": 67.78732378416228
+  },
+  "defense": {
+    "armor_effective": 1469663.7373036728,
+    "spirit_effective": 29842.78708179669,
+    "magic_effective": 0,
+    "physical_points": 45.3,
+    "armor_points": 40.3,
+    "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+    "calculation_revision": 7,
+    "linh_attack_points": 14.7,
+    "spirit_defense_points": 14.7,
+    "spirit_formula_revision": 6,
+    "armor_formula_revision": 6,
+    "magic_formula_revision": 6
+  },
+  "equipment": [
+    {
+      "name": "Thanh Cương Kiếm",
+      "type": "Trường kiếm",
+      "quality": "Nhị giai thượng phẩm",
+      "realm": "2.8",
+      "physical_bonus": 80,
+      "suc": 4000,
+      "penetration": 0,
+      "efficiency": 0.8928571428571429,
+      "linh_stored": 0
+    }
+  ],
+  "skills": [
+    {
+      "name": "Thái Nhạc Thập Tam Kiếm",
+      "mastery_percent": 85,
+      "mastery_effect": 1.1,
+      "base_k_percent": 190,
+      "base_armor_penetration": 0.15,
+      "base_accuracy_bonus": 0.2,
+      "base_stamina_cost": 12,
+      "mastery_cost_factor": 0.9,
+      "damage_type": "physical with independent linh component"
+    }
+  ],
+  "personality": {
+    "style": "thực dụng, tự trọng, tuân thủ quy chế khảo hạch",
+    "objective": "thử năng lực sinh tồn, không cố ý giết đối thủ",
+    "address": "đạo hữu"
+  },
+  "combat_state": {
+    "date": "06-04-30",
+    "elapsed_seconds": 1,
+    "hp_current": 799330.2412143409,
+    "hp_damage_received": 24689.055553659215,
+    "linh_current": 14924.408242660164,
+    "stamina_current": 13913.676908031253,
+    "action": "Thái Nhạc Thập Tam Kiếm",
+    "status": "resolved",
+    "weapon_linh_stored": 0,
+    "distance_m": 2
+  },
+  "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
+  "last_combat_event": {
+    "date": "06-04-30",
+    "elapsed_seconds": 1,
+    "round_duration_seconds": 1,
+    "initiative": [
+      "han_thiet_son",
+      "ma_long"
+    ],
+    "starting_distance_m": 30,
+    "actions": [
+      {
+        "actor": "han_thiet_son",
+        "type": "di chuyển",
+        "distance_m": 28,
+        "stamina_spent": 14,
+        "ending_distance_m": 2
+      },
+      {
+        "actor": "han_thiet_son",
+        "type": "tấn công",
+        "action": "Thái Nhạc Thập Tam Kiếm",
+        "reactive": false,
+        "hit_audit": {
+          "accuracy": 4368.031516190948,
+          "dodge": 899.4061841119938,
+          "probability_percent": 100,
+          "roll_percent": 62.53449215094549,
+          "landed": true,
+          "critical_probability_percent": 37.54467945907034,
+          "critical_roll_percent": 12.449524775066367,
+          "critical": true
+        },
+        "van": 1,
+        "linh_spent": 2947.340569058594,
+        "stamina_spent": 10.8,
+        "raw_physical": 9752.340335857165,
+        "raw_spiritual": 72679.70365984326,
+        "armor_blocked": 462.19631281051704,
+        "spiritual_blocked": 642.2053673173483,
+        "block_rate": 0.023743888707271177,
+        "block_damage_reduced": 1931.034487965713,
+        "physical_damage": 9069.559877288908,
+        "spiritual_damage": 70327.04795031794,
+        "damage": 79396.60782760686,
+        "player_hp_after": 305774.6044923932,
+        "npc_linh_after": 14924.408242660164,
+        "npc_stamina_after": 13913.676908031253
+      },
+      {
+        "actor": "ma_long",
+        "type": "chuẩn bị",
+        "skill": "Vô Tướng Liễm Tức Quyết",
+        "linh_spent": 20,
+        "conceal_effective": 3813.496727303817,
+        "visual_invisibility": false
+      },
+      {
+        "actor": "ma_long",
+        "type": "tấn công",
+        "action": "Hỗn Nguyên Phá Diệt",
+        "conceal_linh_spent": 20,
+        "linh_spent": 826.1987011546145,
+        "suc": 826.1987011546145,
+        "phat": 3748.6981759711875,
+        "attack_coefficient": 18.527032503607128,
+        "skill_multiplier": 1.785,
+        "van": 1,
+        "hit_audit": {
+          "accuracy": 2884.1063304130207,
+          "dodge": 1729.5748893499222,
+          "probability_percent": 100,
+          "roll_percent": 2.0222100922770214,
+          "landed": true,
+          "critical_probability_percent": 27.84713187646425,
+          "critical_roll_percent": 60.37203011909921,
+          "critical": false
+        },
+        "projectile_speed": 136,
+        "flight_seconds": 0.014705882352941176,
+        "raw_damage": 27323.013190452217,
+        "arrival_damage": 27282.832288701553,
+        "defense": 384.0263724544813,
+        "block_rate": 0.08215050026637508,
+        "block_damage_reduced": 2209.7503625878267,
+        "damage": 24689.055553659244,
+        "npc_hp_after": 799330.2412143409,
+        "player_linh_after": 0,
+        "conceal_active": false
+      }
+    ],
+    "assumptions": [
+      "Replay original player opening order (Vô Tướng Liễm Tức Quyết toggle then Hỗn Nguyên Phá Diệt); aura concealment is not invisibility. Treat previously declared toggle as preparation within the player turn, not a new offensive action; standalone classification is unconfirmed.",
+      "Retain preduel Linh from first archived action, no auto-refill; refund pills used in superseded duel; restore full HP and Thể at the original start.",
+      "NPC chooses movement + one deliberate charged strike, consistent with examination objective. Apply one-second Phát budget, distinct action types, and per-hit counter checks; no extra energy from a reactive attack. Fresh rolls, no outcome carryover.",
+      "Vận scales damage output, not accuracy, using HP at that attack. Ranged projectile damage decay is linear per flight second, established by the prior 2m shot. Preserve existing provisional conceal cost, 20 Linh/s."
+    ],
+    "npc": {
+      "action": "Thái Nhạc Thập Tam Kiếm",
+      "reactive": false,
+      "hit_audit": {
+        "accuracy": 4368.031516190948,
+        "dodge": 899.4061841119938,
+        "probability_percent": 100,
+        "roll_percent": 62.53449215094549,
+        "landed": true,
+        "critical_probability_percent": 37.54467945907034,
+        "critical_roll_percent": 12.449524775066367,
+        "critical": true
+      },
+      "van": 1,
+      "linh_spent": 2947.340569058594,
+      "stamina_spent": 10.8,
+      "raw_physical": 9752.340335857165,
+      "raw_spiritual": 72679.70365984326,
+      "armor_blocked": 462.19631281051704,
+      "spiritual_blocked": 642.2053673173483,
+      "block_rate": 0.023743888707271177,
+      "block_damage_reduced": 1931.034487965713,
+      "physical_damage": 9069.559877288908,
+      "spiritual_damage": 70327.04795031794,
+      "damage": 79396.60782760686,
+      "player_hp_after": 305774.6044923932,
+      "npc_linh_after": 14924.408242660164,
+      "npc_stamina_after": 13913.676908031253
+    },
+    "player_counter_audit": {
+      "probability_percent": 5.24373491146788,
+      "roll_percent": 83.68089992928088,
+      "triggered": false
+    },
+    "player": {
+      "action": "Hỗn Nguyên Phá Diệt",
+      "conceal_linh_spent": 20,
+      "linh_spent": 826.1987011546145,
+      "suc": 826.1987011546145,
+      "phat": 3748.6981759711875,
+      "attack_coefficient": 18.527032503607128,
+      "skill_multiplier": 1.785,
+      "van": 1,
+      "hit_audit": {
+        "accuracy": 2884.1063304130207,
+        "dodge": 1729.5748893499222,
+        "probability_percent": 100,
+        "roll_percent": 2.0222100922770214,
+        "landed": true,
+        "critical_probability_percent": 27.84713187646425,
+        "critical_roll_percent": 60.37203011909921,
+        "critical": false
+      },
+      "projectile_speed": 136,
+      "flight_seconds": 0.014705882352941176,
+      "raw_damage": 27323.013190452217,
+      "arrival_damage": 27282.832288701553,
+      "defense": 384.0263724544813,
+      "block_rate": 0.08215050026637508,
+      "block_damage_reduced": 2209.7503625878267,
+      "damage": 24689.055553659244,
+      "npc_hp_after": 799330.2412143409,
+      "player_linh_after": 0,
+      "conceal_active": false
+    },
+    "npc_counter_audit": {
+      "probability_percent": 6.348391882376804,
+      "roll_percent": 36.885558944911814,
+      "triggered": false
+    },
+    "ending_distance_m": 2,
+    "status": "resolved",
+    "end_state": {
+      "player": {
+        "hp": 305774.6044923932,
+        "linh": 0,
+        "stamina": 7981.108869029953
+      },
+      "npc": {
+        "hp": 799330.2412143409,
+        "linh": 14924.408242660164,
+        "stamina": 13913.676908031253
+      }
+    }
+  },
+  "combat_events": [
+    {
+      "date": "06-04-30",
+      "elapsed_seconds": 1,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "di chuyển",
+          "distance_m": 28,
+          "stamina_spent": 14,
+          "ending_distance_m": 2
+        },
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "reactive": false,
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 62.53449215094549,
+            "landed": true,
+            "critical_probability_percent": 37.54467945907034,
+            "critical_roll_percent": 12.449524775066367,
+            "critical": true
+          },
+          "van": 1,
+          "linh_spent": 2947.340569058594,
+          "stamina_spent": 10.8,
+          "raw_physical": 9752.340335857165,
+          "raw_spiritual": 72679.70365984326,
+          "armor_blocked": 462.19631281051704,
+          "spiritual_blocked": 642.2053673173483,
+          "block_rate": 0.023743888707271177,
+          "block_damage_reduced": 1931.034487965713,
+          "physical_damage": 9069.559877288908,
+          "spiritual_damage": 70327.04795031794,
+          "damage": 79396.60782760686,
+          "player_hp_after": 305774.6044923932,
+          "npc_linh_after": 14924.408242660164,
+          "npc_stamina_after": 13913.676908031253
+        },
+        {
+          "actor": "ma_long",
+          "type": "chuẩn bị",
+          "skill": "Vô Tướng Liễm Tức Quyết",
+          "linh_spent": 20,
+          "conceal_effective": 3813.496727303817,
+          "visual_invisibility": false
+        },
+        {
+          "actor": "ma_long",
+          "type": "tấn công",
+          "action": "Hỗn Nguyên Phá Diệt",
+          "conceal_linh_spent": 20,
+          "linh_spent": 826.1987011546145,
+          "suc": 826.1987011546145,
+          "phat": 3748.6981759711875,
+          "attack_coefficient": 18.527032503607128,
+          "skill_multiplier": 1.785,
+          "van": 1,
+          "hit_audit": {
+            "accuracy": 2884.1063304130207,
+            "dodge": 1729.5748893499222,
+            "probability_percent": 100,
+            "roll_percent": 2.0222100922770214,
+            "landed": true,
+            "critical_probability_percent": 27.84713187646425,
+            "critical_roll_percent": 60.37203011909921,
+            "critical": false
+          },
+          "projectile_speed": 136,
+          "flight_seconds": 0.014705882352941176,
+          "raw_damage": 27323.013190452217,
+          "arrival_damage": 27282.832288701553,
+          "defense": 384.0263724544813,
+          "block_rate": 0.08215050026637508,
+          "block_damage_reduced": 2209.7503625878267,
+          "damage": 24689.055553659244,
+          "npc_hp_after": 799330.2412143409,
+          "player_linh_after": 0,
+          "conceal_active": false
+        }
+      ],
+      "assumptions": [
+        "Replay original player opening order (Vô Tướng Liễm Tức Quyết toggle then Hỗn Nguyên Phá Diệt); aura concealment is not invisibility. Treat previously declared toggle as preparation within the player turn, not a new offensive action; standalone classification is unconfirmed.",
+        "Retain preduel Linh from first archived action, no auto-refill; refund pills used in superseded duel; restore full HP and Thể at the original start.",
+        "NPC chooses movement + one deliberate charged strike, consistent with examination objective. Apply one-second Phát budget, distinct action types, and per-hit counter checks; no extra energy from a reactive attack. Fresh rolls, no outcome carryover.",
+        "Vận scales damage output, not accuracy, using HP at that attack. Ranged projectile damage decay is linear per flight second, established by the prior 2m shot. Preserve existing provisional conceal cost, 20 Linh/s."
+      ],
+      "npc": {
+        "action": "Thái Nhạc Thập Tam Kiếm",
+        "reactive": false,
+        "hit_audit": {
+          "accuracy": 4368.031516190948,
+          "dodge": 899.4061841119938,
+          "probability_percent": 100,
+          "roll_percent": 62.53449215094549,
+          "landed": true,
+          "critical_probability_percent": 37.54467945907034,
+          "critical_roll_percent": 12.449524775066367,
+          "critical": true
+        },
+        "van": 1,
+        "linh_spent": 2947.340569058594,
+        "stamina_spent": 10.8,
+        "raw_physical": 9752.340335857165,
+        "raw_spiritual": 72679.70365984326,
+        "armor_blocked": 462.19631281051704,
+        "spiritual_blocked": 642.2053673173483,
+        "block_rate": 0.023743888707271177,
+        "block_damage_reduced": 1931.034487965713,
+        "physical_damage": 9069.559877288908,
+        "spiritual_damage": 70327.04795031794,
+        "damage": 79396.60782760686,
+        "player_hp_after": 305774.6044923932,
+        "npc_linh_after": 14924.408242660164,
+        "npc_stamina_after": 13913.676908031253
+      },
+      "player_counter_audit": {
+        "probability_percent": 5.24373491146788,
+        "roll_percent": 83.68089992928088,
+        "triggered": false
+      },
+      "player": {
+        "action": "Hỗn Nguyên Phá Diệt",
+        "conceal_linh_spent": 20,
+        "linh_spent": 826.1987011546145,
+        "suc": 826.1987011546145,
+        "phat": 3748.6981759711875,
+        "attack_coefficient": 18.527032503607128,
+        "skill_multiplier": 1.785,
+        "van": 1,
+        "hit_audit": {
+          "accuracy": 2884.1063304130207,
+          "dodge": 1729.5748893499222,
+          "probability_percent": 100,
+          "roll_percent": 2.0222100922770214,
+          "landed": true,
+          "critical_probability_percent": 27.84713187646425,
+          "critical_roll_percent": 60.37203011909921,
+          "critical": false
+        },
+        "projectile_speed": 136,
+        "flight_seconds": 0.014705882352941176,
+        "raw_damage": 27323.013190452217,
+        "arrival_damage": 27282.832288701553,
+        "defense": 384.0263724544813,
+        "block_rate": 0.08215050026637508,
+        "block_damage_reduced": 2209.7503625878267,
+        "damage": 24689.055553659244,
+        "npc_hp_after": 799330.2412143409,
+        "player_linh_after": 0,
+        "conceal_active": false
+      },
+      "npc_counter_audit": {
+        "probability_percent": 6.348391882376804,
+        "roll_percent": 36.885558944911814,
+        "triggered": false
+      },
+      "ending_distance_m": 2,
+      "status": "resolved",
+      "end_state": {
+        "player": {
+          "hp": 305774.6044923932,
+          "linh": 0,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 799330.2412143409,
+          "linh": 14924.408242660164,
+          "stamina": 13913.676908031253
+        }
+      }
+    }
+  ],
+  "combat_corrections": [],
+  "player_active_pills": {},
+  "superseded_combat_history": [
+    {
+      "reason": "Player reconfirmed accuracy minus dodge; rollback at t=1",
+      "old_state": {
+        "date": "06-04-30",
+        "elapsed_seconds": 5.020250413984348,
+        "hp_current": 632068.9783656151,
+        "hp_damage_received": 4095.7568622889703,
+        "linh_current": 10970.605241121975,
+        "stamina_current": 27938.73396522682,
+        "action": "Áp sát, thi triển một kiếm súc lực",
+        "status": "đã phân xử cửa sổ 1 giây",
+        "weapon_linh_stored": 0
+      },
+      "old_events": [
+        {
+          "elapsed_seconds": 2,
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": false,
+          "critical": false,
+          "linh_charged": 1000,
+          "linh_spent": 0,
+          "physical_damage": 0,
+          "linh_damage": 0,
+          "player_hp": 536482.06944,
+          "player_linh": 848.9764787777779,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "assumptions": [
+            "NPC starts full Linh and Thể, subtract previous block 4 Thể and 2m movement 1 Thể.",
+            "NPC weapon realm 2.8 and stats established here; mastery 85% established here.",
+            "No active player dodge/block ordered; passive accuracy vs dodge.",
+            "Linh component not multiplied by Kĩ; crit applies to both; armor penetration only physical.",
+            "Pills: Tụ Nguyên meditation-only, paused in combat; Ngọc Huyết gradual, 20 min per dose inherited timing, doses queued, no instantaneous healing. HP full before hit, no recovery after impact in same event."
+          ],
+          "player_linh_pill_recovery": 2.7777777777777777,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 2.020250413984348,
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": true,
+          "linh_charged": 0,
+          "linh_spent": 1000,
+          "physical_damage": 18762.590636414097,
+          "linh_damage": 52273.63970037235,
+          "player_hp": 465445.8391032135,
+          "player_linh": 849.0046043527561,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "assumptions": [
+            "Resolve NPC follow-up already announced, no new player attack or active block/dodge ordered.",
+            "NPC attack interval 1/Liên seconds; no additional charge; preserve previous storage on miss.",
+            "No new HP recovery before impact at full HP; Tụ Nguyên remains paused.",
+            "Use combat_state.weapon_linh_stored as authoritative, synchronize duplicate weapon field."
+          ],
+          "player_linh_pill_recovery": 0.02812557497826113,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 3.020250413984348,
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": false,
+          "linh_charged": 2593.136809064016,
+          "linh_spent": 2593.136809064016,
+          "physical_damage": 15052.293510061321,
+          "linh_damage": 119991.97040366831,
+          "player_hp": 335766.3958838839,
+          "player_linh": 850.393493241645,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "player_hp_pill_recovery": 5364.820694399999,
+          "assumptions": [
+            "One 1-second resolution window; opponent uses one deliberate charged strike rather than maximum Liên due to examination objective.",
+            "No new protagonist attack or active block/dodge ordered.",
+            "Ngọc Huyết recovery 30% max HP per dose over 1200 s, sequential doses, one second credited before impact; Tụ Nguyên paused.",
+            "Keep previous validated combat defense and resource states unchanged."
+          ],
+          "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 4.020250413984348,
+          "player": "ma_long",
+          "opponent": "han_thiet_son",
+          "actor": "ma_long",
+          "attack": "Hỗn Nguyên Phá Diệt",
+          "skill_parameters": {
+            "id": "hon_nguyen_pha_diet",
+            "name": "Hỗn Nguyên Phá Diệt",
+            "grade": "2 cực phẩm",
+            "mastery": 17.23502177798338,
+            "base_k": 2.1,
+            "mastery_effect": 0.75,
+            "base_projectile_speed": 160,
+            "base_decay_per_second": 0.1,
+            "min_linh": 100,
+            "damage_type": "spiritual ranged"
+          },
+          "player_movement_m": 20,
+          "estimated_distance_m": 22,
+          "projectile_flight_seconds": 0.18333333333333332,
+          "landed": false,
+          "critical": false,
+          "linh_spent": 851.782382130534,
+          "spiritual_damage": 0,
+          "npc_hp_after": 632068.9783656151,
+          "player_hp": 341131.2165782839,
+          "player_hp_pill_recovery": 5364.820694399999,
+          "player_linh": 0,
+          "player_stamina": 9705.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "npc_action": "Né ngang kiếm khí, không phản công trong cửa sổ này",
+          "assumptions": [
+            "Retreat 20 m from approximately 2 m separation, remaining on arena; exact arena geometry was not established.",
+            "Ranged skill newly initialized at 160 m/s, 10% decay/s, minimum 100 Linh; 75% mastery scales positive projectile speed and attack multiplier, not decay.",
+            "One second movement and attack window; use all remaining Linh below Phát, per resource cap; projectile arrival within window.",
+            "NPC chooses evasion rather than chase; fixed dodge cost 6 Thể; accuracy vs dodge roll unchanged.",
+            "No automatic pill consumption; Ngọc Huyết recovery continues."
+          ],
+          "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        },
+        {
+          "elapsed_seconds": 5.020250413984348,
+          "actor": "han_thiet_son",
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": true,
+          "linh_charged": 2593.136809064016,
+          "linh_spent": 2593.136809064016,
+          "physical_damage": 18762.590636414097,
+          "linh_damage": 145201.6834559085,
+          "player_hp": 182531.7631803613,
+          "player_linh": 1.3888888888888888,
+          "player_stamina": 9695.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "player_hp_pill_recovery": 5364.820694399999,
+          "player_movement_m": 20,
+          "npc_movement_m": 40,
+          "estimated_distance_m": 2,
+          "npc_action": "Áp sát, thi triển một kiếm súc lực",
+          "assumptions": [
+            "Continue the previously declared retreat 20m for this step; no ranged cast since player Linh is zero, no newly selected action.",
+            "Arena geometry unknown; retain previously used 20m retreat segment assumption, pursuit ends 2m away.",
+            "One charged strike within one-second step; opponent pursues faster than player; no additional strikes selected.",
+            "Continue prior gradual pill recovery and prior defense values; no new active dodge/block."
+          ],
+          "correction": "Ngọc Huyết Đan II: 30s per dose, player confirmed; preserve damage rolls and all other resources.",
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "linh_pill_correction": "Tụ Nguyên Đan active from consumption at t=0; provisional 3600 seconds per dose; previous hit outcomes preserved."
+        }
+      ],
+      "old_corrections": [
+        {
+          "reason": "Player confirmed 30-second health pill duration",
+          "audit": [
+            {
+              "t": 3.020250413984348,
+              "old_hp": 330535.69570684386,
+              "new_hp": 335766.3958838839,
+              "old_heal": 134.12051735999998,
+              "new_heal": 5364.820694399999
+            },
+            {
+              "t": 4.020250413984348,
+              "old_hp": 330669.81622420385,
+              "new_hp": 341131.2165782839,
+              "old_heal": 134.12051736,
+              "new_heal": 5364.820694399999
+            },
+            {
+              "t": 5.020250413984348,
+              "old_hp": 166839.66264924122,
+              "new_hp": 182531.7631803613,
+              "old_heal": 134.12051736,
+              "new_heal": 5364.820694399999
+            }
+          ],
+          "additional_hp_recovered": 15692.100531119999,
+          "elapsed_seconds": 5.020250413984348
+        },
+        {
+          "reason": "Remove invalid combat pause for Tụ Nguyên; duration provisional 3600s per dose",
+          "audit": [
+            {
+              "t": 2,
+              "old_linh": 846.198701,
+              "new_linh": 848.9764787777779,
+              "restored": 2.7777777777777777
+            },
+            {
+              "t": 2.020250413984348,
+              "old_linh": 846.198701,
+              "new_linh": 849.0046043527561,
+              "restored": 0.02812557497826113
+            },
+            {
+              "t": 3.020250413984348,
+              "old_linh": 846.198701,
+              "new_linh": 850.393493241645,
+              "restored": 1.3888888888888888
+            },
+            {
+              "t": 4.020250413984348,
+              "old_linh": 0,
+              "new_linh": 0,
+              "restored": 1.3888888888888888
+            },
+            {
+              "t": 5.020250413984348,
+              "old_linh": 0,
+              "new_linh": 1.3888888888888888,
+              "restored": 1.3888888888888888
+            }
+          ],
+          "total_linh_recovered": 6.972570019422706,
+          "corrected_player_cast_linh": 851.782382130534
+        }
+      ],
+      "old_pills": {
+        "tu_nguyen_dan_2": {
+          "doses_consumed": 3,
+          "consumed_at_elapsed_seconds": 0,
+          "rate_linh_per_second": 1.3888888888888888,
+          "total_linh": 15000,
+          "recovered": 6.972570019422706,
+          "remaining_linh": 14993.027429980577,
+          "remaining_seconds": 10794.979749586015,
+          "duration_status": "provisional"
+        }
+      }
+    },
+    {
+      "reason": "Player requested Ma Long stat and equipment rebuild; duel reset to start",
+      "old_state": {
+        "date": "06-04-30",
+        "elapsed_seconds": 2,
+        "hp_current": 632068.9783656151,
+        "hp_damage_received": 4095.75686228897,
+        "linh_current": 14563.74205018599,
+        "stamina_current": 27997.133965226818,
+        "action": "Phản công trúng",
+        "status": "đã phân xử lại theo Chuẩn − Né",
+        "weapon_linh_stored": 0
+      },
+      "old_events": [
+        {
+          "elapsed_seconds": 2,
+          "actor": "han_thiet_son",
+          "opponent": "han_thiet_son",
+          "player": "ma_long",
+          "attack": "Thái Nhạc Thập Tam Kiếm",
+          "landed": true,
+          "critical": true,
+          "hit_audit": {
+            "accuracy": 6547.997683244837,
+            "dodge": 885.5237500489671,
+            "probability_percent": 100,
+            "roll_percent": 58.943644462666,
+            "critical_probability_percent": 57.13187757595589,
+            "critical_roll_percent": 15.583313122903864
+          },
+          "linh_charged": 2593.136809064016,
+          "linh_spent": 2593.136809064016,
+          "physical_damage": 18762.590636414097,
+          "linh_damage": 145201.6834559085,
+          "player_hp": 372517.79534767737,
+          "player_linh": 848.9764787777779,
+          "player_stamina": 9715.056607,
+          "player_defense": {
+            "armor": 4190.649247547976,
+            "spirit": 6056.59485753251
+          },
+          "player_hp_pill_recovery": 0,
+          "player_linh_pill_recovery": 1.3888888888888888,
+          "assumptions": [
+            "Rollback to before first incorrect hit at t=1; retain first player critical hit and NPC damage already confirmed. Restore NPC resources to full less previous block 4 and movement 1.",
+            "One deliberate charged attack over 1 second, no new player attack or active defense declared.",
+            "Full HP before impact so no health recovery credited this step; Ngọc Huyết continues at 30s per dose.",
+            "Tụ Nguyên provisional 3600s per dose, sequential; recover from t=0. New rolls stored; no fabricated old rolls."
+          ]
+        }
+      ],
+      "old_corrections": [
+        {
+          "reason": "Replay from first incorrect hit; preserve first Ma Long strike damage 4095.75686228897 and prior consumptions"
+        }
+      ],
+      "old_pills": {
+        "tu_nguyen_dan_2": {
+          "doses_consumed": 3,
+          "consumed_at_elapsed_seconds": 0,
+          "rate_linh_per_second": 1.3888888888888888,
+          "total_linh": 15000,
+          "recovered": 2.7777777777777777,
+          "remaining_linh": 14997.222222222223,
+          "remaining_seconds": 10798,
+          "duration_status": "provisional"
+        },
+        "ngoc_huyet_dan_2": {
+          "doses_consumed": 2,
+          "consumed_at_elapsed_seconds": 0,
+          "duration_seconds_per_dose": 30,
+          "rate_hp_per_second": 5364.8206944,
+          "remaining_seconds": 58,
+          "actual_hp_recovered": 0
+        }
+      }
+    }
+  ],
+  "rebuild_archive": [
+    {
+      "stats": {
+        "hp": 636164.735227904,
+        "linh": 17156.878859250006,
+        "linh_attack": 48.60852879825405,
+        "suc": 11348.809451163952,
+        "phat": 2593.136809064016,
+        "spirit_defense": 2660.266776195945,
+        "physical": 750.4518836380544,
+        "stamina": 28012.933965226817,
+        "combo": 49.38170650599662,
+        "armor": 3814.660063974478,
+        "control": 5084.726414944222,
+        "conceal": 3107.332809132578,
+        "accuracy": 5367.211215774457,
+        "crit_percent": 57.13187757595589,
+        "speed_m_s": 612.9563416134424,
+        "dodge": 3152.9761378053013,
+        "stamina_recovery_percent_per_min": 44.63540318834321,
+        "crit_damage_percent": 120,
+        "magic_attack": 0,
+        "mana": 0,
+        "tu": 0,
+        "magic_defense": 0
+      },
+      "defense": {
+        "armor_effective": 26448.309776889717,
+        "spirit_effective": 8246.82700620743,
+        "magic_effective": 0,
+        "physical_points": 51,
+        "armor_points": 38,
+        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+        "calculation_revision": 2
+      },
+      "points": {
+        "total": 274,
+        "root_unlock": 10,
+        "allocation": {
+          "hp": 30,
+          "root": 42,
+          "physique": 78,
+          "spirit": 30,
+          "agility": 53,
+          "physical": 18,
+          "armor": 13
+        },
+        "fractional_carry": 0.8
+      },
+      "progression": [
+        {
+          "realm": "1.1",
+          "age": 15,
+          "points": 10,
+          "allocation": {
+            "hp": 0,
+            "root": 0,
+            "physique": 0,
+            "spirit": 0,
+            "agility": 0,
+            "physical": 0,
+            "armor": 0
+          },
+          "root_unlock_cost": 10,
+          "linh_max": 480
+        },
+        {
+          "realm": "1.2",
+          "age": 16,
+          "points": 7,
+          "allocation": {
+            "hp": 1,
+            "root": 1,
+            "physique": 2,
+            "spirit": 1,
+            "agility": 1,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 552
+        },
+        {
+          "realm": "1.3",
+          "age": 17,
+          "points": 7,
+          "allocation": {
+            "hp": 1,
+            "root": 1,
+            "physique": 2,
+            "spirit": 1,
+            "agility": 1,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 634.8
+        },
+        {
+          "realm": "1.4",
+          "age": 18,
+          "points": 7,
+          "allocation": {
+            "hp": 1,
+            "root": 1,
+            "physique": 2,
+            "spirit": 1,
+            "agility": 1,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 761.76
+        },
+        {
+          "realm": "1.5",
+          "age": 19,
+          "points": 8,
+          "allocation": {
+            "hp": 1,
+            "root": 1,
+            "physique": 3,
+            "spirit": 1,
+            "agility": 1,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 914.112
+        },
+        {
+          "realm": "1.6",
+          "age": 20,
+          "points": 7,
+          "allocation": {
+            "hp": 1,
+            "root": 1,
+            "physique": 2,
+            "spirit": 1,
+            "agility": 1,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 1096.9344
+        },
+        {
+          "realm": "1.7",
+          "age": 22,
+          "points": 9,
+          "allocation": {
+            "hp": 1,
+            "root": 2,
+            "physique": 3,
+            "spirit": 1,
+            "agility": 1,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 1371.168
+        },
+        {
+          "realm": "1.8",
+          "age": 24,
+          "points": 11,
+          "allocation": {
+            "hp": 1,
+            "root": 2,
+            "physique": 3,
+            "spirit": 1,
+            "agility": 2,
+            "physical": 1,
+            "armor": 1
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 1713.96
+        },
+        {
+          "realm": "1.9",
+          "age": 26,
+          "points": 10,
+          "allocation": {
+            "hp": 1,
+            "root": 2,
+            "physique": 3,
+            "spirit": 1,
+            "agility": 2,
+            "physical": 1,
+            "armor": 0
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 2142.45
+        },
+        {
+          "realm": "1.10",
+          "age": 28,
+          "points": 14,
+          "allocation": {
+            "hp": 2,
+            "root": 2,
+            "physique": 4,
+            "spirit": 2,
+            "agility": 2,
+            "physical": 1,
+            "armor": 1
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 2785.185
+        },
+        {
+          "realm": "2.1",
+          "age": 32,
+          "points": 40,
+          "allocation": {
+            "hp": 5,
+            "root": 7,
+            "physique": 12,
+            "spirit": 5,
+            "agility": 6,
+            "physical": 3,
+            "armor": 2
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 5570.37
+        },
+        {
+          "realm": "2.2",
+          "age": 35,
+          "points": 24,
+          "allocation": {
+            "hp": 3,
+            "root": 4,
+            "physique": 7,
+            "spirit": 3,
+            "agility": 4,
+            "physical": 2,
+            "armor": 1
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 7241.481
+        },
+        {
+          "realm": "2.3",
+          "age": 38,
+          "points": 29,
+          "allocation": {
+            "hp": 4,
+            "root": 5,
+            "physique": 9,
+            "spirit": 3,
+            "agility": 5,
+            "physical": 2,
+            "armor": 1
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 9413.9253
+        },
+        {
+          "realm": "2.4",
+          "age": 40,
+          "points": 40,
+          "allocation": {
+            "hp": 5,
+            "root": 7,
+            "physique": 12,
+            "spirit": 5,
+            "agility": 6,
+            "physical": 3,
+            "armor": 2
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 12708.799155
+        },
+        {
+          "realm": "2.5",
+          "age": 42,
+          "points": 51,
+          "allocation": {
+            "hp": 6,
+            "root": 9,
+            "physique": 16,
+            "spirit": 6,
+            "agility": 8,
+            "physical": 4,
+            "armor": 2
+          },
+          "root_unlock_cost": 0,
+          "linh_max": 17156.87885925
+        }
+      ],
+      "bonus": {
+        "root": 0.2,
+        "physique": 0.25,
+        "spirit": 0.15,
+        "agility": 0.2
+      },
+      "allocation_weights": {
+        "hp": 0.12,
+        "root": 0.17,
+        "physique": 0.31,
+        "spirit": 0.12,
+        "agility": 0.16,
+        "physical": 0.07,
+        "armor": 0.05
+      }
+    }
+  ],
+  "rebuild_note": "Ordinary physique, aptitude 6: no growth bonus. Player confirmed 20% agility allocation interpretation; reweight other prior allocation shares proportionately and assign integer points by cumulative deficit. Preserve earned points, original stats at 1.1, equipment and skills.",
+  "initial_stat_basis": {
+    "linh": {
+      "old_value": 480,
+      "old_range": [
+        500,
+        1000
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "hp": {
+      "old_value": 580,
+      "old_range": [
+        1000,
+        2000
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "crit_damage_percent": {
+      "old_value": 120,
+      "old_range": [
+        120,
+        130
+      ],
+      "fraction": 0,
+      "method": "retain old relative position"
+    },
+    "linh_attack": {
+      "old_value": 0.55,
+      "old_range": [
+        0.4,
+        0.8
+      ],
+      "fraction": 0.37500000000000006,
+      "method": "retain old relative position"
+    },
+    "suc": {
+      "old_value": 135,
+      "old_range": [
+        200,
+        500
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "phat": {
+      "old_value": 30,
+      "old_range": [
+        50,
+        150
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "spirit_defense": {
+      "old_value": 33,
+      "old_range": [
+        40,
+        80
+      ],
+      "fraction": 0,
+      "method": "preserve original relative roll; equal bounds with Linh công, not equal actual independent roll",
+      "previous_migration_value": 4,
+      "previous_migration_range": [
+        4,
+        8
+      ],
+      "new_range": [
+        0.4,
+        0.8
+      ]
+    },
+    "physical": {
+      "old_value": 9.2,
+      "old_range": [
+        4,
+        8
+      ],
+      "fraction": 1,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "stamina": {
+      "old_value": 300,
+      "old_range": [
+        200,
+        400
+      ],
+      "fraction": 0.5,
+      "method": "retain old relative position"
+    },
+    "combo": {
+      "old_value": 0.62,
+      "old_range": [
+        0.5,
+        0.7
+      ],
+      "fraction": 0.6000000000000001,
+      "method": "retain old relative position"
+    },
+    "armor": {
+      "old_value": 34,
+      "old_range": [
+        40,
+        80
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "speed_m_s": {
+      "old_value": 9.3,
+      "old_range": [
+        6,
+        10
+      ],
+      "fraction": 0.8250000000000002,
+      "method": "retain old relative position"
+    },
+    "dodge": {
+      "old_value": 48,
+      "old_range": [
+        20,
+        50
+      ],
+      "fraction": 0.9333333333333333,
+      "method": "retain old relative position"
+    },
+    "control": {
+      "old_value": 90,
+      "old_range": [
+        100,
+        200
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "conceal": {
+      "old_value": 55,
+      "old_range": [
+        100,
+        200
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "accuracy": {
+      "old_value": 95,
+      "old_range": [
+        100,
+        200
+      ],
+      "fraction": 0,
+      "method": "old value outside former range; clamp relative position"
+    },
+    "crit_percent": {
+      "old_value": 1,
+      "old_range": [
+        1,
+        2
+      ],
+      "fraction": 0,
+      "method": "retain old relative position"
+    },
+    "magic_attack": {
+      "old_value": 0,
+      "old_range": [
+        0.4,
+        0.8
+      ],
+      "fraction": 0.7527924450598136,
+      "method": "new independent random draw"
+    },
+    "mana": {
+      "old_value": 0,
+      "old_range": [
+        300,
+        600
+      ],
+      "fraction": 0.9347078726434769,
+      "method": "new independent random draw"
+    },
+    "tu": {
+      "old_value": 0,
+      "old_range": [
+        50,
+        200
+      ],
+      "fraction": 0.9708465054226854,
+      "method": "new independent random draw"
+    },
+    "magic_defense": {
+      "old_value": 0,
+      "old_range": [
+        40,
+        80
+      ],
+      "fraction": 0.9732827887237713,
+      "method": "new independent random draw"
+    },
+    "block_points": {
+      "old_value": null,
+      "old_range": null,
+      "fraction": 0.7325953164157538,
+      "method": "new independent random draw"
+    },
+    "counterattack_points": {
+      "old_value": null,
+      "old_range": null,
+      "fraction": 0.4288210144008342,
+      "method": "new independent random draw"
+    }
+  },
+  "initial_stats_age_adjusted": {
+    "linh": 500,
+    "hp": 1000,
+    "crit_damage_percent": 120,
+    "linh_attack": 0.55,
+    "suc": 200,
+    "phat": 70,
+    "spirit_defense": 0.4,
+    "physical": 8,
+    "stamina": 300,
+    "combo": 0.62,
+    "armor": 20,
+    "speed_m_s": 11.65,
+    "dodge": 48,
+    "control": 100,
+    "conceal": 100,
+    "accuracy": 100,
+    "crit_percent": 1,
+    "magic_attack": 0.7011169780239255,
+    "mana": 580.4123617930431,
+    "tu": 195.6269758134028,
+    "magic_defense": 6.8931311548950855,
+    "block_points": 2.465190632831508,
+    "counterattack_points": 1.8576420288016684
+  },
+  "latent_magic_stats": {
+    "magic_attack": 25.06037303774987,
+    "mana": 20745.96787436339,
+    "tu": 6992.392345066631,
+    "magic_defense": 246.38461705303556
+  },
+  "stat_table_ref": "RestartCampaign/Rules/BaseStats.json",
+  "stat_table_version": 5,
+  "stat_rebuild_history": [
+    {
+      "reason": "Player-provided 23-stat table; preserve point ledger and stored combat events",
+      "migration_turn": 4,
+      "previous": {
+        "stats": {
+          "hp": 590580.5598679039,
+          "linh": 17156.878859250006,
+          "linh_attack": 28.564838401250007,
+          "suc": 6606.555120835937,
+          "phat": 1517.600664121094,
+          "spirit_defense": 1535.7720099078128,
+          "physical": 355.5310955312501,
+          "stamina": 13938.47690803125,
+          "combo": 23.76868233703125,
+          "armor": 2157.924053709375,
+          "control": 3233.8426543969827,
+          "conceal": 1976.2371776870446,
+          "accuracy": 3413.50057964126,
+          "crit_percent": 36.343891568648424,
+          "speed_m_s": 339.3580296104299,
+          "dodge": 1736.2558489102985,
+          "stamina_recovery_percent_per_min": 29.97157735546875,
+          "crit_damage_percent": 120,
+          "magic_attack": 0,
+          "mana": 0,
+          "tu": 0,
+          "magic_defense": 0
+        },
+        "initial_stats": {
+          "hp": 580,
+          "linh": 480,
+          "linh_attack": 0.55,
+          "suc": 135,
+          "phat": 30,
+          "spirit_defense": 33,
+          "physical": 9.2,
+          "stamina": 300,
+          "combo": 0.62,
+          "armor": 34,
+          "control": 90,
+          "conceal": 55,
+          "accuracy": 95,
+          "crit_percent": 1,
+          "speed_m_s": 9.3,
+          "dodge": 48,
+          "stamina_recovery_percent_per_min": 0.45,
+          "crit_damage_percent": 120,
+          "magic_attack": 0,
+          "mana": 0,
+          "tu": 0,
+          "magic_defense": 0
+        },
+        "progression": [
+          {
+            "realm": "1.1",
+            "age": 15,
+            "points": 10,
+            "allocation": {
+              "hp": 0,
+              "root": 0,
+              "physique": 0,
+              "spirit": 0,
+              "agility": 0,
+              "physical": 0,
+              "armor": 0
+            },
+            "root_unlock_cost": 10,
+            "linh_max": 480,
+            "stats": {
+              "hp": 580,
+              "linh": 480,
+              "linh_attack": 0.55,
+              "suc": 135,
+              "phat": 30,
+              "spirit_defense": 33,
+              "physical": 9.2,
+              "stamina": 300,
+              "combo": 0.62,
+              "armor": 34,
+              "control": 90,
+              "conceal": 55,
+              "accuracy": 95,
+              "crit_percent": 1,
+              "speed_m_s": 9.3,
+              "dodge": 48,
+              "stamina_recovery_percent_per_min": 0.45,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.2",
+            "age": 16,
+            "points": 7,
+            "allocation": {
+              "hp": 1,
+              "root": 1,
+              "physique": 2,
+              "spirit": 1,
+              "agility": 1,
+              "physical": 1,
+              "armor": 0
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 552,
+            "stats": {
+              "hp": 954,
+              "linh": 552,
+              "linh_attack": 0.6675,
+              "suc": 162.25,
+              "phat": 36.25,
+              "spirit_defense": 39.349999999999994,
+              "physical": 10.749999999999998,
+              "stamina": 359,
+              "combo": 0.72,
+              "armor": 41.89999999999999,
+              "control": 103.51811249999999,
+              "conceal": 63.26106874999999,
+              "accuracy": 109.26911874999999,
+              "crit_percent": 1.1535,
+              "speed_m_s": 10.717500000000001,
+              "dodge": 55.212419999999995,
+              "stamina_recovery_percent_per_min": 0.5625,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.3",
+            "age": 17,
+            "points": 7,
+            "allocation": {
+              "hp": 1,
+              "root": 1,
+              "physique": 2,
+              "spirit": 0,
+              "agility": 2,
+              "physical": 0,
+              "armor": 1
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 634.8,
+            "stats": {
+              "hp": 1440.2,
+              "linh": 634.8,
+              "linh_attack": 0.8026249999999999,
+              "suc": 193.58749999999998,
+              "phat": 43.4375,
+              "spirit_defense": 46.65249999999999,
+              "physical": 12.432499999999997,
+              "stamina": 426.84999999999997,
+              "combo": 0.835,
+              "armor": 54.984999999999985,
+              "control": 119.04582937499998,
+              "conceal": 72.75022906249998,
+              "accuracy": 125.65948656249998,
+              "crit_percent": 1.326525,
+              "speed_m_s": 12.370125,
+              "dodge": 63.522855427349995,
+              "stamina_recovery_percent_per_min": 0.736875,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.4",
+            "age": 18,
+            "points": 7,
+            "allocation": {
+              "hp": 0,
+              "root": 2,
+              "physique": 2,
+              "spirit": 1,
+              "agility": 1,
+              "physical": 1,
+              "armor": 0
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 761.7599999999999,
+            "stats": {
+              "hp": 2016.28,
+              "linh": 761.7599999999999,
+              "linh_attack": 1.0331499999999998,
+              "suc": 246.30499999999995,
+              "phat": 55.625,
+              "spirit_defense": 58.78299999999998,
+              "physical": 15.088999999999997,
+              "stamina": 526.2199999999999,
+              "combo": 1.009,
+              "armor": 68.78199999999998,
+              "control": 142.87999487416872,
+              "conceal": 87.3155524231031,
+              "accuracy": 150.81777236717812,
+              "crit_percent": 1.59533,
+              "speed_m_s": 14.86665,
+              "dodge": 76.24457768378537,
+              "stamina_recovery_percent_per_min": 0.9292499999999999,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.5",
+            "age": 19,
+            "points": 8,
+            "allocation": {
+              "hp": 1,
+              "root": 1,
+              "physique": 3,
+              "spirit": 1,
+              "agility": 2,
+              "physical": 0,
+              "armor": 0
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 914.1119999999999,
+            "stats": {
+              "hp": 3022.792,
+              "linh": 914.1119999999999,
+              "linh_attack": 1.2747799999999996,
+              "suc": 302.5659999999999,
+              "phat": 68.5,
+              "spirit_defense": 71.93959999999998,
+              "physical": 18.211799999999997,
+              "stamina": 652.4639999999998,
+              "combo": 1.2212999999999998,
+              "armor": 86.73839999999998,
+              "control": 171.48599864792604,
+              "conceal": 104.79699917373257,
+              "accuracy": 181.01299857281086,
+              "crit_percent": 1.9178959999999998,
+              "speed_m_s": 17.884980000000002,
+              "dodge": 91.53466529249168,
+              "stamina_recovery_percent_per_min": 1.2050999999999998,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.6",
+            "age": 20,
+            "points": 7,
+            "allocation": {
+              "hp": 1,
+              "root": 1,
+              "physique": 2,
+              "spirit": 1,
+              "agility": 1,
+              "physical": 0,
+              "armor": 1
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 1096.9343999999999,
+            "stats": {
+              "hp": 4431.908799999999,
+              "linh": 1096.9343999999999,
+              "linh_attack": 1.5647359999999995,
+              "suc": 370.0791999999999,
+              "phat": 83.95,
+              "spirit_defense": 87.72751999999998,
+              "physical": 21.924159999999997,
+              "stamina": 796.9567999999998,
+              "combo": 1.4725599999999996,
+              "armor": 110.88607999999998,
+              "control": 205.81921043722733,
+              "conceal": 125.77840637830556,
+              "accuracy": 217.2536110170733,
+              "crit_percent": 2.3049751999999994,
+              "speed_m_s": 21.484476000000004,
+              "dodge": 109.86631271061897,
+              "stamina_recovery_percent_per_min": 1.4911199999999998,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.7",
+            "age": 22,
+            "points": 9,
+            "allocation": {
+              "hp": 1,
+              "root": 2,
+              "physique": 2,
+              "spirit": 1,
+              "agility": 2,
+              "physical": 1,
+              "armor": 0
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 1371.168,
+            "stats": {
+              "hp": 6847.863199999999,
+              "linh": 1371.168,
+              "linh_attack": 2.0259199999999993,
+              "suc": 476.5989999999999,
+              "phat": 108.4375,
+              "spirit_defense": 112.45939999999997,
+              "physical": 27.5752,
+              "stamina": 1010.1959999999998,
+              "combo": 1.8476999999999995,
+              "armor": 141.40759999999997,
+              "control": 257.3190359988173,
+              "conceal": 157.25052199927723,
+              "accuracy": 271.61453799875164,
+              "crit_percent": 2.884718999999999,
+              "speed_m_s": 26.900595000000006,
+              "dodge": 137.39469068917344,
+              "stamina_recovery_percent_per_min": 1.9538999999999997,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.8",
+            "age": 24,
+            "points": 11,
+            "allocation": {
+              "hp": 1,
+              "root": 1,
+              "physique": 4,
+              "spirit": 1,
+              "agility": 2,
+              "physical": 1,
+              "armor": 1
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 1713.9599999999998,
+            "stats": {
+              "hp": 10471.794799999998,
+              "linh": 1713.9599999999998,
+              "linh_attack": 2.5673999999999992,
+              "suc": 602.7487499999999,
+              "phat": 137.296875,
+              "spirit_defense": 141.97424999999998,
+              "physical": 34.709,
+              "stamina": 1290.7449999999997,
+              "combo": 2.323624999999999,
+              "armor": 186.35949999999997,
+              "control": 321.7050835376464,
+              "conceal": 196.5975510507839,
+              "accuracy": 339.57758817862674,
+              "crit_percent": 3.6093987499999987,
+              "speed_m_s": 33.67074375000001,
+              "dodge": 171.82064787497947,
+              "stamina_recovery_percent_per_min": 2.5323749999999996,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.9",
+            "age": 26,
+            "points": 10,
+            "allocation": {
+              "hp": 2,
+              "root": 2,
+              "physique": 2,
+              "spirit": 2,
+              "agility": 2,
+              "physical": 0,
+              "armor": 0
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 2142.45,
+            "stats": {
+              "hp": 16107.692199999998,
+              "linh": 2142.45,
+              "linh_attack": 3.279249999999999,
+              "suc": 767.4359374999998,
+              "phat": 175.12109375,
+              "spirit_defense": 180.2678125,
+              "physical": 43.456250000000004,
+              "stamina": 1627.4312499999996,
+              "combo": 2.911531249999999,
+              "armor": 235.749375,
+              "control": 402.2721003961057,
+              "conceal": 245.83295024206458,
+              "accuracy": 424.6205504181116,
+              "crit_percent": 4.5187484374999976,
+              "speed_m_s": 42.13342968750001,
+              "dodge": 214.87245895815403,
+              "stamina_recovery_percent_per_min": 3.2554687499999995,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "1.10",
+            "age": 28,
+            "points": 14,
+            "allocation": {
+              "hp": 1,
+              "root": 2,
+              "physique": 5,
+              "spirit": 1,
+              "agility": 3,
+              "physical": 1,
+              "armor": 1
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 2785.185,
+            "stats": {
+              "hp": 25972.30752,
+              "linh": 2785.185,
+              "linh_attack": 4.333024999999999,
+              "suc": 1011.6667187499997,
+              "phat": 231.157421875,
+              "spirit_defense": 237.14815625,
+              "physical": 56.768125000000005,
+              "stamina": 2150.6606249999995,
+              "combo": 3.802490624999999,
+              "armor": 317.47418749999997,
+              "control": 523.0452474177775,
+              "conceal": 319.638762310864,
+              "accuracy": 552.1033167187652,
+              "crit_percent": 5.877872968749997,
+              "speed_m_s": 54.84095859375002,
+              "dodge": 279.522747228336,
+              "stamina_recovery_percent_per_min": 4.367109374999999,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "2.1",
+            "age": 32,
+            "points": 40,
+            "allocation": {
+              "hp": 5,
+              "root": 6,
+              "physique": 11,
+              "spirit": 5,
+              "agility": 8,
+              "physical": 3,
+              "armor": 2
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 5570.37,
+            "stats": {
+              "hp": 78916.92255999999,
+              "linh": 5570.37,
+              "linh_attack": 8.87605,
+              "suc": 2065.3334374999995,
+              "phat": 472.81484375,
+              "spirit_defense": 482.6963125,
+              "physical": 114.22125000000001,
+              "stamina": 4378.321249999999,
+              "combo": 7.643481249999998,
+              "armor": 658.3483749999999,
+              "control": 1047.0058240185363,
+              "conceal": 639.836892455772,
+              "accuracy": 1105.1728142417883,
+              "crit_percent": 11.773245937499993,
+              "speed_m_s": 109.86191718750004,
+              "dodge": 560.051776346694,
+              "stamina_recovery_percent_per_min": 9.094218749999998,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "2.2",
+            "age": 35,
+            "points": 24,
+            "allocation": {
+              "hp": 2,
+              "root": 4,
+              "physique": 8,
+              "spirit": 2,
+              "agility": 5,
+              "physical": 2,
+              "armor": 1
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 7241.481,
+            "stats": {
+              "hp": 126667.07609599999,
+              "linh": 7241.481,
+              "linh_attack": 11.678865,
+              "suc": 2712.9334687499995,
+              "phat": 621.659296875,
+              "spirit_defense": 633.10520625,
+              "physical": 148.967625,
+              "stamina": 5747.817624999999,
+              "combo": 9.964525624999998,
+              "armor": 871.0528875,
+              "control": 1361.5839588740257,
+              "conceal": 832.0790859785711,
+              "accuracy": 1437.227512144805,
+              "crit_percent": 15.312219718749992,
+              "speed_m_s": 142.93299234375007,
+              "dodge": 728.8863849736094,
+              "stamina_recovery_percent_per_min": 12.047484374999998,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "2.3",
+            "age": 38,
+            "points": 29,
+            "allocation": {
+              "hp": 4,
+              "root": 5,
+              "physique": 8,
+              "spirit": 4,
+              "agility": 6,
+              "physical": 1,
+              "armor": 1
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 9413.9253,
+            "stats": {
+              "hp": 203467.3217536,
+              "linh": 9413.9253,
+              "linh_attack": 15.357524500000002,
+              "suc": 3561.8135093749993,
+              "phat": 816.9070859375,
+              "spirit_defense": 830.0367681250001,
+              "physical": 194.0379125,
+              "stamina": 7528.162912499999,
+              "combo": 12.981883312499999,
+              "armor": 1147.56875375,
+              "control": 1771.2981879388087,
+              "conceal": 1082.460003740383,
+              "accuracy": 1869.7036428242982,
+              "crit_percent": 19.91988563437499,
+              "speed_m_s": 185.9478900468751,
+              "dodge": 948.8314960713209,
+              "stamina_recovery_percent_per_min": 15.931729687499997,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "2.4",
+            "age": 40,
+            "points": 40,
+            "allocation": {
+              "hp": 4,
+              "root": 7,
+              "physique": 12,
+              "spirit": 4,
+              "agility": 8,
+              "physical": 3,
+              "armor": 2
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 12708.799155000002,
+            "stats": {
+              "hp": 346694.44698112,
+              "linh": 12708.799155000002,
+              "linh_attack": 20.977658075000004,
+              "suc": 4857.448237656249,
+              "phat": 1115.0745660156251,
+              "spirit_defense": 1130.3496369687502,
+              "physical": 262.67118187500006,
+              "stamina": 10247.019931875,
+              "combo": 17.567542471875,
+              "armor": 1574.0178175625,
+              "control": 2392.9264305049937,
+              "conceal": 1462.3439297530515,
+              "accuracy": 2525.8667877552716,
+              "crit_percent": 26.905845606406235,
+              "speed_m_s": 251.2096515632814,
+              "dodge": 1283.2281802317366,
+              "stamina_recovery_percent_per_min": 21.867835078124997,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          },
+          {
+            "realm": "2.5",
+            "age": 42,
+            "points": 51,
+            "allocation": {
+              "hp": 6,
+              "root": 7,
+              "physique": 15,
+              "spirit": 6,
+              "agility": 10,
+              "physical": 4,
+              "armor": 3
+            },
+            "root_unlock_cost": 0,
+            "linh_max": 17156.878859250006,
+            "stats": {
+              "hp": 590580.5598679039,
+              "linh": 17156.878859250006,
+              "linh_attack": 28.564838401250007,
+              "suc": 6606.555120835937,
+              "phat": 1517.600664121094,
+              "spirit_defense": 1535.7720099078128,
+              "physical": 355.5310955312501,
+              "stamina": 13938.47690803125,
+              "combo": 23.76868233703125,
+              "armor": 2157.924053709375,
+              "control": 3233.8426543969827,
+              "conceal": 1976.2371776870446,
+              "accuracy": 3413.50057964126,
+              "crit_percent": 36.343891568648424,
+              "speed_m_s": 339.3580296104299,
+              "dodge": 1736.2558489102985,
+              "stamina_recovery_percent_per_min": 29.97157735546875,
+              "crit_damage_percent": 120,
+              "magic_attack": 0,
+              "mana": 0,
+              "tu": 0,
+              "magic_defense": 0
+            }
+          }
+        ],
+        "defense": {
+          "armor_effective": 14472.477320210877,
+          "spirit_effective": 4545.885149327126,
+          "magic_effective": 0,
+          "physical_points": 45.3,
+          "armor_points": 40.3,
+          "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+          "calculation_revision": 2
+        },
+        "checkpoint": {
+          "date": "06-04-30",
+          "elapsed_seconds": 4,
+          "hp_current": 543595.0389045597,
+          "hp_damage_received": 46985.520963344214,
+          "linh_current": 11086.476202765632,
+          "stamina_current": 13881.276908031254,
+          "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
+          "status": "fourth round resolved",
+          "weapon_linh_stored": 0,
+          "distance_m": 2
+        },
+        "points": {
+          "total": 274,
+          "root_unlock": 10,
+          "allocation": {
+            "hp": 30,
+            "root": 42,
+            "physique": 78,
+            "spirit": 30,
+            "agility": 53,
+            "physical": 18,
+            "armor": 13
+          },
+          "fractional_carry": 0.8
+        }
+      },
+      "new_initial": {
+        "linh": 500,
+        "hp": 1000,
+        "crit_damage_percent": 120,
+        "linh_attack": 0.55,
+        "suc": 200,
+        "phat": 70,
+        "spirit_defense": 4,
+        "physical": 8,
+        "stamina": 300,
+        "combo": 0.62,
+        "armor": 20,
+        "speed_m_s": 11.65,
+        "dodge": 48,
+        "block_percent": 2.465190632831508,
+        "counterattack_percent": 1.8576420288016684,
+        "control": 100,
+        "conceal": 100,
+        "accuracy": 100,
+        "crit_percent": 1,
+        "magic_attack": 0.7011169780239255,
+        "mana": 580.4123617930431,
+        "tu": 195.6269758134028,
+        "magic_defense": 6.8931311548950855
+      },
+      "old_initialization_mapping": {
+        "linh": {
+          "old_value": 480,
+          "old_range": [
+            500,
+            1000
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "hp": {
+          "old_value": 580,
+          "old_range": [
+            1000,
+            2000
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "crit_damage_percent": {
+          "old_value": 120,
+          "old_range": [
+            120,
+            130
+          ],
+          "fraction": 0,
+          "method": "retain old relative position"
+        },
+        "linh_attack": {
+          "old_value": 0.55,
+          "old_range": [
+            0.4,
+            0.8
+          ],
+          "fraction": 0.37500000000000006,
+          "method": "retain old relative position"
+        },
+        "suc": {
+          "old_value": 135,
+          "old_range": [
+            200,
+            500
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "phat": {
+          "old_value": 30,
+          "old_range": [
+            50,
+            150
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "spirit_defense": {
+          "old_value": 33,
+          "old_range": [
+            40,
+            80
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "physical": {
+          "old_value": 9.2,
+          "old_range": [
+            4,
+            8
+          ],
+          "fraction": 1,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "stamina": {
+          "old_value": 300,
+          "old_range": [
+            200,
+            400
+          ],
+          "fraction": 0.5,
+          "method": "retain old relative position"
+        },
+        "combo": {
+          "old_value": 0.62,
+          "old_range": [
+            0.5,
+            0.7
+          ],
+          "fraction": 0.6000000000000001,
+          "method": "retain old relative position"
+        },
+        "armor": {
+          "old_value": 34,
+          "old_range": [
+            40,
+            80
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "speed_m_s": {
+          "old_value": 9.3,
+          "old_range": [
+            6,
+            10
+          ],
+          "fraction": 0.8250000000000002,
+          "method": "retain old relative position"
+        },
+        "dodge": {
+          "old_value": 48,
+          "old_range": [
+            20,
+            50
+          ],
+          "fraction": 0.9333333333333333,
+          "method": "retain old relative position"
+        },
+        "block_percent": {
+          "old_value": null,
+          "old_range": null,
+          "fraction": 0.7325953164157538,
+          "method": "new independent random draw"
+        },
+        "counterattack_percent": {
+          "old_value": null,
+          "old_range": null,
+          "fraction": 0.4288210144008342,
+          "method": "new independent random draw"
+        },
+        "control": {
+          "old_value": 90,
+          "old_range": [
+            100,
+            200
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "conceal": {
+          "old_value": 55,
+          "old_range": [
+            100,
+            200
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "accuracy": {
+          "old_value": 95,
+          "old_range": [
+            100,
+            200
+          ],
+          "fraction": 0,
+          "method": "old value outside former range; clamp relative position"
+        },
+        "crit_percent": {
+          "old_value": 1,
+          "old_range": [
+            1,
+            2
+          ],
+          "fraction": 0,
+          "method": "retain old relative position"
+        },
+        "magic_attack": {
+          "old_value": 0,
+          "old_range": [
+            0.4,
+            0.8
+          ],
+          "fraction": 0.7527924450598136,
+          "method": "new independent random draw"
+        },
+        "mana": {
+          "old_value": 0,
+          "old_range": [
+            300,
+            600
+          ],
+          "fraction": 0.9347078726434769,
+          "method": "new independent random draw"
+        },
+        "tu": {
+          "old_value": 0,
+          "old_range": [
+            50,
+            200
+          ],
+          "fraction": 0.9708465054226854,
+          "method": "new independent random draw"
+        },
+        "magic_defense": {
+          "old_value": 0,
+          "old_range": [
+            40,
+            80
+          ],
+          "fraction": 0.9732827887237713,
+          "method": "new independent random draw"
+        }
+      },
+      "growth_audit": [
+        {
+          "realm": "1.1",
+          "core_growth": 0,
+          "linh_growth": 0
+        },
+        {
+          "realm": "1.2",
+          "core_growth": 0.1499999999999999,
+          "linh_growth": 0.1499999999999999
+        },
+        {
+          "realm": "1.3",
+          "core_growth": 0.1499999999999999,
+          "linh_growth": 0.1499999999999999
+        },
+        {
+          "realm": "1.4",
+          "core_growth": 0.19999999999999996,
+          "linh_growth": 0.19999999999999996
+        },
+        {
+          "realm": "1.5",
+          "core_growth": 0.19999999999999996,
+          "linh_growth": 0.19999999999999996
+        },
+        {
+          "realm": "1.6",
+          "core_growth": 0.19999999999999996,
+          "linh_growth": 0.19999999999999996
+        },
+        {
+          "realm": "1.7",
+          "core_growth": 0.25,
+          "linh_growth": 0.25
+        },
+        {
+          "realm": "1.8",
+          "core_growth": 0.25,
+          "linh_growth": 0.25
+        },
+        {
+          "realm": "1.9",
+          "core_growth": 0.25,
+          "linh_growth": 0.25
+        },
+        {
+          "realm": "1.10",
+          "core_growth": 0.30000000000000004,
+          "linh_growth": 0.30000000000000004
+        },
+        {
+          "realm": "2.1",
+          "core_growth": 1,
+          "linh_growth": 1
+        },
+        {
+          "realm": "2.2",
+          "core_growth": 0.30000000000000004,
+          "linh_growth": 0.30000000000000004
+        },
+        {
+          "realm": "2.3",
+          "core_growth": 0.30000000000000004,
+          "linh_growth": 0.30000000000000004
+        },
+        {
+          "realm": "2.4",
+          "core_growth": 0.3500000000000001,
+          "linh_growth": 0.3500000000000001
+        },
+        {
+          "realm": "2.5",
+          "core_growth": 0.3500000000000003,
+          "linh_growth": 0.3500000000000003
+        }
+      ],
+      "age_policy": "New initial adult values derive from old raw draws; apply age factor once, not old double normalization. At age 15+ adult factor 1.",
+      "combat_policy": "Keep existing round and historical rolls; rescale current HP proportionally, no full-heal; preserve absolute current Linh and stamina capped at new maxima. Update currently active pill effects and defense.",
+      "earned_points_policy": "Historical ledger authoritative; no extra points from changed Linh baseline."
+    }
+  ],
+  "effective_combat_rates": {
+    "block_fraction": 0.08215050026637508,
+    "counterattack_probability": 0.06348391882376804,
+    "source": "RestartCampaign/Rules/BaseStats.json",
+    "conversion_revision": 3
+  },
+  "stat_conversions": [
+    {
+      "reason": "Player changed Đỡ and Phản kích to point-based conversion",
+      "block_points": 89.50323586842562,
+      "counterattack_points": 67.78732378416228,
+      "unchanged_raw_and_allocations": true,
+      "round": 4,
+      "applies_prospectively": true
+    },
+    {
+      "reason": "Player increased denominator constant to 1000",
+      "block_points": 89.50323586842562,
+      "counterattack_points": 67.78732378416228,
+      "unchanged_raw_and_allocations": true,
+      "round": 4,
+      "applies_prospectively": true
+    }
+  ],
+  "superseded_duels": [
+    {
+      "reason": "Player requests replay with current rules",
+      "old_checkpoint": {
+        "date": "06-04-30",
+        "elapsed_seconds": 4,
+        "hp_current": 758461.8121952723,
+        "hp_damage_received": 65557.48457272782,
+        "linh_current": 11086.476202765632,
+        "stamina_current": 13881.276908031254,
+        "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
+        "status": "fourth round resolved",
+        "weapon_linh_stored": 0,
+        "distance_m": 2
+      },
+      "old_events": [
+        {
+          "elapsed_seconds": 1,
+          "date": "06-04-30",
+          "starting_distance_m": 30,
+          "ending_distance_m": 2,
+          "player": {
+            "action": "Bật Vô Tướng Liễm Tức Quyết; Hỗn Nguyên Phá Diệt",
+            "conceal_effective": 3692.754443270407,
+            "conceal_linh_spent": 20,
+            "linh_spent": 826.1987011546145,
+            "hit_audit": {
+              "accuracy": 3822.150151525167,
+              "dodge": 1736.2558489102985,
+              "probability_percent": 100,
+              "roll_percent": 40.38094043998488,
+              "landed": true,
+              "critical_probability_percent": 24.73856414264719,
+              "critical_roll_percent": 58.76888282897773,
+              "critical": false
+            },
+            "projectile_speed": 136,
+            "flight_seconds": 0.014705882352941176,
+            "raw_damage": 51611.311758017946,
+            "arrival_damage": 51531.40611267134,
+            "defense": 4545.885149327126,
+            "damage": 46985.520963344214,
+            "hp_current": 460130.75181552506,
+            "linh_current": 0,
+            "stamina_current": 7981.108869029953,
+            "conceal_active": false
+          },
+          "npc": {
+            "action": "Quan sát bằng mắt thường, áp sát 28m và thi triển Thái Nhạc Thập Tam Kiếm",
+            "hit_audit": {
+              "accuracy": 4164.470707162337,
+              "dodge": 893.5168965834127,
+              "probability_percent": 100,
+              "roll_percent": 45.29755380339174,
+              "landed": true,
+              "critical_probability_percent": 36.343891568648424,
+              "critical_roll_percent": 6.400368533690159,
+              "critical": true
+            },
+            "linh_spent": 1517.600664121094,
+            "stamina_spent": 24.8,
+            "raw_physical": 11564.800323140513,
+            "raw_spiritual": 52020.02127389849,
+            "armor_blocked": 1848.7852512420682,
+            "spiritual_blocked": 8231.429121322006,
+            "physical_damage": 9716.015071898444,
+            "spiritual_damage": 43788.592152576486,
+            "hp_current": 543595.0389045597,
+            "linh_current": 15639.278195128913,
+            "stamina_current": 13913.676908031252
+          },
+          "assumptions": [
+            "Vô Tướng is aura concealment not visual invisibility; 20 Linh/s maintenance initialized provisionally. Sơ Nhập +75% Ẩn; no extra Vận or speed multiplier to hit.",
+            "Player holds position as no movement ordered. NPC chooses immediate pursuit, 28m is within one second at its speed. Both charge/attack in same window; NPC closes before shot is released (28/339s versus 826/3563s), projectile travels last 2m; both use Vận 100% before simultaneous impacts.",
+            "One deliberately charged NPC strike within the second; no player pill consumption or extra attacks. Player had less than one second Phát available; shot spends remainder after concealment. Conceal ends at resource depletion; no invented Linh."
+          ]
+        },
+        {
+          "date": "06-04-30",
+          "elapsed_seconds": 2,
+          "round_duration_seconds": 1,
+          "initiative": [
+            "han_thiet_son",
+            "ma_long"
+          ],
+          "starting_distance_m": 2,
+          "ending_distance_m": 2,
+          "npc": {
+            "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
+            "hit_audit": {
+              "accuracy": 4164.470707162337,
+              "dodge": 893.5168965834127,
+              "probability_percent": 100,
+              "roll_percent": 24.38772200799828,
+              "landed": true,
+              "critical_probability_percent": 36.343891568648424,
+              "critical_roll_percent": 17.398705069258845,
+              "critical": true
+            },
+            "linh_spent": 1517.600664121094,
+            "stamina_spent": 10.8,
+            "raw_physical": 11564.800323140513,
+            "raw_spiritual": 52020.02127389849,
+            "armor_blocked": 1848.7852512420682,
+            "spiritual_blocked": 8231.429121322006,
+            "physical_damage": 9716.015071898444,
+            "spiritual_damage": 43788.592152576486,
+            "damage": 53504.60722447493,
+            "hp_current": 543595.0389045597,
+            "linh_current": 14121.67753100782,
+            "stamina_current": 13902.876908031252
+          },
+          "player": {
+            "actions": [
+              "dùng đan",
+              "phòng thủ"
+            ],
+            "hp_before": 460130.75181552506,
+            "hp_after_npc_attack": 406626.1445910501,
+            "pills_consumed": {
+              "Ngoc_Huyet_2": 2,
+              "Tu_Nguyen_2": 3
+            },
+            "hp_recovered": 5136.3535904,
+            "linh_recovered": 356.26446249699217,
+            "hp_current": 411762.4981814501,
+            "linh_current": 356.26446249699217,
+            "stamina_current": 7981.108869029953,
+            "active_defense": {
+              "type": "phòng thủ",
+              "multiplier": 1.3,
+              "activated_in_round": 2,
+              "expires_before_own_turn_in_round": 3,
+              "armor_effective": 2878.3482953469324,
+              "spirit_effective": 10700.857857718607,
+              "magic_effective": 0
+            },
+            "active_pills": {
+              "ngoc_huyet_dan_2": {
+                "doses_consumed": 2,
+                "consumed_in_round": 2,
+                "duration_seconds_per_dose": 30,
+                "rate_hp_per_second": 5136.3535904,
+                "total_hp": 308181.215424,
+                "recovered_hp": 5136.3535904,
+                "remaining_seconds": 59
+              },
+              "tu_nguyen_dan_2": {
+                "doses_consumed": 3,
+                "consumed_in_round": 2,
+                "duration_seconds_per_dose": 14.034517967231192,
+                "rate_linh_per_second": 356.26446249699217,
+                "total_linh": 15000,
+                "recovered_linh": 356.26446249699217,
+                "remaining_linh": 14643.735537503007,
+                "remaining_seconds": 41.10355390169358,
+                "rate_basis": "10% Phát",
+                "phat": 3562.6446249699216
+              }
+            }
+          },
+          "assumptions": [
+            "NPC chooses one deliberate charged strike, consistent with assessment objective and previously resolved attack; no movement at 2m. Preserve prior noncritical physical attack calculation for identical skill/weapon and Vận, replace critical multiplier using a new roll.",
+            "NPC acts first; player defense is not retroactive. Defense lasts until immediately before next own turn; no separately specified defense resource charge. Multiple declared doses together count as one pill action.",
+            "Use first recovery tick at round settlement; same-effect doses queue without rate stacking. Tụ Nguyên duration remains provisional.",
+            "No extra attacks, implicit active evasions, or added resource regeneration beyond recorded pill effect."
+          ],
+          "corrections": [
+            "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
+          ]
+        },
+        {
+          "date": "06-04-30",
+          "elapsed_seconds": 3,
+          "round_duration_seconds": 1,
+          "initiative": [
+            "han_thiet_son",
+            "ma_long"
+          ],
+          "starting_distance_m": 2,
+          "ending_distance_m": 2,
+          "npc": {
+            "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
+            "hit_audit": {
+              "accuracy": 4164.470707162337,
+              "dodge": 893.5168965834127,
+              "probability_percent": 100,
+              "roll_percent": 53.99737617504326,
+              "landed": true,
+              "critical_probability_percent": 36.343891568648424,
+              "critical_roll_percent": 30.180977599760283,
+              "critical": true
+            },
+            "linh_spent": 1517.600664121094,
+            "stamina_spent": 10.8,
+            "raw_physical": 11564.800323140513,
+            "raw_spiritual": 52020.02127389849,
+            "armor_blocked": 2403.4208266146884,
+            "spiritual_blocked": 10700.857857718607,
+            "physical_damage": 9161.379496525824,
+            "spiritual_damage": 41319.16341617989,
+            "damage": 50480.542912705714,
+            "hp_current": 543595.0389045597,
+            "linh_current": 12604.076866886726,
+            "stamina_current": 13892.076908031253
+          },
+          "player": {
+            "actions": [
+              "phòng thủ"
+            ],
+            "hp_before": 411762.4981814501,
+            "hp_after_npc_attack": 361281.9552687444,
+            "hp_recovered": 5136.3535904,
+            "linh_recovered": 356.26446249699217,
+            "hp_current": 366418.3088591444,
+            "linh_current": 712.5289249939843,
+            "stamina_current": 7981.108869029953,
+            "defense_during_npc_attack": {
+              "type": "phòng thủ",
+              "multiplier": 1.3,
+              "activated_in_round": 2,
+              "expires_before_own_turn_in_round": 3,
+              "armor_effective": 2878.3482953469324,
+              "spirit_effective": 10700.857857718607,
+              "magic_effective": 0
+            },
+            "active_defense": {
+              "type": "phòng thủ",
+              "multiplier": 1.3,
+              "activated_in_round": 3,
+              "expires_before_own_turn_in_round": 4,
+              "armor_effective": 2878.3482953469324,
+              "spirit_effective": 10700.857857718607,
+              "magic_effective": 0
+            },
+            "active_pills": {
+              "ngoc_huyet_dan_2": {
+                "doses_consumed": 2,
+                "consumed_in_round": 2,
+                "duration_seconds_per_dose": 30,
+                "rate_hp_per_second": 5136.3535904,
+                "total_hp": 308181.215424,
+                "recovered_hp": 10272.7071808,
+                "remaining_seconds": 58
+              },
+              "tu_nguyen_dan_2": {
+                "doses_consumed": 3,
+                "consumed_in_round": 2,
+                "duration_seconds_per_dose": 14.034517967231192,
+                "rate_linh_per_second": 356.26446249699217,
+                "total_linh": 15000,
+                "recovered_linh": 712.5289249939843,
+                "remaining_linh": 14287.471075006015,
+                "remaining_seconds": 40.10355390169357,
+                "rate_basis": "10% Phát",
+                "phat": 3562.6446249699216
+              }
+            }
+          },
+          "assumptions": [
+            "NPC chooses one deliberate charged strike consistent with assessment objective; same Vận and skill as prior round, no movement at 2m. New hit and critical rolls.",
+            "Previous defensive action remains active during the earlier NPC turn; renew without stacking during player turn. No added action or defense cost.",
+            "Apply gradual pill recovery once at round settlement; no extra pill doses. Tụ Nguyên duration remains provisional.",
+            "No unrequested extra regeneration or active dodge."
+          ],
+          "corrections": [
+            "Recalculate Tụ Nguyên recovery using 10% Phát per second, from consumption; all HP, attack rolls, actions and inventory unchanged."
+          ]
+        },
+        {
+          "date": "06-04-30",
+          "elapsed_seconds": 4,
+          "round_duration_seconds": 1,
+          "initiative": [
+            "han_thiet_son",
+            "ma_long"
+          ],
+          "starting_distance_m": 2,
+          "ending_distance_m": 2,
+          "npc": {
+            "action": "Thái Nhạc Thập Tam Kiếm — một kiếm súc lực",
+            "hit_audit": {
+              "accuracy": 4164.470707162337,
+              "dodge": 893.5168965834127,
+              "probability_percent": 100,
+              "roll_percent": 53.42215943237727,
+              "landed": true,
+              "critical_probability_percent": 36.343891568648424,
+              "critical_roll_percent": 8.684153314011201,
+              "critical": true
+            },
+            "linh_spent": 1517.600664121094,
+            "stamina_spent": 10.8,
+            "raw_physical": 11564.800323140513,
+            "raw_spiritual": 52020.02127389849,
+            "armor_blocked": 2403.4208266146884,
+            "spiritual_blocked": 10700.857857718607,
+            "physical_damage": 9161.379496525824,
+            "spiritual_damage": 41319.16341617989,
+            "damage": 50480.542912705714,
+            "hp_current": 543595.0389045597,
+            "linh_current": 11086.476202765632,
+            "stamina_current": 13881.276908031254
+          },
+          "player": {
+            "actions": [
+              "phòng thủ"
+            ],
+            "hp_before": 366418.3088591444,
+            "hp_after_npc_attack": 315937.76594643865,
+            "hp_recovered": 5136.3535904,
+            "linh_recovered": 356.26446249699217,
+            "hp_current": 321074.11953683867,
+            "linh_current": 1068.7933874909766,
+            "stamina_current": 7981.108869029953,
+            "defense_during_npc_attack": {
+              "type": "phòng thủ",
+              "multiplier": 1.3,
+              "activated_in_round": 3,
+              "expires_before_own_turn_in_round": 4,
+              "armor_effective": 2878.3482953469324,
+              "spirit_effective": 10700.857857718607,
+              "magic_effective": 0
+            },
+            "active_defense": {
+              "type": "phòng thủ",
+              "multiplier": 1.3,
+              "activated_in_round": 4,
+              "expires_before_own_turn_in_round": 5,
+              "armor_effective": 2878.3482953469324,
+              "spirit_effective": 10700.857857718607,
+              "magic_effective": 0
+            },
+            "active_pills": {
+              "ngoc_huyet_dan_2": {
+                "doses_consumed": 2,
+                "consumed_in_round": 2,
+                "duration_seconds_per_dose": 30,
+                "rate_hp_per_second": 5136.3535904,
+                "total_hp": 308181.215424,
+                "recovered_hp": 15409.0607712,
+                "remaining_seconds": 57
+              },
+              "tu_nguyen_dan_2": {
+                "doses_consumed": 3,
+                "consumed_in_round": 2,
+                "duration_seconds_per_dose": 14.034517967231192,
+                "rate_linh_per_second": 356.26446249699217,
+                "total_linh": 15000,
+                "recovered_linh": 1068.7933874909766,
+                "remaining_linh": 13931.206612509022,
+                "remaining_seconds": 39.10355390169357,
+                "rate_basis": "10% Phát",
+                "phat": 3562.6446249699216
+              }
+            }
+          },
+          "assumptions": [
+            "NPC chooses one deliberate charged strike consistent with assessment objective, same Vận and skills as prior round, no movement at 2m. New hit and critical rolls.",
+            "Earlier defense applies to NPC attack; renew without stacking, no additional player action or defense cost.",
+            "One recovery tick at round settlement; updated Linh pill rate = 10% Phát, no extra doses."
+          ]
+        }
+      ],
+      "old_corrections": [
+        {
+          "reason": "Player confirmed Linh pill recovery = 10% Phát per second, excluding Ngọc Huyết",
+          "rate_linh_per_second": 356.26446249699217,
+          "corrections": [
+            {
+              "t": 2,
+              "old_linh_current": 1.3888888888888888,
+              "new_linh_current": 356.26446249699217,
+              "old_linh_recovered": 1.3888888888888888,
+              "new_linh_recovered": 356.26446249699217,
+              "old_remaining_seconds": 10799,
+              "new_remaining_seconds": 41.10355390169358
+            },
+            {
+              "t": 3,
+              "old_linh_current": 2.7777777777777777,
+              "new_linh_current": 712.5289249939843,
+              "old_linh_recovered": 1.3888888888888888,
+              "new_linh_recovered": 356.26446249699217,
+              "old_remaining_seconds": 10798,
+              "new_remaining_seconds": 40.10355390169357
+            }
+          ],
+          "elapsed_seconds": 3,
+          "old_linh_current": 2.7777777777777777,
+          "new_linh_current": 712.5289249939843,
+          "additional_linh": 709.7511472162065
+        }
+      ],
+      "reset": {
+        "date": "06-04-30",
+        "time": "08:00:00",
+        "elapsed_seconds": 0,
+        "distance_m": 30,
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 846.1987011546145,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 17871.748811718757,
+          "stamina": 13938.476908031253
+        },
+        "refunded_pills_grade2": {
+          "Ngoc_Huyet": 2,
+          "Tu_Nguyen": 3
+        }
+      }
+    }
+  ],
+  "defense_revision_history": [
+    {
+      "reason": "Player's new spirit defense formula",
+      "old_spirit_effective": 384.0263724544813,
+      "new_spirit_effective": 630912.2113285945,
+      "realm": "2.5",
+      "base_spirit_defense": 321.09228466093754,
+      "phat": 2947.340569058594,
+      "round": 1,
+      "preserve_historical_combat": true
+    },
+    {
+      "reason": "Thủ linh basic and PerPoint equal Linh công, recalculate from 1.1",
+      "old_initial": 4,
+      "new_initial": 0.4,
+      "old_grown": 321.09228466093754,
+      "new_grown": 15.187990520210937,
+      "old_spirit_effective": 630912.2113285945,
+      "new_spirit_effective": 29842.78708179669,
+      "previous_level_spirit_defense": [
+        {
+          "realm": "1.1",
+          "spirit_defense": 4
+        },
+        {
+          "realm": "1.2",
+          "spirit_defense": 5.3
+        },
+        {
+          "realm": "1.3",
+          "spirit_defense": 6.795
+        },
+        {
+          "realm": "1.4",
+          "spirit_defense": 9.554
+        },
+        {
+          "realm": "1.5",
+          "spirit_defense": 12.1648
+        },
+        {
+          "realm": "1.6",
+          "spirit_defense": 15.297759999999998
+        },
+        {
+          "realm": "1.7",
+          "spirit_defense": 20.522199999999998
+        },
+        {
+          "realm": "1.8",
+          "spirit_defense": 26.352749999999997
+        },
+        {
+          "realm": "1.9",
+          "spirit_defense": 34.340937499999995
+        },
+        {
+          "realm": "1.10",
+          "spirit_defense": 46.043218749999994
+        },
+        {
+          "realm": "2.1",
+          "spirit_defense": 96.28643749999999
+        },
+        {
+          "realm": "2.2",
+          "spirit_defense": 127.97236874999999
+        },
+        {
+          "realm": "2.3",
+          "spirit_defense": 169.864079375
+        },
+        {
+          "realm": "2.4",
+          "spirit_defense": 234.21650715625
+        },
+        {
+          "realm": "2.5",
+          "spirit_defense": 321.09228466093754
+        }
+      ],
+      "round": 1,
+      "preserve_historical_combat": true
+    },
+    {
+      "reason": "New per-channel defense formulas",
+      "old_defense": {
+        "armor_effective": 1863.1130509814004,
+        "spirit_effective": 29842.78708179669,
+        "magic_effective": 0,
+        "physical_points": 45.3,
+        "armor_points": 40.3,
+        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+        "calculation_revision": 6,
+        "linh_attack_points": 14.7,
+        "spirit_defense_points": 14.7,
+        "spirit_formula_revision": 5
+      },
+      "new_defense": {
+        "armor_effective": 1469663.7373036728,
+        "spirit_effective": 29842.78708179669,
+        "magic_effective": 0,
+        "physical_points": 45.3,
+        "armor_points": 40.3,
+        "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
+        "calculation_revision": 7,
+        "linh_attack_points": 14.7,
+        "spirit_defense_points": 14.7,
+        "spirit_formula_revision": 6,
+        "armor_formula_revision": 6,
+        "magic_formula_revision": 6
+      },
+      "G": 2,
+      "R": 2.5,
+      "round": 1,
+      "preserve_historical_combat": true
+    }
+  ]
+}
