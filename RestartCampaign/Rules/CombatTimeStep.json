@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration.",
+  "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round.",
   "effective": "Apply prospectively from the next unresolved combat round; do not recalculate previous results unless requested.",
   "combat_step_seconds": 1,
   "normal_action": {
@@ -38,8 +38,27 @@
       "di chuyển",
       "dùng đan",
       "dùng trận",
-      "dùng phù"
+      "dùng phù",
+      "phòng thủ"
     ],
     "tie_break": "Not specified by player; do not invent a hidden speed-based advantage or permanent tie-break rule."
+  },
+  "defend_action": {
+    "action_type": "phòng thủ",
+    "effective_defense_multiplier": 1.3,
+    "scope": [
+      "Giáp hiệu dụng",
+      "Thủ linh hiệu dụng",
+      "Kháng ma hiệu dụng"
+    ],
+    "duration_rounds": 1,
+    "timing": "Activates when the participant resolves the defense action, not retroactively. Expires immediately before this participant's next turn, so all subsequent incoming attacks within the one-round duration benefit, regardless of initiative order.",
+    "calculation": "Multiply already-computed effective defense by 1.30 before attack-specific penetration. Does not increase base stats.",
+    "stacking": "No duplicate defense action in the same turn and no automatic additional block multiplier.",
+    "cost": "No separate resource cost specified for this new action; do not invent a charge."
+  },
+  "pill_action": {
+    "action_type": "dùng đan",
+    "interpretation": "Taking multiple pills explicitly declared together counts as one use-pill action. Deduct each actual dose. Preserve RecoveryPills.json rates, queues, and caps."
   }
 }
