@@ -913,57 +913,51 @@
   },
   "combat_state": {
     "date": "06-04-30",
-    "time": "08:00:04",
-    "elapsed_seconds": 4,
-    "round": 4,
-    "distance_m": 2,
+    "time": "08:00:34",
+    "elapsed_seconds": 34,
+    "round": 34,
+    "distance_m": 30,
     "status": "resolved",
     "hp_current": 824019.2967680001,
-    "linh_current": 8941.86634535938,
-    "stamina_current": 13881.276908031256,
+    "linh_current": 0,
+    "stamina_current": 13813.27690803126,
     "hp_damage_received": 0,
     "weapon_linh_stored": 0,
-    "action": "Thái Nhạc Thập Tam Kiếm"
+    "action": "Phòng thủ, quan sát",
+    "active_defense": {
+      "type": "phòng thủ",
+      "multiplier": 1.3,
+      "activated_in_round": 34,
+      "expires_before_own_turn_in_round": 35,
+      "armor_effective": 61366.645581075456,
+      "spirit_effective": 29385.843553227212,
+      "magic_effective": 0
+    }
   },
   "provenance": "Hồ sơ đã được khởi tạo trong lượt ngay trước yêu cầu lưu; giữ nguyên số liệu đã chốt. Các trường chưa xác lập để null, không tự suy diễn. Không sử dụng checkpoint cũ.",
   "last_combat_event": {
     "date": "06-04-30",
-    "round": 4,
-    "elapsed_seconds": 4,
+    "round": 34,
+    "elapsed_seconds": 34,
     "round_duration_seconds": 1,
     "initiative": [
       "han_thiet_son",
       "ma_long"
     ],
-    "starting_distance_m": 2,
-    "ending_distance_m": 2,
+    "starting_distance_m": 30,
+    "ending_distance_m": 30,
     "actions": [
       {
         "actor": "han_thiet_son",
-        "type": "tấn công",
-        "action": "Thái Nhạc Thập Tam Kiếm",
-        "hit_audit": {
-          "accuracy": 4368.031516190948,
-          "dodge": 899.4061841119938,
-          "probability_percent": 100,
-          "roll_percent": 68.8107349862589,
-          "landed": true,
-          "critical_probability_percent": 31.29761475871147,
-          "critical_roll_percent": 84.01017533908608,
-          "critical": false
-        },
-        "van": 1,
-        "linh_spent": 2232.470616589844,
-        "stamina_spent": 10.8,
-        "raw_physical": 8126.950279880972,
-        "raw_spiritual": 45876.18878818699,
-        "effective_armor_after_penetration": 23057.50663551133,
-        "effective_spirit_defense": 39528.73017203711,
-        "armor_blocked": 8126.950279880972,
-        "spiritual_blocked": 39528.73017203711,
-        "block_percent": 0,
-        "damage": 6347.458616149881,
-        "player_hp_after": 353039.2618122776
+        "type": "phòng thủ",
+        "multiplier": 1.3,
+        "activated_in_round": 34,
+        "expires_before_own_turn_in_round": 35,
+        "armor_effective": 61366.645581075456,
+        "spirit_effective": 29385.843553227212,
+        "magic_effective": 0,
+        "action_cost": 1,
+        "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
       },
       {
         "actor": "ma_long",
@@ -975,8 +969,8 @@
         "actor": "ma_long",
         "type": "phòng thủ",
         "multiplier": 1.3,
-        "activated_in_round": 4,
-        "expires_before_own_turn_in_round": 5,
+        "activated_in_round": 34,
+        "expires_before_own_turn_in_round": 35,
         "armor_effective": 27613.780401809978,
         "spirit_effective": 39528.73017203711,
         "magic_effective": 0,
@@ -985,8 +979,10 @@
       {
         "actor": "ma_long",
         "type": "hồi phục",
-        "hp_recovered": 3851.7121232000004,
-        "linh_recovered": 356.2644624969923
+        "hp_recovered": 0,
+        "linh_recovered": 0,
+        "hp_overflow": 3851.7121232000004,
+        "linh_overflow": 356.2644624969923
       }
     ],
     "player_counter_audit": {
@@ -997,20 +993,73 @@
     },
     "end_state": {
       "player": {
-        "hp": 356890.9739354776,
-        "linh": 1202.4631636516067,
+        "hp": 385171.21232000005,
+        "linh": 11163.949874999997,
         "stamina": 7981.108869029953
       },
       "npc": {
         "hp": 824019.2967680001,
-        "linh": 8941.86634535938,
-        "stamina": 13881.276908031256
+        "linh": 0,
+        "stamina": 13813.27690803126
       }
     },
     "status": "resolved",
-    "assumptions": [
-      "NPC uses one concentrated skill strike to continue the examination; no additional action. Prior defense applies during faster opponent's turn; Ma Long renews it afterward."
-    ]
+    "batch_summary": {
+      "from": 5,
+      "to": 34,
+      "attackCount": 5,
+      "critCount": 0,
+      "totalDamage": 25389.834464599524,
+      "totalHeal": 53670.07284912196,
+      "totalRec": 9961.486711348389,
+      "wastedHp": 61881.29084687802,
+      "wastedLinh": 726.4471635613818,
+      "oldHP": 356890.9739354776,
+      "oldLinh": 1202.4631636516067,
+      "nlinhStart": 8941.86634535938,
+      "nstaStart": 13881.276908031256,
+      "end": {
+        "hp": 385171.21232000005,
+        "linh": 11163.949874999997,
+        "nhp": 824019.2967680001,
+        "nlinh": 0,
+        "nsta": 13813.27690803126,
+        "distance": 30
+      },
+      "pills": [
+        {
+          "id": "ngoc_huyet_dan_2",
+          "doses_consumed": 2,
+          "consumed_in_round": 1,
+          "duration_seconds_per_dose": 30,
+          "rate_hp_per_second": 3851.7121232000004,
+          "total_hp": 231102.72739200003,
+          "recovered_hp": 69076.92134192196,
+          "remaining_hp": 100144.51520319982,
+          "remaining_seconds": 26,
+          "wasted_hp": 61881.29084687802
+        },
+        {
+          "id": "tu_nguyen_dan_2",
+          "doses_consumed": 3,
+          "consumed_in_round": 1,
+          "duration_seconds_per_dose": 14.034517967231189,
+          "rate_linh_per_second": 356.2644624969923,
+          "total_linh": 15000,
+          "recovered_linh": 11386.544561336359,
+          "remaining_linh": 2887.0082751022546,
+          "remaining_seconds": 8.103553901693543,
+          "remaining_rounds": 9,
+          "rate_basis": "10% Phát",
+          "phat": 3562.6446249699225,
+          "wasted_linh": 726.4471635613818
+        }
+      ],
+      "assumptions": [
+        "Same initial NPC tactics through last Linh expenditure in round 9. NPC then opts to withdraw and maintain defense while watching Ma Long, no arbitrary end-condition or replenishment.",
+        "Pill effects keep running on elapsed time even when resource max is reached; overflow healing is wasted rather than extending fixed recovery duration."
+      ]
+    }
   },
   "combat_events": [
     {
@@ -1511,6 +1560,2239 @@
       "assumptions": [
         "NPC uses one concentrated skill strike to continue the examination; no additional action. Prior defense applies during faster opponent's turn; Ma Long renews it afterward."
       ]
+    },
+    {
+      "date": "06-04-30",
+      "round": 5,
+      "elapsed_seconds": 5,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 56.97901405595906,
+            "landed": true,
+            "critical_probability_percent": 31.29761475871147,
+            "critical_roll_percent": 43.987392361282005,
+            "critical": false
+          },
+          "van": 1,
+          "linh_spent": 2232.470616589844,
+          "stamina_spent": 10.8,
+          "raw_physical": 8126.950279880972,
+          "raw_spiritual": 45876.18878818699,
+          "effective_armor_after_penetration": 23057.50663551133,
+          "effective_spirit_defense": 39528.73017203711,
+          "armor_blocked": 8126.950279880972,
+          "spiritual_blocked": 39528.73017203711,
+          "damage": 6347.458616149881,
+          "player_hp_after": 350543.5153193277
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 5,
+          "expires_before_own_turn_in_round": 6,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 354395.2274425277,
+          "linh": 1558.727626148599,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 6709.395728769536,
+          "stamina": 13870.476908031256
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 6,
+      "elapsed_seconds": 6,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 0.148042687636174,
+            "landed": true,
+            "critical_probability_percent": 31.29761475871147,
+            "critical_roll_percent": 60.304806866592365,
+            "critical": false
+          },
+          "van": 1,
+          "linh_spent": 2232.470616589844,
+          "stamina_spent": 10.8,
+          "raw_physical": 8126.950279880972,
+          "raw_spiritual": 45876.18878818699,
+          "effective_armor_after_penetration": 23057.50663551133,
+          "effective_spirit_defense": 39528.73017203711,
+          "armor_blocked": 8126.950279880972,
+          "spiritual_blocked": 39528.73017203711,
+          "damage": 6347.458616149881,
+          "player_hp_after": 348047.7688263778
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 6,
+          "expires_before_own_turn_in_round": 7,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 351899.4809495778,
+          "linh": 1914.9920886455914,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 4476.9251121796915,
+          "stamina": 13859.676908031257
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 7,
+      "elapsed_seconds": 7,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 36.91660137429004,
+            "landed": true,
+            "critical_probability_percent": 31.29761475871147,
+            "critical_roll_percent": 65.1266381896443,
+            "critical": false
+          },
+          "van": 1,
+          "linh_spent": 2232.470616589844,
+          "stamina_spent": 10.8,
+          "raw_physical": 8126.950279880972,
+          "raw_spiritual": 45876.18878818699,
+          "effective_armor_after_penetration": 23057.50663551133,
+          "effective_spirit_defense": 39528.73017203711,
+          "armor_blocked": 8126.950279880972,
+          "spiritual_blocked": 39528.73017203711,
+          "damage": 6347.458616149881,
+          "player_hp_after": 345552.0223334279
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 7,
+          "expires_before_own_turn_in_round": 8,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 349403.7344566279,
+          "linh": 2271.2565511425837,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 2244.4544955898473,
+          "stamina": 13848.876908031258
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 8,
+      "elapsed_seconds": 8,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 24.265971118989793,
+            "landed": true,
+            "critical_probability_percent": 31.29761475871147,
+            "critical_roll_percent": 71.10893156034807,
+            "critical": false
+          },
+          "van": 1,
+          "linh_spent": 2232.470616589844,
+          "stamina_spent": 10.8,
+          "raw_physical": 8126.950279880972,
+          "raw_spiritual": 45876.18878818699,
+          "effective_armor_after_penetration": 23057.50663551133,
+          "effective_spirit_defense": 39528.73017203711,
+          "armor_blocked": 8126.950279880972,
+          "spiritual_blocked": 39528.73017203711,
+          "damage": 6347.458616149881,
+          "player_hp_after": 343056.275840478
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 8,
+          "expires_before_own_turn_in_round": 9,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 346907.987963678,
+          "linh": 2627.521013639576,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 11.983879000003071,
+          "stamina": 13838.076908031258
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 9,
+      "elapsed_seconds": 9,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 2,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "tấn công",
+          "action": "Thái Nhạc Thập Tam Kiếm",
+          "hit_audit": {
+            "accuracy": 4368.031516190948,
+            "dodge": 899.4061841119938,
+            "probability_percent": 100,
+            "roll_percent": 79.01600649312859,
+            "landed": true,
+            "critical_probability_percent": 31.29761475871147,
+            "critical_roll_percent": 57.3111997060004,
+            "critical": false
+          },
+          "van": 1,
+          "linh_spent": 11.983879000003071,
+          "stamina_spent": 10.8,
+          "raw_physical": 8126.950279880972,
+          "raw_spiritual": 246.26290323082742,
+          "effective_armor_after_penetration": 23057.50663551133,
+          "effective_spirit_defense": 39528.73017203711,
+          "armor_blocked": 8126.950279880972,
+          "spiritual_blocked": 246.26290323082742,
+          "damage": 0,
+          "player_hp_after": 346907.987963678
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 9,
+          "expires_before_own_turn_in_round": 10,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 350759.70008687803,
+          "linh": 2983.785476136568,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13827.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 10,
+      "elapsed_seconds": 10,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 2,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "di chuyển",
+          "distance_m": 28,
+          "stamina_spent": 14,
+          "ending_distance_m": 30
+        },
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 10,
+          "expires_before_own_turn_in_round": 11,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 10,
+          "expires_before_own_turn_in_round": 11,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 354611.41221007804,
+          "linh": 3340.04993863356,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 11,
+      "elapsed_seconds": 11,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 11,
+          "expires_before_own_turn_in_round": 12,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 11,
+          "expires_before_own_turn_in_round": 12,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 358463.12433327804,
+          "linh": 3696.314401130552,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 12,
+      "elapsed_seconds": 12,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 12,
+          "expires_before_own_turn_in_round": 13,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 12,
+          "expires_before_own_turn_in_round": 13,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 362314.83645647805,
+          "linh": 4052.5788636275443,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 13,
+      "elapsed_seconds": 13,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 13,
+          "expires_before_own_turn_in_round": 14,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 13,
+          "expires_before_own_turn_in_round": 14,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 366166.54857967806,
+          "linh": 4408.843326124536,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 14,
+      "elapsed_seconds": 14,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 14,
+          "expires_before_own_turn_in_round": 15,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 14,
+          "expires_before_own_turn_in_round": 15,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 370018.26070287806,
+          "linh": 4765.107788621529,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 15,
+      "elapsed_seconds": 15,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 15,
+          "expires_before_own_turn_in_round": 16,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 15,
+          "expires_before_own_turn_in_round": 16,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 373869.97282607807,
+          "linh": 5121.3722511185215,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 16,
+      "elapsed_seconds": 16,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 16,
+          "expires_before_own_turn_in_round": 17,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 16,
+          "expires_before_own_turn_in_round": 17,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 377721.6849492781,
+          "linh": 5477.636713615514,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 17,
+      "elapsed_seconds": 17,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 17,
+          "expires_before_own_turn_in_round": 18,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 17,
+          "expires_before_own_turn_in_round": 18,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3851.7121232000004,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 0,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 381573.3970724781,
+          "linh": 5833.901176112507,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 18,
+      "elapsed_seconds": 18,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 18,
+          "expires_before_own_turn_in_round": 19,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 18,
+          "expires_before_own_turn_in_round": 19,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 3597.8152475219686,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 253.89687567803185,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 6190.165638609499,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 19,
+      "elapsed_seconds": 19,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 19,
+          "expires_before_own_turn_in_round": 20,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 19,
+          "expires_before_own_turn_in_round": 20,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 6546.430101106492,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 20,
+      "elapsed_seconds": 20,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 20,
+          "expires_before_own_turn_in_round": 21,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 20,
+          "expires_before_own_turn_in_round": 21,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 6902.694563603484,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 21,
+      "elapsed_seconds": 21,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 21,
+          "expires_before_own_turn_in_round": 22,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 21,
+          "expires_before_own_turn_in_round": 22,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 7258.959026100477,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 22,
+      "elapsed_seconds": 22,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 22,
+          "expires_before_own_turn_in_round": 23,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 22,
+          "expires_before_own_turn_in_round": 23,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 7615.223488597469,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 23,
+      "elapsed_seconds": 23,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 23,
+          "expires_before_own_turn_in_round": 24,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 23,
+          "expires_before_own_turn_in_round": 24,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 7971.487951094462,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 24,
+      "elapsed_seconds": 24,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 24,
+          "expires_before_own_turn_in_round": 25,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 24,
+          "expires_before_own_turn_in_round": 25,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 8327.752413591454,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 25,
+      "elapsed_seconds": 25,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 25,
+          "expires_before_own_turn_in_round": 26,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 25,
+          "expires_before_own_turn_in_round": 26,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 8684.016876088446,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 26,
+      "elapsed_seconds": 26,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 26,
+          "expires_before_own_turn_in_round": 27,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 26,
+          "expires_before_own_turn_in_round": 27,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 9040.281338585439,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 27,
+      "elapsed_seconds": 27,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 27,
+          "expires_before_own_turn_in_round": 28,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 27,
+          "expires_before_own_turn_in_round": 28,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 9396.545801082431,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 28,
+      "elapsed_seconds": 28,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 28,
+          "expires_before_own_turn_in_round": 29,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 28,
+          "expires_before_own_turn_in_round": 29,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 9752.810263579424,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 29,
+      "elapsed_seconds": 29,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 29,
+          "expires_before_own_turn_in_round": 30,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 29,
+          "expires_before_own_turn_in_round": 30,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 10109.074726076416,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 30,
+      "elapsed_seconds": 30,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 30,
+          "expires_before_own_turn_in_round": 31,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 30,
+          "expires_before_own_turn_in_round": 31,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 10465.339188573409,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 31,
+      "elapsed_seconds": 31,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 31,
+          "expires_before_own_turn_in_round": 32,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 31,
+          "expires_before_own_turn_in_round": 32,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 356.2644624969923,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 0
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 10821.603651070402,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 32,
+      "elapsed_seconds": 32,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 32,
+          "expires_before_own_turn_in_round": 33,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 32,
+          "expires_before_own_turn_in_round": 33,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 342.346223929595,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 13.918238567397282
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 33,
+      "elapsed_seconds": 33,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 33,
+          "expires_before_own_turn_in_round": 34,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 33,
+          "expires_before_own_turn_in_round": 34,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved"
+    },
+    {
+      "date": "06-04-30",
+      "round": 34,
+      "elapsed_seconds": 34,
+      "round_duration_seconds": 1,
+      "initiative": [
+        "han_thiet_son",
+        "ma_long"
+      ],
+      "starting_distance_m": 30,
+      "ending_distance_m": 30,
+      "actions": [
+        {
+          "actor": "han_thiet_son",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 34,
+          "expires_before_own_turn_in_round": 35,
+          "armor_effective": 61366.645581075456,
+          "spirit_effective": 29385.843553227212,
+          "magic_effective": 0,
+          "action_cost": 1,
+          "reason": "Linh exhausted; no damage from final low-energy strike, withdraw and wait for a response rather than expend resources uselessly. Examination not declared ended."
+        },
+        {
+          "actor": "ma_long",
+          "type": "counterattack_declined",
+          "enabled": false,
+          "resource_spent": 0
+        },
+        {
+          "actor": "ma_long",
+          "type": "phòng thủ",
+          "multiplier": 1.3,
+          "activated_in_round": 34,
+          "expires_before_own_turn_in_round": 35,
+          "armor_effective": 27613.780401809978,
+          "spirit_effective": 39528.73017203711,
+          "magic_effective": 0,
+          "action_cost": 1
+        },
+        {
+          "actor": "ma_long",
+          "type": "hồi phục",
+          "hp_recovered": 0,
+          "linh_recovered": 0,
+          "hp_overflow": 3851.7121232000004,
+          "linh_overflow": 356.2644624969923
+        }
+      ],
+      "player_counter_audit": {
+        "enabled": false,
+        "multiplier": 4.164709800239246,
+        "executed": false,
+        "resource_spent": 0
+      },
+      "end_state": {
+        "player": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "stamina": 7981.108869029953
+        },
+        "npc": {
+          "hp": 824019.2967680001,
+          "linh": 0,
+          "stamina": 13813.27690803126
+        }
+      },
+      "status": "resolved",
+      "batch_summary": {
+        "from": 5,
+        "to": 34,
+        "attackCount": 5,
+        "critCount": 0,
+        "totalDamage": 25389.834464599524,
+        "totalHeal": 53670.07284912196,
+        "totalRec": 9961.486711348389,
+        "wastedHp": 61881.29084687802,
+        "wastedLinh": 726.4471635613818,
+        "oldHP": 356890.9739354776,
+        "oldLinh": 1202.4631636516067,
+        "nlinhStart": 8941.86634535938,
+        "nstaStart": 13881.276908031256,
+        "end": {
+          "hp": 385171.21232000005,
+          "linh": 11163.949874999997,
+          "nhp": 824019.2967680001,
+          "nlinh": 0,
+          "nsta": 13813.27690803126,
+          "distance": 30
+        },
+        "pills": [
+          {
+            "id": "ngoc_huyet_dan_2",
+            "doses_consumed": 2,
+            "consumed_in_round": 1,
+            "duration_seconds_per_dose": 30,
+            "rate_hp_per_second": 3851.7121232000004,
+            "total_hp": 231102.72739200003,
+            "recovered_hp": 69076.92134192196,
+            "remaining_hp": 100144.51520319982,
+            "remaining_seconds": 26,
+            "wasted_hp": 61881.29084687802
+          },
+          {
+            "id": "tu_nguyen_dan_2",
+            "doses_consumed": 3,
+            "consumed_in_round": 1,
+            "duration_seconds_per_dose": 14.034517967231189,
+            "rate_linh_per_second": 356.2644624969923,
+            "total_linh": 15000,
+            "recovered_linh": 11386.544561336359,
+            "remaining_linh": 2887.0082751022546,
+            "remaining_seconds": 8.103553901693543,
+            "remaining_rounds": 9,
+            "rate_basis": "10% Phát",
+            "phat": 3562.6446249699225,
+            "wasted_linh": 726.4471635613818
+          }
+        ],
+        "assumptions": [
+          "Same initial NPC tactics through last Linh expenditure in round 9. NPC then opts to withdraw and maintain defense while watching Ma Long, no arbitrary end-condition or replenishment.",
+          "Pill effects keep running on elapsed time even when resource max is reached; overflow healing is wasted rather than extending fixed recovery duration."
+        ]
+      }
     }
   ],
   "combat_corrections": [],
@@ -1522,9 +3804,10 @@
       "duration_seconds_per_dose": 30,
       "rate_hp_per_second": 3851.7121232000004,
       "total_hp": 231102.72739200003,
-      "recovered_hp": 15406.848492800002,
-      "remaining_hp": 215695.8788992,
-      "remaining_seconds": 56
+      "recovered_hp": 69076.92134192196,
+      "remaining_hp": 100144.51520319982,
+      "remaining_seconds": 26,
+      "wasted_hp": 61881.29084687802
     },
     {
       "id": "tu_nguyen_dan_2",
@@ -1533,12 +3816,13 @@
       "duration_seconds_per_dose": 14.034517967231189,
       "rate_linh_per_second": 356.2644624969923,
       "total_linh": 15000,
-      "recovered_linh": 1425.0578499879691,
-      "remaining_linh": 13574.94215001203,
-      "remaining_seconds": 38.10355390169356,
-      "remaining_rounds": 39,
+      "recovered_linh": 11386.544561336359,
+      "remaining_linh": 2887.0082751022546,
+      "remaining_seconds": 8.103553901693543,
+      "remaining_rounds": 9,
       "rate_basis": "10% Phát",
-      "phat": 3562.6446249699225
+      "phat": 3562.6446249699225,
+      "wasted_linh": 726.4471635613818
     }
   ],
   "superseded_combat_history": [
