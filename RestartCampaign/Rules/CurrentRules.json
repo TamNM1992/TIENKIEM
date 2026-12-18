@@ -1,5 +1,5 @@
 {
-  "schema_version": 6,
+  "schema_version": 7,
   "campaign": "xianxia-restart-year6",
   "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
   "scope": "Current campaign and active combatants",
@@ -117,8 +117,9 @@
     "Thủ linh basic range 0.4–0.8 and PerPoint 0.01, equal to Linh công; independent baseline rolls remain. Offensive Linh can accumulate to Súc, while defense uses defender's Phát under the current formula.",
     "All three new defensive formulas use defender's own resource stats; R is modeled as G+tier/10 as confirmed in decimal realm example, max Thể used in armor formula. Existing armor and magic stat base ranges stay unchanged pending balance review.",
     "Latest 26-row table replaces previous baseline and per-point values; Phát 50–150, Giáp 1–4 with 0.01 per point, Kháng ma 0–0.5 with 0.01 per point. Xuyên giáp, Xuyên kháng, Xuyên thủ are initialized at 0; existing attack-specific penetration resolution is unchanged.",
-    "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.015 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
+    "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events.",
     "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification.",
-    "New replay: wait for protagonist's explicit normal counterattack type; old opening actions are not automatically repeated."
+    "New replay: wait for protagonist's explicit normal counterattack type; old opening actions are not automatically repeated.",
+    "Chặn PerPoint 0.03, equal to Bạo; rebuild from 1.1, apply prospectively to unresolved attacks. Previously resolved hits and pending reaction remain unchanged."
   ]
 }
