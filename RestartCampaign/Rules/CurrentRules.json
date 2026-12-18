@@ -202,8 +202,8 @@
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:29",
-    "location": "Bí cảnh Ngũ Nhạc — rừng Thạch Vụ, lối đến chân vách đá",
+    "time": "11:00:33",
+    "location": "Bí cảnh Ngũ Nhạc — chân vách đá, rừng Thạch Vụ",
     "status": "exploring",
     "player": "ma_long",
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
@@ -211,6 +211,6 @@
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "Ma Long moved southeast while scanning, reacquired the previously sensed concentrated aura approximately 67 m ahead; source unverified, concealment active, no combat."
+    "note": "Arrived at the concentrated aura; visually verified a small pool fed by a rock fissure, sensed an unidentified intermittent aura deeper within; concealment active, no combat or harvest."
   }
 }
