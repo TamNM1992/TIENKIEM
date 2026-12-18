@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "campaign": "xianxia-restart-year6",
   "authority": "Player instructions: Each combat participant has 1 second to act, may use at most 2 different action types per turn (attack, move, use pill, use formation, use talisman), and acts sequentially from highest Tốc to lowest Tốc. Prior minimum 1-second resource release rule remains except probing/demonstration. Player adds defensive action: increase actual defense stats by 30% for one round.",
   "effective": "Apply prospectively from the next unresolved combat round; do not recalculate previous results unless requested.",
@@ -63,9 +63,9 @@
   },
   "passive_combat_stats": {
     "source": "RestartCampaign/Rules/BaseStats.json",
-    "counterattack_resolution": "If the hit recipient remains able to act, test counterattack separately after damage resolution. On success resolve one selected eligible attack; if player has not selected a skill/resource amount, pause for player choice rather than choosing automatically. No recursive counterattack chain. Does not consume another regular turn action; standard skill resource cost and applicable restrictions remain. These are implementation conventions pending player revision.",
+    "counterattack_resolution": "After successful incoming hit and damage, if recipient is able to act, roll Phản once; on success return one ordinary attack only, not a chosen võ kỹ/pháp kỹ. Use established ordinary-attack rules and costs. No recursive counterattack chain. Does not consume another regular chosen turn action; if player must specify ordinary attack type and none is determined, pause rather than choosing for them.",
     "block_points": "Đỡ is a nonnegative point stat x; convert to passive damage reduction fraction x/(x+1000) after flat effective defense and penetration, not a percentage point stat. Distinct from +30% active defense.",
-    "counterattack_points": "Phản kích is a nonnegative point stat x; chance = x/(x+1000) to retaliate with one selected attack on a successful incoming hit. Preserve normal skill eligibility, cost, player choice, immediate reaction, and no recursive retaliations.",
+    "counterattack_points": "Phản: nonnegative point stat x, chance x/(1000+x) on eligible incoming hit to retaliate with one ordinary attack, not a skill. No repeated counter chain. Standard ordinary-attack resource costs apply; no invented resource consumption.",
     "conversion": "rate = x / (1000 + x); displayed percentage = 100 * rate"
   },
   "authoritative_rules_index": "RestartCampaign/Rules/CurrentRules.json"
