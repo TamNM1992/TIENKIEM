@@ -171,15 +171,15 @@
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
-    "time": "11:00:00",
-    "location": "Bí cảnh Ngũ Nhạc — Rìa rừng Thạch Vụ",
-    "status": "entered_secret_realm",
+    "time": "11:00:12",
+    "location": "Bí cảnh Ngũ Nhạc — lối xuống suối, rìa rừng Thạch Vụ",
+    "status": "exploring",
     "player": "ma_long",
     "world_ref": "RestartCampaign/World/NguNhacSecretRealm.json",
     "closing": {
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "Original world details newly established at entry; no unverified rewards or resource gains. Combat checkpoint remains historical."
+    "note": "No combat; active concealment and Tụ Nguyên; one Ngọc Huyết held unswallowed. Historical duel checkpoint unchanged."
   }
 }
