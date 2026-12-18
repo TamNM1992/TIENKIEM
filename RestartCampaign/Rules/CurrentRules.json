@@ -1,5 +1,5 @@
 {
-  "schema_version": 10,
+  "schema_version": 11,
   "campaign": "xianxia-restart-year6",
   "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
   "scope": "Current campaign and active combatants",
@@ -86,7 +86,7 @@
         "distance": "Actual projectile travel distance; no arbitrary projectile speed or range added."
       }
     },
-    "counterattack_multiplier": "If Phản>0 on eligible trigger: raw_counter_damage = ordinary_raw_damage * Phản; one strike, one normal strike cost, one hit/crit roll, one flat defense subtraction."
+    "counterattack_multiplier": "If Phản>0 on eligible trigger: raw_counter_damage = ordinary_raw_damage * Phản; counter_cost = ordinary_strike_cost * Phản; single strike, one hit/crit roll, one flat defense subtraction. Do not multiply damage twice. If full scaled cost cannot be paid, skip."
   },
   "round": {
     "seconds": 1,
@@ -101,7 +101,7 @@
       "phòng thủ"
     ],
     "player_control": "Never choose further actions for the protagonist without instruction.",
-    "reaction": "Once per eligible opposing participant's turn after a successful incoming non-reaction hit, if the defender can act and Phản>0, automatically resolve exactly one normal attack using their established default channel (Ma Long: Linh công; Hàn Thiết Sơn: physical sword). Multiply pre-defense ordinary attack damage by Phản, including fractional values. This is one strike with one hit/crit roll; no fractional chance roll, no chained reactions, no chosen action or additional seconds. Retain ordinary per-strike resource cost and existing resource/output limits; because only damage was changed, cost is for one ordinary strike, not multiplied by Phản (implementation interpretation subject to player correction). Skip if the normal strike is unavailable or cannot be paid; no arbitrary channel switch.",
+    "reaction": "Once per eligible opposing participant's turn after a successful incoming non-reaction hit, if the defender can act and Phản>0, automatically resolve exactly one normal attack using their established default channel (Ma Long: Linh công; Hàn Thiết Sơn: physical sword). Multiply pre-defense ordinary attack damage by Phản, including fractional values. This is one strike with one hit/crit roll; no fractional chance roll, no chained reactions, no chosen action or additional seconds. Player confirms resource cost scales by Phản as well: counter_cost = ordinary_strike_cost * Phản. Pay the full scaled cost once for the single attack, subject to available resource and round output budget. If insufficient, skip the reaction; no partial strike or channel switch. Calculate ordinary raw damage from unscaled ordinary cost, then multiply by Phản once (do not multiply damage twice).",
     "resource_cap": "Aggregate one-second Phát (Linh) and Tụ (Mana) output budgets per participant per round, capped by actual remaining resources and applicable storage/weapon constraints; no additional output budget for reactions. Ordinary strikes debit only their specified per-strike cost.",
     "pill_timing": "Player-declared pill consumption at the start of a round is activated at the starting instant, before attacks, counts as one use-pill action for that round, and has no instantaneous healing. Apply recovery for the elapsed second at the end of the round, with existing queues, rates and cap. Other actions follow Tốc initiative."
   },
@@ -146,6 +146,6 @@
     "Phản eligibility retains the existing successful incoming hit condition, once per opposing turn rather than per hit; exact missed-attack eligibility awaits player clarification.",
     "Chặn PerPoint 0.03, equal to Bạo; rebuild from 1.1, apply prospectively to unresolved attacks. Previously resolved hits and pending reaction remain unchanged.",
     "Player confirms automatic Phản and start-of-round declared pill intake; current duel first round resolved.",
-    "Latest Phản rule supersedes multi-attack count and fractional chance. Numeric growth unchanged, normal strike cost retained as interpretation because player changes strength only. No retroactive combat replay."
+    "Latest Phản rule supersedes multi-attack count and fractional chance. Numeric growth unchanged, scaled cost confirmed by player: ordinary cost * Phản. No retroactive combat replay."
   ]
 }
