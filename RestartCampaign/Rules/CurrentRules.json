@@ -1,7 +1,7 @@
 {
-  "schema_version": 15,
+  "schema_version": 16,
   "campaign": "xianxia-restart-year6",
-  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope. Latest 2026-12-18 player tables replace prior BaseStats and realm growth inputs. Latest player 90-row realm revision replaces LINH and AptitudePoints; all other input columns preserved. Latest player BaseStat image supersedes all older base/per-point values. Player: Liên thực = 0.5 + Liên; multiply physical damage output by Liên thực.",
+  "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope. Latest 2026-12-18 player tables replace prior BaseStats and realm growth inputs. Latest player 90-row realm revision replaces LINH and AptitudePoints; all other input columns preserved. Latest player BaseStat image supersedes all older base/per-point values. Player: Liên thực = 0.5 + Liên; multiply physical damage output by Liên thực. Latest confirmed Máu 500–1000, PerPoint 50 (BaseStats v15). Existing character stats rebuilt from 1.1 against final realm table v9.",
   "scope": "Current campaign and active combatants",
   "rules": {
     "base_stats": "BaseStats.json",
@@ -197,7 +197,8 @@
     "Potential source anomalies retained: 6.7 MAU=2, 8.7 BreakthroughChance=11, 1.2 and 1.3 THE_CHAT=20 and TINH_THAN=5.",
     "Latest realm revision: LINH grows by 11–100% per row (10×Stage+Tier). AptitudePoints equals LINH/10. In fresh-character 1.1 initialization retain base stats and initial aptitude award; rows 1.2 onward model actual transitions. The 1.1 row's nonzero values are stored, not double counted.",
     "BaseStats v13: Súc 5/point; Phát 10–40, 2/point; Thể 5/point; Liên 0.005/point; Chặn and Bạo 0.001/point; Phản 0.005/point; Mana 6/point; Tụ 10–40, 2/point. CharacterGrowth realm table unchanged. All previous numeric notes are historical where inconsistent.",
-    "Latest Liên policy supersedes old attack-frequency and fractional Liên rules. Liên thực multiplies only physical damage, not resource costs or Linh/Mana components; apply once before defenses including a physical counterattack. No additional strikes."
+    "Latest Liên policy supersedes old attack-frequency and fractional Liên rules. Liên thực multiplies only physical damage, not resource costs or Linh/Mana components; apply once before defenses including a physical counterattack. No additional strikes.",
+    "Final character stat migration: BaseStats v15 and CharacterGrowth v9. Rebuild both characters from their original init roll percentiles, retaining historical per-level allocated points, unlock costs, confirmed special physique coefficients, current campaign time and resolved events. Ma Long 311 earned / 301 allocated; Hàn Thiết Sơn 274 earned / 264 allocated. Fresh-formula totals are not retroactive point awards. Future Linh threshold accrual starts at new maxima."
   ],
   "campaign_checkpoint": {
     "date": "06-04-31",
@@ -210,6 +211,6 @@
       "date": "06-04-34",
       "time": "11:00:00"
     },
-    "note": "One mature Ngân Mạch Thảo harvested; ground exploration finds unverified concentrated aura; concealment active, no combat."
+    "note": "One mature Ngân Mạch Thảo harvested; ground exploration finds unverified concentrated aura; concealment active, no combat. Base stats and realm migration complete; no passage of time, combat replay, new movement or scan."
   }
 }
