@@ -800,14 +800,15 @@
   },
   "defense": {
     "armor_effective": 1863.1130509814004,
-    "spirit_effective": 384.0263724544813,
+    "spirit_effective": 630912.2113285945,
     "magic_effective": 0,
     "physical_points": 45.3,
     "armor_points": 40.3,
     "formula_ref": "RestartCampaign/Rules/DefenseCalculation.json",
-    "calculation_revision": 3,
+    "calculation_revision": 5,
     "linh_attack_points": 14.7,
-    "spirit_defense_points": 14.7
+    "spirit_defense_points": 14.7,
+    "spirit_formula_revision": 5
   },
   "equipment": [
     {
@@ -3541,6 +3542,18 @@
           "Tu_Nguyen": 3
         }
       }
+    }
+  ],
+  "defense_revision_history": [
+    {
+      "reason": "Player's new spirit defense formula",
+      "old_spirit_effective": 384.0263724544813,
+      "new_spirit_effective": 630912.2113285945,
+      "realm": "2.5",
+      "base_spirit_defense": 321.09228466093754,
+      "phat": 2947.340569058594,
+      "round": 1,
+      "preserve_historical_combat": true
     }
   ]
 }
