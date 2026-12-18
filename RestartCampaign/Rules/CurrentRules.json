@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "campaign": "xianxia-restart-year6",
   "authority": "Index and consolidated operational rules from latest player instructions. Latest explicit player instructions supersede archived prompts; individual source rule files below remain authoritative for their scope.",
   "scope": "Current campaign and active combatants",
@@ -99,6 +99,7 @@
   "implementation_notes": [
     "For the replayed first round, repeat the original requested attack and concealment toggle; aura concealment is not physical invisibility, standalone action classification remains unconfirmed; 20 Linh/s cost is provisional from established skill profile.",
     "Use the established attack formulas and mastery effects from skill profiles. Vận scales attack damage; no invented accuracy/speed multiplier. Exact fractional Liên and tie-breaking still unresolved as in CombatTimeStep.json.",
-    "For the new Thủ × Phát × G/(1+G) formula, interpret Phát as the defending character's current Phát and G as major realm; apply to Thủ linh only until armor/magic scope is clarified. Raw 1.1 min/max and allocation coefficients remain unchanged, no retroactive replay."
+    "For the new Thủ × Phát × G/(1+G) formula, interpret Phát as the defending character's current Phát and G as major realm; apply to Thủ linh only until armor/magic scope is clarified. Raw 1.1 min/max and allocation coefficients remain unchanged, no retroactive replay.",
+    "Thủ linh basic range 0.4–0.8 and PerPoint 0.01, equal to Linh công; independent baseline rolls remain. Offensive Linh can accumulate to Súc, while defense uses defender's Phát under the current formula."
   ]
 }
