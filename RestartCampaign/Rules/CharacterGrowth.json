@@ -1,7 +1,7 @@
 {
-  "schema_version": 4,
+  "schema_version": 5,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet. Latest 27-row table redefines Đỡ and Phản and adds Chặn; previous conversions no longer apply.",
+  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet. Latest 27-row table redefines Đỡ and Phản and adds Chặn; previous conversions no longer apply. Player update: Chặn PerPoint 0.03; all growth and allocation coefficients unchanged.",
   "ordinary_physique": {
     "supplemental_growth": 0,
     "allocation_weights_only": true
@@ -35,7 +35,7 @@
     ],
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
     "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
-    "latest_table": "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.015 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events."
+    "latest_table": "Player's latest table supersedes all former Đỡ/Phản conversions. Remove old base rolls from the active stat schema; initialize Đỡ, Chặn and Phản at zero. Grow Chặn and Phản using the recorded NHANH_NHAY realm growth, then apply 0.030 and 0.020 per effective allocation point respectively. Đỡ receives only explicit equipment modifiers. Preserve all historical point ledgers, resources, and resolved combat events."
   },
   "point_ledger_migration": "For this rebuild only, preserve all previously earned and assigned points (including individual realm allocations) even if a new initialization value changes Linh threshold counts."
 }
