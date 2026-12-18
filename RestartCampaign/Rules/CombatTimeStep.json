@@ -22,10 +22,10 @@
   "unresolved": "Distribution of output among multiple strikes, fractional Liên across windows, exact Tốc ties, and action classification for standalone concealment or other unlisted actions are not newly specified; retain established compatible mechanics and do not invent an override.",
   "current_checkpoint": {
     "date": "06-04-30",
-    "elapsed_seconds": 3,
-    "round": 3,
+    "elapsed_seconds": 4,
+    "round": 4,
     "status": "resolved",
-    "note": "Ma Long used defense without counterattack; recovery tick applied."
+    "note": "Ma Long continued defense without counterattack; recovery tick applied."
   },
   "round": {
     "duration_seconds": 1,
