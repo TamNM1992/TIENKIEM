@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "campaign": "xianxia-restart-year6",
-  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique.",
+  "authority": "Player confirms ordinary physique NPCs must not receive arbitrary growth supplements; development style determines point allocation. Hàn Thiết Sơn aptitude 6 ordinary physique. Latest 26-row BaseStats.json table replaces all earlier ranges and increments; no change to growth rates or Đỡ/Phản conversion yet.",
   "ordinary_physique": {
     "supplemental_growth": 0,
     "allocation_weights_only": true
@@ -34,7 +34,8 @@
       "stamina_recovery_percent_per_min"
     ],
     "removed_policy": "Not present in new base-stat table; archive old value; do not invent a replacement rule.",
-    "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively."
+    "combat_migration": "No extra rounds or combat replay. Preserve injury fraction, current Linh and stamina amounts capped at new maxima; update defense buff and ongoing pill rates. Health pill capacity and consumed recovery are rescaled to new HPmax; elapsed duration unchanged. Linh pill already-restored and remaining amount unchanged, new rate applies prospectively.",
+    "latest_table": "Maintain recorded raw-roll percentile, allocation ledger, realm growth, age normalization and all resolved combat events. Recompute affected stats and effective defenses from 1.1. New penetration stats always initialize at zero and are not buyable from this table."
   },
   "point_ledger_migration": "For this rebuild only, preserve all previously earned and assigned points (including individual realm allocations) even if a new initialization value changes Linh threshold counts."
 }
